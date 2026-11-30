@@ -5,7 +5,7 @@ layout: default
 title: Icodextrin
 parent: Kun kendte anvendelser (ingen nye forudsigelser)
 nav_order: 420
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 description: "Icodextrin: kendte anvendelser og markedsstatus i Danmark; aktuelt ingen ny kandidatindikation"
 monitor_inn: "Icodextrin"
 predicted_indications: []
@@ -43,8 +43,8 @@ Evidensniveau: **N/A** | Forudsagte indikationer: **0** stk.
 | Punkt | Indhold |
 |------|------|
 | Oprindelig indikation | Ikke registreret i de lokale data |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 2 af 2) |
-| Antal markedsføringstilladelser | 2 (gyldige: 2) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 3) |
+| Antal markedsføringstilladelser | 3 (gyldige: 3) |
 
 ---
 
@@ -57,7 +57,7 @@ Evidensniveau: **N/A** | Forudsagte indikationer: **0** stk.
 | 28101876197 | Extraneal | peritonealdialysevæske | ICODEXTRIN | Gyldig |
 | 28106452620 | Polithera | peritonealdialysevæske | CALCIUMCHLORIDDIHYDRAT, ICODEXTRIN, MAGNESIUMCHLORIDHEXAHYDRAT, Natri… | Gyldig |
 
-Tabellen viser alle 2 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 2 af 3 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

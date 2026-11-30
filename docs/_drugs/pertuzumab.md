@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Pertuzumab"
 predicted_indications: ["ectomesenchymoma", "malignant cutaneous granular cell skin tumor", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma"]
-last_modified_at: 2026-11-24
-description: "Pertuzumab: forudsagt ny indikation Ectomesenchymoma (evidensniveau L5). I Danmark, markedsføringstilladelser: 4 (gyldige: 4)"
+last_modified_at: 2026-11-30
+description: "Pertuzumab: forudsagt ny indikation Ectomesenchymoma (evidensniveau L5). I Danmark, markedsføringstilladelser: 5 (gyldige: 5)"
 ---
 
 # Pertuzumab
@@ -50,8 +50,8 @@ Pertuzumab er et antistof, der hæmmer HER2, og som oprindeligt bruges til behan
 | Forudsagt ny indikation | Ectomesenchymoma |
 | TxGNN-forudsigelsesscore | 0.9971 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 4 af 4) |
-| Antal markedsføringstilladelser | 4 (gyldige: 4) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 5 af 5) |
+| Antal markedsføringstilladelser | 5 (gyldige: 5) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -89,7 +89,7 @@ Der er i øjeblikket ingen relateret litteratur tilgængelig.
 | 28106388420 | Phesgo | injektionsvæske, opløsning | Pertuzumab, TRASTUZUMAB | Gyldig |
 | 28106388320 | Phesgo | injektionsvæske, opløsning | Pertuzumab, TRASTUZUMAB | Gyldig |
 
-Tabellen viser alle 4 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 4 af 5 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

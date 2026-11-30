@@ -4733,6 +4733,17 @@
     "x": 0
    },
    {
+    "t": "Pertuzumab",
+    "u": "/drugs/pertuzumab/",
+    "l": "L5",
+    "i": "ectomesenchymoma",
+    "lt": 5,
+    "lv": 5,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Primidone",
     "u": "/drugs/primidone/",
     "l": "L5",
@@ -4807,17 +4818,6 @@
     "lv": 5,
     "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Thiopental",
-    "u": "/drugs/thiopental/",
-    "l": "L5",
-    "i": "trichotillomania",
-    "lt": 5,
-    "lv": 5,
-    "r": 1,
-    "rs": "",
     "x": 0
    },
    {
@@ -5170,17 +5170,6 @@
     "lv": 4,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Pertuzumab",
-    "u": "/drugs/pertuzumab/",
-    "l": "L5",
-    "i": "ectomesenchymoma",
-    "lt": 4,
-    "lv": 4,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -5884,6 +5873,17 @@
     "lt": 3,
     "lv": 3,
     "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Thiopental",
+    "u": "/drugs/thiopental/",
+    "l": "L5",
+    "i": "trichotillomania",
+    "lt": 5,
+    "lv": 3,
+    "r": 1,
     "rs": "",
     "x": 0
    },
