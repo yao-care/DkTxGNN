@@ -7592,7 +7592,7 @@
    "action": "mechanism",
    "claim": "Data om lægemidlets detaljerede virkningsmekanisme er ikke tilgængelige i de indsamlede data.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Amprenavir (uofficiel oversættelse): »Proteasehæmmer for humant immundefektvirus type 1«. Engelsk originaltekst: \"Human immunodeficiency virus type 1 protease inhibitor\" ([ChEMBL CHEMBL116 (amprenavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL116), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -7786,7 +7786,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de sammenstillede data.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Atosiban (uofficiel oversættelse): »Oxytocinreceptorantagonist«. Engelsk originaltekst: \"Oxytocin receptor antagonist\" ([ChEMBL CHEMBL382301 (atosiban): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL382301), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -7980,7 +7980,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Bendroflumethiazide (uofficiel oversættelse): »Hæmmer af thiazidfølsom natrium-chlorid-cotransporter«. Engelsk originaltekst: \"Thiazide-sensitive sodium-chloride cotransporter inhibitor\" ([ChEMBL CHEMBL1684 (bendroflumethiazide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1684), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -8093,7 +8093,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanismen er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Bictegravir (uofficiel oversættelse): »Integrasehæmmer for humant immundefektvirus type 1«. Engelsk originaltekst: \"Human immunodeficiency virus type 1 integrase inhibitor\" ([ChEMBL CHEMBL3989866 (bictegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989866), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -8314,7 +8314,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanismen (MOA) er ikke tilgængelige i de sammenstillede data.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Bromazepam (uofficiel oversættelse): »Positiv allosterisk modulator af GABA-receptorens alfa-2-underenhed«. Engelsk originaltekst: \"GABA receptor alpha-2 subunit positive allosteric modulator\" ([ChEMBL CHEMBL277062 (bromazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL277062), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -8751,7 +8751,7 @@
    "action": "mechanism",
    "claim": "Data om lægemidlets detaljerede virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Carbimazole (uofficiel oversættelse): »Thyroideaperoxidasehæmmer«. Engelsk originaltekst: \"Thyroid peroxidase inhibitor\" ([ChEMBL CHEMBL508102 (carbimazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL508102), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -8810,7 +8810,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om virkningsmekanismen i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Carprofen (uofficiel oversættelse): »Cyclooxygenase-2-hæmmer«. Engelsk originaltekst: \"Cyclooxygenase-2 inhibitor\" ([ChEMBL CHEMBL1316 (carprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1316), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -8869,7 +8869,7 @@
    "action": "mechanism",
    "claim": "Data om lægemidlets detaljerede virkningsmekanisme er ikke tilgængelige.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Catridecacog (uofficiel oversættelse): »Eksogent koagulationsfaktor XIII-protein«. Engelsk originaltekst: \"Coagulation factor XIII exogenous protein\" ([ChEMBL CHEMBL2108282 (catridecacog): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108282), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -8901,7 +8901,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ellers ikke tilgængelige i de indsamlede data, og der er ikke angivet nogen oprindelig indikation, som forudsigelsen kan forankres i.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Catumaxomab (uofficiel oversættelse): »Krydsbindende middel for T-celleoverfladeglykoprotein CD3; krydsbindende middel for epitelcelleadhæsionsmolekyle«. Engelsk originaltekst: \"T cell surface glycoprotein CD3 cross-linking agent; Epithelial cell adhesion molecule cross-linking agent\" ([ChEMBL CHEMBL2108581 (catumaxomab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108581), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -9203,7 +9203,7 @@
    "action": "mechanism",
    "claim": "Der er på nuværende tidspunkt ikke tilgængelige data om lægemidlets detaljerede virkningsmekanisme.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Cholecalciferol (uofficiel oversættelse): »D-vitaminreceptoragonist«. Engelsk originaltekst: \"Vitamin D receptor agonist\" ([ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -9262,7 +9262,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme for cilastatin er ikke tilgængelige i de indsamlede data.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Cilastatin (uofficiel oversættelse): »Renal dipeptidasehæmmer«. Engelsk originaltekst: \"Renal dipeptidase inhibitor\" ([ChEMBL CHEMBL766 (cilastatin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL766), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -9375,7 +9375,7 @@
    "action": "mechanism",
    "claim": "Data om lægemidlets virkningsmekanisme er ikke tilgængelige i de indsamlede data, så mekanismen er ikke bekræftet.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Clioquinol (uofficiel oversættelse): »Zinkchelerende middel; Kobberchelerende middel; Jernchelerende middel«. Engelsk originaltekst: \"Zinc chelating agent; Copper chelating agent; Iron chelating agent\" ([ChEMBL CHEMBL497 (clioquinol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL497), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -9708,7 +9708,7 @@
    "action": "mechanism",
    "claim": "Data om lægemidlets virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport, så mekanismen er udledt af almen farmakologi.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Dacarbazine (uofficiel oversættelse): »DNA-hæmmer«. Engelsk originaltekst: \"DNA inhibitor\" ([ChEMBL CHEMBL476 (dacarbazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL476), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10145,7 +10145,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Docusate (uofficiel oversættelse): »Overfladeaktivt laksativ«. Engelsk originaltekst: \"Surfactant laxative\" ([ChEMBL CHEMBL1477036 (docusate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1477036), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10177,7 +10177,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanismen er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Domperidone (uofficiel oversættelse): »Dopamin D2-receptorantagonist«. Engelsk originaltekst: \"Dopamine D2 receptor antagonist\" ([ChEMBL CHEMBL219916 (domperidone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL219916), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10452,7 +10452,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om ebastins virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Ebastine (uofficiel oversættelse): »Invers agonist ved histamin-H1-receptoren«. Engelsk originaltekst: \"Histamine H1 receptor inverse agonist\" ([ChEMBL CHEMBL305660 (ebastine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL305660), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10538,7 +10538,7 @@
    "action": "mechanism",
    "claim": "Data om lægemidlets oprindelige virkningsmekanisme er ikke tilgængelige.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Efmoroctocog Alfa (uofficiel oversættelse): »Koagulationsfaktor VIII, eksogent protein«. Engelsk originaltekst: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL4297945 (efmoroctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297945), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10570,7 +10570,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanismen er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Eftrenonacog Alfa (uofficiel oversættelse): »Koagulationsfaktor IX, eksogent protein«. Engelsk originaltekst: \"Coagulation factor IX exogenous protein\" ([ChEMBL CHEMBL4594598 (eftrenonacog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594598), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -10629,7 +10629,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Elbasvir (uofficiel oversættelse): »Nonstrukturelt protein 5A-hæmmer«. Engelsk originaltekst: \"Nonstructural protein 5A inhibitor\" ([ChEMBL CHEMBL3039514 (elbasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3039514), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -11039,7 +11039,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om virkningsmekanismen i de indsamlede data.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Estriol (uofficiel oversættelse): »Østrogenreceptormodulator«. Engelsk originaltekst: \"Estrogen receptor modulator\" ([ChEMBL CHEMBL193482 (estriol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL193482), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -11233,7 +11233,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Etoricoxib (uofficiel oversættelse): »Cyclooxygenase-2-hæmmer«. Engelsk originaltekst: \"Cyclooxygenase-2 inhibitor\" ([ChEMBL CHEMBL416146 (etoricoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416146), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -11427,7 +11427,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanismen er ikke tilgængelige i de indsamlede data.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Fenoterol (uofficiel oversættelse): »Beta-2-adrenerg receptoragonist«. Engelsk originaltekst: \"Beta-2 adrenergic receptor agonist\" ([ChEMBL CHEMBL32800 (fenoterol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL32800), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -12188,7 +12188,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Imidapril (uofficiel oversættelse): »Angiotensinkonverterende enzym-hæmmer«. Engelsk originaltekst: \"Angiotensin-converting enzyme inhibitor\" ([ChEMBL CHEMBL317094 (imidapril): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL317094), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -12247,7 +12247,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om imipenems virkningsmekanisme i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Imipenem (uofficiel oversættelse): »Hæmmer af bakterielt penicillinbindende protein«. Engelsk originaltekst: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL43708 (imipenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL43708), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -12927,7 +12927,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Ledipasvir (uofficiel oversættelse): »Nonstrukturelt protein 5A-hæmmer«. Engelsk originaltekst: \"Nonstructural protein 5A inhibitor\" ([ChEMBL CHEMBL2374220 (ledipasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2374220), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -13229,7 +13229,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om lægemidlets virkningsmekanisme i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Lonoctocog Alfa (uofficiel oversættelse): »Koagulationsfaktor VIII, eksogent protein«. Engelsk originaltekst: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL4594603 (lonoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594603), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -13261,7 +13261,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om lopinavirs virkningsmekanisme i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Lopinavir (uofficiel oversættelse): »Proteasehæmmer for humant immundefektvirus type 1«. Engelsk originaltekst: \"Human immunodeficiency virus type 1 protease inhibitor\" ([ChEMBL CHEMBL729 (lopinavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL729), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -13833,7 +13833,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om virkningsmekanismen i de data, der er sammenstillet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Minoxidil (uofficiel oversættelse): »Sulfonylurinstofreceptor 2, Kir6.2-åbner«. Engelsk originaltekst: \"Sulfonylurea receptor 2, Kir6.2 opener\" ([ChEMBL CHEMBL802 (minoxidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL802), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -13973,7 +13973,7 @@
    "action": "mechanism",
    "claim": "Data om lægemidlets virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Moroctocog Alfa (uofficiel oversættelse): »Koagulationsfaktor VIII, eksogent protein«. Engelsk originaltekst: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL2109137 (moroctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109137), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -14059,7 +14059,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanismen er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Moxonidine (uofficiel oversættelse): »Nischarin-agonist«. Engelsk originaltekst: \"Nischarin agonist\" ([ChEMBL CHEMBL19236 (moxonidine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL19236), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -14199,7 +14199,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om virkningsmekanismen i de data, der er sammenstillet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Necitumumab (uofficiel oversættelse): »Hæmmer af epidermal vækstfaktorreceptor erbB1«. Engelsk originaltekst: \"Epidermal growth factor receptor erbB1 inhibitor\" ([ChEMBL CHEMBL1743047 (necitumumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1743047), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -14640,7 +14640,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Oxazepam (uofficiel oversættelse): »GABA-A-receptor; positiv allosterisk modulator af anionkanal«. Engelsk originaltekst: \"GABA-A receptor; anion channel positive allosteric modulator\" ([ChEMBL CHEMBL568 (oxazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL568), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -14969,7 +14969,7 @@
    "action": "mechanism",
    "claim": "Data om pentobarbitals detaljerede virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Pentobarbital (uofficiel oversættelse): »GABA-A-receptor; positiv allosterisk modulator af anionkanal«. Engelsk originaltekst: \"GABA-A receptor; anion channel positive allosteric modulator\" ([ChEMBL CHEMBL448 (pentobarbital): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL448), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -15082,7 +15082,7 @@
    "action": "mechanism",
    "claim": "Data om phenylbutazons detaljerede virkningsmekanisme er ikke tilgængelige i de data, der er udarbejdet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Phenylbutazone (uofficiel oversættelse): »Cyclooxygenasehæmmer«. Engelsk originaltekst: \"Cyclooxygenase inhibitor\" ([ChEMBL CHEMBL101 (phenylbutazone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL101), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -15141,7 +15141,7 @@
    "action": "mechanism",
    "claim": "Data om lægemidlets detaljerede virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Pibrentasvir (uofficiel oversættelse): »Nonstrukturelt protein 5A-hæmmer«. Engelsk originaltekst: \"Nonstructural protein 5A inhibitor\" ([ChEMBL CHEMBL3545123 (pibrentasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545123), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -15983,7 +15983,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om virkningsmekanismen i de indsamlede data.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Reteplase (uofficiel oversættelse): »Eksogent protein af vævstype-plasminogenaktivator«. Engelsk originaltekst: \"Tissue-type plasminogen activator exogenous protein\" ([ChEMBL CHEMBL2107885 (reteplase): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107885), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -16339,7 +16339,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om virkningsmekanismen i de data, der er indsamlet til rapporten.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Roxadustat (uofficiel oversættelse): »Hæmmer af hypoxi-inducerbar faktor-prolylhydroxylase«. Engelsk originaltekst: \"Hypoxia-inducible factor prolyl hydroxylase inhibitor\" ([ChEMBL CHEMBL2338329 (roxadustat): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2338329), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -16587,7 +16587,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Simoctocog Alfa (uofficiel oversættelse): »Koagulationsfaktor VIII, eksogent protein«. Engelsk originaltekst: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL2108319 (simoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108319), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -16781,7 +16781,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de sammenstillede data.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Streptozocin (uofficiel oversættelse): »DNA-hæmmer«. Engelsk originaltekst: \"DNA inhibitor\" ([ChEMBL CHEMBL1977579 (streptozocin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1977579), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -16894,7 +16894,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Sulfamethoxazole (uofficiel oversættelse): »Bakteriel dihydropteroatsyntasehæmmer«. Engelsk originaltekst: \"Bacterial dihydropteroate synthase inhibitor\" ([ChEMBL CHEMBL443 (sulfamethoxazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL443), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -16953,7 +16953,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Susoctocog Alfa (uofficiel oversættelse): »Koagulationsfaktor VIII, eksogent protein«. Engelsk originaltekst: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL5315075 (susoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5315075), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -17120,7 +17120,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanismen (MOA) er ikke tilgængelige i de indsamlede data.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Tasonermin (uofficiel oversættelse): »Ukendt«. Engelsk originaltekst: \"Unknown\" ([ChEMBL CHEMBL2107891 (tasonermin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107891), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -17152,7 +17152,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme (MOA) fra lægemiddeldatabasen er ikke tilgængelige.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Tegafur (uofficiel oversættelse): »RNA-hæmmer; thymidylatsyntasehæmmer; DNA-hæmmer«. Engelsk originaltekst: \"RNA inhibitor; Thymidylate synthase inhibitor; DNA inhibitor\" ([ChEMBL CHEMBL20883 (tegafur): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL20883), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -17184,7 +17184,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanismen er ikke tilgængelige i den oprindelige lægemiddelpost.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Telbivudine (uofficiel oversættelse): »DNA-polymerase/revers transkriptase-hæmmer«. Engelsk originaltekst: \"DNA polymerase/reverse transcriptase inhibitor\" ([ChEMBL CHEMBL374731 (telbivudine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL374731), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -17243,7 +17243,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om temoporfins virkningsmekanisme i det datagrundlag, der er sammenstillet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Temoporfin (uofficiel oversættelse): »Fotosensibilisator«. Engelsk originaltekst: \"Photosensitizer\" ([ChEMBL CHEMBL500576 (temoporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL500576), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -17599,7 +17599,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Tipranavir (uofficiel oversættelse): »Proteasehæmmer for humant immundefektvirus type 1«. Engelsk originaltekst: \"Human immunodeficiency virus type 1 protease inhibitor\" ([ChEMBL CHEMBL222559 (tipranavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL222559), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -17901,7 +17901,7 @@
    "action": "mechanism",
    "claim": "Data om lægemidlets virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Turoctocog Alfa Pegol (uofficiel oversættelse): »Koagulationsfaktor VIII, eksogent protein«. Engelsk originaltekst: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL5315071 (turoctocog alfa pegol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5315071), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -17933,7 +17933,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Urofollitropin (uofficiel oversættelse): »Follikelstimulerende hormon-receptoragonist«. Engelsk originaltekst: \"Follicle stimulating hormone receptor agonist\" ([ChEMBL CHEMBL1201520 (urofollitropin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201520), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -18100,7 +18100,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanismen er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Vildagliptin (uofficiel oversættelse): »Dipeptidylpeptidase IV-hæmmer«. Engelsk originaltekst: \"Dipeptidyl peptidase IV inhibitor\" ([ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -18213,7 +18213,7 @@
    "action": "mechanism",
    "claim": "Detaljerede data om virkningsmekanismen er ikke tilgængelige.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Vonicog Alfa (uofficiel oversættelse): »Eksogent von Willebrand-faktor-protein«. Engelsk originaltekst: \"von Willebrand factor exogenous protein\" ([ChEMBL CHEMBL2107873 (vonicog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107873), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -18245,7 +18245,7 @@
    "action": "mechanism",
    "claim": "Der foreligger ikke detaljerede data om virkningsmekanisme for voxilaprevir i de indsamlede data.",
    "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Voxilaprevir (uofficiel oversættelse): »Hepatitis C-virus-serinprotease-, NS3/NS4A-hæmmer«. Engelsk originaltekst: \"Hepatitis C virus serine protease, NS3/NS4A inhibitor\" ([ChEMBL CHEMBL3707372 (voxilaprevir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3707372), CC BY-SA 3.0; hentet 2026-11-19).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -24740,26 +24740,55 @@
    "file": "ethinylestradiol.md",
    "action": "mechanism",
    "claim": "Data om lægemidlets virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
-   "replacement": "Ifølge afsnittet »Mechanism of Action« i den produktinformation, som den amerikanske FDA har godkendt (Prescribing Information), for norgestimate and ethinyl estradiol (kombinationspræparat med Ethinylestradiol) (uofficiel oversættelse): »Selvom kombinationen af ethinylestradiol og norgestimat øger kønshormonbindende globulin (SHBG) og nedsætter frit testosteron, er sammenhængen mellem disse ændringer og en reduktion i sværhedsgraden af akne i ansigtet hos ellers raske kvinder med denne hudlidelse ikke klarlagt.« Engelsk originaltekst: \"While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.\" ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), version af 2026-10-12; hentet 2026-12-01).",
-   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Ethinylestradiol (uofficiel oversættelse): »Østrogenreceptor alfa-agonist«. Engelsk originaltekst: \"Estrogen receptor alpha agonist\" ([ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，美國 FDA 仿單只有複方（norgestimate／ethinyl estradiol），其 12.1 只講複方與痤瘡的關係、不是本藥作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923",
+     "title": "ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691",
      "accessed": "2026-12-01",
-     "excerpt": "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.",
-     "label_version": "2026-10-12",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "1f8b9aad-f31f-4cda-861d-c08a977fc923",
-     "translation": "Selvom kombinationen af ethinylestradiol og norgestimat øger kønshormonbindende globulin (SHBG) og nedsætter frit testosteron, er sammenhængen mellem disse ændringer og en reduktion i sværhedsgraden af akne i ansigtet hos ellers raske kvinder med denne hudlidelse ikke klarlagt.",
+     "excerpt": "Estrogen receptor alpha agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL691",
+     "translation": "Østrogenreceptor alfa-agonist",
      "translation_lang": "da",
      "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
    "checked": "2026-12-01",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "dk-moa-20261201-ethinylestradiol-1",
+     "drug": "ethinylestradiol",
+     "file": "ethinylestradiol.md",
+     "action": "mechanism",
+     "claim": "Data om lægemidlets virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
+     "replacement": "Ifølge afsnittet »Mechanism of Action« i den produktinformation, som den amerikanske FDA har godkendt (Prescribing Information), for norgestimate and ethinyl estradiol (kombinationspræparat med Ethinylestradiol) (uofficiel oversættelse): »Selvom kombinationen af ethinylestradiol og norgestimat øger kønshormonbindende globulin (SHBG) og nedsætter frit testosteron, er sammenhængen mellem disse ændringer og en reduktion i sværhedsgraden af akne i ansigtet hos ellers raske kvinder med denne hudlidelse ikke klarlagt.« Engelsk originaltekst: \"While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.\" ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), version af 2026-10-12; hentet 2026-12-01).",
+     "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923",
+       "accessed": "2026-12-01",
+       "excerpt": "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.",
+       "label_version": "2026-10-12",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "1f8b9aad-f31f-4cda-861d-c08a977fc923",
+       "translation": "Selvom kombinationen af ethinylestradiol og norgestimat øger kønshormonbindende globulin (SHBG) og nedsætter frit testosteron, er sammenhængen mellem disse ændringer og en reduktion i sværhedsgraden af akne i ansigtet hos ellers raske kvinder med denne hudlidelse ikke klarlagt.",
+       "translation_lang": "da",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "美國只有複方仿單，節錄的 12.1 句子講的是複方與痤瘡改善的關係、不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不留待決事項）"
+    }
+   ]
   },
   {
    "id": "dk-moa-20261201-olmesartan-1",
