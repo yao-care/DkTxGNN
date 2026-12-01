@@ -54,7 +54,7 @@ Elvitegravir er en integrasestrandoverførselshæmmer (INSTI), som bruges i komb
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Ifølge afsnittet »Mechanism of Action« i den produktinformation, som den amerikanske FDA har godkendt (Prescribing Information), for elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (kombinationspræparat med Elvitegravir) (uofficiel oversættelse): »STRIBILD er en fastdosiskombination af de antiretrovirale lægemidler elvitegravir (boostet af CYP3A-hæmmeren cobicistat), emtricitabin og TDF.« Engelsk originaltekst: "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF." ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), version af 2025-02-04; hentet 2026-11-19). Elvitegravir er dog kendt som en HIV-1-integrasehæmmer, der blokerer indbygningen af viralt DNA i værtscellens genom.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Elvitegravir (uofficiel oversættelse): »Integrasehæmmer for humant immundefektvirus type 1«. Engelsk originaltekst: "Human immunodeficiency virus type 1 integrase inhibitor" ([ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656), CC BY-SA 3.0; hentet 2026-12-01). Elvitegravir er dog kendt som en HIV-1-integrasehæmmer, der blokerer indbygningen af viralt DNA i værtscellens genom.
 
 Integrasen hos simian immundefektvirus (SIV) ligner HIV-1-integrasen meget. Derfor er det mekanistisk plausibelt, at samme princip virker mod SIV. Prækliniske studier viser aktivitet mod SIV/SHIV, bl.a. resistensprofilering af INSTI'er i SIVmac239 og en topisk indsats med tenofoviralafenamid/elvitegravir, som gav delvis beskyttelse efter eksponering i en makakmodel.
 
@@ -115,11 +115,11 @@ Evidensniveauet er L4, da der udelukkende findes prækliniske studier (makak SHI
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
-| 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde (revideret 2026-12-01; tidligere version gemt i loggen) | [ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656) |
 
 <!-- review:end log -->
 
