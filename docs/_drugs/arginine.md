@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 76
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginine: forudsagt ny indikation Gastroparese (evidensniveau L4). Oprindelig indikation: Ikke angivet i de tilgængelige data (godkendelsesteksterne er tomme)"
 monitor_inn: "arginine"
 predicted_indications: ["gastroparesis (disease)"]
@@ -58,7 +58,7 @@ Arginin er en aminosyre, der indgår i en lang række infusionsvæsker til paren
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Data om lægemidlets detaljerede virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til rapporten. Ud fra den kendte biologi er arginin substrat for nitrogenoxid-syntase (nNOS) i de nitrerge neuroner i mavetarmkanalens nervesystem. Nitrogenoxid (NO) medvirker til afslapning af mavesækkens fundus og pylorus, hvilket er vigtigt for mavesækkens akkommodation og tømning.
+Ifølge afsnittet »Clinical Pharmacology« i den produktinformation, som den amerikanske FDA har godkendt (Prescribing Information), for Arginine (uofficiel oversættelse): »Intravenøs infusion af R-Gene ® 10 inducerer ofte en udtalt stigning i plasmaniveauet af humant væksthormon (HGH) hos personer med intakt hypofysefunktion. Denne stigning er sædvanligvis nedsat eller fraværende hos patienter med nedsat funktion af denne.« Engelsk originaltekst: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), version af 2024-04-02; hentet 2026-12-01). Ud fra den kendte biologi er arginin substrat for nitrogenoxid-syntase (nNOS) i de nitrerge neuroner i mavetarmkanalens nervesystem. Nitrogenoxid (NO) medvirker til afslapning af mavesækkens fundus og pylorus, hvilket er vigtigt for mavesækkens akkommodation og tømning.
 
 Et museforsøg (PMID 25057793) viser, at glukokortikoid-induceret gastroparese hænger sammen med udtømning af L-arginin. Det understøtter, at tilskud af arginin teoretisk kunne genoprette den nitrerge signalering. Andre dyrestudier af Parkinson- og diabetesmodeller i gnavere beskriver nedsat nitrerg neurotransmission og neuropati i det enteriske nervesystem, hvilket peger på NO-vejen som en mulig fejlende led.
 
@@ -147,11 +147,12 @@ Forudsigelsen bygger kun på en computermodel og indirekte dyreforsøg (evidensn
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-12 | Enkeltstof/kombination rettet | Rettet (revideret 2026-11-24; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

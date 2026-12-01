@@ -566,7 +566,7 @@
     "i": "seborrheic keratosis",
     "lt": 0,
     "lv": 20,
-    "r": 3,
+    "r": 4,
     "rs": "„Den eneste danske godkendelse er en salve“ → forudsætningen fjernet; indikationstekst og sikkerhedsdata…",
     "x": 0
    },
@@ -786,7 +786,7 @@
     "i": "gastroparesis (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Enkeltstof/kombination rettet",
     "x": 0
    },
@@ -1769,7 +1769,7 @@
     "i": "Forhøjet plasmazink",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Enkeltstof/kombination rettet",
     "x": 0
    },
@@ -4112,8 +4112,8 @@
     "i": "Prinzmetal angina",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {

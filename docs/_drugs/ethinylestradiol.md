@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 332
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
 description: "Ethinylestradiol: forudsagt ny indikation Forhøjet plasmazink (zinc, elevated plasma) (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
@@ -59,7 +59,7 @@ TxGNN-modellen forudsiger, at det kan have effekt ved **forhøjet plasmazink**, 
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Data om lægemidlets virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport. Der kan derfor ikke foretages en verificerbar mekanismebaseret vurdering.
+Ifølge afsnittet »Mechanism of Action« i den produktinformation, som den amerikanske FDA har godkendt (Prescribing Information), for norgestimate and ethinyl estradiol (kombinationspræparat med Ethinylestradiol) (uofficiel oversættelse): »Selvom kombinationen af ethinylestradiol og norgestimat øger kønshormonbindende globulin (SHBG) og nedsætter frit testosteron, er sammenhængen mellem disse ændringer og en reduktion i sværhedsgraden af akne i ansigtet hos ellers raske kvinder med denne hudlidelse ikke klarlagt.« Engelsk originaltekst: "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), version af 2026-10-12; hentet 2026-12-01). Der kan derfor ikke foretages en verificerbar mekanismebaseret vurdering.
 
 Ethinylestradiol er et syntetisk østrogen. Det er almindeligt kendt, at østrogenholdige p-piller kan påvirke cirkulerende niveauer af zink og kobber, bl.a. via bindingsproteiner som ceruloplasmin og albumin. Det er en generel iagttagelse og ikke dokumenteret i de foreliggende data. Den understøtter ikke, at stoffet kan behandle forhøjet plasmazink.
 
@@ -139,11 +139,12 @@ Forudsigelsen bygger kun på en beregningsmodel (evidensniveau L5) uden kliniske
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-12 | Enkeltstof/kombination rettet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 605
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Olmesartan: forudsagt ny indikation Prinzmetal-angina (evidensniveau L5). Oprindelig indikation: Ikke angivet i de indsamlede data (godkendelsesteksten for de danske…"
 monitor_inn: "olmesartan"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
@@ -63,7 +63,7 @@ Olmesartan er en angiotensin II-receptorblokker (AT1-antagonist), som oprindelig
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Der foreligger ikke detaljerede data om virkningsmekanismen i de indsamlede data. Olmesartan tilhører dog gruppen af angiotensin II-receptorblokkere, som blokkerer AT1-receptoren og dermed mindsker karsammentrækning. Dens effekt ved forhøjet blodtryk er veletableret.
+Ifølge afsnittet »Mechanism of Action« i den produktinformation, som den amerikanske FDA har godkendt (Prescribing Information), for Olmesartan (uofficiel oversættelse): »Angiotensin II dannes ud fra angiotensin I i en reaktion, der katalyseres af angiotensinkonverterende enzym (ACE, kininase II). Angiotensin II er det primære pressorstof i renin-angiotensin-systemet med virkninger, der omfatter vasokonstriktion, stimulering af syntese og frigivelse af aldosteron, kardiel stimulering og renal reabsorption af natrium. […] Olmesartan blokerer de vasokonstriktive virkninger af angiotensin II ved selektivt at blokere bindingen af angiotensin II til AT 1-receptoren i den vaskulære glatte muskulatur.« Engelsk originaltekst: "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle." ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df), version af 2025-09-23; hentet 2026-12-01). Olmesartan tilhører dog gruppen af angiotensin II-receptorblokkere, som blokkerer AT1-receptoren og dermed mindsker karsammentrækning. Dens effekt ved forhøjet blodtryk er veletableret.
 
 **Prinzmetal-angina:** Tilstanden skyldes krampe i hjertets kranspulsårer. Blokade af AT1-receptoren kan i princippet mindske karsammentrækning, men der er ikke fremlagt forsøg eller litteratur, der understøtter dette. Forudsigelsen hviler alene på modellen.
 
@@ -155,11 +155,12 @@ For øvrige advarsler og kontraindikationer henvises til det godkendte produktre
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-24 | Begge tilladelser er gyldige og tilhører KRKA d.d. Novo mesto. | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df) |
 
 <!-- review:end log -->
 
