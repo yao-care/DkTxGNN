@@ -624,3 +624,12 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 2026-11-24 套用（清單 2026-11-24）：21 個證據包補 36 筆（records 10、只算張數 26；獸用 0），例 olanzapine＋6 張 Olanzapin "Devatis"、palbociclib＋3 張 Palbociclib "Teva"、ranibizumab＋Susvimo、ciprofloxacin＋Cilodex。證據包 local_regulatory 重算 6 個；概覽狀態列／張數列 6 頁、程式表 5 頁、description 3 頁由程式同步（其餘 15 頁是部分收錄頁，頁面照舊寫「mindst 20」）；data overlay 推 `claude/data-overlay-DkTxGNN-newlic`；第二次跑 0 筆。
 - 正文對照補收後的證據包全部紀錄：4 句以 `dk-lic-20261124d-*` 更正（baclofen「Den eneste tilladelse … injicerbar infusionsvæske」與待辦前提——實有錠劑；ciprofloxacin 待辦「det eneste danske godkendte produkt er øredråber」——另有錠劑、輸注液；methylprednisolone「ikke fundet godkendelser til andre administrationsveje」——另有 Depo-Medrol、Solu-Medrol 注射劑），更正文字不寫張數。這幾句在補收前就不成立（舊證據包寫的），這次逐句對照時一併更正。
 - 驗證：checker 全量前後 0、--row-status 0；gate exit 0；寬偵測（.../dk/wide.py）12 句與改前相同；add_component_licenses 第二次跑 0 筆。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `dk-lic-20261201s-*` 98 筆、既有紀錄同 id 重發約 20 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。
+- 部分收錄頁（證據包只存部分許可證、checker 不檢查的頁）：沒有保留語的全稱或寫死張數的狀態句一律改寫（用戶 2026-12-01 決定），新紀錄 `dk-lic-20261201p-*` 35 筆；「至少 N」這類保留句不動。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
