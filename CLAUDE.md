@@ -634,3 +634,10 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
 - 同日（用戶決定「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（「| Antal godkendelser | 1 national markedsføringstilladelse |」「Antal markedsapproveringer | 0」等 8 種寫法，跟程式維護的「Markedsstatus i Danmark」「Antal markedsføringstilladelser」列重複、資料一變就過期）全量掃 59 頁（含部分收錄與 noindex），以 49 筆 `dk-lic-20261201r-*` 整列刪除、11 筆 `dk-lic-20261201p-*` 同 id 重發成整列刪除（前版改成「se »Antal markedsføringstilladelser«…」仍是重複列；前版存 history）；claim 帶前導換行、replacement 空、anchor 用概覽表表頭兩行。fexofenadine 的重複市場段落（「Se afsnittet nedenfor…」＋「## Det danske marked」與模型寫的一列表）以 `dk-lic-20261201r-fexofenadine-2` 刪除，保留有程式表的「## Denmark Market Information」，段落後的說明句併入該段。
+
+## 搜尋索引的原適應症改讀頁面（2026-12-01）
+
+用戶 2026-12-01 決定「全部改讀頁面」（照 TwTxGNN 第七輪、JpTxGNN 51bc129）：搜尋索引 `docs/data/search-index.json` 的 drugs[].original 以前取自證據包（知識圖譜的英文已知適應症，或收錯品項的適應症），跟頁面對不上，SMART App 與站內搜尋顯示的是這個值。
+- `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
+- `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
+- 2026-12-01 套用：807 個藥中 778 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 65 個）。頁面沒有改。
