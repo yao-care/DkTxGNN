@@ -21,12 +21,12 @@
   "items_current": 3581
  },
  "reviews": {
-  "records": 840,
-  "pages": 576,
-  "public_pages_with_records": 553,
+  "records": 856,
+  "pages": 585,
+  "public_pages_with_records": 562,
   "by_action": {
    "correct": 418,
-   "mechanism": 422
+   "mechanism": 438
   }
  },
  "fhir": {
@@ -256,6 +256,15 @@
    "i": "insomnia (disease)"
   },
   {
+   "t": "Avibactam",
+   "u": "/drugs/avibactam/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 2,
+   "r": 4,
+   "i": "ureter tuberculosis"
+  },
+  {
    "t": "Caffeine",
    "u": "/drugs/caffeine/",
    "l": "L5",
@@ -263,15 +272,6 @@
    "lv": 11,
    "r": 4,
    "i": "Næsehulesygdom"
-  },
-  {
-   "t": "Calcipotriol",
-   "u": "/drugs/calcipotriol/",
-   "l": "L3",
-   "lt": 0,
-   "lv": 20,
-   "r": 4,
-   "i": "seborrheic keratosis"
   }
  ],
  "example": {

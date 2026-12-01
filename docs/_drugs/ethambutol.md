@@ -59,7 +59,7 @@ TxGNN-modellen forudsiger, at det kan have effekt mod **epiglottitis**, men der 
 
 ## Hvorfor er denne forudsigelse rimelig (eller ej)?
 
-Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport. Ethambutol er dog kendt som et antituberkuløst middel, der hæmmer mykobakteriers arabinosyltransferaser (embB) og dermed forstyrrer syntesen af arabinogalactan i cellevæggen.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Ethambutol (uofficiel oversættelse): »Arabinosyltransferase A-hæmmer«. Engelsk originaltekst: "Arabinosyltransferase A inhibitor" ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; hentet 2026-12-01). Ethambutol er dog kendt som et antituberkuløst middel, der hæmmer mykobakteriers arabinosyltransferaser (embB) og dermed forstyrrer syntesen af arabinogalactan i cellevæggen.
 
 Den eneste tilknyttede litteratur handler om larynxtuberkulose, som kan involvere epiglottis. Koblingen afspejler dermed tuberkuløs infektion i de øvre luftveje og ikke typisk akut epiglottitis, som oftest skyldes *Haemophilus influenzae* eller andre bakterier, som ethambutol ikke forventes at virke mod. Den høje TxGNN-score stammer sandsynligvis fra det fælles tuberkulose-relaterede netværk og er ikke uafhængig evidens.
 
@@ -133,6 +133,19 @@ Der findes ingen kliniske forsøg, og den eneste litteratur beskriver tuberkulø
 - Advarsler og kontraindikationer fra produktresuméet fra Lægemiddelstyrelsen (manglende, og blokerende for sikkerhedsscreening)
 - Præklinisk eller klinisk dokumentation for aktivitet mod ikke-mykobakterielle årsager til epiglottitis
 - Vurdering af, om de øvrige forudsagte indikationer (laryngitis, meningokokinfektion, peritonitis, infektiøs otitis media) overhovedet udgør reelle nye indikationer. Ingen af dem har pt. støtte ud over tuberkulose-relateret litteratur eller ren modelforudsigelse.
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

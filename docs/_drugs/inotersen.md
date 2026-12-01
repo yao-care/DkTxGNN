@@ -58,7 +58,7 @@ Inotersen er et antisense-oligonukleotid, der nedsætter produktionen af transth
 
 ## Hvorfor er forudsigelsen (ikke) rimelig?
 
-Detaljerede data om virkningsmekanisme foreligger ikke i de indsamlede data. Inotersen er dog kendt som et 2'-O-methoxyethyl-antisense-oligonukleotid, der via RNase H nedbryder TTR-mRNA i leveren og dermed reducerer dannelsen af TTR-protein.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Inotersen (uofficiel oversættelse): »Antisense-hæmmer af transthyretin-mRNA«. Engelsk originaltekst: "Transthyretin mRNA antisense inhibitor" ([ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537), CC BY-SA 3.0; hentet 2026-12-01). Inotersen er dog kendt som et 2'-O-methoxyethyl-antisense-oligonukleotid, der via RNase H nedbryder TTR-mRNA i leveren og dermed reducerer dannelsen af TTR-protein.
 
 Akut intermitterende porfyri skyldes mangel på porfobilinogendeaminase (HMBS) med overproduktion af ALAS1 i leveren. Neuropatien ved sygdommen ligner klinisk den ved hereditær TTR-polyneuropati, og det er den eneste oplagte forbindelse. Der er ingen dokumentation for, at nedsættelse af TTR påvirker hæmsyntesen. Det relevante antisense/RNAi-præcedens ved denne sygdom rammer ALAS1 (givosiran), ikke TTR.
 
@@ -128,6 +128,19 @@ Forudsigelsen bygger kun på modellens netværksnærhed. Der er ingen kliniske f
 - Den godkendte indikationstekst og sikkerhedsoplysninger (advarsler og kontraindikationer) fra produktresuméet
 - Prækliniske data i relevante modeller af akut intermitterende porfyri, før kliniske overvejelser er relevante
 - Sammenligning med etablerede ALAS1-rettede behandlinger
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

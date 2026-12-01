@@ -59,7 +59,7 @@ TxGNN-modellen forudsiger, at det kan have effekt ved **idiopatisk kobberassocie
 
 ## Hvorfor er denne forudsigelse rimelig?
 
-Data om lægemidlets virkningsmekanisme er ikke tilgængelige i det materiale, der er indsamlet til denne rapport. Paromomycin er et aminoglykosid, der virker i tarmlumen og kun absorberes i ringe grad. Ved hepatisk encefalopati menes effekten at bero på reduktion af ammoniakproducerende tarmbakterier.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Paromomycin (uofficiel oversættelse): »Hæmmer af det bakterielle 70S-ribosom«. Engelsk originaltekst: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196), CC BY-SA 3.0; hentet 2026-12-01). Paromomycin er et aminoglykosid, der virker i tarmlumen og kun absorberes i ringe grad. Ved hepatisk encefalopati menes effekten at bero på reduktion af ammoniakproducerende tarmbakterier.
 
 Der er ikke identificeret nogen plausibel mekanistisk sammenhæng mellem denne tarmvirkning og kobberdrevet leverskade. Uden kendt virkningsmekanisme kan koblingen ikke vurderes yderligere.
 
@@ -121,6 +121,19 @@ Forudsigelsen er udelukkende modelbaseret (L5) uden kliniske forsøg eller relev
 - Præklinisk eller mekanistisk evidens for en sammenhæng mellem paromomycin og kobberassocieret leversygdom
 - Vurdering af administrationsvej og systemisk eksponering, da paromomycin er dårligt absorberet
 - Overvejelse af, om en af de øvrige forudsigelser (f.eks. hepatopulmonalt syndrom) har et mere rimeligt biologisk grundlag at undersøge først
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

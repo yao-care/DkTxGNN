@@ -58,7 +58,7 @@ Spectinomycin er et aminocyclitol-antibiotikum, der oprindeligt blev brugt til b
 
 ## Hvorfor er denne forudsigelse rimelig?
 
-Der foreligger ikke detaljerede data om virkningsmekanismen i de data, der er sammenstillet til denne rapport. Spectinomycin er kendt som et aminocyclitol-antibiotikum, der hæmmer bakteriens proteinsyntese ved at binde til den lille (30S) ribosomale underenhed. Lægemidlets effekt ved gonoré er veldokumenteret.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Spectinomycin (uofficiel oversættelse): »Hæmmer af det bakterielle 70S-ribosom«. Engelsk originaltekst: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL3989571 (spectinomycin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989571), CC BY-SA 3.0; hentet 2026-12-01). Spectinomycin er kendt som et aminocyclitol-antibiotikum, der hæmmer bakteriens proteinsyntese ved at binde til den lille (30S) ribosomale underenhed. Lægemidlets effekt ved gonoré er veldokumenteret.
 
 En mekanistisk sammenhæng med sygdom i ligamentum latum uteri ville kun findes, hvis tilstanden skyldtes en bakteriel infektion, f.eks. gonokokker. De foreliggende data understøtter ikke en sådan årsag. Scoren kommer fra TxGNN-modellen (deep learning) og kan afspejle ligheder, som modellen har lært mellem beslægtede sygdomme, og ikke biologisk evidens. Forudsigelsen bør derfor tolkes som en hypotese uden understøttelse.
 
@@ -130,11 +130,12 @@ Evidensen er hovedsageligt ældre, og brugen er begrænset af tilgængelighed og
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-12-01 | „Begge tilladelser er gyldige … intet humant præparat“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL3989571 (spectinomycin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989571) |
 
 <!-- review:end log -->
 

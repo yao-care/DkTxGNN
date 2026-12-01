@@ -24904,6 +24904,422 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-alfentanil-1",
+   "drug": "alfentanil",
+   "file": "alfentanil.md",
+   "action": "mechanism",
+   "claim": "Data om alfentanils virkningsmekanisme er ikke tilgængelige i de indsamlede data.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Alfentanil (uofficiel oversættelse): »My-opioidreceptoragonist«. Engelsk originaltekst: \"Mu opioid receptor agonist\" ([ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531",
+     "accessed": "2026-12-01",
+     "excerpt": "Mu opioid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200531",
+     "note": "ChEMBL records this mechanism under the salt form (alfentanil hydrochloride) of the same active substance",
+     "translation": "My-opioidreceptoragonist",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-articaine-1",
+   "drug": "articaine",
+   "file": "articaine.md",
+   "action": "mechanism",
+   "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de indsamlede data.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Articaine (uofficiel oversættelse): »Blokker af natriumkanalens alfa-subenhed«. Engelsk originaltekst: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200819",
+     "note": "ChEMBL records this mechanism under the salt form (articaine hydrochloride) of the same active substance",
+     "translation": "Blokker af natriumkanalens alfa-subenhed",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-avibactam-1",
+   "drug": "avibactam",
+   "file": "avibactam.md",
+   "action": "mechanism",
+   "claim": "Der er ikke tilgængelige data om avibactams virkningsmekanisme i det indsamlede datagrundlag.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Avibactam (uofficiel oversættelse): »Hæmmer af bakteriel beta-laktamase TEM«. Engelsk originaltekst: \"Bacterial beta-lactamase TEM inhibitor\" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial beta-lactamase TEM inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2107817",
+     "note": "ChEMBL records this mechanism under the salt form (avibactam sodium) of the same active substance",
+     "translation": "Hæmmer af bakteriel beta-laktamase TEM",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-ethambutol-1",
+   "drug": "ethambutol",
+   "file": "ethambutol.md",
+   "action": "mechanism",
+   "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Ethambutol (uofficiel oversættelse): »Arabinosyltransferase A-hæmmer«. Engelsk originaltekst: \"Arabinosyltransferase A inhibitor\" ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361",
+     "accessed": "2026-12-01",
+     "excerpt": "Arabinosyltransferase A inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3140361",
+     "note": "ChEMBL records this mechanism under the salt form (ethambutol hydrochloride) of the same active substance",
+     "translation": "Arabinosyltransferase A-hæmmer",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-fexofenadine-1",
+   "drug": "fexofenadine",
+   "file": "fexofenadine.md",
+   "action": "mechanism",
+   "claim": "Data om fexofenadins oprindelige virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Fexofenadine (uofficiel oversættelse): »Histamin H1-receptorantagonist«. Engelsk originaltekst: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200618",
+     "note": "ChEMBL records this mechanism under the salt form (fexofenadine hydrochloride) of the same active substance",
+     "translation": "Histamin H1-receptorantagonist",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-inotersen-1",
+   "drug": "inotersen",
+   "file": "inotersen.md",
+   "action": "mechanism",
+   "claim": "Detaljerede data om virkningsmekanisme foreligger ikke i de indsamlede data.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Inotersen (uofficiel oversættelse): »Antisense-hæmmer af transthyretin-mRNA«. Engelsk originaltekst: \"Transthyretin mRNA antisense inhibitor\" ([ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537",
+     "accessed": "2026-12-01",
+     "excerpt": "Transthyretin mRNA antisense inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL4297537",
+     "note": "ChEMBL records this mechanism under the salt form (inotersen sodium) of the same active substance",
+     "translation": "Antisense-hæmmer af transthyretin-mRNA",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-iobenguane-1",
+   "drug": "iobenguane",
+   "file": "iobenguane.md",
+   "action": "mechanism",
+   "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Iobenguane (uofficiel oversættelse): »Substrat for noradrenalintransportøren«. Engelsk originaltekst: \"Norepinephrine transporter substrate\" ([ChEMBL CHEMBL1615779 (iobenguane i 131): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1615779), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1615779 (iobenguane i 131): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1615779",
+     "accessed": "2026-12-01",
+     "excerpt": "Norepinephrine transporter substrate",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1615779",
+     "note": "ChEMBL records this mechanism under the salt form (iobenguane i 131) of the same active substance",
+     "translation": "Substrat for noradrenalintransportøren",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-levocabastine-1",
+   "drug": "levocabastine",
+   "file": "levocabastine.md",
+   "action": "mechanism",
+   "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Levocabastine (uofficiel oversættelse): »Histamin H1-receptorantagonist«. Engelsk originaltekst: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1237102",
+     "note": "ChEMBL records this mechanism under the salt form (levocabastine hydrochloride) of the same active substance",
+     "translation": "Histamin H1-receptorantagonist",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-naphazoline-1",
+   "drug": "naphazoline",
+   "file": "naphazoline.md",
+   "action": "mechanism",
+   "claim": "Der foreligger ikke detaljerede data om virkningsmekanismen i de data, der er indsamlet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Naphazoline (uofficiel oversættelse): »Alfa-adrenerg receptoragonist«. Engelsk originaltekst: \"Adrenergic receptor alpha agonist\" ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706",
+     "accessed": "2026-12-01",
+     "excerpt": "Adrenergic receptor alpha agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1706",
+     "note": "ChEMBL records this mechanism under the salt form (naphazoline hydrochloride) of the same active substance",
+     "translation": "Alfa-adrenerg receptoragonist",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-paromomycin-1",
+   "drug": "paromomycin",
+   "file": "paromomycin.md",
+   "action": "mechanism",
+   "claim": "Data om lægemidlets virkningsmekanisme er ikke tilgængelige i det materiale, der er indsamlet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Paromomycin (uofficiel oversættelse): »Hæmmer af det bakterielle 70S-ribosom«. Engelsk originaltekst: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2206196",
+     "note": "ChEMBL records this mechanism under the salt form (paromomycin sulfate) of the same active substance",
+     "translation": "Hæmmer af det bakterielle 70S-ribosom",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-phenylpropanolamine-1",
+   "drug": "phenylpropanolamine",
+   "file": "phenylpropanolamine.md",
+   "action": "mechanism",
+   "claim": "Detaljerede data om virkningsmekanismen var ikke tilgængelige i de data, der er indsamlet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Phenylpropanolamine (uofficiel oversættelse): »Alfa-1a-adrenerg receptoragonist; frigørende middel for noradrenalintransportøren«. Engelsk originaltekst: \"Alpha-1a adrenergic receptor agonist; Norepinephrine transporter releasing agent\" ([ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535",
+     "accessed": "2026-12-01",
+     "excerpt": "Alpha-1a adrenergic receptor agonist; Norepinephrine transporter releasing agent",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201535",
+     "note": "ChEMBL records this mechanism under the salt form (phenylpropanolamine polistirex) of the same active substance",
+     "translation": "Alfa-1a-adrenerg receptoragonist; frigørende middel for noradrenalintransportøren",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-piperacillin-1",
+   "drug": "piperacillin",
+   "file": "piperacillin.md",
+   "action": "mechanism",
+   "claim": "Data om virkningsmekanisme (MOA) er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Piperacillin (uofficiel oversættelse): »Hæmmer af bakterielt penicillinbindende protein«. Engelsk originaltekst: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200820",
+     "note": "ChEMBL records this mechanism under the salt form (piperacillin sodium) of the same active substance",
+     "translation": "Hæmmer af bakterielt penicillinbindende protein",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-spectinomycin-1",
+   "drug": "spectinomycin",
+   "file": "spectinomycin.md",
+   "action": "mechanism",
+   "claim": "Der foreligger ikke detaljerede data om virkningsmekanismen i de data, der er sammenstillet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Spectinomycin (uofficiel oversættelse): »Hæmmer af det bakterielle 70S-ribosom«. Engelsk originaltekst: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL3989571 (spectinomycin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989571), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3989571 (spectinomycin hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989571",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3989571",
+     "note": "ChEMBL records this mechanism under the salt form (spectinomycin hydrochloride) of the same active substance",
+     "translation": "Hæmmer af det bakterielle 70S-ribosom",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-thiopental-1",
+   "drug": "thiopental",
+   "file": "thiopental.md",
+   "action": "mechanism",
+   "claim": "Data om lægemidlets detaljerede virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Thiopental (uofficiel oversættelse): »GABA-A-receptor; positiv allosterisk modulator af anionkanal«. Engelsk originaltekst: \"GABA-A receptor; anion channel positive allosteric modulator\" ([ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL738 (thiopental sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738",
+     "accessed": "2026-12-01",
+     "excerpt": "GABA-A receptor; anion channel positive allosteric modulator",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL738",
+     "note": "ChEMBL records this mechanism under the salt form (thiopental sodium) of the same active substance",
+     "translation": "GABA-A-receptor; positiv allosterisk modulator af anionkanal",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-vernakalant-1",
+   "drug": "vernakalant",
+   "file": "vernakalant.md",
+   "action": "mechanism",
+   "claim": "Detaljerede mekanismedata (MOA) fra lægemiddeldatabasen mangler i de indsamlede data, så beskrivelsen ovenfor bygger på den mekanistiske vurdering i det forelagte materiale.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Vernakalant (uofficiel oversættelse): »Kir3.1/Kir3.4-blokker; blokker af den spændingsstyrede kaliumkanalsubenhed Kv1.5; HERG-blokker; blokker af den spændingsstyrede kaliumkanalsubenhed Kv4.3«. Engelsk originaltekst: \"Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker\" ([ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383",
+     "accessed": "2026-12-01",
+     "excerpt": "Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2107383",
+     "note": "ChEMBL records this mechanism under the salt form (vernakalant hydrochloride) of the same active substance",
+     "translation": "Kir3.1/Kir3.4-blokker; blokker af den spændingsstyrede kaliumkanalsubenhed Kv1.5; HERG-blokker; blokker af den spændingsstyrede kaliumkanalsubenhed Kv4.3",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-moa-20261201-xylometazoline-1",
+   "drug": "xylometazoline",
+   "file": "xylometazoline.md",
+   "action": "mechanism",
+   "claim": "Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Xylometazoline (uofficiel oversættelse): »Alfa-adrenerg receptoragonist«. Engelsk originaltekst: \"Adrenergic receptor alpha agonist\" ([ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400",
+     "accessed": "2026-12-01",
+     "excerpt": "Adrenergic receptor alpha agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1256400",
+     "note": "ChEMBL records this mechanism under the salt form (xylometazoline hydrochloride) of the same active substance",
+     "translation": "Alfa-adrenerg receptoragonist",
+     "translation_lang": "da",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

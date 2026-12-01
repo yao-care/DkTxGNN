@@ -58,7 +58,7 @@ Piperacillin er et bredspektret penicillin-antibiotikum, som i Danmark markedsf�
 
 ## Hvorfor er denne forudsigelse (ikke) rimelig?
 
-Data om virkningsmekanisme (MOA) er ikke tilgængelige i de data, der er indsamlet til denne rapport. Piperacillin er dog et beta-laktam-antibiotikum, som hæmmer bakteriers cellevægssyntese. Det har ingen kendt immunmodulerende eller antiinflammatorisk virkning af betydning for leddegigt.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Piperacillin (uofficiel oversættelse): »Hæmmer af bakterielt penicillinbindende protein«. Engelsk originaltekst: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; hentet 2026-12-01). Piperacillin er dog et beta-laktam-antibiotikum, som hæmmer bakteriers cellevægssyntese. Det har ingen kendt immunmodulerende eller antiinflammatorisk virkning af betydning for leddegigt.
 
 Den høje TxGNN-score kommer fra TxGNN-modellen (deep learning) og kan afspejle ligheder, som modellen har lært mellem beslægtede sygdomme, ikke biologisk evidens. De fundne publikationer nævner kun leddegigt som patientens samtidige sygdom, for eksempel infektioner hos patienter med leddegigt eller methotrexat-toksicitet. De undersøger ikke piperacillin som behandling af leddegigt.
 
@@ -150,11 +150,12 @@ Forudsigelsen bygger kun på modellen (evidensniveau L5). Der er hverken klinisk
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-17 | Alle tre tilladelser er gyldige og gælder intravenøse præparater. | Rettet (revideret 2026-11-24; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: Afregistrerede lægemidler (Excel-fil, opdateres dagligt)](https://laegemiddelstyrelsen.dk/LinkArchive.ashx?id=E2B34167E69C41B1BD6C30FC7C218DE5&lang=da); [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
 
 <!-- review:end log -->
 

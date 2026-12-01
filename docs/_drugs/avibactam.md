@@ -60,7 +60,7 @@ Avibactam er en beta-lactamase-hæmmer. TxGNN-modellen (deep learning) forudsige
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Der er ikke tilgængelige data om avibactams virkningsmekanisme i det indsamlede datagrundlag. Generelt er avibactam en beta-lactamase-hæmmer (diazabicyclooctan), der ikke selv er et beta-lactam. Den genopretter virkningen af partner-beta-lactamer, f.eks. ceftazidim, mod bakterier med Ambler-klasse A-, C- og nogle D-enzymer.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Avibactam (uofficiel oversættelse): »Hæmmer af bakteriel beta-laktamase TEM«. Engelsk originaltekst: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; hentet 2026-12-01). Generelt er avibactam en beta-lactamase-hæmmer (diazabicyclooctan), der ikke selv er et beta-lactam. Den genopretter virkningen af partner-beta-lactamer, f.eks. ceftazidim, mod bakterier med Ambler-klasse A-, C- og nogle D-enzymer.
 
 Der er et muligt biologisk holdepunkt: *Mycobacterium tuberculosis* danner et kromosomkodet klasse A-beta-lactamase (BlaC), som avibactam i laboratorieforsøg har kunnet hæmme. Urinvejene er desuden anatomisk i tråd med avibactams kendte brug ved komplicerede urinvejsinfektioner.
 
@@ -124,13 +124,14 @@ Forudsigelsen bygger udelukkende på en modelscore uden kliniske forsøg eller p
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-12 | Enkeltstof/kombination rettet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 | 2026-12-01 | „Begge tilladelser er gyldige“ → „Tilladelserne er registreret i Lægemiddelstyrelsens data“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 | 2026-12-01 | Ekstra række „Antal tilladelser: 2 markedsføringstilladelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
 
 <!-- review:end log -->
 

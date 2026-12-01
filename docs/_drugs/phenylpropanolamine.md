@@ -60,7 +60,7 @@ men der findes **ingen registrerede kliniske forsøg** og kun **3 publikationer*
 
 ## Hvorfor er denne forudsigelse rimelig?
 
-Detaljerede data om virkningsmekanismen var ikke tilgængelige i de data, der er indsamlet til denne rapport. Ud fra den kendte farmakologi er phenylpropanolamin en indirekte sympatomimetikum, der frigiver noradrenalin og stimulerer alfa-adrenerge receptorer. Det giver vasokonstriktion i næseslimhinden og dermed aftagende tilstopning.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Phenylpropanolamine (uofficiel oversættelse): »Alfa-1a-adrenerg receptoragonist; frigørende middel for noradrenalintransportøren«. Engelsk originaltekst: "Alpha-1a adrenergic receptor agonist; Norepinephrine transporter releasing agent" ([ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535), CC BY-SA 3.0; hentet 2026-12-01). Ud fra den kendte farmakologi er phenylpropanolamin en indirekte sympatomimetikum, der frigiver noradrenalin og stimulerer alfa-adrenerge receptorer. Det giver vasokonstriktion i næseslimhinden og dermed aftagende tilstopning.
 
 Den forudsagte indikation, sygdomme i næsehulen, ligger tæt på stoffets oprindelige anvendelser (rhinitis, forkølelse, nasopharyngitis). Forudsigelsen afspejler derfor primært eksisterende brug og ikke en egentlig ny terapeutisk mulighed. Et humant sammenligningsstudie fra 2001 viste afsvulmende effekt målt ved akustisk rhinometri, sammenlignet med d-pseudoefedrin.
 
@@ -136,12 +136,13 @@ Forudsigelsen overlapper i høj grad med stoffets eksisterende indikationer og u
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-12-01 | „Den eneste gyldige tilladelse …; ingen humane“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 | 2026-12-01 | „ingen human markedsføringstilladelse i Danmark“ → fjernet; beslutningen uændret | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535) |
 
 <!-- review:end log -->
 

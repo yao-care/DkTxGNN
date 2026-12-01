@@ -60,7 +60,7 @@ Forudsigelsen er **ikke understøttet af kliniske forsøg eller publikationer** 
 
 ## Hvorfor er denne forudsigelse (ikke) rimelig?
 
-Der foreligger ikke detaljerede data om virkningsmekanismen i de data, der er indsamlet til denne rapport. Naphazolin er kendt som agonist ved alfa-adrenerge receptorer (α1A, α2A og α2C) og virker som vasokonstriktor, der indsnævrer hævede blodkar og dermed mindsker rødme.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Naphazoline (uofficiel oversættelse): »Alfa-adrenerg receptoragonist«. Engelsk originaltekst: "Adrenergic receptor alpha agonist" ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0; hentet 2026-12-01). Naphazolin er kendt som agonist ved alfa-adrenerge receptorer (α1A, α2A og α2C) og virker som vasokonstriktor, der indsnævrer hævede blodkar og dermed mindsker rødme.
 
 Der er ingen oplagt mekanistisk sammenhæng mellem denne virkning og hårvækst ved en genetisk betinget hypotrichosis. Vasokonstriktion i hovedbundens kar ville tværtimod, om noget, kunne forringe follikelperfusionen. Etablerede behandlinger mod hårtab virker via andre mekanismer, f.eks. åbning af kaliumkanaler (minoxidil), hæmning af 5-alfa-reduktase eller immunmodulering, og ingen af disse gælder for naphazolin.
 
@@ -133,6 +133,19 @@ Forudsigelsen er alene baseret på en modelscore uden kliniske forsøg eller rel
 - Data om virkningsmekanisme (MOA) fra DrugBank
 - Præklinisk eller mekanistisk evidens for en eventuel effekt på hårfollikler, før der overvejes kliniske studier
 - Afklaring af, om en topikal formulering til hovedbunden overhovedet er relevant, da der kun findes øjendråber på det danske marked
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

@@ -62,7 +62,7 @@ Andre forudsagte indikationer i data: eksostose (0.9942), allergisk astma (0.993
 
 ## Hvorfor er forudsigelsen (ikke) rimelig?
 
-Detaljerede data om virkningsmekanisme er ikke tilgængelige i de indsamlede data. Articain er et amidtype-lokalanæstetikum, som blokerer spændingsstyrede natriumkanaler. Dets virkning som lokalbedøvelse er veletableret, men der er ikke identificeret nogen mekanistisk forbindelse til urinsyrestofskiftet eller til den inflammation, der kendetegner et giftanfald.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Articaine (uofficiel oversættelse): »Blokker af natriumkanalens alfa-subenhed«. Engelsk originaltekst: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0; hentet 2026-12-01). Articain er et amidtype-lokalanæstetikum, som blokerer spændingsstyrede natriumkanaler. Dets virkning som lokalbedøvelse er veletableret, men der er ikke identificeret nogen mekanistisk forbindelse til urinsyrestofskiftet eller til den inflammation, der kendetegner et giftanfald.
 
 Scoren kommer fra TxGNN-modellen (deep learning) og kan afspejle ligheder, som modellen har lært mellem beslægtede sygdomme, ikke biologisk evidens. Den høje score (0,9958) bør ikke tolkes som klinisk støtte, da den ikke bakkes op af forsøg eller litteratur. Ligheden mellem den oprindelige og den nye indikation er endnu ikke vurderet.
 
@@ -134,6 +134,19 @@ Forudsigelsen om gigt bygger udelukkende på modelscoren (evidensniveau L5). Der
 - Data om virkningsmekanisme fra DrugBank
 - En mekanistisk hypotese og præklinisk understøttelse for en rolle i gigt, før en klinisk vurdering overhovedet er relevant
 - Vurdering af administrationsvej: articain findes kun som injektionsvæske, og kompatibilitet med den ønskede behandlingsvej er ikke afklaret
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

@@ -58,7 +58,7 @@ Levocabastin er et antihistamin, som oprindeligt anvendes til behandling af alle
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport. Levocabastin er dog kendt som en selektiv histamin H1-receptorantagonist. Histamin, der virker via H1-receptorer, er den centrale mediator for kvaddel og kløe ved allergisk urticaria, så mekanismen er biologisk plausibel og i tråd med klasseanvendelsen af H1-antihistaminer ved urticaria.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Levocabastine (uofficiel oversættelse): »Histamin H1-receptorantagonist«. Engelsk originaltekst: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102), CC BY-SA 3.0; hentet 2026-12-01). Levocabastin er dog kendt som en selektiv histamin H1-receptorantagonist. Histamin, der virker via H1-receptorer, er den centrale mediator for kvaddel og kløe ved allergisk urticaria, så mekanismen er biologisk plausibel og i tråd med klasseanvendelsen af H1-antihistaminer ved urticaria.
 
 Den oprindelige indikation (allergisk konjunktivitis) og den forudsagte indikation (allergisk urticaria) er begge histaminmedierede allergiske tilstande, hvilket forklarer modellens høje score.
 
@@ -123,6 +123,19 @@ Forudsigelsen er biologisk plausibel på klasseniveau (H1-antagonisme), men der 
 ## Andre forudsagte indikation: Rosacea-konjunktivitis
 
 Levocabastin er også forudsagt til **rosacea-konjunktivitis** (TxGNN-score 0,9917, evidensniveau L5, beslutning: Hold). Der findes hverken kliniske forsøg eller litteratur. Okulær rosacea er primært drevet af dysfunktion i meibomske kirtler, inflammation i øjenlågskanten, mikrobielle faktorer og Demodex samt medfødt immunrespons og MMP-aktivitet, ikke primært af histaminmedieret allergi. En eventuel gavnlig effekt vil sandsynligvis være begrænset til symptomatisk lindring af kløe.
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

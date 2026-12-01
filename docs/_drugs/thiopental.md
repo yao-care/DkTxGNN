@@ -58,7 +58,7 @@ Thiopental er et barbiturat, som oprindeligt anvendes ved epilepsi, pseudotumor 
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Data om lægemidlets detaljerede virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport. Thiopental er imidlertid et barbiturat, der forstærker GABA-A-receptorens aktivitet. Det giver antikonvulsiv og anæstetisk effekt, og stoffet anvendes ved refraktær status epilepticus.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Thiopental (uofficiel oversættelse): »GABA-A-receptor; positiv allosterisk modulator af anionkanal«. Engelsk originaltekst: "GABA-A receptor; anion channel positive allosteric modulator" ([ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738), CC BY-SA 3.0; hentet 2026-12-01). Thiopental er imidlertid et barbiturat, der forstærker GABA-A-receptorens aktivitet. Det giver antikonvulsiv og anæstetisk effekt, og stoffet anvendes ved refraktær status epilepticus.
 
 Frontallapsepilepsi er en fokal epilepsiform, og den oprindelige indikation er epilepsi generelt. Forudsigelsen er derfor biologisk plausibel, men den er primært en udvidelse af en eksisterende indikation og ikke en egentlig ny repurposing-mulighed.
 
@@ -139,11 +139,12 @@ Forudsigelsen for frontallapsepilepsi er mekanistisk plausibel, men understøtte
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-24 | Produktresuméer for de to danske tilladelser | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738) |
 
 <!-- review:end log -->
 

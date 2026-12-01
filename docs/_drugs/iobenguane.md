@@ -58,7 +58,7 @@ Iobenguan (MIBG, jod-123-mærket) er en radioaktivt mærket noradrenalin-analog,
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport. Ud fra almen viden er iobenguan en noradrenalin-analog, som optages via noradrenalintransportøren i sympatiske neuroner og adrenergt væv. Når det mærkes med radioaktivt jod, kan det bruges som sonde til at afbilde sympatisk innervation, bl.a. i hjertet.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Iobenguane (uofficiel oversættelse): »Substrat for noradrenalintransportøren«. Engelsk originaltekst: "Norepinephrine transporter substrate" ([ChEMBL CHEMBL1615779 (iobenguane i 131): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1615779), CC BY-SA 3.0; hentet 2026-12-01). Ud fra almen viden er iobenguan en noradrenalin-analog, som optages via noradrenalintransportøren i sympatiske neuroner og adrenergt væv. Når det mærkes med radioaktivt jod, kan det bruges som sonde til at afbilde sympatisk innervation, bl.a. i hjertet.
 
 Denne mekanisme har en diagnostisk sammenhæng med neurogen ortostatisk hypotension, hvor der kan ses skade på eller tab af sympatiske nervefibre (autonom denervering). Hjerte-MIBG-scintigrafi kan således vise graden af sympatisk denervering. Det er imidlertid **en diagnostisk kobling til sygdommens patofysiologi og ikke dokumentation for en behandlingseffekt**. Den meget høje TxGNN-score er udelukkende en computerbaseret forudsigelse.
 
@@ -118,6 +118,19 @@ Forudsigelsen bygger alene på en computermodel. Der findes ingen kliniske fors�
 - Afklaring af, om målet er en diagnostisk anvendelse (fx hjerte-MIBG-scintigrafi ved neurogen ortostatisk hypotension eller til differentialdiagnostik ved MSA) frem for en terapeutisk anvendelse
 - Systematisk litteratursøgning efter studier af MIBG-scintigrafi ved ortostatisk hypotension, MSA og POTS
 - Vurdering af strålingsdosis og radiofarmaceutiske håndteringskrav, hvis en ny diagnostisk anvendelse overvejes
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL1615779 (iobenguane i 131): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1615779) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

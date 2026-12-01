@@ -764,7 +764,7 @@
     "i": "Sygdomme i næsehulen",
     "lt": 14,
     "lv": 14,
-    "r": 1,
+    "r": 2,
     "rs": "Enkeltstof/kombination rettet",
     "x": 0
    },
@@ -1320,7 +1320,7 @@
   "with_current": 594,
   "none_current": 13,
   "without_data": 131,
-  "with_reviews": 451,
+  "with_reviews": 460,
   "rows": [
    {
     "t": "Acyclovir",
@@ -1791,7 +1791,7 @@
     "i": "Rosacea-konjunktivitis",
     "lt": 0,
     "lv": 20,
-    "r": 3,
+    "r": 4,
     "rs": "Dobbelt markedsafsnit „Det danske marked“ med modelskrevet tabel (1 tilladelse) fjernet; programmets tabel…",
     "x": 0
    },
@@ -2682,8 +2682,8 @@
     "i": "Leddegigt",
     "lt": 18,
     "lv": 17,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -3826,8 +3826,8 @@
     "i": "Gigt",
     "lt": 8,
     "lv": 8,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -5003,8 +5003,8 @@
     "i": "epiglottitis",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -5355,8 +5355,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -5883,8 +5883,8 @@
     "i": "trichotillomania",
     "lt": 5,
     "lv": 3,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -5960,7 +5960,7 @@
     "i": "ureter tuberculosis",
     "lt": 2,
     "lv": 2,
-    "r": 3,
+    "r": 4,
     "rs": "„Begge tilladelser er gyldige“ → „Tilladelserne er registreret i Lægemiddelstyrelsens data“",
     "x": 0
    },
@@ -6323,8 +6323,8 @@
     "i": "hypotensive disorder",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -6389,8 +6389,8 @@
     "i": "Allergisk urticaria",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -7291,8 +7291,8 @@
     "i": "acute intermittent porphyria",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -7412,8 +7412,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -7808,8 +7808,8 @@
     "i": "Slagtilfælde",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -8127,8 +8127,8 @@
     "i": "idiopathic copper-associated cirrhosis",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -8149,7 +8149,7 @@
     "i": "Sygdomme i næsehulen",
     "lt": 0,
     "lv": 0,
-    "r": 2,
+    "r": 3,
     "rs": "„ingen human markedsføringstilladelse i Danmark“ → fjernet; beslutningen uændret",
     "x": 0
    },
@@ -8171,7 +8171,7 @@
     "i": "disease of uterine broad ligament",
     "lt": 0,
     "lv": 0,
-    "r": 1,
+    "r": 2,
     "rs": "„Begge tilladelser er gyldige … intet humant præparat“ → fjernet",
     "x": 0
    },

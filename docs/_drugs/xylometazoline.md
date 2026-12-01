@@ -60,7 +60,7 @@ og der findes aktuelt **6 publikationer**, men **ingen registrerede kliniske for
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Detaljerede data om virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport. Ud fra almindelig farmakologisk viden er xylometazolin en topisk alfa-adrenerg agonist (imidazolin), som trækker blodkarrene i næseslimhinden sammen. Det mindsker slimhindesvulmen og nedsætter modstanden i næsen. Dette stemmer overens med de beskrevne effekter i litteraturen: udvidelse af næsehulen og bedre luftgennemstrømning. Bemærk, at denne mekanisme ikke stammer fra de leverede data.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Xylometazoline (uofficiel oversættelse): »Alfa-adrenerg receptoragonist«. Engelsk originaltekst: "Adrenergic receptor alpha agonist" ([ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400), CC BY-SA 3.0; hentet 2026-12-01). Ud fra almindelig farmakologisk viden er xylometazolin en topisk alfa-adrenerg agonist (imidazolin), som trækker blodkarrene i næseslimhinden sammen. Det mindsker slimhindesvulmen og nedsætter modstanden i næsen. Dette stemmer overens med de beskrevne effekter i litteraturen: udvidelse af næsehulen og bedre luftgennemstrømning. Bemærk, at denne mekanisme ikke stammer fra de leverede data.
 
 Den forudsagte indikation overlapper betydeligt med den allerede markedsførte anvendelse (tilstoppet næse ved forkølelse). "Repurposing" er derfor i høj grad en udvidelse af den eksisterende indikation til proceduremæssige og anatomiske sammenhænge, fx forberedelse af næsen før næseendoskopi eller nasotrakeal intubation.
 
@@ -140,11 +140,12 @@ Se i øvrigt det godkendte produktresumé (SmPC) for fuldstændige oplysninger o
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-12 | Enkeltstof/kombination rettet | Rettet (revideret 2026-11-24; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
 
 <!-- review:end log -->
 

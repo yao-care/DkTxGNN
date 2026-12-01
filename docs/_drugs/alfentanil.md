@@ -58,7 +58,7 @@ Alfentanil er en kortvirkende opioid, der er markedsført i Danmark som injektio
 
 ## Hvorfor er forudsigelsen (ikke) rimelig?
 
-Data om alfentanils virkningsmekanisme er ikke tilgængelige i de indsamlede data. Alfentanil er dog kendt som en mu-opioidreceptoragonist, der anvendes til anæstesi og analgesi.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Alfentanil (uofficiel oversættelse): »My-opioidreceptoragonist«. Engelsk originaltekst: "Mu opioid receptor agonist" ([ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531), CC BY-SA 3.0; hentet 2026-12-01). Alfentanil er dog kendt som en mu-opioidreceptoragonist, der anvendes til anæstesi og analgesi.
 
 NSIAD skyldes aktiverende mutationer i vasopressin V2-receptoren (AVPR2), som giver uhensigtsmæssig vandreabsorption i nyrerne, selv når vasopressinniveauet er undertrykt. Der er ikke noget kendt, plausibelt grundlag for, at en mu-opioidagonist kan korrigere en konstitutivt aktiv V2-receptor. Opioider er tværtimod generelt forbundet med øget ADH-frigivelse eller antidiuretiske effekter, hvilket i værste fald kan forværre hyponatriæmi frem for at behandle den.
 
@@ -115,6 +115,19 @@ Forudsigelsen bygger udelukkende på en høj modelscore uden kliniske forsøg el
 - Data om virkningsmekanisme (MOA) fra DrugBank
 - Mekanistisk eller præklinisk evidens for en sammenhæng mellem mu-opioidreceptorer og AVPR2-aktivering ved NSIAD
 - Vurdering af, om administrationsvejen (injektion/infusion) er forenelig med en eventuel ny indikation
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

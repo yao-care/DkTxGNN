@@ -56,7 +56,7 @@ Der er i øjeblikket **0 kliniske forsøg** og **0 publikationer**, der underst�
 
 ## Hvorfor er denne forudsigelse rimelig?
 
-Data om fexofenadins oprindelige virkningsmekanisme er ikke tilgængelige i de data, der er indsamlet til denne rapport. Fexofenadin er dog kendt som en selektiv perifer histamin H1-receptorantagonist. Scoren stammer fra TxGNN-modellen (deep learning) og kan afspejle ligheder, som modellen har lært mellem beslægtede sygdomme, ikke biologisk evidens.
+Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Fexofenadine (uofficiel oversættelse): »Histamin H1-receptorantagonist«. Engelsk originaltekst: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; hentet 2026-12-01). Fexofenadin er dog kendt som en selektiv perifer histamin H1-receptorantagonist. Scoren stammer fra TxGNN-modellen (deep learning) og kan afspejle ligheder, som modellen har lært mellem beslægtede sygdomme, ikke biologisk evidens.
 
 Allergisk, atopisk, papillær og vernal konjunktivitis er histaminmedierede tilstande på øjets overflade. Dette giver en mulig fælles vej med rosacea-konjunktivitis.
 
@@ -123,13 +123,14 @@ Forudsigelsen bygger kun på en modelscore uden kliniske forsøg eller publikati
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-12-01 | „Tilladelsen er national og gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 | 2026-12-01 | „den eneste danske tilladelse er til orale tabletter“ → tilladelserne i de indsamlede data er til orale tabletter | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 | 2026-12-01 | Dobbelt markedsafsnit „Det danske marked“ med modelskrevet tabel (1 tilladelse) fjernet; programmets tabel under markedsinformationen står tilbage | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
 
 <!-- review:end log -->
 

@@ -60,7 +60,7 @@ Der findes dog **ingen kliniske forsøg** og kun **7 publikationer** (primært o
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Vernakalant blokerer tidligt aktiverende kaliumstrømme (IKur, IKACh) og frekvensafhængige natriumkanaler i atriet. Det konverterer nyopstået atrieflimren til sinusrytme. Detaljerede mekanismedata (MOA) fra lægemiddeldatabasen mangler i de indsamlede data, så beskrivelsen ovenfor bygger på den mekanistiske vurdering i det forelagte materiale.
+Vernakalant blokerer tidligt aktiverende kaliumstrømme (IKur, IKACh) og frekvensafhængige natriumkanaler i atriet. Det konverterer nyopstået atrieflimren til sinusrytme. Ifølge ChEMBL (EMBL-EBI) er den registrerede virkningsmekanisme for Vernakalant (uofficiel oversættelse): »Kir3.1/Kir3.4-blokker; blokker af den spændingsstyrede kaliumkanalsubenhed Kv1.5; HERG-blokker; blokker af den spændingsstyrede kaliumkanalsubenhed Kv4.3«. Engelsk originaltekst: "Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker" ([ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383), CC BY-SA 3.0; hentet 2026-12-01).
 
 Forbindelsen mellem atrieflimren og slagtilfælde er indirekte: Atrieflimren er en væsentlig årsag til kardioembolisk slagtilfælde. Rytmekontrol kunne derfor i teorien have betydning for slagtilfældsrisikoen.
 
@@ -122,6 +122,19 @@ Der er ingen kliniske forsøg og ingen litteratur, der viser effekt af vernakala
 - Supplerende data om virkningsmekanisme (MOA) fra lægemiddeldatabasen
 - Studier, der direkte undersøger slagtilfælde eller tromboemboliske hændelser efter vernakalant-kardioversion
 - Vurdering af, om vernakalant kan tilføje noget ud over eksisterende antikoagulation og rytmekontrol
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.
