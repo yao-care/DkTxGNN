@@ -50,12 +50,11 @@ Estradiol (østradiol) er et naturligt forekommende østrogenhormón, der bruges
 | Bevisniveau | L5 (ingen understøttende studier) |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
 | Antal markedsføringstilladelser | mindst 20 |
-| Antal markedsføringsgodkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |
 | Anbefalet beslutning | **Afvent** |
 
 <!-- review:begin dk-lic-20261201p-estradiol-1 -->
 
-> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal markedsføringsgodkendelser / 0" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal markedsføringsgodkendelser / 0" Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261201p-estradiol-1 -->
 
@@ -131,7 +130,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
-| 2026-12-01 | „Antal markedsføringsgodkendelser: 0“ → henvisning til rækken ovenfor og tabellen | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Ekstra række „Antal markedsføringsgodkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet) | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 | 2026-12-01 | „ingen markedsføringsgodkendelser i datasættet“ → præparaterne findes i dataene (gel, tabletter, plastre, spray) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->

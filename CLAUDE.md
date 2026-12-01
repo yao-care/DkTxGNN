@@ -633,3 +633,4 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 部分收錄頁（證據包只存部分許可證、checker 不檢查的頁）：沒有保留語的全稱或寫死張數的狀態句一律改寫（用戶 2026-12-01 決定），新紀錄 `dk-lic-20261201p-*` 35 筆；「至少 N」這類保留句不動。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+- 同日（用戶決定「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（「| Antal godkendelser | 1 national markedsføringstilladelse |」「Antal markedsapproveringer | 0」等 8 種寫法，跟程式維護的「Markedsstatus i Danmark」「Antal markedsføringstilladelser」列重複、資料一變就過期）全量掃 59 頁（含部分收錄與 noindex），以 49 筆 `dk-lic-20261201r-*` 整列刪除、11 筆 `dk-lic-20261201p-*` 同 id 重發成整列刪除（前版改成「se »Antal markedsføringstilladelser«…」仍是重複列；前版存 history）；claim 帶前導換行、replacement 空、anchor 用概覽表表頭兩行。fexofenadine 的重複市場段落（「Se afsnittet nedenfor…」＋「## Det danske marked」與模型寫的一列表）以 `dk-lic-20261201r-fexofenadine-2` 刪除，保留有程式表的「## Denmark Market Information」，段落後的說明句併入該段。

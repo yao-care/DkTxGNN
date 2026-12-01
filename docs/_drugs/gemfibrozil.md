@@ -53,8 +53,13 @@ TxGNN-modellen forudsiger, at det kan have effekt ved **reumatoid artritis**, me
 | Evidensniveau | L5 |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 4 af 4) |
 | Antal markedsføringstilladelser | 4 (gyldige: 4) |
-| Antal godkendelser | 1 national markedsføringstilladelse |
 | Anbefalet beslutning | Hold |
+
+<!-- review:begin dk-lic-20261201r-gemfibrozil-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal godkendelser / 1 national markedsføringstilladelse" Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201r-gemfibrozil-1 -->
 
 Bemærkning om evidensniveau: Datasættet foreslog L4, men ingen af de citerede studier undersøger gemfibrozil ved reumatoid artritis hos mennesker. Det eneste gemfibrozil-studie er en rottemodel (adjuvans-induceret artritis), og de øvrige omhandler bezafibrat, T-celler eller palmar erytem. Der er ikke fundet et studie, som direkte undersøger den forudsagte sygdom i klinisk sammenhæng, og evidensniveauet er derfor sat til L5 efter de gældende regler.
 
@@ -132,11 +137,12 @@ Støtten til reumatoid artritis er udelukkende præklinisk eller indirekte, og d
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: gemfibrozil prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5501438d-5247-4f2a-8e15-085276d01725) |
+| 2026-12-01 | Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

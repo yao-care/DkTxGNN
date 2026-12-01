@@ -52,8 +52,13 @@ Turoctocog alfa er en rekombinant human koagulationsfaktor VIII (med afkortet B-
 | Evidensniveau | L5 |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 11 af 11) |
 | Antal markedsføringstilladelser | 11 (gyldige: 11) |
-| Antal godkendelser | 1 markedsføringstilladelse |
 | Anbefalet beslutning | Hold |
+
+<!-- review:begin dk-lic-20261201r-turoctocog_alfa-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal godkendelser / 1 markedsføringstilladelse" Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201r-turoctocog_alfa-1 -->
 
 ---
 
@@ -135,6 +140,19 @@ Forudsigelsen er udelukkende modelbaseret (L5). Der er ingen kliniske forsøg el
 - Produktresumé fra Lægemiddelstyrelsen med advarsler, kontraindikationer og godkendt indikationstekst
 - Prækliniske eller kliniske data, der direkte undersøger lægemidlet ved blodpladefunktionsforstyrrelser
 - Afklaring af sygdomsidentiteten for "flood factor deficiency" og eventuel nærmere undersøgelse af erhvervet faktor VIII-mangel uden hæmmere
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

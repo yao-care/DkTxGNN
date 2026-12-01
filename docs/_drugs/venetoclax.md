@@ -50,8 +50,13 @@ Venetoclax er en oral hæmmer af proteinet BCL-2. I den vidensgraf, som TxGNN by
 | Evidensniveau | L5 (kun modelforudsigelse; ingen studier direkte ved Hodgkins lymfom) |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 3) |
 | Antal markedsføringstilladelser | 3 (gyldige: 3) |
-| Antal tilladelser | 1 |
 | Anbefalet beslutning | Hold |
+
+<!-- review:begin dk-lic-20261201r-venetoclax-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal tilladelser / 1" Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201r-venetoclax-1 -->
 
 ## Hvorfor er forudsigelsen rimelig?
 
@@ -135,6 +140,19 @@ Der er ingen kliniske forsøg eller publikationer, der direkte undersøger venet
 - Mindst et lille klinisk studie specifikt ved recidiverende/refraktært Hodgkins lymfom
 - Mekanismedata (MOA) og en gennemgang af produktresuméet for advarsler og kontraindikationer
 - Til sammenligning har de øvrige forudsigelser for venetoclax mere direkte evidens, f.eks. follikulært lymfom og kronisk myeloid leukæmi (BCR-ABL1-positiv), hvor fase 2-forsøg findes
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Ekstra række „Antal tilladelser: 1“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

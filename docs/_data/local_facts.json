@@ -21,11 +21,11 @@
   "items_current": 3581
  },
  "reviews": {
-  "records": 787,
-  "pages": 561,
-  "public_pages_with_records": 545,
+  "records": 836,
+  "pages": 576,
+  "public_pages_with_records": 553,
   "by_action": {
-   "correct": 369,
+   "correct": 418,
    "mechanism": 418
   }
  },
@@ -132,7 +132,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "amenorrhea (disease)"
   },
   {
@@ -186,7 +186,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "fibromatosis, gingival"
   },
   {
@@ -195,7 +195,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "Postinfektiøs vaskulitis"
   },
   {
@@ -213,7 +213,7 @@
    "l": "L1",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "Hepatitis B-virusinfektion (rang 1) og kronisk hepatitis B-virusinfektion"
   }
  ],
@@ -265,13 +265,13 @@
    "i": "Næsehulesygdom"
   },
   {
-   "t": "Methadone",
-   "u": "/drugs/methadone/",
-   "l": "L4",
-   "lt": 12,
-   "lv": 12,
+   "t": "Enrofloxacin",
+   "u": "/drugs/enrofloxacin/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 0,
    "r": 4,
-   "i": "Tourette syndrome"
+   "i": "heart disease"
   }
  ],
  "example": {

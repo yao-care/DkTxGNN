@@ -54,8 +54,13 @@ Kritiske huller i sikkerhedsdata og mekanisme-for-handling-felter forhindrer en 
 | Evidensniveau | L5 — ingen prognoser genereret |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 2 af 2) |
 | Antal markedsføringstilladelser | 2 (gyldige: 2) |
-| Antal markeringsgodkendelser | 0 |
 | Anbefalet beslutning | Afvente |
+
+<!-- review:begin dk-lic-20261201r-ganciclovir-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal markeringsgodkendelser / 0" Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201r-ganciclovir-1 -->
 
 ---
 
@@ -125,6 +130,18 @@ Evidenspakken for Ganciclovir indeholder ingen TxGNN-prognoser for genoptagelse 
 - **Hent MOA-data fra DrugBank API'en** (Datakløft DG002 — Høj alvorlighed) for at muliggøre mekanistisk plausibilitetanalyse
 - **Download og analysere SmPC PDF'en** fra Laegemiddelstyrelsen / EMA for at udfylde nøgleadvarsler og modindikationer (Datakløft DG001 — Blokering alvorlighed, påkrævet før S1-sikkerhedsprescreening)
 - **Bekræft Danmark/EU-markedsstatus** ved at krydstjekke EMA's centraliserede godkendelsesregister for Cymevene® og eventuelle valganciclovirgodkendelser (prodrug), som kan være klinisk relevante
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Ekstra række „Antal markeringsgodkendelser: 0“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

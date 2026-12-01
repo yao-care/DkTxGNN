@@ -22680,10 +22680,10 @@
    "drug": "brivaracetam",
    "file": "brivaracetam.md",
    "action": "correct",
-   "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
-   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
    "sources": [
     {
@@ -22693,17 +22693,42 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-brivaracetam-1",
+     "drug": "brivaracetam",
+     "file": "brivaracetam.md",
+     "action": "correct",
+     "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
+     "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Punkt | Indhold |\n|------|------|"
   },
   {
    "id": "dk-lic-20261201p-dasatinib-1",
    "drug": "dasatinib",
    "file": "dasatinib.md",
    "action": "correct",
-   "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
-   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
    "sources": [
     {
@@ -22713,17 +22738,42 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-dasatinib-1",
+     "drug": "dasatinib",
+     "file": "dasatinib.md",
+     "action": "correct",
+     "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
+     "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Punkt | Indhold |\n|------|------|"
   },
   {
    "id": "dk-lic-20261201p-insulin_lispro-1",
    "drug": "insulin_lispro",
    "file": "insulin_lispro.md",
    "action": "correct",
-   "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
-   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
    "sources": [
     {
@@ -22733,17 +22783,42 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-insulin_lispro-1",
+     "drug": "insulin_lispro",
+     "file": "insulin_lispro.md",
+     "action": "correct",
+     "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
+     "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Punkt | Indhold |\n|------|------|"
   },
   {
    "id": "dk-lic-20261201p-temozolomide-1",
    "drug": "temozolomide",
    "file": "temozolomide.md",
    "action": "correct",
-   "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
-   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
    "sources": [
     {
@@ -22753,17 +22828,42 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-temozolomide-1",
+     "drug": "temozolomide",
+     "file": "temozolomide.md",
+     "action": "correct",
+     "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
+     "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Punkt | Indhold |\n|------|------|"
   },
   {
    "id": "dk-lic-20261201p-vildagliptin-1",
    "drug": "vildagliptin",
    "file": "vildagliptin.md",
    "action": "correct",
-   "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
-   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
    "sources": [
     {
@@ -22773,17 +22873,42 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-vildagliptin-1",
+     "drug": "vildagliptin",
+     "file": "vildagliptin.md",
+     "action": "correct",
+     "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
+     "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Punkt | Indhold |\n|------|------|"
   },
   {
    "id": "dk-lic-20261201p-ticagrelor-1",
    "drug": "ticagrelor",
    "file": "ticagrelor.md",
    "action": "correct",
-   "claim": "| Antal godkendelser | 1 markedsføringstilladelse |",
-   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
    "sources": [
     {
@@ -22793,17 +22918,42 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-ticagrelor-1",
+     "drug": "ticagrelor",
+     "file": "ticagrelor.md",
+     "action": "correct",
+     "claim": "| Antal godkendelser | 1 markedsføringstilladelse |",
+     "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Punkt | Indhold |\n|------|------|"
   },
   {
    "id": "dk-lic-20261201p-trastuzumab-1",
    "drug": "trastuzumab",
    "file": "trastuzumab.md",
    "action": "correct",
-   "claim": "| Antal godkendelser | 1 markedsføringstilladelse |",
-   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
    "sources": [
     {
@@ -22813,17 +22963,42 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-trastuzumab-1",
+     "drug": "trastuzumab",
+     "file": "trastuzumab.md",
+     "action": "correct",
+     "claim": "| Antal godkendelser | 1 markedsføringstilladelse |",
+     "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Punkt | Indhold |\n|------|------|"
   },
   {
    "id": "dk-lic-20261201p-calcipotriol-1",
    "drug": "calcipotriol",
    "file": "calcipotriol.md",
    "action": "correct",
-   "claim": "| Antal godkendelser | 1 national godkendelse |",
-   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal godkendelser: 1 national godkendelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal godkendelser | 1 national godkendelse |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
    "sources": [
     {
@@ -22833,17 +23008,42 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-calcipotriol-1",
+     "drug": "calcipotriol",
+     "file": "calcipotriol.md",
+     "action": "correct",
+     "claim": "| Antal godkendelser | 1 national godkendelse |",
+     "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal godkendelser: 1 national godkendelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Punkt | Indhold |\n|------|------|"
   },
   {
    "id": "dk-lic-20261201p-pregabalin-1",
    "drug": "pregabalin",
    "file": "pregabalin.md",
    "action": "correct",
-   "claim": "| Antal godkendelser | 1 |",
-   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal godkendelser: 1“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal godkendelser | 1 |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
    "sources": [
     {
@@ -22853,17 +23053,42 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-pregabalin-1",
+     "drug": "pregabalin",
+     "file": "pregabalin.md",
+     "action": "correct",
+     "claim": "| Antal godkendelser | 1 |",
+     "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal godkendelser: 1“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Punkt | Indhold |\n|------|------|"
   },
   {
    "id": "dk-lic-20261201p-lidocaine-1",
    "drug": "lidocaine",
    "file": "lidocaine.md",
    "action": "correct",
-   "claim": "| Antal godkendelser | 9 nationale markedsføringstilladelser |",
-   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal godkendelser: 9 nationale markedsføringstilladelser“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal godkendelser | 9 nationale markedsføringstilladelser |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
    "sources": [
     {
@@ -22873,17 +23098,42 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-lidocaine-1",
+     "drug": "lidocaine",
+     "file": "lidocaine.md",
+     "action": "correct",
+     "claim": "| Antal godkendelser | 9 nationale markedsføringstilladelser |",
+     "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal godkendelser: 9 nationale markedsføringstilladelser“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Punkt | Indhold |\n|------|------|"
   },
   {
    "id": "dk-lic-20261201p-estradiol-1",
    "drug": "estradiol",
    "file": "estradiol.md",
    "action": "correct",
-   "claim": "| Antal markedsføringsgodkendelser | 0 |",
-   "replacement": "| Antal markedsføringsgodkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
-   "summary": "„Antal markedsføringsgodkendelser: 0“ → henvisning til rækken ovenfor og tabellen",
-   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "claim": "\n| Antal markedsføringsgodkendelser | 0 |",
+   "replacement": "",
+   "summary": "Ekstra række „Antal markedsføringsgodkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "fast antal 0; dataene har mindst 20 gyldige tilladelser",
    "sources": [
     {
@@ -22893,7 +23143,32 @@
     }
    ],
    "checked": "2026-12-01",
-   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除",
+   "history": [
+    {
+     "id": "dk-lic-20261201p-estradiol-1",
+     "drug": "estradiol",
+     "file": "estradiol.md",
+     "action": "correct",
+     "claim": "| Antal markedsføringsgodkendelser | 0 |",
+     "replacement": "| Antal markedsføringsgodkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+     "summary": "„Antal markedsføringsgodkendelser: 0“ → henvisning til rækken ovenfor og tabellen",
+     "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "fast antal 0; dataene har mindst 20 gyldige tilladelser",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-12-01"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+     "retired": "2026-12-01",
+     "reason": "2026-12-01 用戶決定：概覽表裡模型另寫的張數列整列刪除（改成指向程式列的寫法仍是重複列）"
+    }
+   ],
+   "anchor": "| Element | Indhold |\n|---------|---------|"
   },
   {
    "id": "dk-lic-20261201p-estradiol-2",
@@ -23375,6 +23650,1035 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201r-albutrepenonacog_alfa-1",
+   "drug": "albutrepenonacog_alfa",
+   "file": "albutrepenonacog_alfa.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-alglucosidase_alfa-1",
+   "drug": "alglucosidase_alfa",
+   "file": "alglucosidase_alfa.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-aprotinin-1",
+   "drug": "aprotinin",
+   "file": "aprotinin.md",
+   "action": "correct",
+   "claim": "\n| Antal markedsapproveringer | 0 |",
+   "replacement": "",
+   "anchor": "| Element | Indhold |\n|---------|---------|",
+   "summary": "Ekstra række „Antal markedsapproveringer: 0“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-atosiban-1",
+   "drug": "atosiban",
+   "file": "atosiban.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-avibactam-1",
+   "drug": "avibactam",
+   "file": "avibactam.md",
+   "action": "correct",
+   "claim": "\n| Antal tilladelser | 2 markedsføringstilladelser |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal tilladelser: 2 markedsføringstilladelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-becaplermin-1",
+   "drug": "becaplermin",
+   "file": "becaplermin.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-belatacept-1",
+   "drug": "belatacept",
+   "file": "belatacept.md",
+   "action": "correct",
+   "claim": "\n| Antal markedsautoriseringer | 0 |",
+   "replacement": "",
+   "anchor": "| Element | Indhold |\n|---------|---------|",
+   "summary": "Ekstra række „Antal markedsautoriseringer: 0“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-bisacodyl-1",
+   "drug": "bisacodyl",
+   "file": "bisacodyl.md",
+   "action": "correct",
+   "claim": "\n| Antal markeringsgodkendelser | 0 |",
+   "replacement": "",
+   "anchor": "| Element | Indhold |\n|---------|---------|",
+   "summary": "Ekstra række „Antal markeringsgodkendelser: 0“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-brentuximab_vedotin-1",
+   "drug": "brentuximab_vedotin",
+   "file": "brentuximab_vedotin.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse (national) |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse (national)“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-brigatinib-1",
+   "drug": "brigatinib",
+   "file": "brigatinib.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-busulfan-1",
+   "drug": "busulfan",
+   "file": "busulfan.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-canagliflozin-1",
+   "drug": "canagliflozin",
+   "file": "canagliflozin.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser til markedsføring | 0 (per Bevismappe) |",
+   "replacement": "",
+   "anchor": "| Element | Indhold |\n|---------|---------|",
+   "summary": "Ekstra række „Antal godkendelser til markedsføring: 0 (per Bevismappe)“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-carboplatin-1",
+   "drug": "carboplatin",
+   "file": "carboplatin.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-disulfiram-1",
+   "drug": "disulfiram",
+   "file": "disulfiram.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser til markedsføring | **0** |",
+   "replacement": "",
+   "anchor": "| Element | Indhold |\n|---------|---------|",
+   "summary": "Ekstra række „Antal godkendelser til markedsføring: **0**“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-eculizumab-1",
+   "drug": "eculizumab",
+   "file": "eculizumab.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-enfortumab_vedotin-1",
+   "drug": "enfortumab_vedotin",
+   "file": "enfortumab_vedotin.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-enrofloxacin-1",
+   "drug": "enrofloxacin",
+   "file": "enrofloxacin.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-erdafitinib-1",
+   "drug": "erdafitinib",
+   "file": "erdafitinib.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-famciclovir-1",
+   "drug": "famciclovir",
+   "file": "famciclovir.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-firocoxib-1",
+   "drug": "firocoxib",
+   "file": "firocoxib.md",
+   "action": "correct",
+   "claim": "\n| Antal markedstilladelser | 0 |",
+   "replacement": "",
+   "anchor": "| Element | Indhold |\n|---------|---------|",
+   "summary": "Ekstra række „Antal markedstilladelser: 0“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-fluvastatin-1",
+   "drug": "fluvastatin",
+   "file": "fluvastatin.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national godkendelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national godkendelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-fulvestrant-1",
+   "drug": "fulvestrant",
+   "file": "fulvestrant.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse (Lægemiddelstyrelsen) |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse (Lægemiddelstyrelsen)“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-ganciclovir-1",
+   "drug": "ganciclovir",
+   "file": "ganciclovir.md",
+   "action": "correct",
+   "claim": "\n| Antal markeringsgodkendelser | 0 |",
+   "replacement": "",
+   "anchor": "| Element | Indhold |\n|---------|---------|",
+   "summary": "Ekstra række „Antal markeringsgodkendelser: 0“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-gemfibrozil-1",
+   "drug": "gemfibrozil",
+   "file": "gemfibrozil.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-granisetron-1",
+   "drug": "granisetron",
+   "file": "granisetron.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-ketoprofen-1",
+   "drug": "ketoprofen",
+   "file": "ketoprofen.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national godkendelse (humant/veterinært ikke angivet i dataene; producenten er et veterinærfirma) |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national godkendelse (humant/veterinært ikke angivet i dataene; producenten er et veterinærfirma)“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-maribavir-1",
+   "drug": "maribavir",
+   "file": "maribavir.md",
+   "action": "correct",
+   "claim": "\n| Antal markeringsgodkendelser | 0 |",
+   "replacement": "",
+   "anchor": "| Element | Indhold |\n|---------|---------|",
+   "summary": "Ekstra række „Antal markeringsgodkendelser: 0“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-melphalan-1",
+   "drug": "melphalan",
+   "file": "melphalan.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-necitumumab-1",
+   "drug": "necitumumab",
+   "file": "necitumumab.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-obiltoxaximab-1",
+   "drug": "obiltoxaximab",
+   "file": "obiltoxaximab.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-peginterferon_alfa-2b-1",
+   "drug": "peginterferon_alfa-2b",
+   "file": "peginterferon_alfa-2b.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-pembrolizumab-1",
+   "drug": "pembrolizumab",
+   "file": "pembrolizumab.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse (enkeltstofpræparat) |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse (enkeltstofpræparat)“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-phenprocoumon-1",
+   "drug": "phenprocoumon",
+   "file": "phenprocoumon.md",
+   "action": "correct",
+   "claim": "\n| Antal tilladelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal tilladelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-regorafenib-1",
+   "drug": "regorafenib",
+   "file": "regorafenib.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-risankizumab-1",
+   "drug": "risankizumab",
+   "file": "risankizumab.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 nationalt markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 nationalt markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-romiplostim-1",
+   "drug": "romiplostim",
+   "file": "romiplostim.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-sorafenib-1",
+   "drug": "sorafenib",
+   "file": "sorafenib.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-sotatercept-1",
+   "drug": "sotatercept",
+   "file": "sotatercept.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-sunitinib-1",
+   "drug": "sunitinib",
+   "file": "sunitinib.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-susoctocog_alfa-1",
+   "drug": "susoctocog_alfa",
+   "file": "susoctocog_alfa.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-tasonermin-1",
+   "drug": "tasonermin",
+   "file": "tasonermin.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-tipranavir-1",
+   "drug": "tipranavir",
+   "file": "tipranavir.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-tolvaptan-1",
+   "drug": "tolvaptan",
+   "file": "tolvaptan.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-turoctocog_alfa-1",
+   "drug": "turoctocog_alfa",
+   "file": "turoctocog_alfa.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-venetoclax-1",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "action": "correct",
+   "claim": "\n| Antal tilladelser | 1 |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal tilladelser: 1“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-vestronidase_alfa-1",
+   "drug": "vestronidase_alfa",
+   "file": "vestronidase_alfa.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-vonicog_alfa-1",
+   "drug": "vonicog_alfa",
+   "file": "vonicog_alfa.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 (national godkendelse; listen er fuldstændig) |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 (national godkendelse; listen er fuldstændig)“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-zanubrutinib-1",
+   "drug": "zanubrutinib",
+   "file": "zanubrutinib.md",
+   "action": "correct",
+   "claim": "\n| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "",
+   "anchor": "| Punkt | Indhold |\n|------|------|",
+   "summary": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+   "note": "Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "modelskrevet ekstra antalsrække i Hurtigt overblik ved siden af programmets række »Antal markedsføringstilladelser«",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：概覽表裡模型另寫的張數列（Antal godkendelser 等）跟程式維護的「Antal markedsføringstilladelser」列重複，資料一變就過期，整列刪除"
+  },
+  {
+   "id": "dk-lic-20261201r-fexofenadine-2",
+   "drug": "fexofenadine",
+   "file": "fexofenadine.md",
+   "action": "correct",
+   "claim": "Se afsnittet nedenfor om det danske marked.\n\n## Det danske marked\n\n| Markedsføringstilladelsesnr. | Produktnavn | Lægemiddelform | Godkendt indikation |\n|---------|------|------|-----------|\n| 28105689015 | Alnodine (Sandoz A/S) | Filmovertrukne tabletter | Indikationstekst ikke angivet i de indsamlede data |\n\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "Dobbelt markedsafsnit „Det danske marked“ med modelskrevet tabel (1 tilladelse) fjernet; programmets tabel under markedsinformationen står tilbage",
+   "note": "Siden havde to markedsafsnit; det andet (»Det danske marked«) gentog en modelskrevet tabel med én tilladelse, mens programmets tabel ovenfor viser tilladelserne efter Lægemiddelstyrelsens data. Det dobbelte afsnit er fjernet (gennemgang 2026-12-01); den efterfølgende tekst står nu under markedsinformationen.",
+   "finding": "dobbelt markedsafsnit",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 用戶決定（「刪掉 AI 張數列、合併重複段落」）：fexofenadine 市場段落重複，保留有程式表的那段"
   }
  ]
 }

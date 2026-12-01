@@ -78,13 +78,11 @@ Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler 
 
 <!-- licenses:end -->
 
-Se afsnittet nedenfor om det danske marked.
+<!-- review:begin dk-lic-20261201r-fexofenadine-2 -->
 
-## Det danske marked
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Se afsnittet nedenfor om det danske marked. / ## Det danske marked / &#124; Markedsføringstilladelsesnr. &#124; Produktnavn &#124; Lægemiddelform &#124; Godkendt indikation &#124; / &#124;---------&#124;------&#124;------&#124;-----------&#124; / &#124; 28105689015 &#124; Alnodine (Sandoz A/S) &#124; Filmovertrukne tabletter &#124; Indikationstekst ikke angivet i de indsamlede data &#124;" Siden havde to markedsafsnit; det andet (»Det danske marked«) gentog en modelskrevet tabel med én tilladelse, mens programmets tabel ovenfor viser tilladelserne efter Lægemiddelstyrelsens data. Det dobbelte afsnit er fjernet (gennemgang 2026-12-01); den efterfølgende tekst står nu under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
-| Markedsføringstilladelsesnr. | Produktnavn | Lægemiddelform | Godkendt indikation |
-|---------|------|------|-----------|
-| 28105689015 | Alnodine (Sandoz A/S) | Filmovertrukne tabletter | Indikationstekst ikke angivet i de indsamlede data |
+<!-- review:end dk-lic-20261201r-fexofenadine-2 -->
 
 Tilladelserne i de indsamlede data gælder enkeltstofpræparater til oral anvendelse (antal og status: se Hurtigt overblik og tabellen under markedsinformationen). Der er ikke registreret topikale formuleringer (f.eks. øjendråber), hvilket er relevant for en okulær indikation.
 
@@ -131,6 +129,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 |------|------|------|------|
 | 2026-12-01 | „Tilladelsen er national og gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 | 2026-12-01 | „den eneste danske tilladelse er til orale tabletter“ → tilladelserne i de indsamlede data er til orale tabletter | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Dobbelt markedsafsnit „Det danske marked“ med modelskrevet tabel (1 tilladelse) fjernet; programmets tabel under markedsinformationen står tilbage | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

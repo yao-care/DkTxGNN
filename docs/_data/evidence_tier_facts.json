@@ -29,8 +29,8 @@
     "i": "myelodysplastic syndrome",
     "lt": 3,
     "lv": 2,
-    "r": 2,
-    "rs": "Status: Busilvex afregistreret 2026-10-12",
+    "r": 3,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -117,8 +117,8 @@
     "i": "Hepatitis B-virusinfektion (rang 1) og kronisk hepatitis B-virusinfektion",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Status: “gyldig” → “ikke længere godkendt (EMA: trukket tilbage 2021-04-21)”",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -228,7 +228,7 @@
     "lt": 0,
     "lv": 20,
     "r": 2,
-    "rs": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal…",
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -425,8 +425,8 @@
     "i": "liposarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -436,8 +436,8 @@
     "i": "dermatitis",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 nationalt markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -469,8 +469,8 @@
     "i": "liposarcoma",
     "lt": 14,
     "lv": 14,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -1237,7 +1237,7 @@
     "i": "liposarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "„én gyldig enkeltstofsgodkendelse“ → „Sorafenib \"Teva\" er et enkeltstofpræparat“",
     "x": 0
    },
@@ -1320,7 +1320,7 @@
   "with_current": 594,
   "none_current": 13,
   "without_data": 131,
-  "with_reviews": 443,
+  "with_reviews": 451,
   "rows": [
    {
     "t": "Acyclovir",
@@ -1484,7 +1484,7 @@
     "lt": 0,
     "lv": 20,
     "r": 3,
-    "rs": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal…",
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -1791,8 +1791,8 @@
     "i": "Rosacea-konjunktivitis",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "„den eneste danske tilladelse er til orale tabletter“ → tilladelserne i de indsamlede data er til orale…",
+    "r": 3,
+    "rs": "Dobbelt markedsafsnit „Det danske marked“ med modelskrevet tabel (1 tilladelse) fjernet; programmets tabel…",
     "x": 0
    },
    {
@@ -1869,7 +1869,7 @@
     "lt": 0,
     "lv": 20,
     "r": 3,
-    "rs": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal…",
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -1979,7 +1979,7 @@
     "lt": 0,
     "lv": 20,
     "r": 5,
-    "rs": "„Antal godkendelser: 9 nationale markedsføringstilladelser“ → henvisning til rækken »Antal…",
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -2155,7 +2155,7 @@
     "lt": 0,
     "lv": 20,
     "r": 3,
-    "rs": "„Antal godkendelser: 1“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -2331,7 +2331,7 @@
     "lt": 0,
     "lv": 20,
     "r": 2,
-    "rs": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal…",
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -2353,7 +2353,7 @@
     "lt": 0,
     "lv": 20,
     "r": 3,
-    "rs": "„Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og…",
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -2386,7 +2386,7 @@
     "lt": 0,
     "lv": 20,
     "r": 2,
-    "rs": "„Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og…",
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -2430,7 +2430,7 @@
     "lt": 0,
     "lv": 20,
     "r": 3,
-    "rs": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal…",
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -3474,8 +3474,8 @@
     "i": "renal-hepatic-pancreatic dysplasia",
     "lt": 11,
     "lv": 11,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -3485,8 +3485,8 @@
     "i": "primary release disorder of platelets",
     "lt": 11,
     "lv": 11,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes…",
     "x": 0
    },
    {
@@ -3606,8 +3606,8 @@
     "i": "HIV infectious disease",
     "lt": 10,
     "lv": 10,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse (Lægemiddelstyrelsen)“ i Hurtigt…",
     "x": 0
    },
    {
@@ -3903,8 +3903,8 @@
     "i": "female breast carcinoma",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -3969,8 +3969,8 @@
     "i": "primary hereditary glaucoma",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -4013,8 +4013,8 @@
     "i": "HIV infectious disease",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national godkendelse“ i Hurtigt overblik fjernet (antal vedligeholdes af…",
     "x": 0
    },
    {
@@ -4189,8 +4189,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes…",
     "x": 0
    },
    {
@@ -4409,8 +4409,8 @@
     "i": "pseudo-von Willebrand disease",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes…",
     "x": 0
    },
    {
@@ -4464,8 +4464,8 @@
     "i": "rectum mucinous adenocarcinoma",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes…",
     "x": 0
    },
    {
@@ -4618,8 +4618,8 @@
     "i": "Post-infektiøs neuralgi",
     "lt": 5,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -4772,8 +4772,8 @@
     "i": "Primær frigivelsesforstyrrelse af blodplader",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -4893,8 +4893,8 @@
     "i": "fibromatosis, gingival",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -5047,8 +5047,8 @@
     "i": "rheumatoid arthritis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -5267,8 +5267,8 @@
     "i": "acute lymphoblastic leukemia (disease)",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes…",
     "x": 0
    },
    {
@@ -5575,8 +5575,8 @@
     "i": "cyclic hematopoiesis",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "Ekstra række „Antal godkendelser: 1“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -5586,8 +5586,8 @@
     "i": "pulmonary hypertension",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -5773,8 +5773,8 @@
     "i": "fibromatosis, gingival",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse (enkeltstofpræparat)“ i Hurtigt overblik fjernet…",
     "x": 0
    },
    {
@@ -5916,8 +5916,8 @@
     "i": "Hodgkins lymfom",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Ekstra række „Antal tilladelser: 1“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -5960,7 +5960,7 @@
     "i": "ureter tuberculosis",
     "lt": 2,
     "lv": 2,
-    "r": 2,
+    "r": 3,
     "rs": "„Begge tilladelser er gyldige“ → „Tilladelserne er registreret i Lægemiddelstyrelsens data“",
     "x": 0
    },
@@ -6191,8 +6191,8 @@
     "i": "leprosy",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -6565,8 +6565,8 @@
     "i": "Heparin cofactor 2-mangel",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detaljerede mekanismedata fra lægemiddeldatabasen var ikke tilgængelige. Beskrivelsen her bygger på…",
+    "r": 2,
+    "rs": "Ekstra række „Antal tilladelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 7
    },
    {
@@ -6807,8 +6807,8 @@
     "i": "Primær frigivelsesforstyrrelse af blodplader",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 (national godkendelse; listen er fuldstændig)“ i Hurtigt overblik fjernet…",
     "x": 0
    },
    {
@@ -6840,8 +6840,8 @@
     "i": "Myeloid leukæmi",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes…",
     "x": 0
    },
    {
@@ -6873,8 +6873,8 @@
     "i": "adult polyglucosan body disease",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -6950,8 +6950,8 @@
     "i": "follicular lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse (national)“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -7665,8 +7665,8 @@
     "i": "primary release disorder of platelets",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -7698,8 +7698,8 @@
     "i": "prostatic urethra urothelial carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -7775,8 +7775,8 @@
     "i": "Felint ervervet immundefektsyndrom",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal…",
     "x": 0
    },
    {
@@ -7830,7 +7830,7 @@
     "i": "Scheie syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "„markedsført i Danmark som Mepsevii“ → „findes i Lægemiddelstyrelsens data som Mepsevii“",
     "x": 0
    },
@@ -7896,8 +7896,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Ekstra række „Antal godkendelser: 1“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
     "x": 0
    },
    {
@@ -7973,7 +7973,7 @@
     "i": "heart disease",
     "lt": 0,
     "lv": 0,
-    "r": 3,
+    "r": 4,
     "rs": "„Det eneste danske præparat er et dyrelægemiddel“ → „anvendes som dyrelægemiddel“",
     "x": 0
    },
@@ -8061,8 +8061,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 national godkendelse (humant/veterinært ikke angivet i dataene…",
     "x": 0
    },
    {
@@ -8094,8 +8094,8 @@
     "i": "fibromatosis, gingival",
     "lt": 1,
     "lv": 0,
-    "r": 2,
-    "rs": "Status: “gyldig” → “afregistreret 2026-10-12”",
+    "r": 3,
+    "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes…",
     "x": 0
    },
    {
@@ -8105,8 +8105,8 @@
     "i": "Postinfektiøs vaskulitis",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes…",
     "x": 0
    },
    {

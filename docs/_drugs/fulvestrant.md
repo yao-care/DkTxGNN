@@ -51,8 +51,13 @@ TxGNN-modellen forudsiger, at lægemidlet kan have effekt ved **HIV-infektion**.
 | Evidensniveau | L5 |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 10 af 10) |
 | Antal markedsføringstilladelser | 10 (gyldige: 10) |
-| Antal godkendelser | 1 national markedsføringstilladelse (Lægemiddelstyrelsen) |
 | Anbefalet beslutning | Hold |
+
+<!-- review:begin dk-lic-20261201r-fulvestrant-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal godkendelser / 1 national markedsføringstilladelse (Lægemiddelstyrelsen)" Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201r-fulvestrant-1 -->
 
 Bemærk: Evidensniveauet er sat til L5, selvom de indsamlede data angiver L4. Den ene publikation, der omtaler fulvestrant og HIV, er et in vitro-studie af østrogenreceptor α i CD4+ T-celler. Der er ikke et publiceret studie, som direkte undersøger fulvestrant som behandling af HIV-infektion.
 
@@ -117,6 +122,19 @@ Der er ingen kliniske forsøg og kun indirekte, prækliniske data for fulvestran
 - Data om virkningsmekanisme og sikkerhed fra produktresuméet
 - Vurdering af sikkerhed hos HIV-patienter, herunder interaktioner med antiretroviral behandling
 - Hvis der opnås lovende prækliniske resultater: et velafgrænset fase 1/2-forsøg
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse (Lægemiddelstyrelsen)“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

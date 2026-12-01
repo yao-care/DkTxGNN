@@ -52,8 +52,13 @@ Famciclovir er et antiviralt middel. TxGNN-modellen (deep learning) forudsiger, 
 | Evidensniveau | L5 |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 5 af 5) |
 | Antal markedsføringstilladelser | 5 (gyldige: 5) |
-| Antal godkendelser | 1 national markedsføringstilladelse |
 | Anbefalet beslutning | Hold |
+
+<!-- review:begin dk-lic-20261201r-famciclovir-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal godkendelser / 1 national markedsføringstilladelse" Rækken var en ekstra, modelskrevet række med et fast antal, som ikke følger Lægemiddelstyrelsens ugentlige data; den er fjernet (gennemgang 2026-12-01). Aktuelle antal og status vedligeholdes af programmet i rækkerne »Markedsstatus i Danmark« og »Antal markedsføringstilladelser« i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201r-famciclovir-1 -->
 
 Bemærk: Det eneste forsøg (NCT03120962) vedrører oxycodon til forebyggelse af postherpetisk neuralgi, ikke famciclovir. Der er ingen studier, der direkte undersøger famciclovir ved den forudsagte sygdom, og evidensniveauet er derfor L5.
 
@@ -134,6 +139,19 @@ For fuldstændighedens skyld: de øvrige forudsigelser i de indsamlede data har 
 - **Skoldkopper (vandkopper):** Her findes de stærkeste data. To afsluttede fase 3-forsøg i VZV-sygdom: NCT01327144 (famciclovir 500 mg mod aciclovir 400 mg ved helvedesild) og NCT00098046 (farmakokinetik og sikkerhed hos børn 1-12 år). Ingen af dem er dog et effektforsøg ved primær skoldkopper, så evidensniveau L1 forudsætter bekræftelse af den specifikke indikation.
 - **AIDS-relateret sygdom:** Kun indirekte evidens (oversigtsartikler og observationelle data om herpesvirus-komplikationer), svarende til L4 i datagrundlaget.
 - **Covid-19-følgetilstande, hepatitis C-induceret levercirrose, pleuramesotheliom (flere former):** Kun modelforudsigelse uden understøttende evidens eller plausibel mekanisme.
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Ekstra række „Antal godkendelser: 1 national markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.
