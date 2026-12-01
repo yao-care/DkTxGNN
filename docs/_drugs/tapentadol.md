@@ -38,8 +38,14 @@ Evidensniveau: **L5** | Forudsagte indikationer: **2** stk.
 
 ## Resumé
 
-Tapentadol er et stærkt virkende smertestillende middel, der er markedsført i Danmark som Palexia (filmovertrukne tabletter). Der foreligger ingen godkendt indikationstekst i de data, der er indsamlet til denne rapport.
+Tapentadol er et stærkt virkende smertestillende middel, der i Lægemiddelstyrelsens data findes bl.a. som Palexia (filmovertrukne tabletter og depottabletter). Der foreligger ingen godkendt indikationstekst i de data, der er indsamlet til denne rapport.
 TxGNN-modellen forudsiger, at det kan have effekt på **migræne** (score 0,9967), men der er **ingen registrerede kliniske forsøg** og **ingen publikationer, der direkte undersøger tapentadol ved migræne**. Forudsigelsen er rent beregningsmæssig.
+
+<!-- review:begin dk-lic-20261201p-tapentadol-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "der er markedsført i Danmark som Palexia (filmovertrukne tabletter)" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-tapentadol-1 -->
 
 ---
 
@@ -128,11 +134,12 @@ Forudsigelsen bygger udelukkende på en beregningsmodel (L5) uden kliniske fors�
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Nucynta (tapentadol hydrochloride) prescribing information, Collegium Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80938c30-9fe3-4c7d-9d9c-5476638cfb2d) |
+| 2026-12-01 | „markedsført som Palexia (filmovertrukne tabletter)“ → findes bl.a. som Palexia (filmovertrukne tabletter og depottabletter) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

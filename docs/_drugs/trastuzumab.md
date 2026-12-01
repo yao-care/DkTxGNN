@@ -52,8 +52,14 @@ Trastuzumab er et lægemiddel, der i videnbasen er registreret til behandling af
 | Evidensniveau | L5 |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
 | Antal markedsføringstilladelser | mindst 20 |
-| Antal godkendelser | 1 markedsføringstilladelse |
+| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |
 | Anbefalet beslutning | Hold |
+
+<!-- review:begin dk-lic-20261201p-trastuzumab-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal godkendelser / 1 markedsføringstilladelse" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-trastuzumab-1 -->
 
 ---
 
@@ -152,6 +158,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-12 | Der er registreret 1 gyldig markedsføringstilladelse for et enkeltstofpræparat. | Rettet (revideret 2026-11-24; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

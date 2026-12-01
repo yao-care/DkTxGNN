@@ -107,17 +107,24 @@ Forudsigelsen understøttes kun af en høj modelscore (evidensniveau L5), uden k
 - Systematisk litteratursøgning og søgning efter kliniske forsøg for levodopa ved Rasmussens encefalitis
 - Gennemgang af produktresuméet (advarsler og kontraindikationer) fra Lægemiddelstyrelsen
 - Vurdering af, om forudsigelsen blot afspejler nærhed til hemiparkinsonistiske fænotyper, og om der er et reelt klinisk behov for symptomatisk behandling af bevægelsesforstyrrelser ved denne sygdom
-- Vurdering af administrationsvejens egnethed, da det eneste danske præparat (Inbrija) er inhalationspulver til brug ved Parkinsons sygdom
+- Vurdering af administrationsvejens egnethed (Inbrija er inhalationspulver til brug ved Parkinsons sygdom; de øvrige levodopapræparater i dataene er kombinationspræparater)
+
+<!-- review:begin dk-lic-20261201p-levodopa-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Vurdering af administrationsvejens egnethed, da det eneste danske præparat (Inbrija) er inhalationspulver til brug ved Parkinsons sygdom" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-levodopa-1 -->
 
 <!-- review:begin log -->
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Inbrija (levodopa) prescribing information, Merz Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=077c0f39-a3a2-4b2b-a184-09131889dcfb) |
+| 2026-12-01 | „det eneste danske præparat (Inbrija)“ → Inbrija er inhalationspulver; de øvrige er kombinationspræparater | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

@@ -38,7 +38,13 @@ Evidensniveau: **L3** | Forudsagte indikationer: **10** stk.
 
 ## Resumé
 
-Calcipotriol er et D3-vitaminanalog, som i Danmark er markedsført som salve (Calcipotriol "Sandoz"). Den indikationstekst, der indgår i de indsamlede data, er tom, så den oprindelige godkendte indikation kan ikke bekræftes herfra. TxGNN-modellen forudsiger, at stoffet kan have effekt på **seboroisk keratose**. Der findes **ingen registrerede kliniske forsøg** og **4 publikationer**, hvoraf kun 3 vedrører seboroisk keratose/senile vorter direkte (små kliniske studier og en kasuistisk serie).
+Calcipotriol er et D3-vitaminanalog, som i Lægemiddelstyrelsens data findes bl.a. som salve, creme, gel og kutanopløsning (f.eks. Calcipotriol "Sandoz" og Daivonex). Den indikationstekst, der indgår i de indsamlede data, er tom, så den oprindelige godkendte indikation kan ikke bekræftes herfra. TxGNN-modellen forudsiger, at stoffet kan have effekt på **seboroisk keratose**. Der findes **ingen registrerede kliniske forsøg** og **4 publikationer**, hvoraf kun 3 vedrører seboroisk keratose/senile vorter direkte (små kliniske studier og en kasuistisk serie).
+
+<!-- review:begin dk-lic-20261201p-calcipotriol-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "som i Danmark er markedsført som salve (Calcipotriol "Sandoz")" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-calcipotriol-2 -->
 
 ---
 
@@ -52,8 +58,14 @@ Calcipotriol er et D3-vitaminanalog, som i Danmark er markedsført som salve (Ca
 | Evidensniveau | L3 |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
 | Antal markedsføringstilladelser | mindst 20 |
-| Antal godkendelser | 1 national godkendelse |
+| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |
 | Anbefalet beslutning | Hold (kan genvurderes som forskningsspørgsmål) |
+
+<!-- review:begin dk-lic-20261201p-calcipotriol-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal godkendelser / 1 national godkendelse" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-calcipotriol-1 -->
 
 ---
 
@@ -114,7 +126,13 @@ Oplysninger fra produktresuméet (indlæg om advarsler og kontraindikationer) er
 **Beslutning: Hold**
 
 **Begrundelse:**
-Der findes kun få små kliniske studier og kasuistiske serier for seboroisk keratose og ingen registrerede forsøg. Den eneste danske godkendelse er en salve uden oplyst indikationstekst, og sikkerhedsdata fra produktresuméet mangler. Det samlede grundlag er ikke tilstrækkeligt til at gå videre uden yderligere afklaring. Evidensniveauet L3 er baseret på små kliniske studier og må tolkes forsigtigt.
+Der findes kun få små kliniske studier og kasuistiske serier for seboroisk keratose og ingen registrerede forsøg. Godkendelserne i Lægemiddelstyrelsens data har ingen oplyst indikationstekst, og sikkerhedsdata fra produktresuméet mangler. Det samlede grundlag er ikke tilstrækkeligt til at gå videre uden yderligere afklaring. Evidensniveauet L3 er baseret på små kliniske studier og må tolkes forsigtigt.
+
+<!-- review:begin dk-lic-20261201p-calcipotriol-3 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Den eneste danske godkendelse er en salve uden oplyst indikationstekst, og sikkerhedsdata fra produktresuméet mangler." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-calcipotriol-3 -->
 
 **For at komme videre kræves:**
 - Hentning og gennemgang af produktresuméet for Calcipotriol "Sandoz" (godkendt indikation, advarsler, kontraindikationer)
@@ -122,6 +140,21 @@ Der findes kun få små kliniske studier og kasuistiske serier for seboroisk ker
 - Et kontrolleret studie (helst randomiseret) af topisk calcipotriol ved seboroisk keratose
 - Vurdering af sikkerhed ved langvarig topisk brug (3-8 måneder), herunder hudirritation og calciumstofskifte
 - Klassificering af alvorlighedsgraden af de identificerede lægemiddelinteraktioner
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Antal godkendelser: 1 national godkendelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „markedsført som salve (Calcipotriol Sandoz)“ → findes i dataene bl.a. som salve, creme, gel og kutanopløsning | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „Den eneste danske godkendelse er en salve“ → forudsætningen fjernet; indikationstekst og sikkerhedsdata mangler fortsat | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

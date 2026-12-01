@@ -109,7 +109,13 @@ Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler 
 
 <!-- licenses:end -->
 
-Tilladelsen er national, gyldig og dækker et enkeltstofpræparat.
+Tilladelserne gælder enkeltstofpræparater (øjendråber) (antal og status: se Hurtigt overblik og tabellen ovenfor).
+
+<!-- review:begin dk-lic-20261201p-latanoprost-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Tilladelsen er national, gyldig og dækker et enkeltstofpræparat." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-latanoprost-1 -->
 
 ---
 
@@ -134,6 +140,19 @@ Forudsigelsen for visceral calciphylaxis bygger udelukkende på modellen uden fo
 - Data om virkningsmekanisme og farmakokinetik (systemisk eksponering)
 - Produktresumé med advarsler og kontraindikationer for det danske præparat
 - Hvis der ønskes et mere lovende spor: at undersøge hårtabsindikationerne (hypotrichosis) som forskningsspørgsmål
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Tilladelsen er national og gyldig“ → enkeltstofpræparater (øjendråber); antal og status i overblik og tabel | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

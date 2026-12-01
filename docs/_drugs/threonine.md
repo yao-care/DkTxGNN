@@ -78,11 +78,11 @@ Der er i øjeblikket ingen relateret litteratur tilgængelig.
 
 ## Information om markedet i Danmark
 
-Nedenfor ses et udvalg af de gyldige nationale markedsføringstilladelser (antal og status: se Hurtigt overblik). Indikationsteksten er ikke tilgængelig i de indsamlede data.
+Nedenfor ses et udvalg af de nationale markedsføringstilladelser (antal og status: se Hurtigt overblik). Indikationsteksten er ikke tilgængelig i de indsamlede data.
 
 <!-- review:begin dk-lic-20261124b-threonine-1 -->
 
-> **Rettelse ved gennemgang (2026-11-24)**: Oprindeligt stod der: "Nedenfor ses de 5 første af i alt 20 gyldige nationale markedsføringstilladelser." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene omfatter kun en del af tilladelserne med threonin; der er flere end 20. Antal og status for tilladelserne vedligeholdes af programmet i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Nedenfor ses de 5 første af i alt 20 gyldige nationale markedsføringstilladelser." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene omfatter kun en del af tilladelserne med threonin; der er flere end 20. Antal og status for tilladelserne vedligeholdes af programmet i Hurtigt overblik og i tabellen under markedsinformationen. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261124b-threonine-1 -->
 
@@ -134,7 +134,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
-| 2026-11-24 | Nedenfor ses de 5 første af i alt 20 gyldige nationale markedsføringstilladelser. | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Nedenfor ses de 5 første af i alt 20 gyldige nationale markedsføringstilladelser. | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

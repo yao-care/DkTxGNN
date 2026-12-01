@@ -104,7 +104,26 @@ Der er ingen kliniske forsøg og ingen publikationer, der direkte undersøger ac
 - Dokumentation for, at den pågældende keratokonjunktivitis har herpesvirus som årsag
 - Data om virkningsmekanisme
 - Kliniske studier af acyclovir ved denne tilstand
-- Vurdering af, om en øjenformulering er tilgængelig, da de danske godkendelser kun omfatter creme
+- Vurdering af, om en egnet øjenformulering er tilgængelig (Lægemiddelstyrelsens data omfatter bl.a. en øjensalve)
+
+<!-- review:begin dk-lic-20261201p-acyclovir-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Vurdering af, om en øjenformulering er tilgængelig, da de danske godkendelser kun omfatter creme" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-acyclovir-1 -->
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „godkendelserne omfatter kun creme“ → dataene omfatter bl.a. en øjensalve | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

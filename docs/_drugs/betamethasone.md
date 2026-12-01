@@ -38,7 +38,13 @@ Evidensniveau: **L4** | Forudsagte indikationer: **7** stk.
 
 ## Resumé i én sætning
 
-Betamethason er et kortikosteroid, som i Danmark er markedsført som topikale præparater (creme og salve). TxGNN-modellen forudsiger, at det kan have effekt ved **follikulær mucinose (alopecia mucinosa)**. Evidensen er svag: der er ingen kliniske forsøg og kun **1 publikation**, en case-serie fra 1964.
+Betamethason er et kortikosteroid, som i Lægemiddelstyrelsens data findes som topikale præparater (bl.a. creme, salve, kutanopløsning og kutanskum). TxGNN-modellen forudsiger, at det kan have effekt ved **follikulær mucinose (alopecia mucinosa)**. Evidensen er svag: der er ingen kliniske forsøg og kun **1 publikation**, en case-serie fra 1964.
+
+<!-- review:begin dk-lic-20261201p-betamethasone-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "som i Danmark er markedsført som topikale præparater (creme og salve)" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-betamethasone-1 -->
 
 ## Hurtigt overblik
 
@@ -127,6 +133,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66) |
 | 2026-11-24 | Begge tilladelser er gyldige, og ingen er annulleret. | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „markedsført som creme og salve“ → findes som topikale præparater (bl.a. creme, salve, kutanopløsning, kutanskum) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

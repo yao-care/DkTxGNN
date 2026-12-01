@@ -50,8 +50,14 @@ Estradiol (østradiol) er et naturligt forekommende østrogenhormón, der bruges
 | Bevisniveau | L5 (ingen understøttende studier) |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
 | Antal markedsføringstilladelser | mindst 20 |
-| Antal markedsføringsgodkendelser | 0 |
+| Antal markedsføringsgodkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |
 | Anbefalet beslutning | **Afvent** |
+
+<!-- review:begin dk-lic-20261201p-estradiol-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal markedsføringsgodkendelser / 0" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-estradiol-1 -->
 
 ## Hvorfor er denne forudsigelse rimelig?
 
@@ -85,7 +91,13 @@ Dataene indeholder desuden 1 tilladelse til et veterinærlægemiddel (ATC-kode Q
 
 <!-- licenses:end -->
 
-Der er ikke identificeret markedsføringsgodkendelser for estradiol i det aktuelle datasæt. Bemærk, at estradiol-holdige produkter (f.eks. plaster, tabletter, geler) er bredt tilgængelige i Danmark gennem centraliserede EMA-godkendelser og nationale godkendelser — fraværet her afspejler sandsynligvis et datahul snarere end ægte utilgængelighed. Sundhedsfagpersoner bør konsultere Lægemiddelstyrelsens produktdatabase eller EMA-fællesskabsregisteret for at få oplysninger om gældende godkendelser.
+Estradiolholdige præparater i Lægemiddelstyrelsens data omfatter bl.a. gel, filmovertrukne tabletter, depotplastre og kutanspray (antal og status: se Hurtigt overblik og tabellen ovenfor). Sundhedsfagpersoner bør konsultere Lægemiddelstyrelsens produktdatabase eller EMA-fællesskabsregisteret for at få oplysninger om gældende godkendelser.
+
+<!-- review:begin dk-lic-20261201p-estradiol-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Der er ikke identificeret markedsføringsgodkendelser for estradiol i det aktuelle datasæt. Bemærk, at estradiol-holdige produkter (f.eks. plaster, tabletter, geler) er bredt tilgængelige i Danmark gennem centraliserede EMA-godkendelser og nationale godkendelser — fraværet her afspejler sandsynligvis et datahul snarere end ægte utilgængelighed." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-estradiol-2 -->
 
 ## Sikkerhedshensyn
 
@@ -110,6 +122,19 @@ Ingen ny indikation er blevet forudsagt af TxGNN-modellen, og ingen understøtte
 ---
 
 *Denne rapport er udelukkende til forskningsformål og udgør ikke medicinsk vejledning. Alle lægemiddel-ombestemmelses-kandidater kræver klinisk validering før anvendelse.*
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Antal markedsføringsgodkendelser: 0“ → henvisning til rækken ovenfor og tabellen | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „ingen markedsføringsgodkendelser i datasættet“ → præparaterne findes i dataene (gel, tabletter, plastre, spray) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

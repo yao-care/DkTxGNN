@@ -101,7 +101,13 @@ Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler 
 
 <!-- licenses:end -->
 
-Den danske tilladelse er en enkeltstofsprodukt-tilladelse og er gyldig. Tabletterne er til oral anvendelse.
+Tilladelserne gælder enkeltstofpræparater (antal og status: se Hurtigt overblik og tabellen ovenfor). Tabletterne er til oral anvendelse.
+
+<!-- review:begin dk-lic-20261201p-everolimus-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Den danske tilladelse er en enkeltstofsprodukt-tilladelse og er gyldig." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-everolimus-1 -->
 
 ---
 
@@ -149,6 +155,19 @@ Der er ét fase 2-forsøg direkte i dedifferentieret liposarkom, men det er enke
 - Gennemgang af advarsler, kontraindikationer og interaktioner i det danske produktresumé fra Lægemiddelstyrelsen
 - Sikkerhedsplan for patienter med lever-, nyre-, lunge- eller metabolisk sygdom og for samtidig brug af CYP3A4-interagerende lægemidler
 - Afklaring af, om den danske tilladelse omfatter relevante indikationer, og af behovet for off-label-vurdering
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Den danske tilladelse er gyldig“ → enkeltstofpræparater; antal og status i overblik og tabel | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

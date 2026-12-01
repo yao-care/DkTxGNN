@@ -104,11 +104,11 @@ Dataene indeholder desuden 1 tilladelse til et veterinærlægemiddel (ATC-kode Q
 
 <!-- licenses:end -->
 
-Status: afregistreret 2026-09-14 (enkeltstofpræparat). Øvrige fentanyl-tilladelser står i hurtigt overblik.
+Durogesic (tilladelse 28101545493, enkeltstofpræparat) blev afregistreret 2026-09-14. Øvrige fentanyl-tilladelser står i hurtigt overblik og i tabellen ovenfor.
 
 <!-- review:begin dk-lic-20261117-fentanyl-2 -->
 
-> **Rettelse ved gennemgang (2026-11-17)**: Oprindeligt stod der: "Status: gyldig, enkeltstofpræparat. Der er ingen annullerede tilladelser." Rettet efter Lægemiddelstyrelsens liste over afregistrerede lægemidler (hentet 2026-11-17): tilladelsen 28101545493 (Durogesic) blev afregistreret 2026-09-14 og står ikke længere på listen over godkendte lægemidler. De aktuelle tal står i hurtigt overblik. Kilde: [Lægemiddelstyrelsen: Afregistrerede lægemidler (Excel-fil, opdateres dagligt)](https://laegemiddelstyrelsen.dk/LinkArchive.ashx?id=E2B34167E69C41B1BD6C30FC7C218DE5&lang=da); [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Status: gyldig, enkeltstofpræparat. Der er ingen annullerede tilladelser." Rettet efter Lægemiddelstyrelsens liste over afregistrerede lægemidler (hentet 2026-11-17): tilladelsen 28101545493 (Durogesic) blev afregistreret 2026-09-14 og står ikke længere på listen over godkendte lægemidler. De aktuelle tal står i hurtigt overblik. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: Afregistrerede lægemidler (Excel-fil, opdateres dagligt)](https://laegemiddelstyrelsen.dk/LinkArchive.ashx?id=E2B34167E69C41B1BD6C30FC7C218DE5&lang=da); [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261117-fentanyl-2 -->
 
@@ -157,7 +157,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-17 | Durogesic afregistreret 2026-09-14; andre fentanyl-depotplastre er fortsat godkendt | Rettet | [Lægemiddelstyrelsen: Afregistrerede lægemidler (Excel-fil, opdateres dagligt)](https://laegemiddelstyrelsen.dk/LinkArchive.ashx?id=E2B34167E69C41B1BD6C30FC7C218DE5&lang=da); [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
-| 2026-11-17 | Status: “gyldig” → “afregistreret 2026-09-14” | Rettet | [Lægemiddelstyrelsen: Afregistrerede lægemidler (Excel-fil, opdateres dagligt)](https://laegemiddelstyrelsen.dk/LinkArchive.ashx?id=E2B34167E69C41B1BD6C30FC7C218DE5&lang=da); [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Status: “gyldig” → “afregistreret 2026-09-14” | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: Afregistrerede lægemidler (Excel-fil, opdateres dagligt)](https://laegemiddelstyrelsen.dk/LinkArchive.ashx?id=E2B34167E69C41B1BD6C30FC7C218DE5&lang=da); [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11) |
 
 <!-- review:end log -->

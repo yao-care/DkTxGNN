@@ -38,7 +38,13 @@ Evidensniveau: **L2** | Forudsagte indikationer: **5** stk.
 
 ## Opsummering
 
-Citalopram er en selektiv serotoningenoptagelseshæmmer (SSRI), som i Danmark er markedsført som Cipramil. TxGNN-modellen forudsiger, at lægemidlet kan have effekt ved **tvangslidelse (obsessive-compulsive disorder)**. Der foreligger **4 registrerede kliniske forsøg** (hvoraf ingen undersøger citalopram specifikt) og **16 publikationer** i de data, der er indsamlet til denne rapport. Evidensen for citalopram selv består hovedsageligt af små, åbne studier og ét lille enkeltblindet sammenlignende studie.
+Citalopram er en selektiv serotoningenoptagelseshæmmer (SSRI), som i Lægemiddelstyrelsens data findes bl.a. som Cipramil. TxGNN-modellen forudsiger, at lægemidlet kan have effekt ved **tvangslidelse (obsessive-compulsive disorder)**. Der foreligger **4 registrerede kliniske forsøg** (hvoraf ingen undersøger citalopram specifikt) og **16 publikationer** i de data, der er indsamlet til denne rapport. Evidensen for citalopram selv består hovedsageligt af små, åbne studier og ét lille enkeltblindet sammenlignende studie.
+
+<!-- review:begin dk-lic-20261201p-citalopram-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "som i Danmark er markedsført som Cipramil" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-citalopram-1 -->
 
 ## Hurtigt overblik
 
@@ -134,11 +140,12 @@ Evidensniveauet er L2: Ét lille enkeltblindet sammenlignende studie og flere å
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
+| 2026-12-01 | „markedsført som Cipramil“ → findes i dataene bl.a. som Cipramil | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Evidensniveau: **L4** | Forudsagte indikationer: **6** stk.
 
 ## Opsummering
 
-Progesteron er et naturligt kvindeligt kønshormon (gestagen), som i Danmark er markedsført som vagitorier.
+Progesteron er et naturligt kvindeligt kønshormon (gestagen), som i Lægemiddelstyrelsens data findes bl.a. som vagitorier, vaginalgel og vaginaltabletter.
 TxGNN-modellen forudsiger, at det kan have effekt ved **fibrocystisk brystsygdom (breast fibrocystic disease)**.
 Der er **ingen registrerede kliniske forsøg** og **20 publikationer** i de indsamlede data, men ingen af dem undersøger progesteronbehandling direkte. Evidensniveauet er derfor **L4**.
+
+<!-- review:begin dk-lic-20261201p-progesterone-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "som i Danmark er markedsført som vagitorier." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-progesterone-1 -->
 
 ## Hurtigt overblik
 
@@ -119,9 +125,28 @@ Forudsigelsen har en meget høj modelscore (0,9998), men evidensniveauet er L4. 
 
 **For at komme videre kræves:**
 - Kliniske interventionsstudier (helst randomiserede og kontrollerede) af progesteron ved fibrocystisk brystsygdom
-- Data om virkningsmekanisme og egnet administrationsvej, da den markedsførte form er vagitorier
+- Data om virkningsmekanisme og egnet administrationsvej (præparaterne i Lægemiddelstyrelsens data er hovedsageligt til vaginal anvendelse)
 - Gennemgang af produktresuméet med fokus på kontraindikationer og interaktioner
 - Vurdering af brystkræftrisiko ved hormonbehandling hos kvinder med denne tilstand
+
+<!-- review:begin dk-lic-20261201p-progesterone-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Data om virkningsmekanisme og egnet administrationsvej, da den markedsførte form er vagitorier" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-progesterone-2 -->
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsført som vagitorier“ → findes bl.a. som vagitorier, vaginalgel og vaginaltabletter | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „da den markedsførte form er vagitorier“ → præparaterne er hovedsageligt vaginale | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

@@ -100,13 +100,19 @@ Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler 
 
 <!-- licenses:end -->
 
-> **Bemærkning for anmeldere:** Melatonin er godkendt i Den Europæiske Union under mærkenavnet **Circadin® 2 mg depoteret tablet** (EMA centraliseret procedure) til korttidsbehandling af primær søvnløshed hos patienter på 55 år og derover. Denne godkendelse fremgår ikke af den aktuelle Evidenspakke, hvilket kan indikere en dataindsamlingskløft snarere end en sand fravær af godkendelse. Verifikation mod Det Danske Lægemiddelstyrelses produktdatabase anbefales, før man konkluderer, at melatonin er helt uregistreret i Danmark.
+> **Bemærkning for anmeldere:** Melatonin er godkendt i Den Europæiske Union under mærkenavnet **Circadin® 2 mg depoteret tablet** (EMA centraliseret procedure) til korttidsbehandling af primær søvnløshed hos patienter på 55 år og derover. Circadin og andre melatoninpræparater findes i Lægemiddelstyrelsens data (antal og status: se Hurtigt overblik og tabellen ovenfor).
 
 <!-- review:begin dk-lic-20261105-melatonin-1 -->
 
 > **Rettelse ved gennemgang (2026-11-05)**: Oprindeligt stod der: "Melatonin er ikke registreret som markedsført i Danmark inden for denne Evidenspakke. Der er ingen markedsføringstilladelser fra Det Danske Lægemiddelstyrelse på fil." Fjernet: det stod, at lægemidlet ikke var godkendt eller markedsført i Danmark, eller at tilladelsen var udløbet, hvilket ikke passer med Lægemiddelstyrelsens liste over godkendte lægemidler, genopbygget efter aktivt stof den 2026-11-05. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261105-melatonin-1 -->
+
+<!-- review:begin dk-lic-20261201p-melatonin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Denne godkendelse fremgår ikke af den aktuelle Evidenspakke, hvilket kan indikere en dataindsamlingskløft snarere end en sand fravær af godkendelse. Verifikation mod Det Danske Lægemiddelstyrelses produktdatabase anbefales, før man konkluderer, at melatonin er helt uregistreret i Danmark." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-melatonin-1 -->
 
 ---
 
@@ -137,8 +143,14 @@ TxGNN-pipeline har ikke produceret nogen forudsagte indikationer for melatonin i
 - **[Blokerend]** Løs DG001: Hent aktuelle SmPC advarsler og kontraindikationer fra Det Danske Lægemiddelstyrelse eller EMA produktdatabasen
 - **[Høj]** Løs DG002: Forespørg DrugBank API for DB01065 for at få formel MOA-dokumentation
 - **Kør TxGNN-pipeline igen** efter datakløfter er løst for at generere kandidatindikationer
-- **Verificer Danmarks registreringsstatus**: Dobbelttjek, om Circadin® eller nogen melatoninprodukt i øjeblikket har en national eller centraliseret godkendelse, der er gyldig i Danmark, da 0-licensantal i denne Evidenspakke kan afspejle et dataindsamlingsproblem
+- **Verificer Danmarks registreringsstatus**: Dobbelttjek, om Circadin® eller nogen melatoninprodukt i øjeblikket har en national eller centraliseret godkendelse, der er gyldig i Danmark
 - **Opdater Evidenspakken** til version v5, når de ovenstående trin er fuldført, og genindlæg til formel evaluering
+
+<!-- review:begin dk-lic-20261201p-melatonin-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: ", da 0-licensantal i denne Evidenspakke kan afspejle et dataindsamlingsproblem" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-melatonin-2 -->
 
 <!-- review:begin log -->
 
@@ -148,7 +160,9 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
-| 2026-11-05 | Fjernet: "Melatonin er ikke registreret som markedsført i Danmark inden for denne Evidenspakke. Der er ingen markedsføringstilladelser fra Det Danske " | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-11-05 | Fjernet: "Melatonin er ikke registreret som markedsført i Danmark inden for denne Evidenspakke. Der er ingen markedsføringstilladelser fra Det Danske " | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „Circadin fremgår ikke af evidenspakken; melatonin kan være uregistreret“ → Circadin og andre melatoninpræparater findes i dataene | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „da 0-licensantal i evidenspakken …“ → forudsætningen fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

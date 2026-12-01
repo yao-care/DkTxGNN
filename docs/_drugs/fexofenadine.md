@@ -86,7 +86,13 @@ Se afsnittet nedenfor om det danske marked.
 |---------|------|------|-----------|
 | 28105689015 | Alnodine (Sandoz A/S) | Filmovertrukne tabletter | Indikationstekst ikke angivet i de indsamlede data |
 
-Tilladelsen er national, gyldig og gælder et enkeltstofpræparat til oral anvendelse. Der er ikke registreret topikale formuleringer (f.eks. øjendråber), hvilket er relevant for en okulær indikation.
+Tilladelserne i de indsamlede data gælder enkeltstofpræparater til oral anvendelse (antal og status: se Hurtigt overblik og tabellen under markedsinformationen). Der er ikke registreret topikale formuleringer (f.eks. øjendråber), hvilket er relevant for en okulær indikation.
+
+<!-- review:begin dk-lic-20261201p-fexofenadine-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Tilladelsen er national, gyldig og gælder et enkeltstofpræparat til oral anvendelse." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-fexofenadine-1 -->
 
 ## Sikkerhedsovervejelser
 
@@ -105,9 +111,29 @@ Forudsigelsen bygger kun på en modelscore uden kliniske forsøg eller publikati
 **For at komme videre kræves følgende:**
 - Systematisk litteraturgennemgang og søgning efter kliniske forsøg og case-rapporter om H1-antihistaminer ved okulær rosacea
 - Afklaring af virkningsmekanismen (MOA) og en vurdering af histaminens rolle ved rosacea-konjunktivitis
-- Vurdering af administrationsvej, da den eneste danske tilladelse er til orale tabletter
+- Vurdering af administrationsvej, da de danske tilladelser i de indsamlede data er til orale tabletter
 - Gennemgang af produktresuméet for advarsler og kontraindikationer, som ikke er tilgængelige i de indsamlede data
 - Prækliniske eller eksplorative kliniske data, før en egentlig videreførelse overvejes
+
+<!-- review:begin dk-lic-20261201p-fexofenadine-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Vurdering af administrationsvej, da den eneste danske tilladelse er til orale tabletter" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-fexofenadine-2 -->
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Tilladelsen er national og gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „den eneste danske tilladelse er til orale tabletter“ → tilladelserne i de indsamlede data er til orale tabletter | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

@@ -84,7 +84,13 @@ Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler 
 
 <!-- licenses:end -->
 
-Producent: H. Lundbeck A/S. Tilladelsen er gyldig og omfatter et enkeltstofpræparat til oral anvendelse.
+Tilladelserne gælder enkeltstofpræparater til oral anvendelse (antal og status: se Hurtigt overblik og tabellen ovenfor).
+
+<!-- review:begin dk-lic-20261201p-vortioxetine-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Producent: H. Lundbeck A/S. Tilladelsen er gyldig og omfatter et enkeltstofpræparat til oral anvendelse." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-vortioxetine-1 -->
 
 ## Sikkerhedsovervejelser
 
@@ -112,6 +118,18 @@ Evidensniveauet er L5: Intet studie har undersøgt vortioxetin ved nervøs lidel
 - Kliniske studier, der direkte undersøger vortioxetin ved den forudsagte tilstand
 - En klar, moderne diagnostisk afgrænsning af "nervøs lidelse"
 - Gennemgang af produktresuméet for advarsler og kontraindikationer
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Producent Lundbeck; tilladelsen er gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

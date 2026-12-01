@@ -21,11 +21,11 @@
   "items_current": 3581
  },
  "reviews": {
-  "records": 752,
-  "pages": 552,
-  "public_pages_with_records": 537,
+  "records": 787,
+  "pages": 561,
+  "public_pages_with_records": 545,
   "by_action": {
-   "correct": 334,
+   "correct": 369,
    "mechanism": 418
   }
  },
@@ -229,6 +229,15 @@
    "i": "Ektotrix-infektionssygdom"
   },
   {
+   "t": "Lidocaine",
+   "u": "/drugs/lidocaine/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 20,
+   "r": 5,
+   "i": "punctate epithelial keratoconjunctivitis"
+  },
+  {
    "t": "Tildipirosin",
    "u": "/drugs/tildipirosin/",
    "l": "L5",
@@ -254,15 +263,6 @@
    "lv": 11,
    "r": 4,
    "i": "Næsehulesygdom"
-  },
-  {
-   "t": "Lidocaine",
-   "u": "/drugs/lidocaine/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 20,
-   "r": 4,
-   "i": "punctate epithelial keratoconjunctivitis"
   },
   {
    "t": "Methadone",

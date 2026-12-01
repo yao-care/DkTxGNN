@@ -9,7 +9,7 @@
   "with_current": 41,
   "none_current": 2,
   "without_data": 13,
-  "with_reviews": 41,
+  "with_reviews": 42,
   "rows": [
    {
     "t": "Bendamustine",
@@ -139,8 +139,8 @@
     "i": "seborrheic dermatitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„den registrerede tilladelse er et peroralt depotpræparat“ → tilladelserne i dataene er perorale",
     "x": 0
    },
    {
@@ -205,8 +205,8 @@
     "i": "Tvangslidelse",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„markedsført som Cipramil“ → findes i dataene bl.a. som Cipramil",
     "x": 0
    },
    {
@@ -227,8 +227,8 @@
     "i": "Ewing-sarkom",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal…",
     "x": 0
    },
    {
@@ -260,8 +260,8 @@
     "i": "liposarcoma",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Den danske tilladelse er gyldig“ → enkeltstofpræparater; antal og status i overblik og tabel",
     "x": 0
    },
    {
@@ -524,7 +524,7 @@
   "with_current": 67,
   "none_current": 1,
   "without_data": 15,
-  "with_reviews": 55,
+  "with_reviews": 57,
   "rows": [
    {
     "t": "Abatacept",
@@ -566,8 +566,8 @@
     "i": "seborrheic keratosis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "„Den eneste danske godkendelse er en salve“ → forudsætningen fjernet; indikationstekst og sikkerhedsdata…",
     "x": 0
    },
    {
@@ -808,8 +808,8 @@
     "i": "Follikulær mucinose",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„markedsført som creme og salve“ → findes som topikale præparater (bl.a. creme, salve, kutanopløsning…",
     "x": 0
    },
    {
@@ -1193,8 +1193,8 @@
     "i": "Fibrocystisk brystsygdom",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„da den markedsførte form er vagitorier“ → præparaterne er hovedsageligt vaginale",
     "x": 0
    },
    {
@@ -1320,7 +1320,7 @@
   "with_current": 594,
   "none_current": 13,
   "without_data": 131,
-  "with_reviews": 438,
+  "with_reviews": 443,
   "rows": [
    {
     "t": "Acyclovir",
@@ -1329,8 +1329,8 @@
     "i": "Punktformet epitelial keratokonjunktivitis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„godkendelserne omfatter kun creme“ → dataene omfatter bl.a. en øjensalve",
     "x": 0
    },
    {
@@ -1483,8 +1483,8 @@
     "i": "beta-ketothiolase deficiency",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal…",
     "x": 0
    },
    {
@@ -1538,8 +1538,8 @@
     "i": "acromesomelic dysplasia, Campailla Martinelli type",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„Tilladelsen er gyldig; listen er fuldstændig (1 af 1)“ → enkeltstofpræparater; antal og status i overblik og…",
     "x": 0
    },
    {
@@ -1791,8 +1791,8 @@
     "i": "Rosacea-konjunktivitis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„den eneste danske tilladelse er til orale tabletter“ → tilladelserne i de indsamlede data er til orale…",
     "x": 0
    },
    {
@@ -1857,8 +1857,8 @@
     "i": "autoimmune oophoritis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Tilladelsen er national og gyldig“ → præparater med insulin aspart; antal og status i overblik og tabel",
     "x": 0
    },
    {
@@ -1868,8 +1868,8 @@
     "i": "autoimmune oophoritis",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal…",
     "x": 0
    },
    {
@@ -1934,8 +1934,8 @@
     "i": "visceral calciphylaxis",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Tilladelsen er national og gyldig“ → enkeltstofpræparater (øjendråber); antal og status i overblik og tabel",
     "x": 0
    },
    {
@@ -1956,8 +1956,8 @@
     "i": "Rasmussen subacute encephalitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„det eneste danske præparat (Inbrija)“ → Inbrija er inhalationspulver; de øvrige er kombinationspræparater",
     "x": 0
    },
    {
@@ -1978,8 +1978,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 0,
     "lv": 20,
-    "r": 4,
-    "rs": "",
+    "r": 5,
+    "rs": "„Antal godkendelser: 9 nationale markedsføringstilladelser“ → henvisning til rækken »Antal…",
     "x": 0
    },
    {
@@ -2154,8 +2154,8 @@
     "i": "tendinitis",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„Antal godkendelser: 1“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
     "x": 0
    },
    {
@@ -2286,8 +2286,8 @@
     "i": "Hjernestammeinfarkt",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„Tilladelsen er gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel",
     "x": 0
    },
    {
@@ -2297,8 +2297,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„én tilladelse (Eli Lilly); listen er komplet“ → enkeltstofpræparater; dataene er ufuldstændige",
     "x": 0
    },
    {
@@ -2319,8 +2319,8 @@
     "i": "Migræne",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„markedsført som Palexia (filmovertrukne tabletter)“ → findes bl.a. som Palexia (filmovertrukne tabletter og…",
     "x": 0
    },
    {
@@ -2330,8 +2330,8 @@
     "i": "cauda equina neoplasm",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal…",
     "x": 0
    },
    {
@@ -2352,8 +2352,8 @@
     "i": "intracranial arteriosclerosis",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og…",
     "x": 0
    },
    {
@@ -2385,8 +2385,8 @@
     "i": "malignant cutaneous granular cell skin tumor",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "„Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og…",
     "x": 0
    },
    {
@@ -2407,8 +2407,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„én gyldig national enkeltstoftilladelse (2care4)“ → enkeltstof- og kombinationspræparater; antal og status i…",
     "x": 0
    },
    {
@@ -2429,8 +2429,8 @@
     "i": "focal stiff limb syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal…",
     "x": 0
    },
    {
@@ -2440,8 +2440,8 @@
     "i": "Nervøs lidelse",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Producent Lundbeck; tilladelsen er gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel",
     "x": 0
    },
    {

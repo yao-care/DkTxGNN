@@ -53,8 +53,14 @@ Lidokain er en lokalbedøvende natriumkanalblokker. I videngrafen er den registr
 | Mest understøttede forudsigelse | Punktat epitelial keratokonjunktivitis |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
 | Antal markedsføringstilladelser | mindst 20 |
-| Antal godkendelser | 9 nationale markedsføringstilladelser |
+| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |
 | Anbefalet beslutning | Hold (afvent) |
+
+<!-- review:begin dk-lic-20261201p-lidocaine-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal godkendelser / 9 nationale markedsføringstilladelser" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-lidocaine-1 -->
 
 Bemærkning om evidensniveau: For konjunktival lidelse studerer de fundne forsøg og artikler bedøvelse ved øjenkirurgi (f.eks. pterygium) og hovedpinesyndromer (SUNCT/SUNA), ikke selve sygdommen. Der er ikke fundet nogen undersøgelse, der direkte omhandler en konjunktival lidelse som sygdom. Evidensniveauet er derfor L5, selv om rapportens datagrundlag foreslog L3.
 
@@ -126,7 +132,7 @@ Dataene indeholder desuden 4 tilladelser til veterinærlægemidler (ATC-kode Q e
 
 <!-- licenses:end -->
 
-Blandt de øvrige tilladelser er bl.a.: Emla (creme), Lidokain-adrenalin "SAD" (injektionsvæske), Ekyflogyl (gel) og Xylocain-adrenalin (injektionsvæske, opløsning). Af de registrerede produkter er kun Mydrane (intrakameral injektion med lidocain, phenylephrin og tropicamid til kataraktkirurgi) beregnet til øjet.
+Blandt de øvrige tilladelser er bl.a.: Emla (creme), Lidokain-adrenalin "SAD" (injektionsvæske), Ekyflogyl (gel) og Xylocain-adrenalin (injektionsvæske, opløsning). Blandt præparaterne til øjet er Mydrane (intrakameral injektion med lidocain, phenylephrin og tropicamid til kataraktkirurgi) og Ophtesic (øjengel).
 
 <!-- review:begin dk-lic-20261124b-lidocaine-1 -->
 
@@ -136,7 +142,7 @@ Blandt de øvrige tilladelser er bl.a.: Emla (creme), Lidokain-adrenalin "SAD" (
 
 <!-- review:begin dk-lic-20261124c-lidocaine-1 -->
 
-> **Rettelse ved gennemgang (2026-11-24)**: Oprindeligt stod der: "Ingen af de registrerede produkter er øjenpræparater." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler. Lægemiddelstyrelsens liste har Mydrane (Lidocainhydrochloridmonohydrat, phenylephrinhydrochlorid, tropicamid; ATC S01FA56). Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Ingen af de registrerede produkter er øjenpræparater." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler. Lægemiddelstyrelsens liste har Mydrane (Lidocainhydrochloridmonohydrat, phenylephrinhydrochlorid, tropicamid; ATC S01FA56). Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261124c-lidocaine-1 -->
 
@@ -162,11 +168,11 @@ Forudsigelserne har meget høje modelscorer, men ingen undersøgelse har direkte
 **For at komme videre kræves:**
 - Data om virkningsmekanisme og produktresuméer med indikationer, advarsler og kontraindikationer for de danske godkendelser
 - Prækliniske eller kliniske studier, der direkte undersøger lidokain ved en konkret øjenoverfladesygdom (f.eks. atopisk konjunktivitis), med fokus på sygdomsforløb og ikke kun symptomlindring
-- Vurdering af hornhindesikkerhed ved gentagen brug og af egnet lægemiddelform til øjet (det eneste nuværende danske øjenpræparat, Mydrane, er en intrakameral injektion til kataraktkirurgi)
+- Vurdering af hornhindesikkerhed ved gentagen brug og af egnet lægemiddelform til øjet (øjenpræparaterne i dataene omfatter Mydrane, en intrakameral injektion til kataraktkirurgi, og Ophtesic øjengel)
 
 <!-- review:begin dk-lic-20261124c-lidocaine-2 -->
 
-> **Rettelse ved gennemgang (2026-11-24)**: Oprindeligt stod der: "(ingen af de nuværende danske produkter er øjenpræparater)" Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler. Mydrane (ATC S01FA56) er det eneste præparat med lidocain beregnet til øjet i Lægemiddelstyrelsens liste. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "(ingen af de nuværende danske produkter er øjenpræparater)" Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler. Mydrane (ATC S01FA56) er det eneste præparat med lidocain beregnet til øjet i Lægemiddelstyrelsens liste. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261124c-lidocaine-2 -->
 
@@ -180,8 +186,9 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 |------|------|------|------|
 | 2026-11-12 | Alle ni godkendelser er nationale tilladelser med enkeltstof (lidokain). | Rettet (revideret 2026-11-24; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 | 2026-11-24 | Yderligere fire tilladelser findes: | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
-| 2026-11-24 | Ingen af de registrerede produkter er øjenpræparater. | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
-| 2026-11-24 | (ingen af de nuværende danske produkter er øjenpræparater) | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Ingen af de registrerede produkter er øjenpræparater. | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | (ingen af de nuværende danske produkter er øjenpræparater) | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „Antal godkendelser: 9 nationale markedsføringstilladelser“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

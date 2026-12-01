@@ -567,7 +567,33 @@
    "checked": "2026-11-05",
    "summary": "Fjernet: \"Melatonin er ikke registreret som markedsført i Danmark inden for denne Evidenspakke. Der er ingen markedsføringstilladelser fra Det Danske \"",
    "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：c57b56f26（2026-11-05）",
-   "anchor": "> **Bemærkning for anmeldere:** Melatonin er godkendt i Den Europæiske Union under mærkenavnet **Circadin® 2 mg depoteret tablet** (EMA centraliseret procedure) til korttidsbehandling af primær søvnløshed hos patienter på 55 år og derover. Denne godkendelse fremgår ikke af den aktuelle Evidenspakke, hvilket kan indikere en dataindsamlingskløft snarere end en sand fravær af godkendelse. Verifikation mod Det Danske Lægemiddelstyrelses produktdatabase anbefales, før man konkluderer, at melatonin er helt uregistreret i Danmark."
+   "anchor": "Circadin og andre melatoninpræparater findes i Lægemiddelstyrelsens data (antal og status: se Hurtigt overblik og tabellen ovenfor).",
+   "history": [
+    {
+     "id": "dk-lic-20261105-melatonin-1",
+     "drug": "melatonin",
+     "file": "melatonin.md",
+     "action": "correct",
+     "claim": "Melatonin er ikke registreret som markedsført i Danmark inden for denne Evidenspakke. Der er ingen markedsføringstilladelser fra Det Danske Lægemiddelstyrelse på fil.",
+     "replacement": "",
+     "note": "Fjernet: det stod, at lægemidlet ikke var godkendt eller markedsført i Danmark, eller at tilladelsen var udløbet, hvilket ikke passer med Lægemiddelstyrelsens liste over godkendte lægemidler, genopbygget efter aktivt stof den 2026-11-05.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-11-05"
+      }
+     ],
+     "checked": "2026-11-05",
+     "summary": "Fjernet: \"Melatonin er ikke registreret som markedsført i Danmark inden for denne Evidenspakke. Der er ingen markedsføringstilladelser fra Det Danske \"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：c57b56f26（2026-11-05）",
+     "anchor": "> **Bemærkning for anmeldere:** Melatonin er godkendt i Den Europæiske Union under mærkenavnet **Circadin® 2 mg depoteret tablet** (EMA centraliseret procedure) til korttidsbehandling af primær søvnløshed hos patienter på 55 år og derover. Denne godkendelse fremgår ikke af den aktuelle Evidenspakke, hvilket kan indikere en dataindsamlingskløft snarere end en sand fravær af godkendelse. Verifikation mod Det Danske Lægemiddelstyrelses produktdatabase anbefales, før man konkluderer, at melatonin er helt uregistreret i Danmark.",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
+    }
+   ]
   },
   {
    "id": "dk-lic-20261105-methadone-1",
@@ -6831,10 +6857,10 @@
    "file": "fentanyl.md",
    "action": "correct",
    "claim": "Status: gyldig, enkeltstofpræparat. Der er ingen annullerede tilladelser.",
-   "replacement": "Status: afregistreret 2026-09-14 (enkeltstofpræparat). Øvrige fentanyl-tilladelser står i hurtigt overblik.",
+   "replacement": "Durogesic (tilladelse 28101545493, enkeltstofpræparat) blev afregistreret 2026-09-14. Øvrige fentanyl-tilladelser står i hurtigt overblik og i tabellen ovenfor.",
    "summary": "Status: “gyldig” → “afregistreret 2026-09-14”",
-   "note": "Rettet efter Lægemiddelstyrelsens liste over afregistrerede lægemidler (hentet 2026-11-17): tilladelsen 28101545493 (Durogesic) blev afregistreret 2026-09-14 og står ikke længere på listen over godkendte lægemidler. De aktuelle tal står i hurtigt overblik.",
-   "finding": "2026-11-17 每週排程列為新資料查不到；Lægemiddelstyrelsen 現行清單（godkendte lægemidler）沒有、撤銷清單（Afregistrerede lægemidler）列撤銷日 2026-09-14；證據包標 license_status=cancelled（dkma_not_listed）",
+   "note": "Rettet efter Lægemiddelstyrelsens liste over afregistrerede lægemidler (hentet 2026-11-17): tilladelsen 28101545493 (Durogesic) blev afregistreret 2026-09-14 og står ikke længere på listen over godkendte lægemidler. De aktuelle tal står i hurtigt overblik. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen.",
+   "finding": "2026-11-17 每週排程列為新資料查不到；Lægemiddelstyrelsen 現行清單（godkendte lægemidler）沒有、撤銷清單（Afregistrerede lægemidler）列撤銷日 2026-09-14；證據包標 license_status=cancelled（dkma_not_listed）；2026-12-01 寫死狀態句改寫：status i ental uden produktnavn på en side med mindst 20 tilladelser",
    "sources": [
     {
      "title": "Lægemiddelstyrelsen: Afregistrerede lægemidler (Excel-fil, opdateres dagligt)",
@@ -6847,8 +6873,37 @@
      "accessed": "2026-11-17"
     }
    ],
-   "checked": "2026-11-17",
-   "method": "2026-11-17 人工查核（新資料查不到的許可證，對 Lægemiddelstyrelsen 現行與撤銷清單逐號確認）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "dk-lic-20261117-fentanyl-2",
+     "drug": "fentanyl",
+     "file": "fentanyl.md",
+     "action": "correct",
+     "claim": "Status: gyldig, enkeltstofpræparat. Der er ingen annullerede tilladelser.",
+     "replacement": "Status: afregistreret 2026-09-14 (enkeltstofpræparat). Øvrige fentanyl-tilladelser står i hurtigt overblik.",
+     "summary": "Status: “gyldig” → “afregistreret 2026-09-14”",
+     "note": "Rettet efter Lægemiddelstyrelsens liste over afregistrerede lægemidler (hentet 2026-11-17): tilladelsen 28101545493 (Durogesic) blev afregistreret 2026-09-14 og står ikke længere på listen over godkendte lægemidler. De aktuelle tal står i hurtigt overblik.",
+     "finding": "2026-11-17 每週排程列為新資料查不到；Lægemiddelstyrelsen 現行清單（godkendte lægemidler）沒有、撤銷清單（Afregistrerede lægemidler）列撤銷日 2026-09-14；證據包標 license_status=cancelled（dkma_not_listed）",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: Afregistrerede lægemidler (Excel-fil, opdateres dagligt)",
+       "url": "https://laegemiddelstyrelsen.dk/LinkArchive.ashx?id=E2B34167E69C41B1BD6C30FC7C218DE5&lang=da",
+       "accessed": "2026-11-17"
+      },
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-11-17"
+      }
+     ],
+     "checked": "2026-11-17",
+     "method": "2026-11-17 人工查核（新資料查不到的許可證，對 Lægemiddelstyrelsen 現行與撤銷清單逐號確認）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "dk-lic-20261117-ibritumomab_tiuxetan-1",
@@ -6990,10 +7045,10 @@
    "file": "duloxetine.md",
    "action": "correct",
    "claim": "Indehaver: Eli Lilly Netherland B.V. Status: gyldig.",
-   "replacement": "Indehaver: Eli Lilly Netherland B.V. Status: tilladelsen står ikke længere på Lægemiddelstyrelsens liste over godkendte lægemidler; EMA's tilladelse for Ariclaim blev trukket tilbage 2018-07-09.",
+   "replacement": "Ariclaim (tilladelse 28104194907, indehaver: Eli Lilly Netherland B.V.) står ikke længere på Lægemiddelstyrelsens liste over godkendte lægemidler; EMA's tilladelse for Ariclaim blev trukket tilbage 2018-07-09. Øvrige duloxetin-tilladelser står i Hurtigt overblik og i tabellen ovenfor.",
    "summary": "Status: “gyldig” → “ikke længere godkendt (EMA: trukket tilbage 2018-07-09)”",
-   "note": "Rettet: tilladelsen 28104194907 (Ariclaim) står ikke længere på Lægemiddelstyrelsens liste over godkendte lægemidler (hentet 2026-11-17), og ifølge EMA's medicines output er markedsføringstilladelsen Ariclaim EMEA/H/C/000552, Withdrawn 2018-07-09. De aktuelle tal står i hurtigt overblik.",
-   "finding": "2026-11-17 每週排程列為新資料查不到；現行清單與撤銷清單（只列近一年）都沒有，EMA medicines output：Ariclaim EMEA/H/C/000552, Withdrawn 2018-07-09；證據包標 license_status=cancelled（dkma_not_listed）",
+   "note": "Rettet: tilladelsen 28104194907 (Ariclaim) står ikke længere på Lægemiddelstyrelsens liste over godkendte lægemidler (hentet 2026-11-17), og ifølge EMA's medicines output er markedsføringstilladelsen Ariclaim EMEA/H/C/000552, Withdrawn 2018-07-09. De aktuelle tal står i hurtigt overblik. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen.",
+   "finding": "2026-11-17 每週排程列為新資料查不到；現行清單與撤銷清單（只列近一年）都沒有，EMA medicines output：Ariclaim EMEA/H/C/000552, Withdrawn 2018-07-09；證據包標 license_status=cancelled（dkma_not_listed）；2026-12-01 寫死狀態句改寫：status i ental uden produktnavn på en side med mindst 20 tilladelser",
    "sources": [
     {
      "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
@@ -7006,8 +7061,37 @@
      "accessed": "2026-11-17"
     }
    ],
-   "checked": "2026-11-17",
-   "method": "2026-11-17 人工查核（新資料查不到的許可證，對 Lægemiddelstyrelsen 現行與撤銷清單逐號確認）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "dk-lic-20261117-duloxetine-1",
+     "drug": "duloxetine",
+     "file": "duloxetine.md",
+     "action": "correct",
+     "claim": "Indehaver: Eli Lilly Netherland B.V. Status: gyldig.",
+     "replacement": "Indehaver: Eli Lilly Netherland B.V. Status: tilladelsen står ikke længere på Lægemiddelstyrelsens liste over godkendte lægemidler; EMA's tilladelse for Ariclaim blev trukket tilbage 2018-07-09.",
+     "summary": "Status: “gyldig” → “ikke længere godkendt (EMA: trukket tilbage 2018-07-09)”",
+     "note": "Rettet: tilladelsen 28104194907 (Ariclaim) står ikke længere på Lægemiddelstyrelsens liste over godkendte lægemidler (hentet 2026-11-17), og ifølge EMA's medicines output er markedsføringstilladelsen Ariclaim EMEA/H/C/000552, Withdrawn 2018-07-09. De aktuelle tal står i hurtigt overblik.",
+     "finding": "2026-11-17 每週排程列為新資料查不到；現行清單與撤銷清單（只列近一年）都沒有，EMA medicines output：Ariclaim EMEA/H/C/000552, Withdrawn 2018-07-09；證據包標 license_status=cancelled（dkma_not_listed）",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-11-17"
+      },
+      {
+       "title": "EMA: Medicines output – medicines report (Excel)",
+       "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+       "accessed": "2026-11-17"
+      }
+     ],
+     "checked": "2026-11-17",
+     "method": "2026-11-17 人工查核（新資料查不到的許可證，對 Lægemiddelstyrelsen 現行與撤銷清單逐號確認）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "dk-lic-20261117-peginterferon_alfa-2b-1",
@@ -20049,9 +20133,9 @@
    "file": "threonine.md",
    "action": "correct",
    "claim": "Nedenfor ses de 5 første af i alt 20 gyldige nationale markedsføringstilladelser.",
-   "replacement": "Nedenfor ses et udvalg af de gyldige nationale markedsføringstilladelser (antal og status: se Hurtigt overblik).",
-   "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene omfatter kun en del af tilladelserne med threonin; der er flere end 20. Antal og status for tilladelserne vedligeholdes af programmet i Hurtigt overblik og i tabellen under markedsinformationen.",
-   "finding": "partial 頁寫「i alt 20」；total_matches 40（2026-11-24 第二輪逐句對照證據包與快照事實層）",
+   "replacement": "Nedenfor ses et udvalg af de nationale markedsføringstilladelser (antal og status: se Hurtigt overblik).",
+   "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene omfatter kun en del af tilladelserne med threonin; der er flere end 20. Antal og status for tilladelserne vedligeholdes af programmet i Hurtigt overblik og i tabellen under markedsinformationen. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen.",
+   "finding": "partial 頁寫「i alt 20」；total_matches 40（2026-11-24 第二輪逐句對照證據包與快照事實層）；2026-12-01 寫死狀態句改寫：„udvalg af de gyldige“ fastlåser status for de viste",
    "sources": [
     {
      "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
@@ -20059,8 +20143,31 @@
      "accessed": "2026-11-05"
     }
    ],
-   "checked": "2026-11-24",
-   "method": "2026-11-24 人工查核（第二輪：第一輪列待查的舊錯句逐句對照證據包全部紀錄與快照事實層）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "dk-lic-20261124b-threonine-1",
+     "drug": "threonine",
+     "file": "threonine.md",
+     "action": "correct",
+     "claim": "Nedenfor ses de 5 første af i alt 20 gyldige nationale markedsføringstilladelser.",
+     "replacement": "Nedenfor ses et udvalg af de gyldige nationale markedsføringstilladelser (antal og status: se Hurtigt overblik).",
+     "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene omfatter kun en del af tilladelserne med threonin; der er flere end 20. Antal og status for tilladelserne vedligeholdes af programmet i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "partial 頁寫「i alt 20」；total_matches 40（2026-11-24 第二輪逐句對照證據包與快照事實層）",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-11-05"
+      }
+     ],
+     "checked": "2026-11-24",
+     "method": "2026-11-24 人工查核（第二輪：第一輪列待查的舊錯句逐句對照證據包全部紀錄與快照事實層）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "dk-lic-20261124b-valine-1",
@@ -20068,9 +20175,9 @@
    "file": "valine.md",
    "action": "correct",
    "claim": "Dette er 5 af i alt 20 gyldige nationale tilladelser.",
-   "replacement": "Dette er et udvalg af de gyldige nationale tilladelser (antal og status: se Hurtigt overblik).",
-   "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene omfatter kun en del af tilladelserne med valin; der er flere end 20. Antal og status for tilladelserne vedligeholdes af programmet i Hurtigt overblik og i tabellen under markedsinformationen.",
-   "finding": "partial 頁寫「i alt 20」；total_matches 38（2026-11-24 第二輪逐句對照證據包與快照事實層）",
+   "replacement": "Dette er et udvalg af de nationale tilladelser (antal og status: se Hurtigt overblik).",
+   "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene omfatter kun en del af tilladelserne med valin; der er flere end 20. Antal og status for tilladelserne vedligeholdes af programmet i Hurtigt overblik og i tabellen under markedsinformationen. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen.",
+   "finding": "partial 頁寫「i alt 20」；total_matches 38（2026-11-24 第二輪逐句對照證據包與快照事實層）；2026-12-01 寫死狀態句改寫：„udvalg af de gyldige“ fastlåser status for de viste",
    "sources": [
     {
      "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
@@ -20078,8 +20185,31 @@
      "accessed": "2026-11-05"
     }
    ],
-   "checked": "2026-11-24",
-   "method": "2026-11-24 人工查核（第二輪：第一輪列待查的舊錯句逐句對照證據包全部紀錄與快照事實層）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "dk-lic-20261124b-valine-1",
+     "drug": "valine",
+     "file": "valine.md",
+     "action": "correct",
+     "claim": "Dette er 5 af i alt 20 gyldige nationale tilladelser.",
+     "replacement": "Dette er et udvalg af de gyldige nationale tilladelser (antal og status: se Hurtigt overblik).",
+     "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene omfatter kun en del af tilladelserne med valin; der er flere end 20. Antal og status for tilladelserne vedligeholdes af programmet i Hurtigt overblik og i tabellen under markedsinformationen.",
+     "finding": "partial 頁寫「i alt 20」；total_matches 38（2026-11-24 第二輪逐句對照證據包與快照事實層）",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-11-05"
+      }
+     ],
+     "checked": "2026-11-24",
+     "method": "2026-11-24 人工查核（第二輪：第一輪列待查的舊錯句逐句對照證據包全部紀錄與快照事實層）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "dk-lic-20261124b-lidocaine-1",
@@ -20410,9 +20540,9 @@
    "file": "lidocaine.md",
    "action": "correct",
    "claim": "Ingen af de registrerede produkter er øjenpræparater.",
-   "replacement": "Af de registrerede produkter er kun Mydrane (intrakameral injektion med lidocain, phenylephrin og tropicamid til kataraktkirurgi) beregnet til øjet.",
-   "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler. Lægemiddelstyrelsens liste har Mydrane (Lidocainhydrochloridmonohydrat, phenylephrinhydrochlorid, tropicamid; ATC S01FA56).",
-   "finding": "「沒有眼用製劑」：證據包補收 Mydrane（眼科用，ATC S01FA56）後不成立（2026-11-24 第三輪：複方逐成分補收證據包後逐句對照）",
+   "replacement": "Blandt præparaterne til øjet er Mydrane (intrakameral injektion med lidocain, phenylephrin og tropicamid til kataraktkirurgi) og Ophtesic (øjengel).",
+   "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler. Lægemiddelstyrelsens liste har Mydrane (Lidocainhydrochloridmonohydrat, phenylephrinhydrochlorid, tropicamid; ATC S01FA56). Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen.",
+   "finding": "「沒有眼用製劑」：證據包補收 Mydrane（眼科用，ATC S01FA56）後不成立（2026-11-24 第三輪：複方逐成分補收證據包後逐句對照）；2026-12-01 寫死狀態句改寫：kun Mydrane er til øjet; dataene har også Ophtesic øjengel",
    "sources": [
     {
      "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
@@ -20420,8 +20550,31 @@
      "accessed": "2026-11-24"
     }
    ],
-   "checked": "2026-11-24",
-   "method": "2026-11-24 人工查核（第三輪：複方逐成分補收後對照證據包全部紀錄）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "dk-lic-20261124c-lidocaine-1",
+     "drug": "lidocaine",
+     "file": "lidocaine.md",
+     "action": "correct",
+     "claim": "Ingen af de registrerede produkter er øjenpræparater.",
+     "replacement": "Af de registrerede produkter er kun Mydrane (intrakameral injektion med lidocain, phenylephrin og tropicamid til kataraktkirurgi) beregnet til øjet.",
+     "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler. Lægemiddelstyrelsens liste har Mydrane (Lidocainhydrochloridmonohydrat, phenylephrinhydrochlorid, tropicamid; ATC S01FA56).",
+     "finding": "「沒有眼用製劑」：證據包補收 Mydrane（眼科用，ATC S01FA56）後不成立（2026-11-24 第三輪：複方逐成分補收證據包後逐句對照）",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-11-24"
+      }
+     ],
+     "checked": "2026-11-24",
+     "method": "2026-11-24 人工查核（第三輪：複方逐成分補收後對照證據包全部紀錄）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "dk-lic-20261124c-lidocaine-2",
@@ -20429,9 +20582,9 @@
    "file": "lidocaine.md",
    "action": "correct",
    "claim": "(ingen af de nuværende danske produkter er øjenpræparater)",
-   "replacement": "(det eneste nuværende danske øjenpræparat, Mydrane, er en intrakameral injektion til kataraktkirurgi)",
-   "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler. Mydrane (ATC S01FA56) er det eneste præparat med lidocain beregnet til øjet i Lægemiddelstyrelsens liste.",
-   "finding": "待辦前提「沒有眼用製劑」不成立（只改前提）（2026-11-24 第三輪：複方逐成分補收證據包後逐句對照）",
+   "replacement": "(øjenpræparaterne i dataene omfatter Mydrane, en intrakameral injektion til kataraktkirurgi, og Ophtesic øjengel)",
+   "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler. Mydrane (ATC S01FA56) er det eneste præparat med lidocain beregnet til øjet i Lægemiddelstyrelsens liste. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen.",
+   "finding": "待辦前提「沒有眼用製劑」不成立（只改前提）（2026-11-24 第三輪：複方逐成分補收證據包後逐句對照）；2026-12-01 寫死狀態句改寫：forudsætning i opgaveliste (det eneste øjenpræparat)",
    "sources": [
     {
      "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
@@ -20439,8 +20592,31 @@
      "accessed": "2026-11-24"
     }
    ],
-   "checked": "2026-11-24",
-   "method": "2026-11-24 人工查核（第三輪：複方逐成分補收後對照證據包全部紀錄）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "dk-lic-20261124c-lidocaine-2",
+     "drug": "lidocaine",
+     "file": "lidocaine.md",
+     "action": "correct",
+     "claim": "(ingen af de nuværende danske produkter er øjenpræparater)",
+     "replacement": "(det eneste nuværende danske øjenpræparat, Mydrane, er en intrakameral injektion til kataraktkirurgi)",
+     "note": "Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler. Mydrane (ATC S01FA56) er det eneste præparat med lidocain beregnet til øjet i Lægemiddelstyrelsens liste.",
+     "finding": "待辦前提「沒有眼用製劑」不成立（只改前提）（2026-11-24 第三輪：複方逐成分補收證據包後逐句對照）",
+     "sources": [
+      {
+       "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+       "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+       "accessed": "2026-11-24"
+      }
+     ],
+     "checked": "2026-11-24",
+     "method": "2026-11-24 人工查核（第三輪：複方逐成分補收後對照證據包全部紀錄）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "dk-lic-20261124d-baclofen-1",
@@ -22489,6 +22665,707 @@
    "summary": "„ikke fundet humane præparater med sulfadiazin som enkeltstof“ → fjernet",
    "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
    "finding": "»ingen humane præparater« som fast status efter tabellen",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-brivaracetam-1",
+   "drug": "brivaracetam",
+   "file": "brivaracetam.md",
+   "action": "correct",
+   "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-dasatinib-1",
+   "drug": "dasatinib",
+   "file": "dasatinib.md",
+   "action": "correct",
+   "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-insulin_lispro-1",
+   "drug": "insulin_lispro",
+   "file": "insulin_lispro.md",
+   "action": "correct",
+   "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-temozolomide-1",
+   "drug": "temozolomide",
+   "file": "temozolomide.md",
+   "action": "correct",
+   "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-vildagliptin-1",
+   "drug": "vildagliptin",
+   "file": "vildagliptin.md",
+   "action": "correct",
+   "claim": "| Antal godkendelser | 1 national markedsføringstilladelse |",
+   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal godkendelser: 1 national markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-ticagrelor-1",
+   "drug": "ticagrelor",
+   "file": "ticagrelor.md",
+   "action": "correct",
+   "claim": "| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-trastuzumab-1",
+   "drug": "trastuzumab",
+   "file": "trastuzumab.md",
+   "action": "correct",
+   "claim": "| Antal godkendelser | 1 markedsføringstilladelse |",
+   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal godkendelser: 1 markedsføringstilladelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-calcipotriol-1",
+   "drug": "calcipotriol",
+   "file": "calcipotriol.md",
+   "action": "correct",
+   "claim": "| Antal godkendelser | 1 national godkendelse |",
+   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal godkendelser: 1 national godkendelse“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-pregabalin-1",
+   "drug": "pregabalin",
+   "file": "pregabalin.md",
+   "action": "correct",
+   "claim": "| Antal godkendelser | 1 |",
+   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal godkendelser: 1“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-lidocaine-1",
+   "drug": "lidocaine",
+   "file": "lidocaine.md",
+   "action": "correct",
+   "claim": "| Antal godkendelser | 9 nationale markedsføringstilladelser |",
+   "replacement": "| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal godkendelser: 9 nationale markedsføringstilladelser“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal i en ekstra række i Hurtigt overblik; dataene har mindst 20 tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-estradiol-1",
+   "drug": "estradiol",
+   "file": "estradiol.md",
+   "action": "correct",
+   "claim": "| Antal markedsføringsgodkendelser | 0 |",
+   "replacement": "| Antal markedsføringsgodkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |",
+   "summary": "„Antal markedsføringsgodkendelser: 0“ → henvisning til rækken ovenfor og tabellen",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "fast antal 0; dataene har mindst 20 gyldige tilladelser",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-estradiol-2",
+   "drug": "estradiol",
+   "file": "estradiol.md",
+   "action": "correct",
+   "claim": "Der er ikke identificeret markedsføringsgodkendelser for estradiol i det aktuelle datasæt. Bemærk, at estradiol-holdige produkter (f.eks. plaster, tabletter, geler) er bredt tilgængelige i Danmark gennem centraliserede EMA-godkendelser og nationale godkendelser — fraværet her afspejler sandsynligvis et datahul snarere end ægte utilgængelighed.",
+   "replacement": "Estradiolholdige præparater i Lægemiddelstyrelsens data omfatter bl.a. gel, filmovertrukne tabletter, depotplastre og kutanspray (antal og status: se Hurtigt overblik og tabellen ovenfor).",
+   "summary": "„ingen markedsføringsgodkendelser i datasættet“ → præparaterne findes i dataene (gel, tabletter, plastre, spray)",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "siger, at dataene ikke har tilladelser; programtabellen har mindst 20",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-cholecalciferol-1",
+   "drug": "cholecalciferol",
+   "file": "cholecalciferol.md",
+   "action": "correct",
+   "claim": "Tilladelsen er et enkeltstofpræparat og er gyldig. Listen er fuldstændig (1 af 1).",
+   "replacement": "Tilladelserne gælder enkeltstofpræparater (antal og status: se Hurtigt overblik og tabellen ovenfor). Dataene omfatter kun en del af tilladelserne.",
+   "summary": "„Tilladelsen er gyldig; listen er fuldstændig (1 af 1)“ → enkeltstofpræparater; antal og status i overblik og tabel; dataene er ufuldstændige",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "én gyldig tilladelse, listen fuldstændig; dataene har mindst 20",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-everolimus-1",
+   "drug": "everolimus",
+   "file": "everolimus.md",
+   "action": "correct",
+   "claim": "Den danske tilladelse er en enkeltstofsprodukt-tilladelse og er gyldig.",
+   "replacement": "Tilladelserne gælder enkeltstofpræparater (antal og status: se Hurtigt overblik og tabellen ovenfor).",
+   "summary": "„Den danske tilladelse er gyldig“ → enkeltstofpræparater; antal og status i overblik og tabel",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "én gyldig tilladelse; dataene har mindst 20",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-fexofenadine-1",
+   "drug": "fexofenadine",
+   "file": "fexofenadine.md",
+   "action": "correct",
+   "claim": "Tilladelsen er national, gyldig og gælder et enkeltstofpræparat til oral anvendelse.",
+   "replacement": "Tilladelserne i de indsamlede data gælder enkeltstofpræparater til oral anvendelse (antal og status: se Hurtigt overblik og tabellen under markedsinformationen).",
+   "summary": "„Tilladelsen er national og gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "én gyldig tilladelse; dataene har mindst 20",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-fexofenadine-2",
+   "drug": "fexofenadine",
+   "file": "fexofenadine.md",
+   "action": "correct",
+   "claim": "- Vurdering af administrationsvej, da den eneste danske tilladelse er til orale tabletter",
+   "replacement": "- Vurdering af administrationsvej, da de danske tilladelser i de indsamlede data er til orale tabletter",
+   "summary": "„den eneste danske tilladelse er til orale tabletter“ → tilladelserne i de indsamlede data er til orale tabletter",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "forudsætning i opgaveliste (den eneste tilladelse)",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-insulin_aspart-1",
+   "drug": "insulin_aspart",
+   "file": "insulin_aspart.md",
+   "action": "correct",
+   "claim": "Tilladelsen er national, gyldig og omfatter et enkeltstofprodukt.",
+   "replacement": "Tilladelserne gælder præparater med insulin aspart (antal og status: se Hurtigt overblik og tabellen ovenfor).",
+   "summary": "„Tilladelsen er national og gyldig“ → præparater med insulin aspart; antal og status i overblik og tabel",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "én gyldig tilladelse; dataene har mindst 20",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-latanoprost-1",
+   "drug": "latanoprost",
+   "file": "latanoprost.md",
+   "action": "correct",
+   "claim": "Tilladelsen er national, gyldig og dækker et enkeltstofpræparat.",
+   "replacement": "Tilladelserne gælder enkeltstofpræparater (øjendråber) (antal og status: se Hurtigt overblik og tabellen ovenfor).",
+   "summary": "„Tilladelsen er national og gyldig“ → enkeltstofpræparater (øjendråber); antal og status i overblik og tabel",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "én gyldig tilladelse; dataene har mindst 20",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-simvastatin-1",
+   "drug": "simvastatin",
+   "file": "simvastatin.md",
+   "action": "correct",
+   "claim": "Tilladelsen er til et enkeltstofpræparat til oral brug, og den er gyldig.",
+   "replacement": "Tilladelserne gælder enkeltstofpræparater til oral brug (antal og status: se Hurtigt overblik og tabellen ovenfor).",
+   "summary": "„Tilladelsen er gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "én gyldig tilladelse; dataene har mindst 20",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-tadalafil-1",
+   "drug": "tadalafil",
+   "file": "tadalafil.md",
+   "action": "correct",
+   "claim": "Tilladelsen er en enkeltstofstilladelse (nationalt registreret), indehaver: Eli Lilly Netherland B.V. Listen er komplet.",
+   "replacement": "Tilladelserne gælder enkeltstofpræparater (antal og status: se Hurtigt overblik og tabellen ovenfor). Dataene omfatter kun en del af tilladelserne.",
+   "summary": "„én tilladelse (Eli Lilly); listen er komplet“ → enkeltstofpræparater; dataene er ufuldstændige",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "én tilladelse, én indehaver, listen komplet; dataene har mindst 20 (flere mærker)",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-valsartan-1",
+   "drug": "valsartan",
+   "file": "valsartan.md",
+   "action": "correct",
+   "claim": "Tilladelsen er en national tilladelse for et enkeltstofpræparat (producent: 2care4 ApS), og den er gyldig.",
+   "replacement": "Tilladelserne omfatter både enkeltstofpræparater og kombinationspræparater med amlodipin og hydrochlorthiazid (antal og status: se Hurtigt overblik og tabellen ovenfor).",
+   "summary": "„én gyldig national enkeltstoftilladelse (2care4)“ → enkeltstof- og kombinationspræparater; antal og status i overblik og tabel",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "én gyldig enkeltstoftilladelse (2care4); dataene har mindst 20, heraf kombinationspræparater",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-vortioxetine-1",
+   "drug": "vortioxetine",
+   "file": "vortioxetine.md",
+   "action": "correct",
+   "claim": "Producent: H. Lundbeck A/S. Tilladelsen er gyldig og omfatter et enkeltstofpræparat til oral anvendelse.",
+   "replacement": "Tilladelserne gælder enkeltstofpræparater til oral anvendelse (antal og status: se Hurtigt overblik og tabellen ovenfor).",
+   "summary": "„Producent Lundbeck; tilladelsen er gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "én gyldig tilladelse, én producent; dataene har mindst 20 fra flere mærker",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-calcipotriol-2",
+   "drug": "calcipotriol",
+   "file": "calcipotriol.md",
+   "action": "correct",
+   "claim": "som i Danmark er markedsført som salve (Calcipotriol \"Sandoz\")",
+   "replacement": "som i Lægemiddelstyrelsens data findes bl.a. som salve, creme, gel og kutanopløsning (f.eks. Calcipotriol \"Sandoz\" og Daivonex)",
+   "summary": "„markedsført som salve (Calcipotriol Sandoz)“ → findes i dataene bl.a. som salve, creme, gel og kutanopløsning",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "resumé: markedsført som én salve; dataene har mindst 20 tilladelser i flere former",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-calcipotriol-3",
+   "drug": "calcipotriol",
+   "file": "calcipotriol.md",
+   "action": "correct",
+   "claim": "Den eneste danske godkendelse er en salve uden oplyst indikationstekst, og sikkerhedsdata fra produktresuméet mangler.",
+   "replacement": "Godkendelserne i Lægemiddelstyrelsens data har ingen oplyst indikationstekst, og sikkerhedsdata fra produktresuméet mangler.",
+   "summary": "„Den eneste danske godkendelse er en salve“ → forudsætningen fjernet; indikationstekst og sikkerhedsdata mangler fortsat",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "beslutningsbegrundelse: den eneste godkendelse er en salve",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-citalopram-1",
+   "drug": "citalopram",
+   "file": "citalopram.md",
+   "action": "correct",
+   "claim": "som i Danmark er markedsført som Cipramil",
+   "replacement": "som i Lægemiddelstyrelsens data findes bl.a. som Cipramil",
+   "summary": "„markedsført som Cipramil“ → findes i dataene bl.a. som Cipramil",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "resumé nævner ét produkt; dataene har mindst 20 tilladelser fra flere mærker",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-tapentadol-1",
+   "drug": "tapentadol",
+   "file": "tapentadol.md",
+   "action": "correct",
+   "claim": "der er markedsført i Danmark som Palexia (filmovertrukne tabletter)",
+   "replacement": "der i Lægemiddelstyrelsens data findes bl.a. som Palexia (filmovertrukne tabletter og depottabletter)",
+   "summary": "„markedsført som Palexia (filmovertrukne tabletter)“ → findes bl.a. som Palexia (filmovertrukne tabletter og depottabletter)",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "resumé nævner ét produkt og én form; dataene har mindst 20 (også depottabletter og generika)",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-progesterone-1",
+   "drug": "progesterone",
+   "file": "progesterone.md",
+   "action": "correct",
+   "claim": "som i Danmark er markedsført som vagitorier.",
+   "replacement": "som i Lægemiddelstyrelsens data findes bl.a. som vagitorier, vaginalgel og vaginaltabletter.",
+   "summary": "„markedsført som vagitorier“ → findes bl.a. som vagitorier, vaginalgel og vaginaltabletter",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "resumé: markedsført som vagitorier; dataene har også gel, tabletter, kapsler og injektion",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-progesterone-2",
+   "drug": "progesterone",
+   "file": "progesterone.md",
+   "action": "correct",
+   "claim": "- Data om virkningsmekanisme og egnet administrationsvej, da den markedsførte form er vagitorier",
+   "replacement": "- Data om virkningsmekanisme og egnet administrationsvej (præparaterne i Lægemiddelstyrelsens data er hovedsageligt til vaginal anvendelse)",
+   "summary": "„da den markedsførte form er vagitorier“ → præparaterne er hovedsageligt vaginale",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "forudsætning i opgaveliste (den markedsførte form er vagitorier)",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-betamethasone-1",
+   "drug": "betamethasone",
+   "file": "betamethasone.md",
+   "action": "correct",
+   "claim": "som i Danmark er markedsført som topikale præparater (creme og salve)",
+   "replacement": "som i Lægemiddelstyrelsens data findes som topikale præparater (bl.a. creme, salve, kutanopløsning og kutanskum)",
+   "summary": "„markedsført som creme og salve“ → findes som topikale præparater (bl.a. creme, salve, kutanopløsning, kutanskum)",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "resumé med fast markedsstatus og ufuldstændig formliste",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-tacrolimus-1",
+   "drug": "tacrolimus",
+   "file": "tacrolimus.md",
+   "action": "correct",
+   "claim": "Bemærk: Den eneste danske tilladelse i de indsamlede data er et peroralt depotpræparat. Det er ikke den topikale salve (Protopic), som er undersøgt ved seboroisk dermatitis.",
+   "replacement": "Bemærk: Tilladelserne i de indsamlede data gælder perorale præparater (kapsler, depotkapsler, depottabletter og granulat til oral suspension); den topikale salve (Protopic), som er undersøgt ved seboroisk dermatitis, er ikke blandt dem.",
+   "summary": "„Den eneste danske tilladelse er et peroralt depotpræparat“ → tilladelserne i dataene er perorale; Protopic er ikke blandt dem",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "den eneste tilladelse er et depotpræparat; dataene har mindst 20 perorale",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-tacrolimus-2",
+   "drug": "tacrolimus",
+   "file": "tacrolimus.md",
+   "action": "correct",
+   "claim": "- Afklaring af, om en topikal tacrolimus-formulering er godkendt og markedsført i Danmark (den registrerede tilladelse er et peroralt depotpræparat)",
+   "replacement": "- Afklaring af, om en topikal tacrolimus-formulering er godkendt og markedsført i Danmark (tilladelserne i de indsamlede data gælder perorale præparater)",
+   "summary": "„den registrerede tilladelse er et peroralt depotpræparat“ → tilladelserne i dataene er perorale",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "forudsætning i opgaveliste (den registrerede tilladelse)",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-levodopa-1",
+   "drug": "levodopa",
+   "file": "levodopa.md",
+   "action": "correct",
+   "claim": "- Vurdering af administrationsvejens egnethed, da det eneste danske præparat (Inbrija) er inhalationspulver til brug ved Parkinsons sygdom",
+   "replacement": "- Vurdering af administrationsvejens egnethed (Inbrija er inhalationspulver til brug ved Parkinsons sygdom; de øvrige levodopapræparater i dataene er kombinationspræparater)",
+   "summary": "„det eneste danske præparat (Inbrija)“ → Inbrija er inhalationspulver; de øvrige er kombinationspræparater",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "forudsætning i opgaveliste (det eneste præparat er Inbrija); dataene har mindst 20",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-acyclovir-1",
+   "drug": "acyclovir",
+   "file": "acyclovir.md",
+   "action": "correct",
+   "claim": "- Vurdering af, om en øjenformulering er tilgængelig, da de danske godkendelser kun omfatter creme",
+   "replacement": "- Vurdering af, om en egnet øjenformulering er tilgængelig (Lægemiddelstyrelsens data omfatter bl.a. en øjensalve)",
+   "summary": "„godkendelserne omfatter kun creme“ → dataene omfatter bl.a. en øjensalve",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "forudsætning i opgaveliste (kun creme); dataene har også tabletter, infusion og øjensalve",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-melatonin-1",
+   "drug": "melatonin",
+   "file": "melatonin.md",
+   "action": "correct",
+   "claim": "Denne godkendelse fremgår ikke af den aktuelle Evidenspakke, hvilket kan indikere en dataindsamlingskløft snarere end en sand fravær af godkendelse. Verifikation mod Det Danske Lægemiddelstyrelses produktdatabase anbefales, før man konkluderer, at melatonin er helt uregistreret i Danmark.",
+   "replacement": "Circadin og andre melatoninpræparater findes i Lægemiddelstyrelsens data (antal og status: se Hurtigt overblik og tabellen ovenfor).",
+   "summary": "„Circadin fremgår ikke af evidenspakken; melatonin kan være uregistreret“ → Circadin og andre melatoninpræparater findes i dataene",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "siger, at godkendelsen ikke er i dataene; Circadin står i dataene",
+   "sources": [
+    {
+     "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",
+     "url": "https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "dk-lic-20261201p-melatonin-2",
+   "drug": "melatonin",
+   "file": "melatonin.md",
+   "action": "correct",
+   "claim": ", da 0-licensantal i denne Evidenspakke kan afspejle et dataindsamlingsproblem",
+   "replacement": "",
+   "anchor": "- **Verificer Danmarks registreringsstatus**: Dobbelttjek, om Circadin® eller nogen melatoninprodukt i øjeblikket har en national eller centraliseret godkendelse, der er gyldig i Danmark",
+   "summary": "„da 0-licensantal i evidenspakken …“ → forudsætningen fjernet",
+   "note": "Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen.",
+   "finding": "forudsætning i opgaveliste (0 tilladelser)",
    "sources": [
     {
      "title": "Lægemiddelstyrelsen: liste over godkendte lægemidler",

@@ -113,11 +113,11 @@ Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler 
 
 <!-- licenses:end -->
 
-Indehaver: Eli Lilly Netherland B.V. Status: tilladelsen står ikke længere på Lægemiddelstyrelsens liste over godkendte lægemidler; EMA's tilladelse for Ariclaim blev trukket tilbage 2018-07-09.
+Ariclaim (tilladelse 28104194907, indehaver: Eli Lilly Netherland B.V.) står ikke længere på Lægemiddelstyrelsens liste over godkendte lægemidler; EMA's tilladelse for Ariclaim blev trukket tilbage 2018-07-09. Øvrige duloxetin-tilladelser står i Hurtigt overblik og i tabellen ovenfor.
 
 <!-- review:begin dk-lic-20261117-duloxetine-1 -->
 
-> **Rettelse ved gennemgang (2026-11-17)**: Oprindeligt stod der: "Indehaver: Eli Lilly Netherland B.V. Status: gyldig." Rettet: tilladelsen 28104194907 (Ariclaim) står ikke længere på Lægemiddelstyrelsens liste over godkendte lægemidler (hentet 2026-11-17), og ifølge EMA's medicines output er markedsføringstilladelsen Ariclaim EMEA/H/C/000552, Withdrawn 2018-07-09. De aktuelle tal står i hurtigt overblik. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/); [EMA: Medicines output – medicines report (Excel)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Indehaver: Eli Lilly Netherland B.V. Status: gyldig." Rettet: tilladelsen 28104194907 (Ariclaim) står ikke længere på Lægemiddelstyrelsens liste over godkendte lægemidler (hentet 2026-11-17), og ifølge EMA's medicines output er markedsføringstilladelsen Ariclaim EMEA/H/C/000552, Withdrawn 2018-07-09. De aktuelle tal står i hurtigt overblik. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/); [EMA: Medicines output – medicines report (Excel)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end dk-lic-20261117-duloxetine-1 -->
 
@@ -163,7 +163,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
-| 2026-11-17 | Status: “gyldig” → “ikke længere godkendt (EMA: trukket tilbage 2018-07-09)” | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/); [EMA: Medicines output – medicines report (Excel)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Status: “gyldig” → “ikke længere godkendt (EMA: trukket tilbage 2018-07-09)” | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/); [EMA: Medicines output – medicines report (Excel)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
 
 <!-- review:end log -->

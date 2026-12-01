@@ -54,8 +54,14 @@ Bemærk: Den højest rangerede forudsigelse er senebetændelse (tendinitis, scor
 | Evidensniveau | L5 (se begrundelse nedenfor) |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
 | Antal markedsføringstilladelser | mindst 20 |
-| Antal godkendelser | 1 |
+| Antal godkendelser | se »Antal markedsføringstilladelser« ovenfor og tabellen under markedsinformationen |
 | Anbefalet beslutning | Hold |
+
+<!-- review:begin dk-lic-20261201p-pregabalin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Antal godkendelser / 1" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201p-pregabalin-1 -->
 
 **Om evidensniveauet:** Datagrundlaget angiver L2 for migræne. De studier, der direkte undersøger pregabalin ved migræne, er imidlertid et tilbagetrukket fase 3-forsøg uden data, små pædiatriske RCT'er og en netværksmetaanalyse. Der findes ingen gennemført fase 3-undersøgelse hos voksne. Studierne er dog direkte relateret til sygdommen, og et konservativt niveau kunne derfor argumenteres. Efter de gældende regler kræves mindst ét direkte studie af sygdommen for L1–L4. Pædiatriske RCT'er (PMID 37637787 og 26024701) undersøger pregabalin ved migræneprofylakse og opfylder dette kriterium. Det korrekte niveau er derfor **L2 er ikke opnået, da der ikke er et gennemført fase 2/3-RCT i voksne med verificerede resultater i datagrundlaget; vi angiver L3** på grundlag af de publicerede pædiatriske RCT'er, en netværksmetaanalyse og en åben opfølgningsundersøgelse.
 
@@ -161,6 +167,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
 | 2026-11-24 | Antal godkendelser: 1 (national godkendelse, enkeltstofpræparat). Listen er fuldstændig. | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „Antal godkendelser: 1“ → henvisning til rækken »Antal markedsføringstilladelser« og tabellen | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 
