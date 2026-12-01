@@ -39,7 +39,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **7** stk.
 ## Resumé i én sætning
 
 Mitoxantron er et kemoterapeutisk middel (topoisomerase II-hæmmer), der oprindeligt anvendes til behandling af akut myeloid leukæmi.
-TxGNN-modellen forudsiger, at det kan have effekt på **øvre luftvejs- og fordøjelseskanalstumorer** (højeste modelscore), men den bedst understøttede forudsigelse er **hoved- og halskræft**, hvor der findes **6 kliniske forsøg** og **20 publikationer**. Evidensen er hovedsageligt ældre fase II-studier samt nyere studier med den liposomale formulering, som ikke er markedsført i Danmark.
+TxGNN-modellen forudsiger, at det kan have effekt på **øvre luftvejs- og fordøjelseskanalstumorer** (højeste modelscore), men den bedst understøttede forudsigelse er **hoved- og halskræft**, hvor der findes **6 kliniske forsøg** og **20 publikationer**. Evidensen er hovedsageligt ældre fase II-studier samt nyere studier med den liposomale formulering, som er en anden formulering end den konventionelle i tabellen under markedsinformationen.
+
+<!-- review:begin dk-lic-20261201s-mitoxantrone-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Evidensen er hovedsageligt ældre fase II-studier samt nyere studier med den liposomale formulering, som ikke er markedsført i Danmark." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-mitoxantrone-1 -->
 
 ---
 
@@ -111,7 +117,13 @@ Tabellen viser den eneste markedsføringstilladelse til et humant lægemiddel me
 
 <!-- licenses:end -->
 
-Der er i alt 1 gyldig markedsføringstilladelse (enkeltstof). Lægemiddelformen er injicerbar. Den liposomale formulering, som er anvendt i de nyere studier, fremgår ikke af de danske tilladelser.
+Mitoxantron "Ebewe" i tabellen ovenfor er et enkeltstofpræparat. Lægemiddelformen er injicerbar. Den liposomale formulering, som er anvendt i de nyere studier, fremgår ikke af de danske tilladelser.
+
+<!-- review:begin dk-lic-20261201s-mitoxantrone-3 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Der er i alt 1 gyldig markedsføringstilladelse (enkeltstof)." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-mitoxantrone-3 -->
 
 ---
 
@@ -150,11 +162,32 @@ Advarsler og kontraindikationer fra godkendt produktresumé er ikke tilgængelig
 
 **For at komme videre kræves:**
 - Resultater fra det planlagte fase 3-forsøg (NCT05717764) eller andre randomiserede data
-- Afklaring af, om resultater med liposomalt mitoxantron kan overføres til den konventionelle formulering, der er markedsført i Danmark
+- Afklaring af, om resultater med liposomalt mitoxantron kan overføres til den konventionelle formulering i tabellen under markedsinformationen
 - Detaljerede mekanismedata (MOA) fra DrugBank
 - Advarsler og kontraindikationer fra produktresuméet hos Lægemiddelstyrelsen
 - Plan for hæmatologisk og kardiel monitorering (inkl. kumulativ dosisgrænse)
 - Vurdering af interaktionsrisici ved samtidig medicinering
+
+<!-- review:begin dk-lic-20261201s-mitoxantrone-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Afklaring af, om resultater med liposomalt mitoxantron kan overføres til den konventionelle formulering, der er markedsført i Danmark" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-mitoxantrone-2 -->
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „liposomal formulering ikke markedsført i Danmark“ → „en anden formulering end den i tabellen“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „den konventionelle formulering, der er markedsført i Danmark“ → „… i tabellen“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „i alt 1 gyldig tilladelse (enkeltstof)“ → „Mitoxantron "Ebewe" er et enkeltstofpræparat“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

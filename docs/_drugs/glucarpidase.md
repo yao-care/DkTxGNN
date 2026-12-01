@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **10** stk.
 
 ## Resumé i én sætning
 
-Glucarpidase er et rekombinant enzym, som nedbryder metotrexat i blodet, og som markedsføres i Danmark som Voraxaze. TxGNN-modellen forudsiger, at lægemidlet kan have effekt på **diabetisk katarakt**, men der er **0 kliniske forsøg** og **0 publikationer** i de data, der er indsamlet til denne rapport. Forudsigelsen er rent beregningsbaseret og har ingen mekanistisk understøttelse.
+Glucarpidase er et rekombinant enzym, som nedbryder metotrexat i blodet, og som i Lægemiddelstyrelsens data findes som Voraxaze. TxGNN-modellen forudsiger, at lægemidlet kan have effekt på **diabetisk katarakt**, men der er **0 kliniske forsøg** og **0 publikationer** i de data, der er indsamlet til denne rapport. Forudsigelsen er rent beregningsbaseret og har ingen mekanistisk understøttelse.
+
+<!-- review:begin dk-lic-20261201s-glucarpidase-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "og som markedsføres i Danmark som Voraxaze." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-glucarpidase-1 -->
 
 ---
 
@@ -129,11 +135,12 @@ Forudsigelsen bygger udelukkende på en modelscore uden kliniske forsøg, publik
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Voraxaze (glucarpidase) prescribing information, BTG International Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acaef5a6-b740-40e3-8ffe-74a75c74745c) |
+| 2026-12-01 | „markedsføres i Danmark som Voraxaze“ → „findes i Lægemiddelstyrelsens data som Voraxaze“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

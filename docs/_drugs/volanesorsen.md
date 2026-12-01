@@ -38,8 +38,14 @@ Evidensniveau: **L5** | Forudsagte indikationer: **10** stk.
 
 ## Sammenfatning i få sætninger
 
-Volanesorsen er et antisense-oligonukleotid, der er rettet mod apolipoprotein C-III (APOC3) og markedsføres i Danmark som Waylivra. En godkendt indikationstekst er ikke tilgængelig i de data, der er indsamlet til denne rapport.
+Volanesorsen er et antisense-oligonukleotid, der er rettet mod apolipoprotein C-III (APOC3) og findes i Lægemiddelstyrelsens data som Waylivra. En godkendt indikationstekst er ikke tilgængelig i de data, der er indsamlet til denne rapport.
 TxGNN-modellen forudsiger, at lægemidlet kan have effekt ved **megaloblastær anæmi**, men der er **0 kliniske forsøg** og **0 publikationer**, som understøtter denne retning. Forudsigelsen er udelukkende modelbaseret.
+
+<!-- review:begin dk-lic-20261201s-volanesorsen-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "og markedsføres i Danmark som Waylivra." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-volanesorsen-1 -->
 
 ---
 
@@ -115,6 +121,19 @@ Forudsigelsen er udelukkende modelbaseret (L5) uden kliniske forsøg eller litte
 - Detaljerede data om virkningsmekanisme (MOA) fra DrugBank
 - Systematisk litteratur- og forsøgssøgning for at afklare, om der findes biologisk rationale
 - Vurdering af trombocytopenirisikoen, før en eventuel anvendelse overvejes
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsføres i Danmark som Waylivra“ → „findes i Lægemiddelstyrelsens data som Waylivra“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

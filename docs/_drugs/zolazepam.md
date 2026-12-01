@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **1** stk.
 
 ## Resumé
 
-Zolazepam er et benzodiazepinlignende stof (pyrazolodiazepinon), som i Danmark kun er markedsført til veterinær anvendelse (Zoletil 100 Vet.). TxGNN-modellen forudsiger, at det kan have effekt på **insomni**, men der er **ingen kliniske forsøg** og **ingen publikationer**, der understøtter denne retning. Forudsigelsen er alene baseret på modellen.
+Zolazepam er et benzodiazepinlignende stof (pyrazolodiazepinon), som i Lægemiddelstyrelsens data findes som veterinærlægemiddel (Zoletil 100 Vet.). TxGNN-modellen forudsiger, at det kan have effekt på **insomni**, men der er **ingen kliniske forsøg** og **ingen publikationer**, der understøtter denne retning. Forudsigelsen er alene baseret på modellen.
+
+<!-- review:begin dk-lic-20261201s-zolazepam-3 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "som i Danmark kun er markedsført til veterinær anvendelse (Zoletil 100 Vet.)." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-zolazepam-3 -->
 
 ---
 
@@ -92,7 +98,13 @@ Dataene indeholder 2 tilladelser til veterinærlægemidler (ATC-kode Q eller »V
 
 ## Sikkerhedsovervejelser
 
-Der foreligger ingen oplysninger om advarsler, kontraindikationer eller lægemiddelinteraktioner i de data, der er indsamlet til denne rapport. Se det godkendte produktresumé (SmPC) for sikkerhedsoplysninger. Bemærk, at det eneste godkendte produkt er et veterinærlægemiddel, og at der ikke findes humane sikkerhedsdata.
+Der foreligger ingen oplysninger om advarsler, kontraindikationer eller lægemiddelinteraktioner i de data, der er indsamlet til denne rapport. Se det godkendte produktresumé (SmPC) for sikkerhedsoplysninger. Bemærk, at Lægemiddelstyrelsens data indeholder zolazepam som veterinærlægemiddel, og at der ikke findes humane sikkerhedsdata.
+
+<!-- review:begin dk-lic-20261201s-zolazepam-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Bemærk, at det eneste godkendte produkt er et veterinærlægemiddel, og at der ikke findes humane sikkerhedsdata." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-zolazepam-1 -->
 
 ---
 
@@ -101,14 +113,49 @@ Der foreligger ingen oplysninger om advarsler, kontraindikationer eller lægemid
 **Beslutning: Hold**
 
 **Begrundelse:**
-Forudsigelsen hviler udelukkende på en modelscore (evidensniveau L5) uden kliniske forsøg, publikationer eller humane sikkerhedsdata. Det eneste markedsførte produkt i Danmark er et veterinærpræparat, og sikkerhedsscreening kan ikke gennemføres, før manglende data er indhentet.
+Forudsigelsen hviler udelukkende på en modelscore (evidensniveau L5) uden kliniske forsøg, publikationer eller humane sikkerhedsdata. Zolazepam indgår i Lægemiddelstyrelsens data som veterinærpræparat, og sikkerhedsscreening kan ikke gennemføres, før manglende data er indhentet.
+
+<!-- review:begin dk-lic-20261201s-zolazepam-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Det eneste markedsførte produkt i Danmark er et veterinærpræparat, og sikkerhedsscreening kan ikke gennemføres, før manglende data er indhentet." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-zolazepam-2 -->
 
 **For at komme videre er følgende nødvendigt:**
 - Produktresumé/indlægsseddel med advarsler og kontraindikationer fra Lægemiddelstyrelsen (blokerende datahul)
 - Verificerede data om virkningsmekanisme (f.eks. fra DrugBank)
-- Humane farmakokinetiske og sikkerhedsdata for zolazepam som enkeltstof, da det kun er markedsført i kombination med tiletamin til dyr
-- Præklinisk og klinisk evidens for effekt ved insomni samt en vurdering af administrationsvej og formulering, da der ikke findes et humant præparat
+- Humane farmakokinetiske og sikkerhedsdata for zolazepam som enkeltstof, da det anvendes i kombination med tiletamin til dyr
+- Præklinisk og klinisk evidens for effekt ved insomni samt en vurdering af administrationsvej og formulering
 - Sammenligning med allerede godkendte benzodiazepiner og andre hypnotika med hensyn til nytte/risiko (afhængighed, sedation, tolerans)
+
+<!-- review:begin dk-lic-20261201s-zolazepam-4 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "da det kun er markedsført i kombination med tiletamin til dyr" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-zolazepam-4 -->
+
+<!-- review:begin dk-lic-20261201s-zolazepam-5 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "en vurdering af administrationsvej og formulering, da der ikke findes et humant præparat" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-zolazepam-5 -->
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „det eneste godkendte produkt er veterinært“ → „dataene indeholder zolazepam som veterinærlægemiddel“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „Det eneste markedsførte produkt er veterinært“ → „indgår i dataene som veterinærpræparat“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „kun markedsført til veterinær anvendelse“ → „findes som veterinærlægemiddel“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „kun markedsført i kombination med tiletamin til dyr“ → „anvendes i kombination …“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „da der ikke findes et humant præparat“ → forudsætningen fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

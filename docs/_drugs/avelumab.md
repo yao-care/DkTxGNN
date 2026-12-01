@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **9** stk.
 
 ## Resumé i én sætning
 
-Avelumab er et lægemiddel, der markedsføres i Danmark som koncentrat til infusionsvæske. Modellen TxGNN forudsiger, at det kan have effekt mod **humant herpesvirus 8-relateret tumor (human herpesvirus 8-related tumor)**. Forudsigelsen er alene modelbaseret: der er **ingen kliniske forsøg** og **ingen publikationer** i de data, der er indsamlet til denne rapport.
+Avelumab er et lægemiddel, der i Lægemiddelstyrelsens data findes som koncentrat til infusionsvæske. Modellen TxGNN forudsiger, at det kan have effekt mod **humant herpesvirus 8-relateret tumor (human herpesvirus 8-related tumor)**. Forudsigelsen er alene modelbaseret: der er **ingen kliniske forsøg** og **ingen publikationer** i de data, der er indsamlet til denne rapport.
+
+<!-- review:begin dk-lic-20261201s-avelumab-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Avelumab er et lægemiddel, der markedsføres i Danmark som koncentrat til infusionsvæske." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-avelumab-1 -->
 
 ## Hurtigt overblik
 
@@ -101,6 +107,19 @@ Forudsigelsen hviler udelukkende på en modelscore uden understøttende kliniske
 - Data om avelumabs virkningsmekanisme
 - Gennemgang af produktresuméet for advarsler og kontraindikationer
 - Vurdering af sikkerhed hos relevante patientgrupper, herunder personer med nedsat immunforsvar (f.eks. HIV-associeret Kaposis sarkom)
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsføres i Danmark“ → „findes i Lægemiddelstyrelsens data“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

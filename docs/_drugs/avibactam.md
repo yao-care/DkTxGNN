@@ -84,13 +84,19 @@ Tabellen viser alle 2 markedsføringstilladelser til humane lægemidler med dett
 
 <!-- licenses:end -->
 
-Begge tilladelser er gyldige og er kombinationspræparater (avibactam med ceftazidim henholdsvis aztreonam). Begge findes kun som intravenøs infusion.
+Tilladelserne er registreret i Lægemiddelstyrelsens data og er kombinationspræparater (avibactam med ceftazidim henholdsvis aztreonam). Begge findes kun som intravenøs infusion.
 
 <!-- review:begin dk-lic-20261112-avibactam-1 -->
 
 > **Rettelse ved gennemgang (2026-11-12)**: Oprindeligt stod der: "og er registreret som præparater med avibactam som enkeltstof i datagrundlaget" Ifølge Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05, feltet AktiveSubstanser): Zavicefta og Emblaveo er kombinationspræparater. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261112-avibactam-1 -->
+
+<!-- review:begin dk-lic-20261201s-avibactam-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Begge tilladelser er gyldige" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-avibactam-1 -->
 
 ## Sikkerhedsovervejelser
 
@@ -118,6 +124,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-12 | Enkeltstof/kombination rettet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „Begge tilladelser er gyldige“ → „Tilladelserne er registreret i Lægemiddelstyrelsens data“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

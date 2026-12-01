@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **10** stk.
 
 ## Kort resumé
 
-Ceftolozan er et cephalosporin-antibiotikum (beta-lactam), som markedsføres i Danmark i kombination med tazobactam under handelsnavnet Zerbaxa. Den væsentligste prædiktion fra TxGNN-modellen er **Ureaplasma-urethritis (Ureaplasma urethritis)**. Der er **ingen kliniske forsøg** og **ingen publikationer** i de indsamlede data, der understøtter denne retning, og mekanismen vurderes som biologisk usandsynlig.
+Ceftolozan er et cephalosporin-antibiotikum (beta-lactam), som i Lægemiddelstyrelsens data findes i kombination med tazobactam under handelsnavnet Zerbaxa. Den væsentligste prædiktion fra TxGNN-modellen er **Ureaplasma-urethritis (Ureaplasma urethritis)**. Der er **ingen kliniske forsøg** og **ingen publikationer** i de indsamlede data, der understøtter denne retning, og mekanismen vurderes som biologisk usandsynlig.
+
+<!-- review:begin dk-lic-20261201s-ceftolozane-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "som markedsføres i Danmark i kombination med tazobactam under handelsnavnet Zerbaxa." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-ceftolozane-1 -->
 
 ## Hurtigt overblik
 
@@ -78,11 +84,11 @@ Tabellen viser den eneste markedsføringstilladelse til et humant lægemiddel me
 
 <!-- licenses:end -->
 
-Produktet er et kombinationspræparat (ceftolozan/tazobactam) og er registreret som gyldigt. Indehaveren er Merck Sharp & Dohme B.V.
+Produktet er et kombinationspræparat (ceftolozan/tazobactam); status står i tabellen ovenfor. Indehaveren er Merck Sharp & Dohme B.V.
 
 <!-- review:begin dk-lic-20261112-ceftolozane-1 -->
 
-> **Rettelse ved gennemgang (2026-11-12)**: Oprindeligt stod der: "Produktet er et enkeltstofspræparat i de lokale data og er registreret som gyldigt." Ifølge Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05, feltet AktiveSubstanser): Zerbaxa indeholder ceftolozan og tazobactam. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Produktet er et enkeltstofspræparat i de lokale data og er registreret som gyldigt." Ifølge Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05, feltet AktiveSubstanser): Zerbaxa indeholder ceftolozan og tazobactam. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261112-ceftolozane-1 -->
 
@@ -117,7 +123,8 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
-| 2026-11-12 | Enkeltstof/kombination rettet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Enkeltstof/kombination rettet | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „markedsføres i Danmark … Zerbaxa“ → „findes i Lægemiddelstyrelsens data … Zerbaxa“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

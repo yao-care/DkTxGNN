@@ -46,7 +46,19 @@ Evidensniveau: **N/A** | Forudsagte indikationer: **0** stk.
 | Markedsstatus i Danmark | Kun godkendt som veterinærlægemiddel |
 | Antal markedsføringstilladelser | 0 (gyldige: 0) |
 
-Bemærk: Den eneste danske tilladelse er til et veterinært præparat (Cydectin Vet.). Der findes ingen kendt human godkendelse i Danmark i de data, der er indsamlet til denne rapport.
+Bemærk: Lægemiddelstyrelsens data indeholder moxidectin i veterinære præparater (bl.a. Cydectin Vet.). Tilladelser og deres status står under markedsinformationen nedenfor.
+
+<!-- review:begin dk-lic-20261201s-moxidectin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Bemærk: Den eneste danske tilladelse er til et veterinært præparat (Cydectin Vet.)." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-moxidectin-1 -->
+
+<!-- review:begin dk-lic-20261201s-moxidectin-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Der findes ingen kendt human godkendelse i Danmark i de data, der er indsamlet til denne rapport." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-moxidectin-2 -->
 
 ## Information om det danske marked
 
@@ -61,6 +73,19 @@ Dataene indeholder 30 tilladelser til veterinærlægemidler (ATC-kode Q eller »
 ## Sikkerhedsovervejelser
 
 Der er ikke fundet oplysninger om advarsler, kontraindikationer eller lægemiddelinteraktioner i de data, der er indsamlet til denne rapport. Der henvises til det godkendte produktresumé (SmPC) for sikkerhedsinformation.
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Den eneste danske tilladelse er veterinær“ → „dataene indeholder veterinære præparater“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „ingen kendt human godkendelse“ → henvisning til markedsinformationen | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

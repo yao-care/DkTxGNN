@@ -38,8 +38,14 @@ Evidensniveau: **L5** | Forudsagte indikationer: **9** stk.
 
 ## Resumé i én sætning
 
-Imidacloprid er et neonikotinoid insekticid, som i Danmark kun er registreret som dyrelægemiddel (Advantage Vet. til hund) og ikke har nogen godkendt human terapeutisk anvendelse.
+Imidacloprid er et neonikotinoid insekticid, som i Lægemiddelstyrelsens data findes som dyrelægemiddel (Advantage Vet. til hund).
 TxGNN-modellen forudsiger, at stoffet kan have effekt ved **cauda equina-syndrom**, men der foreligger **ingen kliniske forsøg** og **ingen publikationer**, som direkte undersøger denne sygdom. Forudsigelsen bygger udelukkende på en grafbaseret model.
+
+<!-- review:begin dk-lic-20261201s-imidacloprid-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Imidacloprid er et neonikotinoid insekticid, som i Danmark kun er registreret som dyrelægemiddel (Advantage Vet. til hund) og ikke har nogen godkendt human terapeutisk anvendelse." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-imidacloprid-1 -->
 
 ---
 
@@ -95,7 +101,11 @@ Dataene indeholder 29 tilladelser til veterinærlægemidler (ATC-kode Q eller »
 
 <!-- licenses:end -->
 
-Der er tale om ét dyrelægemiddel, som er gyldigt og markedsført. Tilladelsen omfatter ikke human anvendelse.
+<!-- review:begin dk-lic-20261201s-imidacloprid-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Der er tale om ét dyrelægemiddel, som er gyldigt og markedsført. Tilladelsen omfatter ikke human anvendelse." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-imidacloprid-2 -->
 
 ---
 
@@ -121,6 +131,20 @@ Forudsigelsen er rent beregningsbaseret (evidensniveau L5) uden kliniske forsøg
 - Produktresumé med advarsler og kontraindikationer fra Lægemiddelstyrelsen
 - Prækliniske data, der kan understøtte en biologisk sammenhæng mellem stoffet og sygdommen
 - En grundig toksikologisk vurdering af human eksponering, før der overvejes yderligere undersøgelser
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „kun registreret som dyrelægemiddel; ingen human godkendelse“ → „findes som dyrelægemiddel“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „ét dyrelægemiddel, gyldigt og markedsført“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

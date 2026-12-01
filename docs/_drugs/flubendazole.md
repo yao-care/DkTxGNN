@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **10** stk.
 
 ## Resumé i en sætning
 
-Flubendazol er et benzimidazol-ormemiddel, som i Danmark kun er registreret som veterinærlægemiddel. TxGNN-modellen forudsiger, at det kan have effekt på **urinary bladder carcinoma (blærekræft)**, men der er ingen kliniske forsøg og ingen publikationer om flubendazol selv. Kun **2 prækliniske publikationer** om det beslægtede stof fenbendazol peger indirekte i samme retning (under den overordnede diagnose "urinary bladder neoplasm").
+Flubendazol er et benzimidazol-ormemiddel, som i Lægemiddelstyrelsens data findes som veterinærlægemiddel. TxGNN-modellen forudsiger, at det kan have effekt på **urinary bladder carcinoma (blærekræft)**, men der er ingen kliniske forsøg og ingen publikationer om flubendazol selv. Kun **2 prækliniske publikationer** om det beslægtede stof fenbendazol peger indirekte i samme retning (under den overordnede diagnose "urinary bladder neoplasm").
+
+<!-- review:begin dk-lic-20261201s-flubendazole-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Flubendazol er et benzimidazol-ormemiddel, som i Danmark kun er registreret som veterinærlægemiddel." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-flubendazole-1 -->
 
 ---
 
@@ -108,7 +114,13 @@ Der er ingen tilgængelige data om advarsler, kontraindikationer eller lægemidd
 **Beslutning: Hold**
 
 **Begrundelse:**
-Forudsigelsen bygger udelukkende på en modelscore. Der findes ingen kliniske forsøg og ingen litteratur om flubendazol ved blærekræft, og den indirekte evidens (fenbendazol, præklinisk) er ikke overførbar uden videre. Det eneste danske præparat er til veterinær brug.
+Forudsigelsen bygger udelukkende på en modelscore. Der findes ingen kliniske forsøg og ingen litteratur om flubendazol ved blærekræft, og den indirekte evidens (fenbendazol, præklinisk) er ikke overførbar uden videre. Lægemiddelstyrelsens data indeholder flubendazol som veterinærlægemiddel (se markedsinformationen).
+
+<!-- review:begin dk-lic-20261201s-flubendazole-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Det eneste danske præparat er til veterinær brug." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-flubendazole-2 -->
 
 **For at komme videre kræves:**
 - Prækliniske data for flubendazol i blærekræftmodeller (cellelinjer, dyremodeller)
@@ -116,6 +128,20 @@ Forudsigelsen bygger udelukkende på en modelscore. Der findes ingen kliniske fo
 - Sikkerheds- og toksicitetsdata for human anvendelse samt vurdering af en egnet human formulering og administrationsvej (fx intravesikal)
 - Gennemgang af produktresumé og advarsler fra Lægemiddelstyrelsen
 - Litteratursøgning specifikt på flubendazol og blærekræft
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „kun registreret som veterinærlægemiddel“ → „findes som veterinærlægemiddel“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „Det eneste danske præparat er veterinært“ → „dataene indeholder flubendazol som veterinærlægemiddel“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

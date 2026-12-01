@@ -109,7 +109,11 @@ Tabellen viser den eneste markedsføringstilladelse til et humant lægemiddel me
 
 <!-- licenses:end -->
 
-Naldemedine er **ikke godkendt til markedsføring i Danmark** ifølge denne Evidence Pack. Ingen nationale (Lægemiddelstyrelsen) eller centraliserede (EMA) markedsføringstilladelser er registreret.
+<!-- review:begin dk-lic-20261201s-naldemedine-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Naldemedine er **ikke godkendt til markedsføring i Danmark** ifølge denne Evidence Pack. Ingen nationale (Lægemiddelstyrelsen) eller centraliserede (EMA) markedsføringstilladelser er registreret." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-naldemedine-1 -->
 
 > **Bemærk for undersøgere:** Naldemedine (Symproic®) har EMA-centraliseret markedsføringstilladelse (tildelt 2019) og FDA-godkendelse (2017) for OIC. Fraværet fra det danske marked kan afspejle kommercielle, ikke regulatoriske, årsager. Verifikation mod det aktuelle Lægemiddelstyrelsen-produktregister anbefales, før der drages konklusioner.
 
@@ -154,6 +158,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-05 | Fjernet: "nul markedsføringstilladelser i Danmark og" | Rettet (revideret 2026-11-24; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „ikke godkendt i Danmark; ingen tilladelser“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

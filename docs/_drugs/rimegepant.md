@@ -122,7 +122,13 @@ Mange af de moderate interaktioner involverer sandsynligvis hæmning eller induk
 **Beslutning: Proceed with Guardrails**
 
 **Begrundelse:**
-Rimegepant er allerede markedsført i Danmark til migræne, og den mekanistiske sammenhæng med en migræneundertype er plausibel. Der findes dog ingen forsøg eller publikationer specifikt for hjernestammeaura, så evidensen for denne undertype er begrænset (L3, baseret på generelle migrænereviews og metaanalyser).
+Rimegepant anvendes allerede til migræne, og den mekanistiske sammenhæng med en migræneundertype er plausibel. Der findes dog ingen forsøg eller publikationer specifikt for hjernestammeaura, så evidensen for denne undertype er begrænset (L3, baseret på generelle migrænereviews og metaanalyser).
+
+<!-- review:begin dk-lic-20261201s-rimegepant-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Rimegepant er allerede markedsført i Danmark til migræne, og den mekanistiske sammenhæng med en migræneundertype er plausibel." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-rimegepant-1 -->
 
 **For at komme videre kræves følgende:**
 - Data om virkningsmekanisme (MOA) fra DrugBank
@@ -138,11 +144,12 @@ Rimegepant er allerede markedsført i Danmark til migræne, og den mekanistiske 
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Nurtec Odt (rimegepant sulfate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ef08e09-1098-35cc-e053-2a95a90a3e1d) |
+| 2026-12-01 | „allerede markedsført i Danmark til migræne“ → „anvendes allerede til migræne“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

@@ -21,11 +21,11 @@
   "items_current": 3581
  },
  "reviews": {
-  "records": 654,
-  "pages": 512,
-  "public_pages_with_records": 506,
+  "records": 752,
+  "pages": 552,
+  "public_pages_with_records": 537,
   "by_action": {
-   "correct": 236,
+   "correct": 334,
    "mechanism": 418
   }
  },
@@ -229,6 +229,24 @@
    "i": "Ektotrix-infektionssygdom"
   },
   {
+   "t": "Tildipirosin",
+   "u": "/drugs/tildipirosin/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 0,
+   "r": 5,
+   "i": "Spedalskhed"
+  },
+  {
+   "t": "Zolazepam",
+   "u": "/drugs/zolazepam/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 0,
+   "r": 5,
+   "i": "insomnia (disease)"
+  },
+  {
    "t": "Caffeine",
    "u": "/drugs/caffeine/",
    "l": "L5",
@@ -254,24 +272,6 @@
    "lv": 12,
    "r": 4,
    "i": "Tourette syndrome"
-  },
-  {
-   "t": "Olopatadine",
-   "u": "/drugs/olopatadine/",
-   "l": "L5",
-   "lt": 12,
-   "lv": 12,
-   "r": 4,
-   "i": "Rosacea-konjunktivitis"
-  },
-  {
-   "t": "Phenylbutazone",
-   "u": "/drugs/phenylbutazone/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 4,
-   "i": "Kolobomatøs mikroftalmi-rhizomelisk dysplasi-syndrom"
   }
  ],
  "example": {
@@ -285,198 +285,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Olopatadine",
-   "u": "/drugs/olopatadine/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-24"
+   "t": "Zolazepam",
+   "u": "/drugs/zolazepam/",
+   "s": "„da der ikke findes et humant præparat“ → forudsætningen fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Voxelotor",
-   "u": "/drugs/voxelotor/",
-   "s": "Status: “1 gyldig tilladelse” → “1 tilladelse, suspenderet af EMA”",
-   "d": "2026-11-17"
+   "t": "Xylazine",
+   "u": "/drugs/xylazine/",
+   "s": "„ikke godkendt til human brug“ → „veterinærlægemiddel, ikke beregnet til mennesker“ + henvisning",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ribavirin",
-   "u": "/drugs/ribavirin/",
-   "s": "Status: “gyldig” → “ikke længere godkendt (EMA: bortfaldet 2013-04-09)”",
-   "d": "2026-11-17"
+   "t": "Volanesorsen",
+   "u": "/drugs/volanesorsen/",
+   "s": "„markedsføres i Danmark som Waylivra“ → „findes i Lægemiddelstyrelsens data som Waylivra“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Peginterferon Alfa-2B",
-   "u": "/drugs/peginterferon-alfa-2b/",
-   "s": "Status: “gyldig” → “ikke længere godkendt (EMA: trukket tilbage 2021-04-21)”",
-   "d": "2026-11-17"
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "„… og er gyldig“ → leddet fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Parathyroid Hormone",
-   "u": "/drugs/parathyroid-hormone/",
-   "s": "Markedsstatus: “markedsført i Danmark som Natpar” → “den danske tilladelse afregistreret 2026-10-12”",
-   "d": "2026-11-17"
+   "t": "Vestronidase Alfa",
+   "u": "/drugs/vestronidase-alfa/",
+   "s": "„markedsført i Danmark som Mepsevii“ → „findes i Lægemiddelstyrelsens data som Mepsevii“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Necitumumab",
-   "u": "/drugs/necitumumab/",
-   "s": "Status: “gyldig” → “afregistreret 2026-10-12”",
-   "d": "2026-11-17"
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "„Tilladelsen er gyldig …“ → „Enhertu er et enkeltstofpræparat …“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ibritumomab Tiuxetan",
-   "u": "/drugs/ibritumomab-tiuxetan/",
-   "s": "Status: “gyldig” → “afregistreret 2026-10-12”",
-   "d": "2026-11-17"
+   "t": "Tiletamine",
+   "u": "/drugs/tiletamine/",
+   "s": "„kun godkendt til veterinær brug“ → „er et veterinærlægemiddel“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Fentanyl",
-   "u": "/drugs/fentanyl/",
-   "s": "Status: “gyldig” → “afregistreret 2026-09-14”",
-   "d": "2026-11-17"
+   "t": "Tildipirosin",
+   "u": "/drugs/tildipirosin/",
+   "s": "„da kun injektionsvæske er tilgængelig“ → forudsætningen fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Duloxetine",
-   "u": "/drugs/duloxetine/",
-   "s": "Status: “gyldig” → “ikke længere godkendt (EMA: trukket tilbage 2018-07-09)”",
-   "d": "2026-11-17"
+   "t": "Thymol",
+   "u": "/drugs/thymol/",
+   "s": "„Den eneste danske tilladelse er veterinær“ → „dataene indeholder et veterinært gelpræparat“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Busulfan",
-   "u": "/drugs/busulfan/",
-   "s": "Status: Busilvex afregistreret 2026-10-12",
-   "d": "2026-11-17"
+   "t": "Terlipressin",
+   "u": "/drugs/terlipressin/",
+   "s": "„markedsført i Danmark som Glypressin“ → „findes i Lægemiddelstyrelsens data som Glypressin“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Antazoline",
-   "u": "/drugs/antazoline/",
-   "s": "Markedsstatus: “markedsført som øjendråber” → “eneste tilladelse afregistreret 2026-07-20”",
-   "d": "2026-11-17"
+   "t": "Sulfadoxine",
+   "u": "/drugs/sulfadoxine/",
+   "s": "„da det eneste danske produkt er et dyrelægemiddel“ → forudsætningen fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Nebivolol",
-   "u": "/drugs/nebivolol/",
-   "s": "Rettet: “Begge tilladelser er gyldige nationale tilladelser for monopræparater.” → “Begge er nationale…",
-   "d": "2026-11-17"
+   "t": "Sulfadiazine",
+   "u": "/drugs/sulfadiazine/",
+   "s": "„ikke fundet humane præparater med sulfadiazin som enkeltstof“ → fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Xylometazoline",
-   "u": "/drugs/xylometazoline/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Spectinomycin",
+   "u": "/drugs/spectinomycin/",
+   "s": "„Begge tilladelser er gyldige … intet humant præparat“ → fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Sorafenib",
+   "u": "/drugs/sorafenib/",
+   "s": "„én gyldig enkeltstofsgodkendelse“ → „Sorafenib \"Teva\" er et enkeltstofpræparat“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tropicamide",
-   "u": "/drugs/tropicamide/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Sonidegib",
+   "u": "/drugs/sonidegib/",
+   "s": "„Tilladelsen er gyldig og omfatter et enkeltstofpræparat“ → „Odomzo er et enkeltstofpræparat“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tezacaftor",
-   "u": "/drugs/tezacaftor/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Selinexor",
+   "u": "/drugs/selinexor/",
+   "s": "„markedsført i Danmark som NEXPOVIO“ → „findes i Lægemiddelstyrelsens data som NEXPOVIO“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tetracaine",
-   "u": "/drugs/tetracaine/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Sacituzumab Govitecan",
+   "u": "/drugs/sacituzumab-govitecan/",
+   "s": "„markedsføres i Danmark som Trodelvy“ → „findes i Lægemiddelstyrelsens data som Trodelvy“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tegafur",
-   "u": "/drugs/tegafur/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Ruxolitinib",
+   "u": "/drugs/ruxolitinib/",
+   "s": "„Ingen er annulleret“ → fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tamsulosin",
-   "u": "/drugs/tamsulosin/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Rimegepant",
+   "u": "/drugs/rimegepant/",
+   "s": "„allerede markedsført i Danmark til migræne“ → „anvendes allerede til migræne“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Ribociclib",
+   "u": "/drugs/ribociclib/",
+   "s": "„markedsføres i Danmark som Kisqali“ → „findes i Lægemiddelstyrelsens data som Kisqali“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Pseudoephedrine",
-   "u": "/drugs/pseudoephedrine/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Pretomanid",
+   "u": "/drugs/pretomanid/",
+   "s": "„markedsført i Danmark som tabletter“ → „findes i Lægemiddelstyrelsens data som tabletter“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Phenylalanine",
-   "u": "/drugs/phenylalanine/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Phenylpropanolamine",
+   "u": "/drugs/phenylpropanolamine/",
+   "s": "„ingen human markedsføringstilladelse i Danmark“ → fjernet; beslutningen uændret",
+   "d": "2026-12-01"
   },
   {
-   "t": "Norgestimate",
-   "u": "/drugs/norgestimate/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Orbifloxacin",
+   "u": "/drugs/orbifloxacin/",
+   "s": "„Det eneste registrerede produkt er veterinært“ → „dataene indeholder orbifloxacin som veterinært lægemiddel“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Mepivacaine",
-   "u": "/drugs/mepivacaine/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-12"
+   "t": "Mitoxantrone",
+   "u": "/drugs/mitoxantrone/",
+   "s": "„i alt 1 gyldig tilladelse (enkeltstof)“ → „Mitoxantron \"Ebewe\" er et enkeltstofpræparat“",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Olopatadine",
-   "u": "/drugs/olopatadine/",
-   "s": "Enkeltstof/kombination rettet",
-   "d": "2026-11-24"
+   "t": "Zolazepam",
+   "u": "/drugs/zolazepam/",
+   "s": "„da der ikke findes et humant præparat“ → forudsætningen fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Voxelotor",
-   "u": "/drugs/voxelotor/",
-   "s": "Status: “1 gyldig tilladelse” → “1 tilladelse, suspenderet af EMA”",
-   "d": "2026-11-17"
+   "t": "Xylazine",
+   "u": "/drugs/xylazine/",
+   "s": "„ikke godkendt til human brug“ → „veterinærlægemiddel, ikke beregnet til mennesker“ + henvisning",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ribavirin",
-   "u": "/drugs/ribavirin/",
-   "s": "Status: “gyldig” → “ikke længere godkendt (EMA: bortfaldet 2013-04-09)”",
-   "d": "2026-11-17"
+   "t": "Volanesorsen",
+   "u": "/drugs/volanesorsen/",
+   "s": "„markedsføres i Danmark som Waylivra“ → „findes i Lægemiddelstyrelsens data som Waylivra“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Peginterferon Alfa-2B",
-   "u": "/drugs/peginterferon-alfa-2b/",
-   "s": "Status: “gyldig” → “ikke længere godkendt (EMA: trukket tilbage 2021-04-21)”",
-   "d": "2026-11-17"
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "„… og er gyldig“ → leddet fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Parathyroid Hormone",
-   "u": "/drugs/parathyroid-hormone/",
-   "s": "Markedsstatus: “markedsført i Danmark som Natpar” → “den danske tilladelse afregistreret 2026-10-12”",
-   "d": "2026-11-17"
+   "t": "Vestronidase Alfa",
+   "u": "/drugs/vestronidase-alfa/",
+   "s": "„markedsført i Danmark som Mepsevii“ → „findes i Lægemiddelstyrelsens data som Mepsevii“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Necitumumab",
-   "u": "/drugs/necitumumab/",
-   "s": "Status: “gyldig” → “afregistreret 2026-10-12”",
-   "d": "2026-11-17"
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "„Tilladelsen er gyldig …“ → „Enhertu er et enkeltstofpræparat …“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ibritumomab Tiuxetan",
-   "u": "/drugs/ibritumomab-tiuxetan/",
-   "s": "Status: “gyldig” → “afregistreret 2026-10-12”",
-   "d": "2026-11-17"
+   "t": "Tiletamine",
+   "u": "/drugs/tiletamine/",
+   "s": "„kun godkendt til veterinær brug“ → „er et veterinærlægemiddel“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Fentanyl",
-   "u": "/drugs/fentanyl/",
-   "s": "Status: “gyldig” → “afregistreret 2026-09-14”",
-   "d": "2026-11-17"
+   "t": "Tildipirosin",
+   "u": "/drugs/tildipirosin/",
+   "s": "„da kun injektionsvæske er tilgængelig“ → forudsætningen fjernet",
+   "d": "2026-12-01"
   }
  ],
  "files": {

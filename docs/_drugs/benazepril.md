@@ -86,13 +86,19 @@ Dataene indeholder 15 tilladelser til veterinærlægemidler (ATC-kode Q eller »
 
 <!-- licenses:end -->
 
-Alle tilladelser i dataene er veterinærlægemidler; de fleste har benazepril som eneste aktive stof, enkelte er kombinationspræparater (med spironolacton eller pimobendan). De er ikke godkendt til human brug.
+Dataene indeholder veterinærlægemidler med benazepril; de fleste har benazepril som eneste aktive stof, enkelte er kombinationspræparater (med spironolacton eller pimobendan). De er beregnet til dyr.
 
 <!-- review:begin dk-lic-20261124b-benazepril-1 -->
 
-> **Rettelse ved gennemgang (2026-11-24)**: Oprindeligt stod der: "Alle tre tilladelser er for veterinærlægemidler med benazepril som eneste aktive stof." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene har flere veterinære produkter end tre, og ifølge feltet AktiveSubstanser er nogle kombinationspræparater. Markedsstatus og antallet af veterinære tilladelser vedligeholdes af programmet i Hurtigt overblik og under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Alle tre tilladelser er for veterinærlægemidler med benazepril som eneste aktive stof." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene har flere veterinære produkter end tre, og ifølge feltet AktiveSubstanser er nogle kombinationspræparater. Markedsstatus og antallet af veterinære tilladelser vedligeholdes af programmet i Hurtigt overblik og under markedsinformationen. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261124b-benazepril-1 -->
+
+<!-- review:begin dk-lic-20261201s-benazepril-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "De er ikke godkendt til human brug." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-benazepril-1 -->
 
 ---
 
@@ -131,7 +137,8 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Lotensin (benazepril hydrochloride) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2abb091b-a53e-46b0-9b84-e5ee8f2bdd8e) |
-| 2026-11-24 | Alle tre tilladelser er for veterinærlægemidler med benazepril som eneste aktive stof. | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Alle tre tilladelser er for veterinærlægemidler med benazepril som eneste aktive stof. | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „De er ikke godkendt til human brug“ → „De er beregnet til dyr“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

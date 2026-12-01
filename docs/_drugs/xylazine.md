@@ -58,7 +58,13 @@ Xylazin er en alfa-2-adrenerg agonist, som i Danmark kun er godkendt som dyrlæg
 
 ## Hvorfor er forudsigelsen rimelig (eller ikke)?
 
-Der foreligger ingen detaljerede data om virkningsmekanisme i de sammenstillede data. Xylazin er kendt som alfa-2-adrenerg agonist med sedativ, analgetisk og muskelafslappende effekt i veterinærmedicin. Det er ikke godkendt til human brug.
+Der foreligger ingen detaljerede data om virkningsmekanisme i de sammenstillede data. Xylazin er kendt som alfa-2-adrenerg agonist med sedativ, analgetisk og muskelafslappende effekt i veterinærmedicin. Det er ikke beregnet til mennesker.
+
+<!-- review:begin dk-lic-20261201s-xylazine-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Det er ikke godkendt til human brug." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-xylazine-1 -->
 
 Den eneste publikation (PMID 27122032) undersøger, hvor modtagelig den primære sensoriske cortex er for spredende depolarisationer, en mekanisme der er relevant for migrænearua. Der er tale om et præklinisk neurofysiologisk studie i mus og elektrokortikografi hos mennesker, og xylazin indgår sandsynligvis som en del af anæstesiprotokollen og ikke som en testet behandling. Forbindelsen til migræne er derfor indirekte og spekulativ.
 
@@ -107,7 +113,13 @@ Der foreligger ingen produktresuméoplysninger om advarsler, kontraindikationer 
 - **Systemiske virkninger:** Kraftig sedation, respirationsdepression, bradykardi og hypotension.
 - **Hudskader:** Alvorlige nekrotiske hudsår er set ved brug i forurenede opioider.
 - **Glaukom:** Hypotension kan yderligere reducere okulært perfusionstryk.
-- **Regulatorisk status:** Xylazin er ikke godkendt til human brug.
+- **Regulatorisk status:** Xylazin er et veterinærlægemiddel og er ikke beregnet til mennesker; danske tilladelser og deres status står under markedsinformationen.
+
+<!-- review:begin dk-lic-20261201s-xylazine-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "**Regulatorisk status:** Xylazin er ikke godkendt til human brug." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-xylazine-2 -->
 
 Se i øvrigt de godkendte produktresuméer (SmPC) for de veterinære præparater.
 
@@ -126,6 +138,20 @@ Forudsigelsen understøttes kun af en høj TxGNN-score og en enkelt præklinisk 
 - Præklinisk og klinisk evidens, hvor xylazin selv er det undersøgte middel
 - Vurdering af, om etablerede alfa-2-agonister med human godkendelse er mere hensigtsmæssige kandidater
 - Fuld toksikologisk og sikkerhedsmæssig vurdering til human brug
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „ikke godkendt til human brug“ → „ikke beregnet til mennesker“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „ikke godkendt til human brug“ → „veterinærlægemiddel, ikke beregnet til mennesker“ + henvisning | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

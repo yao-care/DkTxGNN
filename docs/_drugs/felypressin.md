@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **10** stk.
 
 ## Resumé
 
-Felypressin er et syntetisk vasopressinanalog, som markedsføres i Danmark som vasokonstriktor sammen med lokalbedøvelse (Citanest Dental Octapressin). TxGNN-modellen forudsiger, at det kan have effekt på **lægemiddelinduceret osteoporose**, men der er **ingen kliniske forsøg** og **ingen publikationer**, der understøtter forudsigelsen. Den er udelukkende baseret på modelberegning.
+Felypressin er et syntetisk vasopressinanalog, som i Lægemiddelstyrelsens data findes som vasokonstriktor sammen med lokalbedøvelse (Citanest Dental Octapressin). TxGNN-modellen forudsiger, at det kan have effekt på **lægemiddelinduceret osteoporose**, men der er **ingen kliniske forsøg** og **ingen publikationer**, der understøtter forudsigelsen. Den er udelukkende baseret på modelberegning.
+
+<!-- review:begin dk-lic-20261201s-felypressin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "som markedsføres i Danmark som vasokonstriktor sammen med lokalbedøvelse (Citanest Dental Octapressin)." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-felypressin-1 -->
 
 ---
 
@@ -128,6 +134,19 @@ Forudsigelsen bygger udelukkende på en modelscore uden kliniske forsøg, litter
 - Prækliniske eller mekanistiske studier, der kan underbygge en sammenhæng mellem vasopressinreceptorer og lægemiddelinduceret osteoporose
 - Systematisk litteratursøgning for at bekræfte, at der ikke findes relevant evidens
 - Vurdering af administrationsvej, da felypressin kun er godkendt som injektionsvæske til dental brug
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsføres i Danmark“ → „findes i Lægemiddelstyrelsens data“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

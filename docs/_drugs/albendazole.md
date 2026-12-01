@@ -108,9 +108,28 @@ Der foreligger et afsluttet fase 2-forsøg direkte i alveolær ekinokokkose og f
 
 **For at komme videre kræves:**
 - Gennemgang af resultaterne fra fase 2-forsøget NCT07182305
-- Produktresumé for et humant albendazol-præparat med advarsler og kontraindikationer, da den eneste danske tilladelse i data er veterinær
+- Produktresumé for et humant albendazol-præparat med advarsler og kontraindikationer
 - Data om virkningsmekanisme fra DrugBank
 - Plan for sikkerhedsmonitorering ved langvarig behandling, især af blodtal og leverfunktion
+
+<!-- review:begin dk-lic-20261201s-albendazole-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Produktresumé for et humant albendazol-præparat med advarsler og kontraindikationer, da den eneste danske tilladelse i data er veterinær" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-albendazole-1 -->
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „da den eneste danske tilladelse er veterinær“ → forudsætningen fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

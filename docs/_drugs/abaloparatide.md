@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **4** stk.
 
 ## Resumé i én sætning
 
-Abaloparatid er et PTHrP(1-34)-analog, som er markedsført i Danmark under navnet Eladynos. Lægemidlet anvendes til behandling af osteoporose hos voksne. TxGNN-modellen forudsiger, at det kan have effekt på **non-syndromisk esofagusmisdannelse**, men der er **ingen kliniske forsøg** og **ingen publikationer**, der understøtter denne retning. Forudsigelsen hviler udelukkende på modellen.
+Abaloparatid er et PTHrP(1-34)-analog, som i Lægemiddelstyrelsens data findes under navnet Eladynos. Lægemidlet anvendes til behandling af osteoporose hos voksne. TxGNN-modellen forudsiger, at det kan have effekt på **non-syndromisk esofagusmisdannelse**, men der er **ingen kliniske forsøg** og **ingen publikationer**, der understøtter denne retning. Forudsigelsen hviler udelukkende på modellen.
+
+<!-- review:begin dk-lic-20261201s-abaloparatide-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Abaloparatid er et PTHrP(1-34)-analog, som er markedsført i Danmark under navnet Eladynos." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-abaloparatide-1 -->
 
 ---
 
@@ -126,6 +132,19 @@ Alle forudsigelser er udelukkende modelbaserede (L5) uden støtte fra kliniske f
 - Præklinisk eller mekanistisk evidens, der kan underbygge en kobling mellem PTH1R-signalering og den forudsagte sygdom
 - Systematisk litteratur- og forsøgssøgning for de forudsagte indikationer
 - Vurdering af administrationsvej og forenelighed med den forudsagte indikation
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsført i Danmark som Eladynos“ → „findes i Lægemiddelstyrelsens data som Eladynos“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

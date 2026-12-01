@@ -105,13 +105,32 @@ Se det godkendte produktresumé (SmPC) for sikkerhedsoplysninger.
 **Beslutning: Hold (afvent)**
 
 **Begrundelse:**
-Forudsigelsen hviler udelukkende på en TxGNN-score uden kliniske forsøg, uden direkte litteratur og uden en plausibel mekanisme. Evidensniveauet er L5. Den eneste danske tilladelse er et veterinært gelpræparat, hvilket ikke understøtter human systemisk anvendelse ved en hjertesygdom.
+Forudsigelsen hviler udelukkende på en TxGNN-score uden kliniske forsøg, uden direkte litteratur og uden en plausibel mekanisme. Evidensniveauet er L5. Lægemiddelstyrelsens data indeholder thymol i et veterinært gelpræparat, hvilket ikke understøtter human systemisk anvendelse ved en hjertesygdom.
+
+<!-- review:begin dk-lic-20261201s-thymol-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Den eneste danske tilladelse er et veterinært gelpræparat, hvilket ikke understøtter human systemisk anvendelse ved en hjertesygdom." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-thymol-1 -->
 
 **For at komme videre kræves følgende:**
 - Data om thymols virkningsmekanisme og en hypotese for, hvordan den kan påvirke septumaneurisme
 - Præklinisk evidens (celle- eller dyremodeller) direkte relateret til sygdommen
 - Information om godkendte indikationer og sikkerhed fra produktresuméet
 - Vurdering af administrationsvej og human sikkerhed ved systemisk eksponering, da den kendte formulering er en topikal gel
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Den eneste danske tilladelse er veterinær“ → „dataene indeholder et veterinært gelpræparat“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

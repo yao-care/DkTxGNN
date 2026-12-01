@@ -58,7 +58,11 @@ Dataene indeholder 9 tilladelser til veterinærlægemidler (ATC-kode Q eller »V
 
 <!-- licenses:end -->
 
-Produktet er et dyrelægemiddel (veterinært). Der er ikke registreret humane præparater.
+<!-- review:begin dk-lic-20261201s-eprinomectin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Produktet er et dyrelægemiddel (veterinært). Der er ikke registreret humane præparater." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-eprinomectin-1 -->
 
 ---
 
@@ -69,6 +73,18 @@ Der er ikke fundet data om interaktioner med andre lægemidler. Eprinomectin er 
 Se i øvrigt det godkendte produktresumé (SmPC) for sikkerhedsoplysninger.
 
 ---
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Produktet er et dyrelægemiddel; ingen humane præparater“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

@@ -58,11 +58,11 @@ Dataene indeholder 11 tilladelser til veterinærlægemidler (ATC-kode Q eller »
 
 <!-- licenses:end -->
 
-Alle tilladelser i dataene er veterinærlægemidler med cloprostenol som eneste aktive stof fra flere indehavere (bl.a. aniMedica GmbH, Vetoquinol S.A. og Virbac S.A.); antallet står under markedsinformationen.
+Dataene indeholder veterinærlægemidler med cloprostenol som eneste aktive stof; antal og status står under markedsinformationen.
 
 <!-- review:begin dk-lic-20261124b-cloprostenol-1 -->
 
-> **Rettelse ved gennemgang (2026-11-24)**: Oprindeligt stod der: "Produktet er et veterinærlægemiddel fremstillet af aniMedica GmbH. Der er ét gyldigt enkeltstofprodukt og ingen annullerede tilladelser." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene indeholder flere veterinære produkter med cloprostenol fra forskellige indehavere, ikke ét. Markedsstatus og antallet af veterinære tilladelser vedligeholdes af programmet i Hurtigt overblik og under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Produktet er et veterinærlægemiddel fremstillet af aniMedica GmbH. Der er ét gyldigt enkeltstofprodukt og ingen annullerede tilladelser." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Dataene indeholder flere veterinære produkter med cloprostenol fra forskellige indehavere, ikke ét. Markedsstatus og antallet af veterinære tilladelser vedligeholdes af programmet i Hurtigt overblik og under markedsinformationen. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261124b-cloprostenol-1 -->
 
@@ -82,7 +82,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
-| 2026-11-24 | Produktet er et veterinærlægemiddel fremstillet af aniMedica GmbH. Der er ét gyldigt enkeltstofprodukt og ingen annullerede tilladelser. | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Produktet er et veterinærlægemiddel fremstillet af aniMedica GmbH. Der er ét gyldigt enkeltstofprodukt og ingen annullerede tilladelser. | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

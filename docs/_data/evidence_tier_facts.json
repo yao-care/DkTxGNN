@@ -194,8 +194,8 @@
     "i": "Leddegigt",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„det eneste markedsførte danske produkt er veterinært“ → „findes i dataene som veterinærpræparat“",
     "x": 0
    },
    {
@@ -524,7 +524,7 @@
   "with_current": 67,
   "none_current": 1,
   "without_data": 15,
-  "with_reviews": 54,
+  "with_reviews": 55,
   "rows": [
    {
     "t": "Abatacept",
@@ -841,8 +841,8 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„markedsført i Danmark som injektionsvæske“ → „findes i Lægemiddelstyrelsens data som injektionsvæske“",
     "x": 0
    },
    {
@@ -1017,8 +1017,8 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„i Danmark kun godkendt til veterinær brug“ → „indgår i dataene som veterinærlægemiddel“",
     "x": 0
    },
    {
@@ -1226,8 +1226,8 @@
     "i": "Myeloid leukæmi",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„markedsføres i Danmark som Kisqali“ → „findes i Lægemiddelstyrelsens data som Kisqali“",
     "x": 0
    },
    {
@@ -1237,8 +1237,8 @@
     "i": "liposarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„én gyldig enkeltstofsgodkendelse“ → „Sorafenib \"Teva\" er et enkeltstofpræparat“",
     "x": 0
    },
    {
@@ -1320,7 +1320,7 @@
   "with_current": 594,
   "none_current": 13,
   "without_data": 131,
-  "with_reviews": 408,
+  "with_reviews": 438,
   "rows": [
    {
     "t": "Acyclovir",
@@ -1516,8 +1516,8 @@
     "i": "Malign hypertensiv nyresygdom",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„Alle gyldige, ingen annulleret“ → fjernet (status i tabellen)",
     "x": 0
    },
    {
@@ -2231,8 +2231,8 @@
     "i": "uterine corpus perivascular epithelioid cell tumor",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "„Ingen er annulleret“ → fjernet",
     "x": 0
    },
    {
@@ -2858,8 +2858,8 @@
     "i": "psychogenic movement disorders",
     "lt": 15,
     "lv": 15,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "„ingen annullerede tilladelser“ → fjernet",
     "x": 0
    },
    {
@@ -4068,8 +4068,8 @@
     "i": "gastroduodenitis",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Enkeltstof/kombination rettet",
+    "r": 2,
+    "rs": "„markedsføres … (3 gyldige ud af 3)“ → „findes i Lægemiddelstyrelsens data som injektionsvæske“",
     "x": 0
    },
    {
@@ -5377,8 +5377,8 @@
     "i": "Malign hypertensiv nyresygdom",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Enkeltstof/kombination rettet",
+    "r": 2,
+    "rs": "„Ingen er annulleret“ → fjernet",
     "x": 0
    },
    {
@@ -5960,8 +5960,8 @@
     "i": "ureter tuberculosis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Enkeltstof/kombination rettet",
+    "r": 2,
+    "rs": "„Begge tilladelser er gyldige“ → „Tilladelserne er registreret i Lægemiddelstyrelsens data“",
     "x": 0
    },
    {
@@ -6851,8 +6851,8 @@
     "i": "non-syndromic esophageal malformation",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„markedsført i Danmark som Eladynos“ → „findes i Lægemiddelstyrelsens data som Eladynos“",
     "x": 0
    },
    {
@@ -6862,8 +6862,8 @@
     "i": "Gingival fibromatose",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„markedsført i Danmark som kapsler“ → „findes i Lægemiddelstyrelsens data som kapsler“",
     "x": 0
    },
    {
@@ -6884,8 +6884,8 @@
     "i": "Heparin-cofaktor 2-mangel",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„Tilladelsen er gyldig“ → fjernet (status står i tabellen)",
     "x": 0
    },
    {
@@ -6928,8 +6928,8 @@
     "i": "Glanzmann thrombasthenia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„markedsført i Danmark som Ondexxya“ → „findes i Lægemiddelstyrelsens data som Ondexxya“",
     "x": 0
    },
    {
@@ -6939,8 +6939,8 @@
     "i": "Humant herpesvirus 8-relateret tumor",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„markedsføres i Danmark“ → „findes i Lægemiddelstyrelsens data“",
     "x": 0
    },
    {
@@ -6961,8 +6961,8 @@
     "i": "strongyloidiasis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„1 gyldig tilladelse“ → fjernet",
     "x": 0
    },
    {
@@ -7005,8 +7005,8 @@
     "i": "Ureaplasma-urethritis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Enkeltstof/kombination rettet",
+    "r": 2,
+    "rs": "„markedsføres i Danmark … Zerbaxa“ → „findes i Lægemiddelstyrelsens data … Zerbaxa“",
     "x": 0
    },
    {
@@ -7016,8 +7016,8 @@
     "i": "Adenoskvamøst karcinom i galdeblæren",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„… har gyldig tilladelse“ → kun indehaveren",
     "x": 0
    },
    {
@@ -7049,8 +7049,8 @@
     "i": "homozygous familial hypercholesterolemia",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„markedsføres i Danmark som NUBEQA“ → „findes i Lægemiddelstyrelsens data som NUBEQA“",
     "x": 0
    },
    {
@@ -7082,8 +7082,8 @@
     "i": "Sygdom i næsehulen",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„markedsført …; ingen annullerede tilladelser“ → Dexofan er et enkeltstofpræparat til oral anvendelse",
     "x": 0
    },
    {
@@ -7093,8 +7093,8 @@
     "i": "esotropia",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Tilladelsen er gyldig og indehaves af …“ → „Tilladelsen indehaves af …“",
     "x": 0
    },
    {
@@ -7170,8 +7170,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„markedsføres i Danmark“ → „findes i Lægemiddelstyrelsens data“",
     "x": 0
    },
    {
@@ -7192,8 +7192,8 @@
     "i": "Konjunktivitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Den ene tilladelse er gyldig …“ → „Pro-Epanutin er et enkeltstofpræparat“",
     "x": 0
    },
    {
@@ -7214,8 +7214,8 @@
     "i": "diabetic cataract",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„markedsføres i Danmark som Voraxaze“ → „findes i Lægemiddelstyrelsens data som Voraxaze“",
     "x": 0
    },
    {
@@ -7280,8 +7280,8 @@
     "i": "potassium deficiency disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„i alt 1 gyldig tilladelse“ → fjernet",
     "x": 0
    },
    {
@@ -7379,8 +7379,8 @@
     "i": "exercise-induced malignant hyperthermia",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„markedsført i Danmark“ → „findes i Lægemiddelstyrelsens data (Metopirone)“",
     "x": 0
    },
    {
@@ -7390,8 +7390,8 @@
     "i": "upper aerodigestive tract neoplasm",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "„i alt 1 gyldig tilladelse (enkeltstof)“ → „Mitoxantron \"Ebewe\" er et enkeltstofpræparat“",
     "x": 0
    },
    {
@@ -7511,8 +7511,8 @@
     "i": "candidiasis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„markedsført i Danmark som tabletter“ → „findes i Lægemiddelstyrelsens data som tabletter“",
     "x": 0
    },
    {
@@ -7599,8 +7599,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„allerede markedsført i Danmark til migræne“ → „anvendes allerede til migræne“",
     "x": 0
    },
    {
@@ -7610,8 +7610,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„markedsføres i Danmark som Trodelvy“ → „findes i Lægemiddelstyrelsens data som Trodelvy“",
     "x": 0
    },
    {
@@ -7643,8 +7643,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„markedsført i Danmark som NEXPOVIO“ → „findes i Lægemiddelstyrelsens data som NEXPOVIO“",
     "x": 0
    },
    {
@@ -7654,8 +7654,8 @@
     "i": "medulloblastoma with extensive nodularity",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„Tilladelsen er gyldig og omfatter et enkeltstofpræparat“ → „Odomzo er et enkeltstofpræparat“",
     "x": 0
    },
    {
@@ -7753,8 +7753,8 @@
     "i": "open-angle glaucoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„markedsført i Danmark som Glypressin“ → „findes i Lægemiddelstyrelsens data som Glypressin“",
     "x": 0
    },
    {
@@ -7786,8 +7786,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„Tilladelsen er gyldig …“ → „Enhertu er et enkeltstofpræparat …“",
     "x": 0
    },
    {
@@ -7830,8 +7830,8 @@
     "i": "Scheie syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„markedsført i Danmark som Mepsevii“ → „findes i Lægemiddelstyrelsens data som Mepsevii“",
     "x": 0
    },
    {
@@ -7841,8 +7841,8 @@
     "i": "medulloblastoma with extensive nodularity",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "„… og er gyldig“ → leddet fjernet",
     "x": 0
    },
    {
@@ -7852,8 +7852,8 @@
     "i": "megaloblastic anemia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„markedsføres i Danmark som Waylivra“ → „findes i Lægemiddelstyrelsens data som Waylivra“",
     "x": 0
    },
    {
@@ -7863,8 +7863,8 @@
     "i": "coenurosis",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„da den eneste danske tilladelse er veterinær“ → forudsætningen fjernet",
     "x": 0
    },
    {
@@ -7907,8 +7907,8 @@
     "i": "Malign hypertensiv nyresygdom",
     "lt": 0,
     "lv": 0,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„De er ikke godkendt til human brug“ → „De er beregnet til dyr“",
     "x": 0
    },
    {
@@ -7940,8 +7940,8 @@
     "i": "Migrænelidelse",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Det eneste danske præparat er veterinært“ → „dataene indeholder veterinære præparater“",
     "x": 0
    },
    {
@@ -7951,8 +7951,8 @@
     "i": "Insomni",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„i Danmark godkendt som dyrelægemiddel“ → „findes i Lægemiddelstyrelsens data som dyrelægemiddel“",
     "x": 1
    },
    {
@@ -7973,8 +7973,8 @@
     "i": "heart disease",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "„Det eneste danske præparat er et dyrelægemiddel“ → „anvendes som dyrelægemiddel“",
     "x": 0
    },
    {
@@ -7984,8 +7984,8 @@
     "i": "Urinblærekarcinom",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„markedsført i Danmark som oralt pulver“ → „findes som dyrelægemiddel (bl.a. oralt pulver)“",
     "x": 0
    },
    {
@@ -7995,8 +7995,8 @@
     "i": "urinary bladder carcinoma",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„Det eneste danske præparat er veterinært“ → „dataene indeholder flubendazol som veterinærlægemiddel“",
     "x": 0
    },
    {
@@ -8039,8 +8039,8 @@
     "i": "cauda equina syndrome",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„ét dyrelægemiddel, gyldigt og markedsført“ → fjernet",
     "x": 0
    },
    {
@@ -8050,8 +8050,8 @@
     "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„eneste godkendte produkt … ingen human tilladelse“ → fjernet",
     "x": 0
    },
    {
@@ -8072,8 +8072,8 @@
     "i": "hyperamylasemia",
     "lt": 0,
     "lv": 0,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "„de angivne præparater er registreret som veterinære“ → „de nævnte præparater er veterinære“",
     "x": 0
    },
    {
@@ -8116,8 +8116,8 @@
     "i": "Hjertesygdom",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„Det eneste registrerede produkt er veterinært“ → „dataene indeholder orbifloxacin som veterinært lægemiddel“",
     "x": 0
    },
    {
@@ -8149,8 +8149,8 @@
     "i": "Sygdomme i næsehulen",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„ingen human markedsføringstilladelse i Danmark“ → fjernet; beslutningen uændret",
     "x": 0
    },
    {
@@ -8171,8 +8171,8 @@
     "i": "disease of uterine broad ligament",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Begge tilladelser er gyldige … intet humant præparat“ → fjernet",
     "x": 0
    },
    {
@@ -8182,8 +8182,8 @@
     "i": "pneumocystosis",
     "lt": 0,
     "lv": 0,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 3,
+    "rs": "„ikke fundet humane præparater med sulfadiazin som enkeltstof“ → fjernet",
     "x": 0
    },
    {
@@ -8193,8 +8193,8 @@
     "i": "gout",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„da det eneste danske produkt er et dyrelægemiddel“ → forudsætningen fjernet",
     "x": 0
    },
    {
@@ -8215,8 +8215,8 @@
     "i": "interventricular septum aneurysm",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Den eneste danske tilladelse er veterinær“ → „dataene indeholder et veterinært gelpræparat“",
     "x": 0
    },
    {
@@ -8226,8 +8226,8 @@
     "i": "Spedalskhed",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 5,
+    "rs": "„da kun injektionsvæske er tilgængelig“ → forudsætningen fjernet",
     "x": 0
    },
    {
@@ -8237,8 +8237,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "„kun godkendt til veterinær brug“ → „er et veterinærlægemiddel“",
     "x": 0
    },
    {
@@ -8259,8 +8259,8 @@
     "i": "Migræne",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„ikke godkendt til human brug“ → „veterinærlægemiddel, ikke beregnet til mennesker“ + henvisning",
     "x": 0
    },
    {
@@ -8270,8 +8270,8 @@
     "i": "insomnia (disease)",
     "lt": 0,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 5,
+    "rs": "„da der ikke findes et humant præparat“ → forudsætningen fjernet",
     "x": 0
    }
   ],

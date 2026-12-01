@@ -56,13 +56,31 @@ Dataene indeholder 1 tilladelse til et veterinærlægemiddel (ATC-kode Q eller �
 
 <!-- licenses:end -->
 
-Bemærk, at det eneste godkendte præparat er et veterinærlægemiddel til anvendelse på huden. Der er ingen kendte humane præparater med thiamphenicol i de indsamlede data, og en kutan formulering er næppe egnet til en hjertetilstand.
+Bemærk, at dataene indeholder thiamphenicol som veterinærlægemiddel til anvendelse på huden, og en kutan formulering er næppe egnet til en hjertetilstand.
+
+<!-- review:begin dk-lic-20261201s-thiamphenicol-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Bemærk, at det eneste godkendte præparat er et veterinærlægemiddel til anvendelse på huden. Der er ingen kendte humane præparater med thiamphenicol i de indsamlede data, og en kutan formulering er næppe egnet til en hjertetilstand." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-thiamphenicol-1 -->
 
 ## Sikkerhedsovervejelser
 
 Der foreligger ingen sikkerhedsdata i den indsamlede dokumentation, og der blev ikke fundet registrerede lægemiddelinteraktioner. Se det godkendte produktresumé (SmPC) for sikkerhedsoplysninger.
 
 Det skal dog bemærkes, at thiamphenicol hæmmer mitokondriel proteinsyntese i et vist omfang og kan give anledning til bekymring vedrørende udviklingstoksicitet. Det gør anvendelse ved medfødte misdannelser særligt betænkelig.
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „eneste godkendte præparat er veterinært; ingen humane“ → „dataene indeholder et veterinærlægemiddel til huden“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

@@ -14,6 +14,12 @@ predicted_indications: []
 # Blinatumomab
 {: .fs-9 }
 
+<!-- review:begin dk-lic-20261201s-blinatumomab-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "for at korrigere det tilsyneladende datahentningshul, der viser 0 licenser." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-blinatumomab-2 -->
+
 Evidensniveau: **L5** | Forudsagte indikationer: **0** stk.
 {: .fs-6 .fw-300 }
 
@@ -54,7 +60,13 @@ Blinatumomab (Blincyto) er et første-i-klasse bispecifikt T-celle-engager (BiTE
 | Antal markedsføringstilladelser | 1 (gyldige: 1) |
 | Anbefalet Beslutning | **Hold** |
 
-> **⚠️ Datanote om markedsstatus:** Blinatumomab markedsføres som **Blincyto** under EMA centraliseret godkendelse **EU/1/15/1047**, som er gyldig i alle EU/EØS-medlemsstater, herunder Danmark. Nul-licens-resultatet i denne Evidence Pack afspejler sandsynligvis et hul i datahentningspipelinen snarere end fravær fra det danske marked. Manuel verifikation mod Lægemiddelstyrelsen-registeret og EMA EPAR anbefales.
+> **⚠️ Datanote om markedsstatus:** Blinatumomab (**Blincyto**) har EMA-godkendelsesnummeret **EU/1/15/1047**; markedsstatus og antal tilladelser i Danmark står i rækkerne ovenfor. Manuel verifikation mod Lægemiddelstyrelsen-registeret og EMA EPAR anbefales.
+
+<!-- review:begin dk-lic-20261201s-blinatumomab-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "> **⚠️ Datanote om markedsstatus:** Blinatumomab markedsføres som **Blincyto** under EMA centraliseret godkendelse **EU/1/15/1047**, som er gyldig i alle EU/EØS-medlemsstater, herunder Danmark. Nul-licens-resultatet i denne Evidence Pack afspejler sandsynligvis et hul i datahentningspipelinen snarere end fravær fra det danske marked." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-blinatumomab-1 -->
 
 ---
 
@@ -110,12 +122,25 @@ Evidence Pack indeholder ingen TxGNN-forudsagte indikationer for blinatumomab, h
 - **[Kritisk]** Genudførelse af TxGNN-forudsigelsespipelinen for `DB09052` (blinatumomab) og udfyldning af `predicted_indications` — dette er en blokerende forudsætning for enhver genbrugsvurdering.
 - **[Høj]** Hentning af virkningsmekanisme og farmakologidata fra DrugBank API for `DB09052` for at muliggøre mekanistisk rationaleanalyse.
 - **[Blokering]** Hentning af det danske SmPC / sikkerhedsdata: advarsler, kontraindikationer og lægemiddelinteraktionsprofil.
-- **[Anbefalet]** Manuel verifikation af dansk markedsføringstilladelsestatus mod Lægemiddelstyrelse-registeret og krydshenvisning med EMA EPAR for Blincyto (EU/1/15/1047) for at korrigere det tilsyneladende datahentningshul, der viser 0 licenser.
+- **[Anbefalet]** Manuel verifikation af dansk markedsføringstilladelsestatus mod Lægemiddelstyrelse-registeret og krydshenvisning med EMA EPAR for Blincyto (EU/1/15/1047).
 - Når en komplet Evidence Pack (v5+) er tilgængelig med udfyldt `predicted_indications`, skal denne rapport genudstedes efter standardevalueringsrammen.
 
 ---
 
 > *Denne rapport genereres til forskningsformål alene og udgør ikke medicinsk rådgivning. Alle lægemiddelgenbrugelseskandidater kræver klinisk validering før eventuel terapeutisk anvendelse. Denne side inkluderer en YMYL-ansvarsfraskrivelse: information præsenteret her er foreløbig og må ikke bruges til at informere kliniske beslutningsprocesser.*
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsføres som Blincyto … gyldig i Danmark; nul-licens-resultat“ → EU-godkendelsesnummer + henvisning til oversigten | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „… datahentningshul, der viser 0 licenser“ → forudsætningen fjernet; anbefalingen bevaret | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

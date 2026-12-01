@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **5** stk.
 
 ## Opsummering
 
-Pretomanid er et tuberkulosemiddel (nitroimidazooxazin), der er markedsført i Danmark som tabletter. Den primære TxGNN-forudsigelse er **candidiasis**, men der findes **ingen kliniske forsøg** og **ingen publikationer** om denne indikation. Forudsigelsen bygger udelukkende på en videnbaseret model.
+Pretomanid er et tuberkulosemiddel (nitroimidazooxazin), der i Lægemiddelstyrelsens data findes som tabletter. Den primære TxGNN-forudsigelse er **candidiasis**, men der findes **ingen kliniske forsøg** og **ingen publikationer** om denne indikation. Forudsigelsen bygger udelukkende på en videnbaseret model.
+
+<!-- review:begin dk-lic-20261201s-pretomanid-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Pretomanid er et tuberkulosemiddel (nitroimidazooxazin), der er markedsført i Danmark som tabletter." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-pretomanid-1 -->
 
 ## Hurtigt overblik
 
@@ -127,11 +133,12 @@ Forudsigelsen om candidiasis er alene modelbaseret (L5) uden kliniske forsøg el
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: pretomanid prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1906fc9-cb3c-4e13-8a4a-da76100c1bf3) |
+| 2026-12-01 | „markedsført i Danmark som tabletter“ → „findes i Lægemiddelstyrelsens data som tabletter“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

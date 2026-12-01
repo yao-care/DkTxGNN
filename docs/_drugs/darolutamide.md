@@ -38,9 +38,15 @@ Evidensniveau: **L5** | Forudsagte indikationer: **3** stk.
 
 ## Resumé i én sætning
 
-Darolutamid er en non-steroid androgenreceptor-antagonist, der markedsføres i Danmark som NUBEQA, men de data, der er indsamlet til denne rapport, indeholder ingen tekst om den godkendte indikation.
+Darolutamid er en non-steroid androgenreceptor-antagonist, der i Lægemiddelstyrelsens data findes som NUBEQA, men de data, der er indsamlet til denne rapport, indeholder ingen tekst om den godkendte indikation.
 TxGNN-modellen forudsiger, at lægemidlet kan have effekt ved **homozygot familiær hyperkolesterolæmi**.
 Forudsigelsen er kun modelbaseret: der er **0 kliniske forsøg** og **0 publikationer**, som understøtter den.
+
+<!-- review:begin dk-lic-20261201s-darolutamide-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "der markedsføres i Danmark som NUBEQA," Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-darolutamide-1 -->
 
 ---
 
@@ -133,6 +139,19 @@ Forudsigelsen bygger udelukkende på modellen (evidensniveau L5), uden kliniske 
 | 3 | HIV-infektionssygdom | 0,9904 | L5 | Hold |
 
 For multipel endokrin neoplasi er der fundet to forsøg (NCT07795177, fase 2, endnu ikke rekrutterende; NCT03878524, fase 1, afsluttet tidligt med 2 deltagere). Begge er vurderet som kun indirekte relevante, da de handler om prostatakræft og præcisionsonkologi og ikke er specifikke for sygdommen. For HIV er der ingen kendt antiviral aktivitet og ingen understøttende data.
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsføres i Danmark som NUBEQA“ → „findes i Lægemiddelstyrelsens data som NUBEQA“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

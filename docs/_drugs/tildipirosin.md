@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **1** stk.
 
 ## Sammenfatning i en sætning
 
-Tildipirosin er et makrolid-antibiotikum, som er markedsført i Danmark som veterinærlægemiddel (Zuprevo, injektionsvæske). TxGNN-modellen forudsiger, at det kan have effekt mod **spedalskhed (leprosy)**, men der er i de data, der er indsamlet til denne rapport, **ingen kliniske forsøg og ingen publikationer**, der understøtter forudsigelsen. Den hviler udelukkende på modellens score.
+Tildipirosin er et makrolid-antibiotikum, som i Lægemiddelstyrelsens data findes som veterinærlægemiddel (Zuprevo, injektionsvæske). TxGNN-modellen forudsiger, at det kan have effekt mod **spedalskhed (leprosy)**, men der er i de data, der er indsamlet til denne rapport, **ingen kliniske forsøg og ingen publikationer**, der understøtter forudsigelsen. Den hviler udelukkende på modellens score.
+
+<!-- review:begin dk-lic-20261201s-tildipirosin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "som er markedsført i Danmark som veterinærlægemiddel (Zuprevo, injektionsvæske)." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-tildipirosin-1 -->
 
 ---
 
@@ -60,7 +66,13 @@ Bemærk: Modellen leverede en forudsigelse for spedalskhed (Lepra) med scoren 0.
 
 ## Hvorfor er forudsigelsen rimelig?
 
-Der foreligger ingen detaljerede data om virkningsmekanisme i de indsamlede data. Tildipirosin er et 16-leddet makrolid, som hæmmer bakteriel proteinsyntese ved binding til 50S-ribosomunderenheden. Det er markedsført til veterinær brug mod luftvejssygdom hos kvæg og svin.
+Der foreligger ingen detaljerede data om virkningsmekanisme i de indsamlede data. Tildipirosin er et 16-leddet makrolid, som hæmmer bakteriel proteinsyntese ved binding til 50S-ribosomunderenheden. Det anvendes veterinært mod luftvejssygdom hos kvæg og svin.
+
+<!-- review:begin dk-lic-20261201s-tildipirosin-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Det er markedsført til veterinær brug mod luftvejssygdom hos kvæg og svin." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-tildipirosin-2 -->
 
 Der er en teoretisk antibakteriel begrundelse for spedalskhed, som skyldes *Mycobacterium leprae*: Nogle makrolider, f.eks. clarithromycin, har aktivitet mod denne bakterie. Der er dog intet belæg for, at tildipirosin selv har aktivitet mod mykobakterier. Koblingen hviler derfor alene på den høje TxGNN-score.
 
@@ -93,7 +105,11 @@ Dataene indeholder 2 tilladelser til veterinærlægemidler (ATC-kode Q eller »V
 
 <!-- licenses:end -->
 
-Tilladelsen er gyldig og omfatter et enkeltstofpræparat. Produktet er et veterinærlægemiddel.
+<!-- review:begin dk-lic-20261201s-tildipirosin-3 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Tilladelsen er gyldig og omfatter et enkeltstofpræparat. Produktet er et veterinærlægemiddel." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-tildipirosin-3 -->
 
 ---
 
@@ -115,10 +131,39 @@ Forudsigelsen understøttes kun af en computermodels score (evidensniveau L5), u
 **For at komme videre kræves følgende:**
 - Data om virkningsmekanisme (MOA), f.eks. fra DrugBank
 - *In vitro*-data for aktivitet mod *M. leprae* og andre mykobakterier
-- Farmakokinetiske og toksikologiske data, der kan understøtte human anvendelse (tildipirosin er kun godkendt til dyr)
+- Farmakokinetiske og toksikologiske data, der kan understøtte human anvendelse (tildipirosin anvendes til dyr)
 - Produktresumé med advarsler og kontraindikationer fra Lægemiddelstyrelsen
-- Vurdering af administrationsvej og formulering, da kun injektionsvæske er tilgængelig
+- Vurdering af administrationsvej og formulering
 - Systematisk litteratur- og forsøgsgennemgang for at bekræfte, at der ikke findes relevante studier
+
+<!-- review:begin dk-lic-20261201s-tildipirosin-4 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "(tildipirosin er kun godkendt til dyr)" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-tildipirosin-4 -->
+
+<!-- review:begin dk-lic-20261201s-tildipirosin-5 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Vurdering af administrationsvej og formulering, da kun injektionsvæske er tilgængelig" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-tildipirosin-5 -->
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsført i Danmark som veterinærlægemiddel“ → „findes i Lægemiddelstyrelsens data som …“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „markedsført til veterinær brug“ → „anvendes veterinært“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „Tilladelsen er gyldig …“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „kun godkendt til dyr“ → „anvendes til dyr“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „da kun injektionsvæske er tilgængelig“ → forudsætningen fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

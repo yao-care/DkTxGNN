@@ -93,7 +93,13 @@ Tabellen viser den eneste markedsføringstilladelse til et humant lægemiddel me
 
 <!-- licenses:end -->
 
-Tilladelsen er gyldig og indehaves af Medtronic BioPharma B.V. Listen er komplet.
+Tilladelsen indehaves af Medtronic BioPharma B.V. Listen er komplet.
+
+<!-- review:begin dk-lic-20261201s-dibotermin_alfa-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Tilladelsen er gyldig og indehaves af Medtronic BioPharma B.V." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-dibotermin_alfa-1 -->
 
 ---
 
@@ -117,6 +123,19 @@ Forudsigelsen for esotropi bygger udelukkende på modellen (evidensniveau L5), u
 - Præklinisk eller klinisk evidens, der direkte undersøger esotropi
 - Godkendt produktresumé med advarsler og kontraindikationer
 - Vurdering af, om lokal implantation overhovedet er egnet til sygdommen
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Tilladelsen er gyldig og indehaves af …“ → „Tilladelsen indehaves af …“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

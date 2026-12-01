@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **2** stk.
 
 ## Resumé
 
-Mepivacain er et amid-type lokalanæstetikum, der markedsføres i Danmark som injektionsvæske (3 gyldige licenser ud af 3). Der foreligger ingen godkendt indikationstekst i de data, der er indsamlet til denne rapport. TxGNN-modellen (deep learning) forudsiger, at lægemidlet kan have effekt ved **gastroduodenitis** (score 0.9949), men der er **0 kliniske forsøg** og **0 relevante publikationer**, der understøtter forudsigelsen.
+Mepivacain er et amid-type lokalanæstetikum, der i Lægemiddelstyrelsens data findes som injektionsvæske. Der foreligger ingen godkendt indikationstekst i de data, der er indsamlet til denne rapport. TxGNN-modellen (deep learning) forudsiger, at lægemidlet kan have effekt ved **gastroduodenitis** (score 0.9949), men der er **0 kliniske forsøg** og **0 relevante publikationer**, der understøtter forudsigelsen.
+
+<!-- review:begin dk-lic-20261201s-mepivacaine-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "der markedsføres i Danmark som injektionsvæske (3 gyldige licenser ud af 3)." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-mepivacaine-1 -->
 
 ---
 
@@ -154,6 +160,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-12 | Enkeltstof/kombination rettet | Rettet (revideret 2026-11-24; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „markedsføres … (3 gyldige ud af 3)“ → „findes i Lægemiddelstyrelsens data som injektionsvæske“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

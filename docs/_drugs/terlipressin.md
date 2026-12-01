@@ -38,8 +38,14 @@ Evidensniveau: **L5** | Forudsagte indikationer: **7** stk.
 
 ## Resumé
 
-Terlipressin er et syntetisk analogt lysin-vasopressin (en V1-receptor-præfererende prodrug), der er markedsført i Danmark som Glypressin injektionsvæske. Det oprindelige godkendte indikationsområde fremgår ikke af de data, der er indsamlet til denne rapport.
+Terlipressin er et syntetisk analogt lysin-vasopressin (en V1-receptor-præfererende prodrug), der i Lægemiddelstyrelsens data findes som Glypressin injektionsvæske. Det oprindelige godkendte indikationsområde fremgår ikke af de data, der er indsamlet til denne rapport.
 TxGNN-modellen forudsiger, at lægemidlet kan have effekt ved **pulmonal hypertension** (den bedst underbyggede af de forudsagte indikationer), men der er **ingen registrerede kliniske forsøg** og **20 publikationer**, hvoraf kun få er direkte relevante, og de er overvejende små hæmodynamiske studier og case-rapporter.
+
+<!-- review:begin dk-lic-20261201s-terlipressin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Terlipressin er et syntetisk analogt lysin-vasopressin (en V1-receptor-præfererende prodrug), der er markedsført i Danmark som Glypressin injektionsvæske." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-terlipressin-1 -->
 
 Bemærk: Den højest rangerede forudsigelse i modellen er åbenvinklet glaukom (score 0,9978), men den har hverken forsøg eller litteratur bag sig. Denne rapport fokuserer derfor på pulmonal hypertension som den eneste forudsagte indikation med litteraturgrundlag.
 
@@ -137,11 +143,12 @@ Evidensen for pulmonal hypertension består af små hæmodynamiske studier og ca
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Terlivaz (terlipressin) prescribing information, Keenova Hospital Products Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3a35b86c-f451-4fac-8499-43019e4da354) |
+| 2026-12-01 | „markedsført i Danmark som Glypressin“ → „findes i Lægemiddelstyrelsens data som Glypressin“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

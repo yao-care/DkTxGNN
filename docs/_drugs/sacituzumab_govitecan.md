@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **4** stk.
 
 ## Resumé i én sætning
 
-Sacituzumab govitecan er et Trop-2-rettet antistof-lægemiddelkonjugat (ADC) med den cytotoksiske topoisomerase I-hæmmer SN-38 som nyttelast, og det markedsføres i Danmark som Trodelvy. TxGNN-modellen forudsiger, at det kan være virksomt mod **lægemiddelinduceret osteoporose**, men der er **0 kliniske forsøg** og **0 publikationer**, der understøtter dette. Forudsigelsen er udelukkende beregningsbaseret.
+Sacituzumab govitecan er et Trop-2-rettet antistof-lægemiddelkonjugat (ADC) med den cytotoksiske topoisomerase I-hæmmer SN-38 som nyttelast, og det findes i Lægemiddelstyrelsens data som Trodelvy. TxGNN-modellen forudsiger, at det kan være virksomt mod **lægemiddelinduceret osteoporose**, men der er **0 kliniske forsøg** og **0 publikationer**, der understøtter dette. Forudsigelsen er udelukkende beregningsbaseret.
+
+<!-- review:begin dk-lic-20261201s-sacituzumab_govitecan-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "og det markedsføres i Danmark som Trodelvy." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-sacituzumab_govitecan-1 -->
 
 ---
 
@@ -156,11 +162,12 @@ Forudsigelsen bygger kun på en modelscore uden kliniske forsøg, litteratur ell
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Trodelvy (sacituzumab govitecan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d) |
+| 2026-12-01 | „markedsføres i Danmark som Trodelvy“ → „findes i Lægemiddelstyrelsens data som Trodelvy“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

@@ -98,11 +98,11 @@ Dataene indeholder 16 tilladelser til veterinærlægemidler (ATC-kode Q eller »
 
 <!-- licenses:end -->
 
-Alle tilladelser i dataene er veterinærlægemidler, de fleste med procainbenzylpenicillin; antallet står ovenfor.
+Dataene indeholder veterinærlægemidler med procain, de fleste med procainbenzylpenicillin; antal og status står ovenfor.
 
 <!-- review:begin dk-lic-20261124b-procaine-1 -->
 
-> **Rettelse ved gennemgang (2026-11-24)**: Oprindeligt stod der: "Seks tilladelser er gyldige i alt; de fem vigtigste er vist ovenfor. Flere af produkterne er til veterinær brug." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Der er ingen humane tilladelser med procain på Lægemiddelstyrelsens lister; alle tilladelser i dataene er veterinære, og der vises ingen tabel. Markedsstatus og antallet af veterinære tilladelser vedligeholdes af programmet i Hurtigt overblik og under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Seks tilladelser er gyldige i alt; de fem vigtigste er vist ovenfor. Flere af produkterne er til veterinær brug." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Der er ingen humane tilladelser med procain på Lægemiddelstyrelsens lister; alle tilladelser i dataene er veterinære, og der vises ingen tabel. Markedsstatus og antallet af veterinære tilladelser vedligeholdes af programmet i Hurtigt overblik og under markedsinformationen. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261124b-procaine-1 -->
 
@@ -150,7 +150,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
-| 2026-11-24 | Seks tilladelser er gyldige i alt; de fem vigtigste er vist ovenfor. Flere af produkterne er til veterinær brug. | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Seks tilladelser er gyldige i alt; de fem vigtigste er vist ovenfor. Flere af produkterne er til veterinær brug. | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

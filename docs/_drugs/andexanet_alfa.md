@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **4** stk.
 
 ## Resumé i én sætning
 
-Andexanet alfa er et rekombinant lægemiddel, som er markedsført i Danmark under navnet Ondexxya. Det bruges til at neutralisere virkningen af faktor Xa-hæmmende blodfortyndende midler. TxGNN-modellen forudsiger, at det kan have effekt ved **Glanzmanns trombasteni**, men der foreligger **0 kliniske forsøg** og **0 publikationer** for denne indikation. Forudsigelsen er derfor udelukkende modelbaseret.
+Andexanet alfa er et rekombinant lægemiddel, som i Lægemiddelstyrelsens data findes under navnet Ondexxya. Det bruges til at neutralisere virkningen af faktor Xa-hæmmende blodfortyndende midler. TxGNN-modellen forudsiger, at det kan have effekt ved **Glanzmanns trombasteni**, men der foreligger **0 kliniske forsøg** og **0 publikationer** for denne indikation. Forudsigelsen er derfor udelukkende modelbaseret.
+
+<!-- review:begin dk-lic-20261201s-andexanet_alfa-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Andexanet alfa er et rekombinant lægemiddel, som er markedsført i Danmark under navnet Ondexxya." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-andexanet_alfa-1 -->
 
 ---
 
@@ -131,11 +137,12 @@ Forudsigelsen for Glanzmanns trombasteni er udelukkende modelbaseret (L5) uden k
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Andexxa (andexanet alfa) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c) |
+| 2026-12-01 | „markedsført i Danmark som Ondexxya“ → „findes i Lægemiddelstyrelsens data som Ondexxya“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

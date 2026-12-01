@@ -80,7 +80,13 @@ Tabellen viser den eneste markedsføringstilladelse til et humant lægemiddel me
 
 <!-- licenses:end -->
 
-Den ene tilladelse er gyldig og omfatter et enkeltstofpræparat.
+Pro-Epanutin i tabellen ovenfor er et enkeltstofpræparat.
+
+<!-- review:begin dk-lic-20261201s-fosphenytoin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Den ene tilladelse er gyldig og omfatter et enkeltstofpræparat." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-fosphenytoin-1 -->
 
 ## Sikkerhedsovervejelser
 
@@ -100,6 +106,18 @@ Forudsigelsen for konjunktivitis bygger udelukkende på modellen (L5) uden klini
 - Prækliniske eller kliniske data, der direkte undersøger fosphenytoin eller phenytoin ved konjunktivitis
 - Vurdering af administrationsvej og sikkerhedsprofil i forhold til tilstandens sværhedsgrad
 - Detaljerede data om virkningsmekanisme samt advarsler og kontraindikationer fra produktresuméet
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Den ene tilladelse er gyldig …“ → „Pro-Epanutin er et enkeltstofpræparat“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

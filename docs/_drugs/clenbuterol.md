@@ -105,7 +105,13 @@ Der foreligger ikke data om advarsler og kontraindikationer. Se det godkendte pr
 **Beslutning: Hold**
 
 **Begrundelse:**
-Forudsigelsen understøttes kun af en høj TxGNN-score uden kliniske forsøg, litteratur eller en dokumenteret virkningsmekanisme. Virkningsretningen er uklar, da beta-blokkere, ikke beta-agonister, anvendes til migræneprofylakse. Det eneste danske præparat ser ud til at være til veterinær brug.
+Forudsigelsen understøttes kun af en høj TxGNN-score uden kliniske forsøg, litteratur eller en dokumenteret virkningsmekanisme. Virkningsretningen er uklar, da beta-blokkere, ikke beta-agonister, anvendes til migræneprofylakse. Lægemiddelstyrelsens data indeholder veterinære clenbuterolpræparater (se markedsinformationen).
+
+<!-- review:begin dk-lic-20261201s-clenbuterol-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Det eneste danske præparat ser ud til at være til veterinær brug." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-clenbuterol-1 -->
 
 **For at komme videre kræves følgende:**
 - Hent og gennemgå produktresuméet for advarsler og kontraindikationer (blokerende datamangel for sikkerhedsscreening)
@@ -113,6 +119,19 @@ Forudsigelsen understøttes kun af en høj TxGNN-score uden kliniske forsøg, li
 - Afklar clenbuterols originale indikation og om humane lægemidler er tilgængelige
 - Gennemfør en systematisk litteratursøgning om beta-2-agonister og migræne, herunder kardiovaskulær sikkerhed
 - Vurdér administrationsvej og lægemiddelform i forhold til en human migræneindikation
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Det eneste danske præparat er veterinært“ → „dataene indeholder veterinære præparater“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

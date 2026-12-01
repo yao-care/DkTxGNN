@@ -82,11 +82,11 @@ Der foreligger på nuværende tidspunkt ingen relateret litteratur for cauda equ
 
 ## Information om det danske marked
 
-Tyrosin indgår i mange gyldige markedsføringstilladelser (alle kombinationspræparater, ingen annullerede). Godkendelsesteksterne for indikationerne er ikke tilgængelige i de indsamlede data. Der vises de fem første:
+Tyrosin indgår i mange gyldige markedsføringstilladelser (alle kombinationspræparater; status står i Hurtigt overblik og i tabellen nedenfor). Godkendelsesteksterne for indikationerne er ikke tilgængelige i de indsamlede data. Der vises de fem første:
 
 <!-- review:begin dk-lic-20261112-tyrosine-1 -->
 
-> **Rettelse ved gennemgang (2026-11-12)**: Oprindeligt stod der: "(alle enkeltstofspræparater, ingen annullerede)" Ifølge Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05, feltet AktiveSubstanser): Alle 20 registrerede produkter med tyrosin er kombinationspræparater. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "(alle enkeltstofspræparater, ingen annullerede)" Ifølge Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05, feltet AktiveSubstanser): Alle 20 registrerede produkter med tyrosin er kombinationspræparater. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261112-tyrosine-1 -->
 
@@ -142,7 +142,7 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
-| 2026-11-12 | Enkeltstof/kombination rettet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Enkeltstof/kombination rettet | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 | 2026-11-24 | Tyrosin indgår i 20 gyldige markedsføringstilladelser | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->

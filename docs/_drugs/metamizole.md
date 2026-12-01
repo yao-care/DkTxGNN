@@ -105,7 +105,11 @@ Dataene indeholder 4 tilladelser til veterinærlægemidler (ATC-kode Q eller »V
 
 <!-- licenses:end -->
 
-Begge er veterinære præparater (VetViva Richter GmbH), og der er ingen godkendte humane præparater i de tilgængelige data.
+<!-- review:begin dk-lic-20261201s-metamizole-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Begge er veterinære præparater (VetViva Richter GmbH), og der er ingen godkendte humane præparater i de tilgængelige data." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-metamizole-1 -->
 
 ---
 
@@ -122,13 +126,33 @@ Se i øvrigt det godkendte produktresumé (SmPC) for sikkerhedsinformation.
 **Beslutning: Hold**
 
 **Begrundelse:**
-Forudsigelsen om reumatoid artritis bygger alene på modelscoren; der er ingen kliniske forsøg og ingen effektdata, og litteraturen peger primært på sikkerhedsproblemer (agranulocytose sammen med methotrexat). Desuden er stoffet i Danmark kun godkendt til veterinær brug.
+Forudsigelsen om reumatoid artritis bygger alene på modelscoren; der er ingen kliniske forsøg og ingen effektdata, og litteraturen peger primært på sikkerhedsproblemer (agranulocytose sammen med methotrexat). Desuden indgår stoffet i Lægemiddelstyrelsens data som veterinærlægemiddel.
+
+<!-- review:begin dk-lic-20261201s-metamizole-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Desuden er stoffet i Danmark kun godkendt til veterinær brug." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-metamizole-2 -->
 
 **For at komme videre kræves:**
 - Data om virkningsmekanisme (f.eks. fra DrugBank)
 - Produktresumé med advarsler og kontraindikationer (blokerende datamangel for sikkerhedsscreening)
 - Kontrollerede kliniske studier af effekt og sikkerhed ved reumatoid artritis, herunder vurdering af agranulocytoserisiko ved samtidig methotrexat
 - Overvej at prioritere **akut migræne** som et mere velunderbygget forskningsspørgsmål (L3), med vægtning af agranulocytoserisiko og risiko for medicinoverforbrugshovedpine
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Begge er veterinære; ingen humane præparater“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „i Danmark kun godkendt til veterinær brug“ → „indgår i dataene som veterinærlægemiddel“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

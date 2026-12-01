@@ -38,8 +38,14 @@ Evidensniveau: **L5** | Forudsagte indikationer: **1** stk.
 
 ## Resumé
 
-Sulfadoxin er et langtidsvirkende sulfonamid, der anvendes som antimikrobielt middel (typisk sammen med pyrimethamin mod malaria). I Danmark er det kun registreret i et dyrelægemiddel (Borgal Vet.).
+Sulfadoxin er et langtidsvirkende sulfonamid, der anvendes som antimikrobielt middel (typisk sammen med pyrimethamin mod malaria). I Lægemiddelstyrelsens data indgår det i dyrelægemidler (bl.a. Borgal Vet.).
 TxGNN-modellen forudsiger, at det kan være effektivt mod **urinsyregigt (gout)**, men der er **0 kliniske forsøg** og **0 publikationer**, som understøtter denne retning. Forudsigelsen bygger udelukkende på modellen.
+
+<!-- review:begin dk-lic-20261201s-sulfadoxine-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "I Danmark er det kun registreret i et dyrelægemiddel (Borgal Vet.)." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-sulfadoxine-1 -->
 
 ---
 
@@ -114,8 +120,28 @@ Forudsigelsen er alene baseret på TxGNN-modellen (deep learning) (evidensniveau
 - Data om virkningsmekanisme (MOA), f.eks. fra DrugBank
 - Produktresumé med advarsler og kontraindikationer (blokerende hul for sikkerhedsscreening)
 - Præklinisk eller mekanistisk evidens for en effekt på urinsyreniveau eller gigtinflammation
-- Vurdering af administrationsvej og lægemiddelform, da det eneste danske produkt er et dyrelægemiddel til injektion
+- Vurdering af administrationsvej og lægemiddelform
 - Sammenligning med eksisterende, veldokumenterede gigtbehandlinger
+
+<!-- review:begin dk-lic-20261201s-sulfadoxine-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Vurdering af administrationsvej og lægemiddelform, da det eneste danske produkt er et dyrelægemiddel til injektion" Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-sulfadoxine-2 -->
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „kun registreret i et dyrelægemiddel“ → „indgår i dyrelægemidler“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „da det eneste danske produkt er et dyrelægemiddel“ → forudsætningen fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

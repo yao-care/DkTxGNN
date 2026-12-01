@@ -100,7 +100,13 @@ Se i øvrigt det godkendte produktresumé (SmPC) for fuldstændige oplysninger o
 **Beslutning: Fortsæt med sikkerhedsforanstaltninger**
 
 **Begrundelse:**
-Der foreligger randomiserede, dobbeltblindede sammenligninger med indometacin ved leddegigt (evidensniveau L2), og mekanismen er biologisk plausibel. Studierne er dog små og gamle (1980'erne), viser symptomlindring frem for sygdomsmodifikation, og det eneste markedsførte danske produkt er et veterinærpræparat.
+Der foreligger randomiserede, dobbeltblindede sammenligninger med indometacin ved leddegigt (evidensniveau L2), og mekanismen er biologisk plausibel. Studierne er dog små og gamle (1980'erne) og viser symptomlindring frem for sygdomsmodifikation; carprofen findes i Lægemiddelstyrelsens data som veterinærpræparat (se markedsinformationen).
+
+<!-- review:begin dk-lic-20261201s-carprofen-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Studierne er dog små og gamle (1980'erne), viser symptomlindring frem for sygdomsmodifikation, og det eneste markedsførte danske produkt er et veterinærpræparat." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-carprofen-1 -->
 
 **For at komme videre kræves:**
 - Data om virkningsmekanisme og produktresumé med advarsler og kontraindikationer
@@ -111,11 +117,12 @@ Der foreligger randomiserede, dobbeltblindede sammenligninger med indometacin ve
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde (revideret 2026-11-20; tidligere version gemt i loggen) | [ChEMBL CHEMBL1316 (carprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1316) |
+| 2026-12-01 | „det eneste markedsførte danske produkt er veterinært“ → „findes i dataene som veterinærpræparat“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

@@ -86,7 +86,11 @@ Dataene indeholder 2 tilladelser til veterinærlægemidler (ATC-kode Q eller »V
 
 <!-- licenses:end -->
 
-Begge tilladelser er nationale og gyldige. Ud fra produktnavn, producent og lægemiddelform ser de ud til at være veterinærlægemidler. Der er derfor ikke identificeret et humant præparat med spectinomycin på det danske marked i de data, der er sammenstillet til denne rapport.
+<!-- review:begin dk-lic-20261201s-spectinomycin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Begge tilladelser er nationale og gyldige. Ud fra produktnavn, producent og lægemiddelform ser de ud til at være veterinærlægemidler. Der er derfor ikke identificeret et humant præparat med spectinomycin på det danske marked i de data, der er sammenstillet til denne rapport." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-spectinomycin-1 -->
 
 ---
 
@@ -121,6 +125,19 @@ Evidensen er hovedsageligt ældre, og brugen er begrænset af tilgængelighed og
 - Dokumentation for en mulig bakteriel ætiologi ved sygdom i ligamentum latum uteri, før en klinisk undersøgelse overvejes
 - Afklaring af, om et humant spectinomycinpræparat er tilgængeligt i Danmark, da de nuværende tilladelser ser ud til at gælde veterinærlægemidler
 - Overvejelse af, om uretral sygdom (gonokok- og *M. genitalium*-uretritis) bør vurderes som et særskilt forskningsspørgsmål
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Begge tilladelser er gyldige … intet humant præparat“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

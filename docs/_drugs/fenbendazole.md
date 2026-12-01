@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **10** stk.
 
 ## Opsummering i en sætning
 
-Fenbendazol er et benzimidazol-ormemiddel, som i Danmark er markedsført som oralt pulver (Curofen). Det er ikke angivet noget godkendt humant indikationsområde i de data, der er indsamlet til denne rapport. TxGNN-modellen forudsiger, at stoffet kan have effekt på **urinblærekarcinom**, men der findes **ingen registrerede kliniske forsøg** og kun **2 direkte relevante prækliniske publikationer** (af i alt 3 fundne, for den nært beslægtede betegnelse "urinblæreneoplasme").
+Fenbendazol er et benzimidazol-ormemiddel, som i Lægemiddelstyrelsens data findes som dyrelægemiddel (bl.a. oralt pulver, Curofen). Det er ikke angivet noget godkendt humant indikationsområde i de data, der er indsamlet til denne rapport. TxGNN-modellen forudsiger, at stoffet kan have effekt på **urinblærekarcinom**, men der findes **ingen registrerede kliniske forsøg** og kun **2 direkte relevante prækliniske publikationer** (af i alt 3 fundne, for den nært beslægtede betegnelse "urinblæreneoplasme").
+
+<!-- review:begin dk-lic-20261201s-fenbendazole-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "som i Danmark er markedsført som oralt pulver (Curofen)." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-fenbendazole-2 -->
 
 ---
 
@@ -100,7 +106,13 @@ Dataene indeholder 12 tilladelser til veterinærlægemidler (ATC-kode Q eller »
 
 Der foreligger ingen data om advarsler, kontraindikationer eller lægemiddelinteraktioner i de indsamlede data (interaktionssøgning gav ingen fund). Se det godkendte produktresumé (SmPC) for sikkerhedsoplysninger.
 
-Bemærk, at det eneste danske produkt er en dyrelægemiddel-formulering (oralt pulver); sikkerheden ved human brug er ikke belyst i de foreliggende data.
+Bemærk, at Lægemiddelstyrelsens data indeholder fenbendazol som dyrelægemiddel (bl.a. oralt pulver); sikkerheden ved human brug er ikke belyst i de foreliggende data.
+
+<!-- review:begin dk-lic-20261201s-fenbendazole-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Bemærk, at det eneste danske produkt er en dyrelægemiddel-formulering (oralt pulver); sikkerheden ved human brug er ikke belyst i de foreliggende data." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-fenbendazole-1 -->
 
 ---
 
@@ -117,6 +129,20 @@ Den primære forudsigelse (urinblærekarcinom) bygger udelukkende på en modelsc
 - Gennemgang af fuldtekster for de prækliniske studier og bekræftelse af, at de er relevante for urinblærekarcinom
 - Vurdering af administrationsvej (intravesikal vs. oral) og humane toksikologidata
 - Egnede prækliniske modeller og eventuelt tidlige kliniske studier (fase 1) før videre vurdering
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „det eneste danske produkt er dyrelægemiddel“ → „dataene indeholder fenbendazol som dyrelægemiddel“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „markedsført i Danmark som oralt pulver“ → „findes som dyrelægemiddel (bl.a. oralt pulver)“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

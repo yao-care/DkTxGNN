@@ -92,10 +92,28 @@ Der er ingen sikkerhedsdata tilgængelig i denne evidenspakke. Alle felter under
 
 **Beslutning: Afvent**
 
-**Begrundelse:**
-Ingen markedsføringstilladelser er registreret for Gallium hos Lægemiddelstyrelsen. Lægemidlet er ikke i øjeblikket tilgængeligt på det danske marked i nogen form.
+<!-- review:begin dk-lic-20261201s-gallium-2 -->
 
-Evidenspakken for Gallium er ikke brugbar i sin nuværende form — det forudsagte indikations array er tomt, ingen regulatorisk godkendelse eksisterer i Danmark, og alle sikkerhedsfelter mangler. Der er ingen TxGNN-output til vurdering, og ingen evidensbasis (kliniske forsøg eller litteratur) var knyttet til nogen indikation.
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Lægemidlet er ikke i øjeblikket tilgængeligt på det danske marked i nogen form." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-gallium-2 -->
+
+**Begrundelse:**
+Status for markedsføringstilladelser til gallium står i Hurtig oversigt og under markedsinformationen.
+
+<!-- review:begin dk-lic-20261201s-gallium-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Ingen markedsføringstilladelser er registreret for Gallium hos Lægemiddelstyrelsen." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-gallium-1 -->
+
+Evidenspakken for Gallium er ikke brugbar i sin nuværende form — det forudsagte indikations array er tomt, og alle sikkerhedsfelter mangler. Der er ingen TxGNN-output til vurdering, og ingen evidensbasis (kliniske forsøg eller litteratur) var knyttet til nogen indikation.
+
+<!-- review:begin dk-lic-20261201s-gallium-3 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Evidenspakken for Gallium er ikke brugbar i sin nuværende form — det forudsagte indikations array er tomt, ingen regulatorisk godkendelse eksisterer i Danmark, og alle sikkerhedsfelter mangler." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-gallium-3 -->
 
 **For at fortsætte er følgende nødvendigt:**
 
@@ -104,6 +122,20 @@ Evidenspakken for Gallium er ikke brugbar i sin nuværende form — det forudsag
 3. **Hent sikkerhedsdata (DG001)** — indhent advarsler og kontraindikationer fra det relevante produktresumé eller tilsvarende kilde; for EU-brug skal EMA's produktdatabase tjekkes.
 4. **Bekræft lægemiddelidentitet** — "GALLIUM" er tvetydigt (element vs. specifik salt såsom gallium nitrat, gallium maltolat, gallium citrat). Kandidat-ID'et skal specificere den nøjagtige forbindelse og saltform, før nogen vurdering kan fortsætte.
 5. **Kontroller EMA/nationale godkendelsesdatabaser** — bekræft, hvorvidt nogen galliumforbindelse har en centraliseret eller gensidigt anerkendt godkendelse, der er gyldig i Danmark.
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Ingen markedsføringstilladelser registreret“ → henvisning til oversigten | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „ikke tilgængeligt på det danske marked“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „ingen regulatorisk godkendelse eksisterer i Danmark“ → leddet fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

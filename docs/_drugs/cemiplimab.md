@@ -38,9 +38,15 @@ Evidensniveau: **L5** | Forudsagte indikationer: **5** stk.
 
 ## Opsummering
 
-Cemiplimab er et antistof, der blokerer PD-1, og som markedsføres i Danmark under navnet Libtayo.
+Cemiplimab er et antistof, der blokerer PD-1, og som i Lægemiddelstyrelsens data findes under navnet Libtayo.
 TxGNN-modellen forudsiger, at lægemidlet kan have effekt mod **adenoskvamøst karcinom i galdeblæren (gallbladder adenosquamous carcinoma)**.
 Der er dog **ingen kliniske forsøg og ingen publikationer** i de data, der er indsamlet til denne rapport, så forudsigelsen står alene på modellen.
+
+<!-- review:begin dk-lic-20261201s-cemiplimab-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "og som markedsføres i Danmark under navnet Libtayo." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-cemiplimab-1 -->
 
 ## Hurtigt overblik
 
@@ -80,7 +86,13 @@ Tabellen viser den eneste markedsføringstilladelse til et humant lægemiddel me
 
 <!-- licenses:end -->
 
-Libtayo markedsføres af Regeneron Ireland Designated Activity Company og har gyldig tilladelse. Lægemidlet gives som infusion.
+Indehaver af tilladelsen til Libtayo er Regeneron Ireland Designated Activity Company. Lægemidlet gives som infusion.
+
+<!-- review:begin dk-lic-20261201s-cemiplimab-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Libtayo markedsføres af Regeneron Ireland Designated Activity Company og har gyldig tilladelse." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-cemiplimab-2 -->
 
 ## Cytotoksicitet
 
@@ -127,11 +139,13 @@ Forudsigelsen har en meget høj modelscore (0,9999), men der findes ingen klinis
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Libtayo (cemiplimab-rwlc) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4347ae1f-d397-4f18-8b70-03897e1c054a) |
+| 2026-12-01 | „markedsføres i Danmark som Libtayo“ → „findes i Lægemiddelstyrelsens data som Libtayo“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „… har gyldig tilladelse“ → kun indehaveren | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

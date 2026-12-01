@@ -101,7 +101,11 @@ Dataene indeholder 1 tilladelse til et veterinærlægemiddel (ATC-kode Q eller �
 
 <!-- licenses:end -->
 
-Bemærk: Det eneste godkendte produkt, Prilium Vet. (Vetoquinol S.A.), er et veterinærlægemiddel. Der er i de indsamlede data ikke fundet en markedsføringstilladelse til human anvendelse i Danmark.
+<!-- review:begin dk-lic-20261201s-imidapril-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Bemærk: Det eneste godkendte produkt, Prilium Vet. (Vetoquinol S.A.), er et veterinærlægemiddel. Der er i de indsamlede data ikke fundet en markedsføringstilladelse til human anvendelse i Danmark." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-imidapril-2 -->
 
 ---
 
@@ -119,7 +123,13 @@ Se i øvrigt det godkendte produktresumé (SmPC) for yderligere sikkerhedsinform
 **Beslutning: Hold**
 
 **Begrundelse:**
-Forudsigelsen hviler udelukkende på en modelscore og generel klasseviden (evidensniveau L5), uden kliniske forsøg eller publikationer. Mekanismen er svag for pulmonal hypertension ved lungesygdom, og det eneste danske produkt er et veterinærlægemiddel.
+Forudsigelsen hviler udelukkende på en modelscore og generel klasseviden (evidensniveau L5), uden kliniske forsøg eller publikationer. Mekanismen er svag for pulmonal hypertension ved lungesygdom, og Lægemiddelstyrelsens data indeholder imidapril som veterinærlægemiddel.
+
+<!-- review:begin dk-lic-20261201s-imidapril-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Mekanismen er svag for pulmonal hypertension ved lungesygdom, og det eneste danske produkt er et veterinærlægemiddel." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-imidapril-1 -->
 
 **For at komme videre kræves følgende:**
 - Data om virkningsmekanisme (MOA) fra DrugBank
@@ -132,11 +142,13 @@ Forudsigelsen hviler udelukkende på en modelscore og generel klasseviden (evide
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde (revideret 2026-11-20; tidligere version gemt i loggen) | [ChEMBL CHEMBL317094 (imidapril): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL317094) |
+| 2026-12-01 | „det eneste danske produkt er veterinært“ → „dataene indeholder imidapril som veterinærlægemiddel“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „eneste godkendte produkt … ingen human tilladelse“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

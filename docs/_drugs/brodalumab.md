@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **10** stk.
 
 ## Resumé i én sætning
 
-Brodalumab er et lægemiddel, der er markedsført i Danmark under navnet Kyntheum, men de data, der er indsamlet til denne rapport, indeholder ingen godkendt indikationstekst. TxGNN-modellen forudsiger, at lægemidlet kan have effekt mod **strongyloidiasis**, men der er **0 kliniske forsøg** og **0 publikationer** om netop denne sygdom, så forudsigelsen er rent beregningsbaseret.
+Brodalumab er et lægemiddel, der i Lægemiddelstyrelsens data findes under navnet Kyntheum, men den godkendte indikationstekst indgår ikke i de data, der er indsamlet til denne rapport. TxGNN-modellen forudsiger, at lægemidlet kan have effekt mod **strongyloidiasis**, men der er **0 kliniske forsøg** og **0 publikationer** om netop denne sygdom, så forudsigelsen er rent beregningsbaseret.
+
+<!-- review:begin dk-lic-20261201s-brodalumab-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Brodalumab er et lægemiddel, der er markedsført i Danmark under navnet Kyntheum, men de data, der er indsamlet til denne rapport, indeholder ingen godkendt indikationstekst." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-brodalumab-1 -->
 
 ---
 
@@ -90,7 +96,11 @@ Tabellen viser den eneste markedsføringstilladelse til et humant lægemiddel me
 
 <!-- licenses:end -->
 
-Der er tale om 1 gyldig tilladelse til et enkeltstofpræparat.
+<!-- review:begin dk-lic-20261201s-brodalumab-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Der er tale om 1 gyldig tilladelse til et enkeltstofpræparat." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-brodalumab-2 -->
 
 ---
 
@@ -132,6 +142,20 @@ Ingen af de øvrige forudsigelser har kliniske forsøg. Alle har anbefalingen Ho
 | 9–10 | Episcleritis periodica fugax og nodulær episcleritis | 0,9976 | L5 | Ofte selvbegrænsende; ugunstig nytte-risiko-balance for et biologisk lægemiddel. |
 
 Bemærk: Rang 2 (øjensygdom) er i grundlaget angivet som L4, men da ingen af de citerede studier direkte undersøger brodalumab ved øjensygdom, er evidensniveauet her sat til L5.
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsført i Danmark som Kyntheum“ → „findes i Lægemiddelstyrelsens data som Kyntheum“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „1 gyldig tilladelse“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

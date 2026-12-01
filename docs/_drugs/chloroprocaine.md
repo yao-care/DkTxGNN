@@ -38,8 +38,14 @@ Evidensniveau: **L4** | Forudsagte indikationer: **1** stk.
 
 ## Resumé
 
-Chloroprocain er et lokalanæstetikum af estertypen. Det er markedsført i Danmark som injektionsvæske (Ampres), men den godkendte indikationstekst er ikke tilgængelig i de data, der er indsamlet til denne rapport.
+Chloroprocain er et lokalanæstetikum af estertypen. Det findes i Lægemiddelstyrelsens data som injektionsvæske (Ampres), men den godkendte indikationstekst er ikke tilgængelig i de data, der er indsamlet til denne rapport.
 TxGNN-modellen (deep learning) forudsiger en mulig effekt ved **cauda equina-syndrom** (score 0,9901), men der er **ingen registrerede kliniske forsøg** og kun **4 publikationer**, som ikke understøtter en terapeutisk effekt. Litteraturen beskriver tværtimod cauda equina-syndrom som en kendt **komplikation** ved spinal- og epidural anæstesi med lokalanæstetika, herunder chloroprocain.
+
+<!-- review:begin dk-lic-20261201s-chloroprocaine-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Det er markedsført i Danmark som injektionsvæske (Ampres), men den godkendte indikationstekst er ikke tilgængelig i de data, der er indsamlet til denne rapport." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-chloroprocaine-1 -->
 
 ---
 
@@ -127,11 +133,12 @@ Forudsigelsen hviler alene på modellen (evidensniveau L4), uden kliniske forsø
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Nesacaine (chloroprocaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a844e68a-1462-40e4-be5e-f56214906eb9) |
+| 2026-12-01 | „markedsført i Danmark som injektionsvæske“ → „findes i Lægemiddelstyrelsens data som injektionsvæske“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

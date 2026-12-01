@@ -38,9 +38,15 @@ Evidensniveau: **L5** | Forudsagte indikationer: **8** stk.
 
 ## Resumé i én sætning
 
-Vestronidase alfa er en rekombinant human beta-glucuronidase (enzymerstatningsterapi), som i viden­grafen er registreret med relation til mucopolysaccharidose (MPS), og som i Danmark er markedsført som Mepsevii.
+Vestronidase alfa er en rekombinant human beta-glucuronidase (enzymerstatningsterapi), som i viden­grafen er registreret med relation til mucopolysaccharidose (MPS), og som i Lægemiddelstyrelsens data findes som Mepsevii.
 TxGNN-modellen forudsiger, at lægemidlet kan have effekt ved **Scheie syndrom**, men der er **ingen kliniske forsøg** og **ingen publikationer** om netop denne sygdom i de data, der er sammenstillet til rapporten.
 Forudsigelsen er derfor udelukkende modelbaseret.
+
+<!-- review:begin dk-lic-20261201s-vestronidase_alfa-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Vestronidase alfa er en rekombinant human beta-glucuronidase (enzymerstatningsterapi), som i viden­grafen er registreret med relation til mucopolysaccharidose (MPS), og som i Danmark er markedsført som Mepsevii." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-vestronidase_alfa-1 -->
 
 ---
 
@@ -111,6 +117,19 @@ Forudsigelsen for Scheie syndrom bygger udelukkende på modellen. Der er hverken
 - Gennemgang af produktresuméet for godkendt indikation, advarsler, kontraindikationer og interaktioner
 - Data om virkningsmekanisme for lægemidlet
 - Vurdering af, om andre forudsagte sygdomme (fx Hurler syndrom, hvor et fase 1-forsøg om prænatal enzymerstatning endnu ikke er bekræftet at involvere dette lægemiddel) er mere oplagte at undersøge
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsført i Danmark som Mepsevii“ → „findes i Lægemiddelstyrelsens data som Mepsevii“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

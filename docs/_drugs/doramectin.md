@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **1** stk.
 
 ## Resumé i én sætning
 
-Doramectin er et antiparasitært middel af avermectin-klassen, som i Danmark er godkendt som dyrelægemiddel (Dectomax, pour-on-opløsning). TxGNN-modellen (deep learning) forudsiger, at stoffet kan have effekt mod **insomni** (score 0,9922), men der findes **ingen kliniske forsøg** og **ingen publikationer** direkte om søvnløshed.
+Doramectin er et antiparasitært middel af avermectin-klassen, som i Lægemiddelstyrelsens data findes som dyrelægemiddel (Dectomax, pour-on-opløsning). TxGNN-modellen (deep learning) forudsiger, at stoffet kan have effekt mod **insomni** (score 0,9922), men der findes **ingen kliniske forsøg** og **ingen publikationer** direkte om søvnløshed.
+
+<!-- review:begin dk-lic-20261201s-doramectin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Doramectin er et antiparasitært middel af avermectin-klassen, som i Danmark er godkendt som dyrelægemiddel (Dectomax, pour-on-opløsning)." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-doramectin-1 -->
 
 ---
 
@@ -116,6 +122,19 @@ Forudsigelsen for insomni bygger udelukkende på modellen (L5), uden kliniske fo
 - Vurdering af neurotoksicitetsmargener ved CNS-aktive doser
 - Vurdering af, om en human formulering og administrationsvej er mulig, da det nuværende produkt er et veterinært pour-on-præparat
 - Sammenlægning af overlappende forudsigelser (insomni/søvnforstyrrelse og angst/angstlidelse) til videre vurdering
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „i Danmark godkendt som dyrelægemiddel“ → „findes i Lægemiddelstyrelsens data som dyrelægemiddel“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

@@ -38,8 +38,14 @@ Evidensniveau: **L5** | Forudsagte indikationer: **9** stk.
 
 ## Resumé i én sætning
 
-Alectinib er en ALK-hæmmer (tyrosinkinasehæmmer), der er markedsført i Danmark som kapsler.
+Alectinib er en ALK-hæmmer (tyrosinkinasehæmmer), der i Lægemiddelstyrelsens data findes som kapsler.
 TxGNN-modellen forudsiger, at lægemidlet kan have effekt på **gingival fibromatose (fibromatosis, gingival)**, men der er **ingen kliniske forsøg og ingen publikationer**, som direkte undersøger denne sygdom. Forudsigelsen bygger udelukkende på modellen.
+
+<!-- review:begin dk-lic-20261201s-alectinib-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Alectinib er en ALK-hæmmer (tyrosinkinasehæmmer), der er markedsført i Danmark som kapsler." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-alectinib-1 -->
 
 ## Hurtigt overblik
 
@@ -108,6 +114,19 @@ Forudsigelsen er alene modelbaseret (evidensniveau L5), uden kliniske forsøg, l
 - Data om alectinibs virkningsmekanisme i det indsamlede datagrundlag
 - Gennemgang af advarsler og kontraindikationer i produktresuméet
 - En vurdering af nytte/risiko for en godartet tilstand, før der overvejes kliniske studier
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsført i Danmark som kapsler“ → „findes i Lægemiddelstyrelsens data som kapsler“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

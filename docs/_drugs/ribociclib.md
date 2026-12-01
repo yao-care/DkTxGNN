@@ -38,9 +38,15 @@ Evidensniveau: **L4** | Forudsagte indikationer: **4** stk.
 
 ## Resumé i én sætning
 
-Ribociclib er en CDK4/6-hæmmer, som markedsføres i Danmark under navnet Kisqali. Den er oprindeligt udviklet til kræftbehandling (de data, der er indsamlet til denne rapport, indeholder dog ingen godkendt indikationstekst fra den danske tilladelse).
+Ribociclib er en CDK4/6-hæmmer, som i Lægemiddelstyrelsens data findes under navnet Kisqali. Den er oprindeligt udviklet til kræftbehandling (de data, der er indsamlet til denne rapport, indeholder dog ingen godkendt indikationstekst fra den danske tilladelse).
 TxGNN-modellen forudsiger, at lægemidlet kan have effekt ved **myeloid leukæmi**,
 men der er **ingen registrerede kliniske forsøg** og kun **1 relevant præklinisk publikation** bag denne forudsigelse.
+
+<!-- review:begin dk-lic-20261201s-ribociclib-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "som markedsføres i Danmark under navnet Kisqali." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-ribociclib-1 -->
 
 ---
 
@@ -137,11 +143,12 @@ Litteraturen beskriver trombocytopeni som en **bivirkning** af CDK4/6-hæmmere, 
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8) |
+| 2026-12-01 | „markedsføres i Danmark som Kisqali“ → „findes i Lægemiddelstyrelsens data som Kisqali“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 

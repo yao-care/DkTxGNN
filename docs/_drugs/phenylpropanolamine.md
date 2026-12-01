@@ -94,7 +94,11 @@ Dataene indeholder 2 tilladelser til veterinærlægemidler (ATC-kode Q eller »V
 
 <!-- licenses:end -->
 
-Den eneste gyldige tilladelse gælder et veterinærlægemiddel til hund. Der er ikke fundet godkendte humane lægemidler med phenylpropanolamin i de data, der er indsamlet til denne rapport.
+<!-- review:begin dk-lic-20261201s-phenylpropanolamine-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Den eneste gyldige tilladelse gælder et veterinærlægemiddel til hund. Der er ikke fundet godkendte humane lægemidler med phenylpropanolamin i de data, der er indsamlet til denne rapport." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-phenylpropanolamine-1 -->
 
 ---
 
@@ -113,7 +117,13 @@ Produktresuméets advarsler og kontraindikationer var ikke tilgængelige; se det
 **Beslutning: Hold**
 
 **Begrundelse:**
-Forudsigelsen overlapper i høj grad med stoffets eksisterende indikationer og udgør ikke en reel ny anvendelse. Der er ingen kliniske forsøg, evidensen består af ét ældre humant studie og to dyreforsøg, og risikoen for hæmoragisk apopleksi vejer tungt. Der er desuden ingen human markedsføringstilladelse i Danmark.
+Forudsigelsen overlapper i høj grad med stoffets eksisterende indikationer og udgør ikke en reel ny anvendelse. Der er ingen kliniske forsøg, evidensen består af ét ældre humant studie og to dyreforsøg, og risikoen for hæmoragisk apopleksi vejer tungt.
+
+<!-- review:begin dk-lic-20261201s-phenylpropanolamine-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "og risikoen for hæmoragisk apopleksi vejer tungt. Der er desuden ingen human markedsføringstilladelse i Danmark." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-phenylpropanolamine-2 -->
 
 **For at komme videre kræves følgende:**
 - Gennemgang af produktresumé med advarsler og kontraindikationer (kritisk datahul)
@@ -121,6 +131,20 @@ Forudsigelsen overlapper i høj grad med stoffets eksisterende indikationer og u
 - Vurdering af, om der findes en reel ny indikation ud over de eksisterende rhinitis-indikationer
 - En omfattende kardiovaskulær og apopleksirelateret risikovurdering med klare risikobegrænsende tiltag
 - Sammenligning med sikrere alternativer (f.eks. pseudoefedrin eller topiske dekongestiva)
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Den eneste gyldige tilladelse …; ingen humane“ → fjernet | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „ingen human markedsføringstilladelse i Danmark“ → fjernet; beslutningen uændret | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

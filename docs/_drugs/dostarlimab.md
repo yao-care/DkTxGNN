@@ -60,7 +60,13 @@ Tabellen viser den eneste markedsføringstilladelse til et humant lægemiddel me
 
 <!-- licenses:end -->
 
-Indehaver af tilladelsen er Glaxosmithkline Trading Services Limited. Tilladelsen er gyldig og omfatter et enkeltstofpræparat.
+Indehaver af tilladelsen er Glaxosmithkline Trading Services Limited. Jemperli er et enkeltstofpræparat.
+
+<!-- review:begin dk-lic-20261201s-dostarlimab-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Tilladelsen er gyldig og omfatter et enkeltstofpræparat." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-dostarlimab-1 -->
 
 ---
 
@@ -86,6 +92,18 @@ Der henvises til advarsler og forsigtighedsregler i produktresuméet (SmPC).
 For øvrige oplysninger om advarsler og kontraindikationer henvises til det godkendte produktresumé (SmPC).
 
 ---
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „Tilladelsen er gyldig og omfatter et enkeltstofpræparat“ → „Jemperli er et enkeltstofpræparat“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

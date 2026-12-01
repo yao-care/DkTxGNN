@@ -104,7 +104,13 @@ Tabellen viser den eneste markedsføringstilladelse til et humant lægemiddel me
 
 <!-- licenses:end -->
 
-Lægemidlet er markedsført som enkeltstofpræparat til oral anvendelse. Der er ikke registreret nogen annullerede tilladelser.
+Dexofan i tabellen ovenfor er et enkeltstofpræparat til oral anvendelse.
+
+<!-- review:begin dk-lic-20261201s-dextromethorphan-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Lægemidlet er markedsført som enkeltstofpræparat til oral anvendelse. Der er ikke registreret nogen annullerede tilladelser." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-dextromethorphan-1 -->
 
 ---
 
@@ -136,6 +142,19 @@ Forudsigelsen for sygdom i næsehulen understøttes ikke af kliniske forsøg ell
 - Systematisk litteratur- og forsøgssøgning for dextromethorphan ved sygdomme i næsehulen
 - Afklaring af, hvilken konkret klinisk indikation i næsehulen der er tale om, og om den adskiller sig fra de eksisterende rhinitis-indikationer
 - Vurdering af administrationsvej (data er endnu ikke afklaret)
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „markedsført …; ingen annullerede tilladelser“ → Dexofan er et enkeltstofpræparat til oral anvendelse | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

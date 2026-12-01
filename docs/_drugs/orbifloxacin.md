@@ -38,7 +38,13 @@ Evidensniveau: **L5** | Forudsagte indikationer: **10** stk.
 
 ## Opsummering i en sætning
 
-Orbifloxacin er et fluorquinolon-antibiotikum til dyr, som i Danmark er registreret som øredråber til veterinær brug (Posatex). TxGNN-modellen forudsiger, at det kan have effekt på **hjertesygdom**, men der findes **ingen kliniske forsøg** og **ingen relevant litteratur** til støtte for denne retning. Forudsigelsen er alene baseret på en grafbaseret model.
+Orbifloxacin er et fluorquinolon-antibiotikum til dyr, som i Lægemiddelstyrelsens data findes som øredråber til veterinær brug (Posatex). TxGNN-modellen forudsiger, at det kan have effekt på **hjertesygdom**, men der findes **ingen kliniske forsøg** og **ingen relevant litteratur** til støtte for denne retning. Forudsigelsen er alene baseret på en grafbaseret model.
+
+<!-- review:begin dk-lic-20261201s-orbifloxacin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Orbifloxacin er et fluorquinolon-antibiotikum til dyr, som i Danmark er registreret som øredråber til veterinær brug (Posatex)." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-orbifloxacin-1 -->
 
 ---
 
@@ -111,7 +117,13 @@ Der henvises i øvrigt til det godkendte produktresumé (SmPC) for sikkerhedsopl
 **Beslutning: Hold**
 
 **Begrundelse:**
-Forudsigelsen er udelukkende modelbaseret (L5) uden kliniske forsøg, uden relevant litteratur og uden et identificeret mekanistisk link. Fluorquinolonernes kendte kardiale risici taler desuden imod anvendelse ved hjertesygdom. Det eneste registrerede produkt i Danmark er et veterinært lægemiddel til øret.
+Forudsigelsen er udelukkende modelbaseret (L5) uden kliniske forsøg, uden relevant litteratur og uden et identificeret mekanistisk link. Fluorquinolonernes kendte kardiale risici taler desuden imod anvendelse ved hjertesygdom. Lægemiddelstyrelsens data indeholder orbifloxacin som veterinært lægemiddel til øret.
+
+<!-- review:begin dk-lic-20261201s-orbifloxacin-2 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Det eneste registrerede produkt i Danmark er et veterinært lægemiddel til øret." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-orbifloxacin-2 -->
 
 **For at komme videre kræves følgende:**
 - Data om virkningsmekanisme (MOA), f.eks. fra DrugBank
@@ -119,6 +131,20 @@ Forudsigelsen er udelukkende modelbaseret (L5) uden kliniske forsøg, uden relev
 - Det oprindelige godkendte indikationsområde for Posatex
 - En plausibel biologisk hypotese og prækliniske data, der forbinder stoffet med hjertesygdom, før yderligere vurdering overvejes
 - Vurdering af ruteegnethed (veterinær øredråbeformulering vs. systemisk behandling), som endnu ikke er foretaget
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2026-12-01 | „registreret som øredråber til veterinær brug“ → „findes i Lægemiddelstyrelsens data som …“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „Det eneste registrerede produkt er veterinært“ → „dataene indeholder orbifloxacin som veterinært lægemiddel“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

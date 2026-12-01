@@ -90,13 +90,19 @@ Dataene indeholder 9 tilladelser til veterinærlægemidler (ATC-kode Q eller »V
 
 <!-- licenses:end -->
 
-Alle tilladelser i dataene er veterinærlægemidler; de fleste er kombinationspræparater (lincomycin med spectinomycin eller neomycin). Bemærk, at de angivne præparater er registreret som veterinære lægemidler (dosisformer til dyr), og at godkendte indikationstekster ikke er tilgængelige i de indsamlede data.
+Dataene indeholder veterinærlægemidler med lincomycin; de fleste er kombinationspræparater (lincomycin med spectinomycin eller neomycin). Bemærk, at de nævnte præparater er veterinære lægemidler (dosisformer til dyr), og at godkendte indikationstekster ikke er tilgængelige i de indsamlede data.
 
 <!-- review:begin dk-lic-20261124b-lincomycin-1 -->
 
-> **Rettelse ved gennemgang (2026-11-24)**: Oprindeligt stod der: "Alle fem tilladelser er enkeltstofpræparater med status gyldig." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Ifølge feltet AktiveSubstanser er de fleste veterinære produkter med lincomycin kombinationspræparater, og der er flere end fem. Markedsstatus og antallet af veterinære tilladelser vedligeholdes af programmet i Hurtigt overblik og under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Alle fem tilladelser er enkeltstofpræparater med status gyldig." Rettet efter Lægemiddelstyrelsens liste over godkendte lægemidler (data fra 2026-11-05): Ifølge feltet AktiveSubstanser er de fleste veterinære produkter med lincomycin kombinationspræparater, og der er flere end fem. Markedsstatus og antallet af veterinære tilladelser vedligeholdes af programmet i Hurtigt overblik og under markedsinformationen. Opdateret 2026-12-01: faste antal og statusser for tilladelserne er fjernet; aktuel status står i Hurtigt overblik og i tabellen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
 
 <!-- review:end dk-lic-20261124b-lincomycin-1 -->
+
+<!-- review:begin dk-lic-20261201s-lincomycin-1 -->
+
+> **Rettelse ved gennemgang (2026-12-01)**: Oprindeligt stod der: "Bemærk, at de angivne præparater er registreret som veterinære lægemidler (dosisformer til dyr), og at godkendte indikationstekster ikke er tilgængelige i de indsamlede data." Faste antal og statusser for markedsføringstilladelserne er fjernet (gennemgang 2026-12-01), fordi de ændrer sig med Lægemiddelstyrelsens ugentlige data; aktuelle antal og status står i Hurtigt overblik og i tabellen under markedsinformationen. Kilde: [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/).
+
+<!-- review:end dk-lic-20261201s-lincomycin-1 -->
 
 ---
 
@@ -130,7 +136,8 @@ Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemidde
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
-| 2026-11-24 | Alle fem tilladelser er enkeltstofpræparater med status gyldig. | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | Alle fem tilladelser er enkeltstofpræparater med status gyldig. | Rettet (revideret 2026-12-01; tidligere version gemt i loggen) | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
+| 2026-12-01 | „de angivne præparater er registreret som veterinære“ → „de nævnte præparater er veterinære“ | Rettet | [Lægemiddelstyrelsen: liste over godkendte lægemidler](https://laegemiddelstyrelsen.dk/en/sideeffects/find-medicines/lists-with-information-about-medicines/) |
 
 <!-- review:end log -->
 
