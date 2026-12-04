@@ -1,1 +1,14 @@
-{}
+{
+  "/drugs/brodalumab/": [
+    {
+      "url": "/news/brodalumab/",
+      "title": "Nyheder om Brodalumab",
+      "count": 2
+    },
+    {
+      "url": "/news/vitamin-deficiency-disorder/",
+      "title": "Nyheder om vitaminmangel (vitamin deficiency disorder)",
+      "count": 2
+    }
+  ]
+}

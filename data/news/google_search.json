@@ -1,122 +1,135 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-03T15:28:28.358607+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-04T01:25:00.111662+00:00",
+  "count": 5,
   "queries": [
-    "Rasmussen subakut encefalitis",
-    "Rasmussens encefalitis",
-    "Raynauds fænomen",
-    "Raynauds sygdom",
-    "Raynauds syndrom",
-    "Reaktiv trombocytose",
-    "Recalcitrant atopisk dermatitis",
-    "Refraktær cytopeni hos børn",
-    "Renal hypouricæmi",
-    "Renal tubulær acidose",
-    "Reumatoid nodulose",
-    "Rhabdomyosarkom",
-    "Richter-transformation",
-    "Richters syndrom",
-    "Rosacea-konjunktivitis",
-    "SA-blok",
-    "SCAD",
-    "Sanfilippo syndrom",
-    "Sanfilippos syndrom",
-    "Scheie syndrom",
-    "Seboroisk keratose",
-    "Senebetændelse",
-    "Serpinopati med toksisk serpinpolymerisering",
-    "Skizoid personlighedsforstyrrelse",
-    "Skleroserende kolangitis",
-    "Slidgigt",
-    "Småcellet lungekarcinom",
-    "Solid pseudopapillært karcinom i bugspytkirtlen",
-    "Staphylococcus aureus-infektion",
-    "Svær non-proliferativ diabetisk retinopati",
-    "Sygdom i orbitalregionen",
-    "Symptomatisk hæmofili hos kvindelige bærere",
-    "TRAPS",
-    "Tay-Sachs",
-    "Tourette",
-    "Tourettes syndrom",
-    "Trigeminusnervetumor",
-    "Trikotillomani",
-    "Trombocytlagerpuljesygdom",
-    "Turners syndrom",
-    "Udøvelsesudløst malign hypertermi",
-    "Ureaplasma-urethritis",
-    "Ureter-tuberkulose",
-    "Urinblærekarcinom",
-    "Urinvejsinfektion",
-    "Uroligt bensyndrom",
-    "Urotelcarcinom i urethra prostatica",
-    "Variabelt proteasefølsom prionopati",
-    "Vulvær inverteret follikulær keratose",
-    "WHIM-syndrom",
-    "Wernicke-Korsakoffs syndrom",
-    "Wernickes encefalopati",
-    "Wildervancks syndrom",
-    "X-bundet ichthyosis uden steroidsulfatase-mangel",
-    "X-bundet iktyose",
-    "abdominal graviditet",
-    "abstinensdelirium",
-    "acne keloidalis",
-    "acne vulgaris",
-    "adenosarkom"
+    "tilbagetrukket tandkød",
+    "torveskræk",
+    "trakealstenose",
+    "transversel myelitis",
+    "traumatisk glaukom",
+    "trigeminale autonome hovedpiner",
+    "trigeminusneuralgi",
+    "trigeminusschwannom",
+    "triggerpunkter",
+    "trombocytopeni",
+    "trombocytopeni på grund af immundestruktion",
+    "trombocytopenisk purpura",
+    "trombofili",
+    "trombotisk sygdom",
+    "trombotisk trombocytopenisk purpura",
+    "tropisk malaria",
+    "tvangslidelse",
+    "tvangstanker",
+    "tyfoidfeber",
+    "tyfus",
+    "tyføs feber",
+    "tørre øjne",
+    "tørøjesyndrom",
+    "udeblevet menstruation",
+    "ulcerøs proktosigmoiditis",
+    "ulcus",
+    "ulmende myelomatose",
+    "underlivsbetændelse",
+    "ureaplasma",
+    "urinblærekræft",
+    "urinsyregigt",
+    "uro i benene",
+    "urogenital schistosomiasis",
+    "urogenital tuberkulose",
+    "urotelialt karcinom",
+    "urotelkræft",
+    "uterint ligament-adenokarcinom",
+    "vaginal atrofi",
+    "vaginal svampeinfektion",
+    "varicella",
+    "varicer",
+    "varulvesyndrom",
+    "vasospastisk angina",
+    "veno-okklusiv leversygdom",
+    "ventrikelseptumdefekt",
+    "venøs tromboemboli",
+    "vibrio",
+    "vibrioinfektion",
+    "vinkelblokglaukom",
+    "vitaminmangel",
+    "voksent astrocytært tumor",
+    "von Gierkes sygdom",
+    "vorter",
+    "væske i mellemøret",
+    "xantogranulomatøs pyelonefritis",
+    "Øjensygdom",
+    "åbenvinkelglaukom",
+    "åbenvinklet grøn stær",
+    "åreknuder",
+    "åreknuder i bækkenet"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "3074d0fd0aa3",
-      "title": "To design av Do Manh Cuong fra filmen «Emily in Paris» finnes på amerikanske museer. - Vietnam.vn",
-      "published": "2026-11-28T01:21:16+00:00",
-      "summary": "To design av Do Manh Cuong fra filmen «Emily in Paris» finnes på amerikanske museer.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c465b3d73b58",
+      "title": "Vannkopper hos voksne: Ikke undervurder risikoen for alvorlige komplikasjoner. - Vietnam.vn",
+      "published": "2026-12-03T16:59:11+00:00",
+      "summary": "Vannkopper hos voksne: Ikke undervurder risikoen for alvorlige komplikasjoner.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFlmSEdHcUhrSFVhbUE1VWtvSUh4cEFnbkRINV9zdmNYc3hLeE12R2lBSTZraktWNjhaeml5eUNRd2h4bmlpZGFHdTI3cElHNlFRaC1yNEZOa2w4ZUNHM0RNNk9JTXE4V1BEa0ducm9tR2pfYTI0RERtbUE2R1FKbzRqZ21FVGhqOVF6aDQ0b01fQkM5YjcyckgxanVYeDQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMWxCOVczbmNteF92dzl0WERWT3ZWWm5KTUQzc054c1hrN2o4U1FZM1ctSmFRV2VjS2ZmQVk5SHZlRWRVOU44RV9oQzBTaHhkdVF5WC1sUjF6Z3dQQnREU2NVS0FmN285UTVYV3F2QTNzdUxfRHZ0SG0xNjRBTDJoc0V6S3Z2VXVlc2xiT25xSENpTjA?oc=5"
         }
       ],
-      "query": "SCAD"
+      "query": "trombocytopeni"
     },
     {
-      "id": "244ca4fd5032",
-      "title": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller - Østlandets Blad",
-      "published": "2026-11-29T12:00:47+00:00",
-      "summary": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller&nbsp;&nbsp;Østlandets Blad",
+      "id": "05e5b607bdcf",
+      "title": "Tvangstanken er ikke problemet. Det er hvordan du møter den - Psykologisk.no",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "Tvangstanken er ikke problemet. Det er hvordan du møter den&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "Østlandets Blad",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0R5QzdaaGVMRm1uZWE0SEpNS18tQ0NBWHlHYXpxbjJOV3l4Sm5fZHZxaGpfcnpORlZLVk92bGVQMHRQMDYzTmNLMUdKdlI2UG04YTM5RmwtYXlxWnNnSjB2VUpzdGtTbFVvRWplRXAyUFJubllTQ3FHMkg5UTNwV0RrX0xIODl5R005dWxEVVpnMHNjb1FrWE9neXBoc1NUV1h1Rg?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTzU3TVJSaVA0TFNoSWJtNUFjY1FzeXRrU3BiSjJ0TlJIRWgyTDJlU000TEpCb3c0NkNWQkhfa2pPQ0RGcnNScEcxZlVkVGpHMUhOaC1zRTI0X2l5bkpZTnNVczQ4WjN4UFV0NGdublQ2MDhMMjJlbFNMVzZnZm9razV3UzFFOHZkbFo3cEVpUlRPYk80SmQxV0x5X09zTEEtLXc?oc=5"
         }
       ],
-      "query": "Tourettes syndrom"
+      "query": "tvangslidelse"
     },
     {
-      "id": "24beb8b239f8",
-      "title": "International Emmy Awards: Carême, División Palermo og Prisonnière 951 blant prisvinnerne - Sortir à Paris",
-      "published": "2026-11-26T15:30:24+00:00",
-      "summary": "International Emmy Awards: Carême, División Palermo og Prisonnière 951 blant prisvinnerne&nbsp;&nbsp;Sortir à Paris",
+      "id": "4ba067d5b383",
+      "title": "En 44 år gammel mann, som så bort fra vannkopper, utviklet komplikasjoner som følge av akutt respirasjonssvikt. - Vietnam.vn",
+      "published": "2026-11-30T09:07:36+00:00",
+      "summary": "En 44 år gammel mann, som så bort fra vannkopper, utviklet komplikasjoner som følge av akutt respirasjonssvikt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNGR3U2ZFWEpjUDVGV2pjS0RvbVRMcEFpNVJrcWdLcG1SOUxzdUFnTHVQTnNIV21KVWFmLXQ2bTd0YlVMbXl5dlpMdGhUanhMdXdhMVNxeVNKbE5hdWYzajdHUTJKT3p2ZjM3UVQ0VERlYUpkLXczU2J5RzNRZGdhU3locks0eGdSdEFVSDhGZF9WTFVidTFxRloxNFpKemxHN2NHdEZHRDI3V0NQeE9KeE43TGVpZDE2U3d3YmlmdnE1MDRoclc3ajVoTXlmb2JpRlNpTFN4WWxZRFFVd1dZQmlBc3NNd3U2S21FNGJWQWJYNTUwWVpN?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUp2RnNuNWVBZ05tRnhITzFxZzU1SDhUY0duOC1kQnhFcDFDcnRsclI2WE5OU2JBWk9VQTdlM1k2b1poOEdNa2x2M0d6dU1ISWhNaFZhdVJMRC0tN0dMT1ZiZUF5Y3ZIUHI1NHRfX19Yb2ZMR0ZXMFIyY1pSbTVrN3ZLZHdHa0sxQVNZMkF3eVFvZkE3RVBFQmxmZw?oc=5"
         }
       ],
-      "query": "Tourettes syndrom"
+      "query": "varicella"
     },
     {
-      "id": "3f64d48cdb6f",
-      "title": "Alkohol-demens: De første tegnene - Dagbladet",
-      "published": "2026-11-29T08:40:07+00:00",
-      "summary": "Alkohol-demens: De første tegnene&nbsp;&nbsp;Dagbladet",
+      "id": "6eb5b3cfe8e5",
+      "title": "D-vitaminmangel kan gi dårligere søvn - Radio Haugaland",
+      "published": "2026-12-03T19:59:25+00:00",
+      "summary": "D-vitaminmangel kan gi dårligere søvn&nbsp;&nbsp;Radio Haugaland",
       "sources": [
         {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
+          "name": "Radio Haugaland",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91M1FwSXltdGR6YWh2WlFZMkVJMlNkU0JmSjRoVWRBc1VlWktqaDYydmd1SmJ6OUVocE1YS0NsS2ZqYkM3RHotcjA3Mmdidlk5V3N2ZnF0cmcwUmEzMHFZNlRId3FiR0U?oc=5"
         }
       ],
-      "query": "Wernickes encefalopati"
+      "query": "vitaminmangel"
+    },
+    {
+      "id": "f6f403853fbd",
+      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak - kk.no",
+      "published": "2026-12-02T21:30:00+00:00",
+      "summary": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
+        }
+      ],
+      "query": "vitaminmangel"
     }
   ]
 }
