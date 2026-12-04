@@ -1,8 +1,99 @@
 {
-  "last_updated": "2026-12-04T01:25:44.599267+00:00",
-  "total_count": 5,
+  "last_updated": "2026-12-04T13:45:13.620167+00:00",
+  "total_count": 9,
   "matched_count": 2,
   "news": [
+    {
+      "id": "ec07d16b184e",
+      "title": "Gir mer glede i behandlingsprosessen.",
+      "published": "2026-12-04T01:02:20+00:00",
+      "summary": "Gir mer glede i behandlingsprosessen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mWTREWkZISUVHdXNKazVHX1h6X0FScXBfRk5EV2FPSE1OaTFGclRsTzRCdnNET2N0SEUweGVUUEFEbHNNR3hMTmpENmhfTkJmMTZ4SGZhYnNwZi1vS20wU2xXakp1c09qakNmcW05MTB6SUU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "befad303c260",
+      "title": "Mishandling i nære relasjoner, Rettssak | Mishandlet samboer og barn i ti år – levd i «konstant beredskap»",
+      "published": "2026-12-02T23:01:00+00:00",
+      "summary": "Mishandling i nære relasjoner, Rettssak | Mishandlet samboer og barn i ti år – levd i «konstant beredskap»&nbsp;&nbsp;Budstikka",
+      "sources": [
+        {
+          "name": "Budstikka",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWThvRUVTeXZJVW1QY2JCbEZsNEJWMDZ3NTJIVlFwQzV1bS1DYkVuZUNxODRGdnAzU0lQaGNkcWJXeWdlODJOVHhGRTdCZEpnWGx4UEFDWGxvME4yVDlHa21Tb1RERTdvTUZkcWRoR3MzR2ZxWE05TWRKVW1fZHFwdWVnX205aGhZaU1ucklIY3ByUmRvdG45a3kwNnp2TkRk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "33a88fa9f2b5",
+      "title": "Er helvetesild (herpes zoster) smittsomt?",
+      "published": "2026-12-02T08:08:37+00:00",
+      "summary": "Er helvetesild (herpes zoster) smittsomt?&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUZoUjNZcjB1dER5NFFuZHpXSEtETFhBNGFrZDRJTlJ6QXZteDR5elhtR0dtZXhqM0RpS190bXVnbWQtRnloWFhIQkQ5ckZMMi15UVJ3dnA0aFA3eWhRbkxpNjBOZlhrM2twNlpYTEhZcE9zdklZbUl0SGJlTTRiVVBqT083YzB0QXhKaDEzSQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6e2de62f1ee3",
+      "title": "USAs militære: Jordas største trussel",
+      "published": "2026-12-02T04:50:51+00:00",
+      "summary": "USAs militære: Jordas største trussel&nbsp;&nbsp;Steigan.no",
+      "sources": [
+        {
+          "name": "Steigan.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uZ19sX1RKM0tMZUw0VGR4aXVmbFQ4Q0Mxd1NVQ0I5SnZKR1E0T2Z1UnJJVG1TUmxVU3pKeUNrNlRieURiSFJLM2NaZGN2UktyQjdkVWdVNENwa2JmUlpZdnhoMFhCOTVmZU9oQXJVSWVpcDg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e8140e92471e",
+      "title": "Netanyahu oppfordrer til massedemonstrasjon utenfor Knesset",
+      "published": "2026-11-30T21:43:59+00:00",
+      "summary": "Netanyahu oppfordrer til massedemonstrasjon utenfor Knesset&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjEtcWRzb1k3TmphbTlrcTdvdE50TU5qNUpVaFUtRGJJc0hKelJDTDh1Q3hNdUpURWFsRms0UjdlNjBaaDQ4WWZaTFNFS0wyU2dEVUMzbXViZmpxemVnTHhzZGx4RW5qQVFVUUFQWDRMSGpwODRPMW9qSWFNX0F4Q2FNWXk5aHBKc1hzV3UweGYwdEJZSXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6317b8646e9a",
+      "title": "Intern uro i Metas avdeling for innholdsmoderering.",
+      "published": "2026-11-28T10:23:06+00:00",
+      "summary": "Intern uro i Metas avdeling for innholdsmoderering.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZExnZmxOT3gzOHZnaC0tQ0Q2ckd3Z2txbVFnb0RQQlIzVmRscTJTSEd3MDNoQU5zRUdhYU5XbjUzQjdfRF9oTXl2ajh4dG9uTEk3ZU5VSXNKLUptQ0l1c2ljRXNfa082T2lLdmswNjV6aDE4ei1DRDV1Rk5pWjd4aW93eTFORC1J?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c59129697f03",
+      "title": "(+) Hun var savnet i 19 timer. Her er hun tilbake på stedet",
+      "published": "2026-11-28T09:40:43+00:00",
+      "summary": "(+) Hun var savnet i 19 timer. Her er hun tilbake på stedet&nbsp;&nbsp;varden.no",
+      "sources": [
+        {
+          "name": "varden.no",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGZwazlhN0toWGZUb242MWNLMWZRQ2kzeExyZTlzbjRWUHlaRlFSa3FrUTNXZ2VmanMwTnpxdnFzM1FUT0o5MmlqUUVUZVlndG5YdGgxbWlSNk41QW1mU2VXRE5paEFYTkJ6WF9FTXZ1QU9MVl83TkRmR2ZxeURLRHRzTVZ2dnVreFc0Nm1Pcm4zQkExWXJFbFJR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "6eb5b3cfe8e5",
       "title": "D-vitaminmangel kan gi dårligere søvn - Radio Haugaland",
@@ -23,19 +114,6 @@
       ]
     },
     {
-      "id": "c465b3d73b58",
-      "title": "Vannkopper hos voksne: Ikke undervurder risikoen for alvorlige komplikasjoner.",
-      "published": "2026-12-03T16:59:11+00:00",
-      "summary": "Vannkopper hos voksne: Ikke undervurder risikoen for alvorlige komplikasjoner.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMWxCOVczbmNteF92dzl0WERWT3ZWWm5KTUQzc054c1hrN2o4U1FZM1ctSmFRV2VjS2ZmQVk5SHZlRWRVOU44RV9oQzBTaHhkdVF5WC1sUjF6Z3dQQnREU2NVS0FmN285UTVYV3F2QTNzdUxfRHZ0SG0xNjRBTDJoc0V6S3Z2VXVlc2xiT25xSENpTjA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f6f403853fbd",
       "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
       "published": "2026-12-02T21:30:00+00:00",
@@ -53,32 +131,6 @@
           "keyword": "vitaminmangel"
         }
       ]
-    },
-    {
-      "id": "05e5b607bdcf",
-      "title": "Tvangstanken er ikke problemet. Det er hvordan du møter den",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "Tvangstanken er ikke problemet. Det er hvordan du møter den&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTzU3TVJSaVA0TFNoSWJtNUFjY1FzeXRrU3BiSjJ0TlJIRWgyTDJlU000TEpCb3c0NkNWQkhfa2pPQ0RGcnNScEcxZlVkVGpHMUhOaC1zRTI0X2l5bkpZTnNVczQ4WjN4UFV0NGdublQ2MDhMMjJlbFNMVzZnZm9razV3UzFFOHZkbFo3cEVpUlRPYk80SmQxV0x5X09zTEEtLXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4ba067d5b383",
-      "title": "En 44 år gammel mann, som så bort fra vannkopper, utviklet komplikasjoner som følge av akutt respirasjonssvikt.",
-      "published": "2026-11-30T09:07:36+00:00",
-      "summary": "En 44 år gammel mann, som så bort fra vannkopper, utviklet komplikasjoner som følge av akutt respirasjonssvikt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUp2RnNuNWVBZ05tRnhITzFxZzU1SDhUY0duOC1kQnhFcDFDcnRsclI2WE5OU2JBWk9VQTdlM1k2b1poOEdNa2x2M0d6dU1ISWhNaFZhdVJMRC0tN0dMT1ZiZUF5Y3ZIUHI1NHRfX19Yb2ZMR0ZXMFIyY1pSbTVrN3ZLZHdHa0sxQVNZMkF3eVFvZkE3RVBFQmxmZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     }
   ]
 }
