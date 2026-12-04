@@ -1,95 +1,183 @@
 {
-  "last_updated": "2026-12-04T13:45:13.620167+00:00",
-  "total_count": 9,
-  "matched_count": 2,
+  "last_updated": "2026-12-04T21:42:21.476881+00:00",
+  "total_count": 15,
+  "matched_count": 3,
   "news": [
     {
-      "id": "ec07d16b184e",
-      "title": "Gir mer glede i behandlingsprosessen.",
-      "published": "2026-12-04T01:02:20+00:00",
-      "summary": "Gir mer glede i behandlingsprosessen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "04d5c4473eea",
+      "title": "Setetrekk best i test 2026 - mer komfort på sykkelturen",
+      "published": "2026-12-04T00:14:46+00:00",
+      "summary": "Setetrekk best i test 2026 - mer komfort på sykkelturen&nbsp;&nbsp;testix.no",
+      "sources": [
+        {
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lRzIxa0V4ZkdpeHNDNEZaZFNfbmNmdHFEaURpR25XNjg5TjEtTU5hUkJkSk9UaTREcUtaUl90dk1QNDZXa3l0S3JB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c865ee0f0a09",
+      "title": "Glansspray best i test 2026: blankt og sunt hår",
+      "published": "2026-12-03T18:37:27+00:00",
+      "summary": "Glansspray best i test 2026: blankt og sunt hår&nbsp;&nbsp;testix.no",
+      "sources": [
+        {
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04OGhGLWxYZDhsWWtXWEJVbzRHWjMwckdtTG1aZ1VmandaODdSaFI0VGlMUTRXMWZKVm0wbTU1TGktYWxrM0d5bQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f7f75b61d048",
+      "title": "Ansiktspeeling best i test 2026: jevnere og klarere hud",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Ansiktspeeling best i test 2026: jevnere og klarere hud&nbsp;&nbsp;testix.no",
+      "sources": [
+        {
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBudEN2TTI5WGMxdk91Ri01WFdfU0NES29mc0tlUlU2QzRWbHhMZVFPaE1rbFFackJFSkZZNzVzdkpSVkR0UzVtSkJlOGhGQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9fa769e0fceb",
+      "title": "139 intense minutter: HBO Max-seerne får ikke nok av denne thrilleren",
+      "published": "2026-12-03T05:00:00+00:00",
+      "summary": "139 intense minutter: HBO Max-seerne får ikke nok av denne thrilleren&nbsp;&nbsp;Moviezine.no",
+      "sources": [
+        {
+          "name": "Moviezine.no",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2JjM21sZGhfUlZtQmNQcGhqUkMwanByZWtoelRTZjJLSW9yOWE2ZEUwR01tME9OT3daSXNPcVUtLVJsV0ZMdFF6ZkN1ODdJRW1fU1hIcmVZN0IydFNkNTBIRDVOc2pjVUFEbzlncmtPdTFZOFRwX3hqdmhXYkV1OTRvXzNpbVhHa0RoMmR3Tk5JSVNqY1FKR1lWNTFyT192XzJF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1ff652362dc0",
+      "title": "«After Work Blues» sparker i gang førjulshelga",
+      "published": "2026-12-01T19:00:00+00:00",
+      "summary": "«After Work Blues» sparker i gang førjulshelga&nbsp;&nbsp;Fjell-Ljom",
+      "sources": [
+        {
+          "name": "Fjell-Ljom",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRjBVVU5zRUdlTUREb3hTSndybU5lTUN0LWliV1lRLU5SbzdTZ3ZjU2pqUkh1U3g2RHRXSTRIZ0JNWjgxZ0VOSmNqbkRQQXRpOUdIRmx3ZEpxeHgtVk9Jd1h6dnJDTUZGUnZURC1SOWtFRjhFdy02Wlp0WUMybnRmWkxFWmlYclpZMDMzU205VnRBZUV4SURjMlRZRFBSMzVRU0dkakp3a1VzenlYcWtTcGQ4cWpOaFdsT0E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "canker sore",
+          "keyword": "after"
+        }
+      ]
+    },
+    {
+      "id": "b6f78c11e6a6",
+      "title": "Höegh Autoliners ASA - Mandatory notification of trade by primary insider",
+      "published": "2026-12-01T14:13:08+00:00",
+      "summary": "Höegh Autoliners ASA - Mandatory notification of trade by primary insider&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSjQxdGJuTU5DMUktb1k3ckM4UUpKd1pqRHJxamJlUHp6T3ZmVk91TUVTSGxfZWc4TVhQTXh6WkxVSHMtUU1PbXhhaktyd1NNcTgwSjJQWUt3TWJiN0RQcHpVbThHa1VvRDhxb2pfWHd0VDZETklBa1dlSGRTUHNzdE9QWjRDeVZHSWJLRV9pS09wMV96djNlbllObDlSTmYtc3dZdWNNR1o4S0xac0Qyb3JLTi1lWTBvY2F5T0R0aVRSd1FqOEJDMXBvRDZmVzJ2c01LSVJIZElOS0dDTG5VTUN1VWJmalpQTFd1OUNNZW5haWpZ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f03c311f9918",
+      "title": "Bohus ASA - Mandatory notification of trade",
+      "published": "2026-12-01T10:22:31+00:00",
+      "summary": "Bohus ASA - Mandatory notification of trade&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOWFoT0tpZ19iSjd6TjVURVMxNHRWYjBWQl9CZzdRRkc5T1A4V2o5MklnZG91czZwQUl6eUdQQk93ZzZTLW1TcnZTUWxrdHFsV2NpY3kweGpyUWlpaTF0STdQVm1KSmxUbFdLV09fOGtUUWlLcDlBVlF1ZWxpS21EcC1NZVVfanFLUHhEUVVQaHRscXVycTB4UWh2ekVnUnJVZHVORThrZDhpNUpRcVFLQ3hrNFg5bTRSMFl1UjFsb0NwNS1QRXhKRkVNTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "954612b39343",
+      "title": "Sampo has reduced its ownership in NOBA",
+      "published": "2026-12-01T07:25:00+00:00",
+      "summary": "Sampo has reduced its ownership in NOBA&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcVpZRWdoQXR1SlRFQjMyZFh2LXhyZ042akd6cUg2M3k0MktoMldOLWhlVmxTcW40aHFaNTJ6ZFRJQk9NSmhsX2xTVUhrcGJSdFRndWloanFWbTdsR21RUGZHREljLXc5Y1Y1bERmVjlSa29adDVCdFh2T3dxVjZka3BOaG5YUl9SVUl5VWhoWWlvc25QaVRFUHNsdk04eUdFRkM0LTU3NHQzV0VoMXRjVW1fNGk1RUVlUHdhOXdSU2VadjkyVDF0U1ZNUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ff2f5ca11fb1",
+      "title": "V-Medical og deres 20 år lange reise med å utvikle høyteknologisk kosmetisk dermatologi.",
+      "published": "2026-12-01T01:54:04+00:00",
+      "summary": "V-Medical og deres 20 år lange reise med å utvikle høyteknologisk kosmetisk dermatologi.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mWTREWkZISUVHdXNKazVHX1h6X0FScXBfRk5EV2FPSE1OaTFGclRsTzRCdnNET2N0SEUweGVUUEFEbHNNR3hMTmpENmhfTkJmMTZ4SGZhYnNwZi1vS20wU2xXakp1c09qakNmcW05MTB6SUU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRXpKVjVOYl9SSVlKYUF6RHlob1NZSXJYazFaWWkwY2Fia0R6Um94NFhkWGN4OFBOM1FGMjNpajFBUDVHTHo4cVktd1VrbmhHM1MxM2gzMzUwMDNqdFlWVnNqdU1faE9lMEcwZTVDeE5scmxOeHl1Nk90WHZYbUFIZ0NTS284blM2YTlmTzFsRVdPWmJ2U3hYUGlydkF5Zw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "befad303c260",
-      "title": "Mishandling i nære relasjoner, Rettssak | Mishandlet samboer og barn i ti år – levd i «konstant beredskap»",
-      "published": "2026-12-02T23:01:00+00:00",
-      "summary": "Mishandling i nære relasjoner, Rettssak | Mishandlet samboer og barn i ti år – levd i «konstant beredskap»&nbsp;&nbsp;Budstikka",
+      "id": "99c66e6dcd38",
+      "title": "Invitation to presentation of Boliden's guidance 2027",
+      "published": "2026-11-30T13:07:00+00:00",
+      "summary": "Invitation to presentation of Boliden's guidance 2027&nbsp;&nbsp;Finansavisen",
       "sources": [
         {
-          "name": "Budstikka",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWThvRUVTeXZJVW1QY2JCbEZsNEJWMDZ3NTJIVlFwQzV1bS1DYkVuZUNxODRGdnAzU0lQaGNkcWJXeWdlODJOVHhGRTdCZEpnWGx4UEFDWGxvME4yVDlHa21Tb1RERTdvTUZkcWRoR3MzR2ZxWE05TWRKVW1fZHFwdWVnX205aGhZaU1ucklIY3ByUmRvdG45a3kwNnp2TkRk?oc=5"
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTzBCbkRsZkRYMGhOM1pWZWw3MENiR0tZdks1bXFkVTFCR0NTRmtUQTR6eF9jbnAwT21Uclcya2R2NW1jRXpVaUdVMmNoUElhVXBrZGZmckRVTFI2Y0FsWHpCT21ic055NnhLaHRiSE5nSzBJOWFLeldUY1JuVkFPNDVzTERCcS16ZVJvUzFMMU9VMG1KUEJCMURqdEE5SURNWklFekdnN3VxU0I5bjhJdXdZRjY4eVNGeTJTMkNUYWtSZC1oSU01elktZFBjSlFHdEJfTDZpSWJnaHM?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "33a88fa9f2b5",
-      "title": "Er helvetesild (herpes zoster) smittsomt?",
-      "published": "2026-12-02T08:08:37+00:00",
-      "summary": "Er helvetesild (herpes zoster) smittsomt?&nbsp;&nbsp;NHI.no",
+      "id": "a3c1654468ae",
+      "title": "BAKKA: Share Savings Plan Transaction",
+      "published": "2026-11-30T12:58:17+00:00",
+      "summary": "BAKKA: Share Savings Plan Transaction&nbsp;&nbsp;Finansavisen",
       "sources": [
         {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUZoUjNZcjB1dER5NFFuZHpXSEtETFhBNGFrZDRJTlJ6QXZteDR5elhtR0dtZXhqM0RpS190bXVnbWQtRnloWFhIQkQ5ckZMMi15UVJ3dnA0aFA3eWhRbkxpNjBOZlhrM2twNlpYTEhZcE9zdklZbUl0SGJlTTRiVVBqT083YzB0QXhKaDEzSQ?oc=5"
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXBrbThkd0Z5R3RDNE1oUkN0Y2drVUpYTEQxOVdKWEgzc3dKcHRNSVNwSXh5LUtXTTQ0T3luUjEzTy1sM202aDBLbE05eUtfVWpMTHdNYjNyZXN5WEo0LUJFWUcyMXRtSHJJMnJGdDBqRkhQU2NHdUNtQk1pc0RNSnI3SEtYN1FKRGNVcWJYSWdYcVE3aTRMRm16VG5LNjdwSTBDQnltZDBqMTl2NjhzTkI3TUpWOXJZejZLUkNxd3FNdnBL?oc=5"
+        },
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3hNVVZjYkRQbXRHbGlnMGx6QlJBOVhBWU5kSWFhUjdkand2bm1qWUFVWHpkeU50TnByenJEVFlEYk1NODNZdVBBZHZIMVJRNWlJQ202QmlsVjZqQVNJQ3VpWUNIdHRLdzJLS2J6Tmlta0RXN3BIdnJUd0dISHV0eXMxYl9EVVFlcEw5TjBnbV9zZjM1NGNsUk9Vc2xKMjZWeE5CaVkycGJvUlIwUUtBTUdacFFwR2ZjVU5INS01UW1FbDIzS1k1LVUySQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "6e2de62f1ee3",
-      "title": "USAs militære: Jordas største trussel",
-      "published": "2026-12-02T04:50:51+00:00",
-      "summary": "USAs militære: Jordas største trussel&nbsp;&nbsp;Steigan.no",
+      "id": "244ca4fd5032",
+      "title": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller - Østlandets Blad",
+      "published": "2026-11-29T12:00:47+00:00",
+      "summary": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller&nbsp;&nbsp;Østlandets Blad",
       "sources": [
         {
-          "name": "Steigan.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uZ19sX1RKM0tMZUw0VGR4aXVmbFQ4Q0Mxd1NVQ0I5SnZKR1E0T2Z1UnJJVG1TUmxVU3pKeUNrNlRieURiSFJLM2NaZGN2UktyQjdkVWdVNENwa2JmUlpZdnhoMFhCOTVmZU9oQXJVSWVpcDg?oc=5"
+          "name": "Østlandets Blad",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0R5QzdaaGVMRm1uZWE0SEpNS18tQ0NBWHlHYXpxbjJOV3l4Sm5fZHZxaGpfcnpORlZLVk92bGVQMHRQMDYzTmNLMUdKdlI2UG04YTM5RmwtYXlxWnNnSjB2VUpzdGtTbFVvRWplRXAyUFJubllTQ3FHMkg5UTNwV0RrX0xIODl5R005dWxEVVpnMHNjb1FrWE9neXBoc1NUV1h1Rg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e8140e92471e",
-      "title": "Netanyahu oppfordrer til massedemonstrasjon utenfor Knesset",
-      "published": "2026-11-30T21:43:59+00:00",
-      "summary": "Netanyahu oppfordrer til massedemonstrasjon utenfor Knesset&nbsp;&nbsp;inyheter.no",
+      "id": "3f64d48cdb6f",
+      "title": "Alkohol-demens: De første tegnene",
+      "published": "2026-11-29T08:40:07+00:00",
+      "summary": "Alkohol-demens: De første tegnene&nbsp;&nbsp;Dagbladet",
       "sources": [
         {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjEtcWRzb1k3TmphbTlrcTdvdE50TU5qNUpVaFUtRGJJc0hKelJDTDh1Q3hNdUpURWFsRms0UjdlNjBaaDQ4WWZaTFNFS0wyU2dEVUMzbXViZmpxemVnTHhzZGx4RW5qQVFVUUFQWDRMSGpwODRPMW9qSWFNX0F4Q2FNWXk5aHBKc1hzV3UweGYwdEJZSXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6317b8646e9a",
-      "title": "Intern uro i Metas avdeling for innholdsmoderering.",
-      "published": "2026-11-28T10:23:06+00:00",
-      "summary": "Intern uro i Metas avdeling for innholdsmoderering.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZExnZmxOT3gzOHZnaC0tQ0Q2ckd3Z2txbVFnb0RQQlIzVmRscTJTSEd3MDNoQU5zRUdhYU5XbjUzQjdfRF9oTXl2ajh4dG9uTEk3ZU5VSXNKLUptQ0l1c2ljRXNfa082T2lLdmswNjV6aDE4ei1DRDV1Rk5pWjd4aW93eTFORC1J?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c59129697f03",
-      "title": "(+) Hun var savnet i 19 timer. Her er hun tilbake på stedet",
-      "published": "2026-11-28T09:40:43+00:00",
-      "summary": "(+) Hun var savnet i 19 timer. Her er hun tilbake på stedet&nbsp;&nbsp;varden.no",
-      "sources": [
-        {
-          "name": "varden.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGZwazlhN0toWGZUb242MWNLMWZRQ2kzeExyZTlzbjRWUHlaRlFSa3FrUTNXZ2VmanMwTnpxdnFzM1FUT0o5MmlqUUVUZVlndG5YdGgxbWlSNk41QW1mU2VXRE5paEFYTkJ6WF9FTXZ1QU9MVl83TkRmR2ZxeURLRHRzTVZ2dnVreFc0Nm1Pcm4zQkExWXJFbFJR?oc=5"
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
         }
       ],
       "matched_keywords": []

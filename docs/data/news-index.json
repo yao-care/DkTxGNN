@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-04T13:45:13.656687+00:00",
-  "count": 2,
+  "generated": "2026-12-04T21:42:21.626055+00:00",
+  "count": 3,
   "news": [
+    {
+      "id": "1ff652362dc0",
+      "title": "«After Work Blues» sparker i gang førjulshelga",
+      "published": "2026-12-01T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "Fjell-Ljom",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRjBVVU5zRUdlTUREb3hTSndybU5lTUN0LWliV1lRLU5SbzdTZ3ZjU2pqUkh1U3g2RHRXSTRIZ0JNWjgxZ0VOSmNqbkRQQXRpOUdIRmx3ZEpxeHgtVk9Jd1h6dnJDTUZGUnZURC1SOWtFRjhFdy02Wlp0WUMybnRmWkxFWmlYclpZMDMzU205VnRBZUV4SURjMlRZRFBSMzVRU0dkakp3a1VzenlYcWtTcGQ4cWpOaFdsT0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "canker sore",
+          "keyword": "after",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "6eb5b3cfe8e5",
       "title": "D-vitaminmangel kan gi dårligere søvn - Radio Haugaland",

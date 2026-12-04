@@ -1,4 +1,16 @@
 {
+  "/drugs/benzylpenicillin/": [
+    {
+      "url": "/news/benzylpenicillin/",
+      "title": "Nyheder om Benzylpenicillin",
+      "count": 1
+    },
+    {
+      "url": "/news/canker-sore/",
+      "title": "Nyheder om after (canker sore)",
+      "count": 1
+    }
+  ],
   "/drugs/brodalumab/": [
     {
       "url": "/news/brodalumab/",
