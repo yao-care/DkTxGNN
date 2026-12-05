@@ -1,137 +1,95 @@
 {
-  "last_updated": "2026-12-05T03:10:14.684998+00:00",
-  "total_count": 12,
+  "last_updated": "2026-12-05T12:41:19.170633+00:00",
+  "total_count": 14,
   "matched_count": 3,
   "news": [
     {
-      "id": "5791ce3c3318",
-      "title": "Et krafttak for nye utredninger",
-      "published": "2026-12-05T00:00:53+00:00",
-      "summary": "Et krafttak for nye utredninger&nbsp;&nbsp;Klassekampen",
-      "sources": [
-        {
-          "name": "Klassekampen",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMzE0LUZhM2RoOFU2T244N1Fac09XZGplRnJVZ1dpNHdJNkdVSjZEQjdnZHRjMU9Lc1piQlhJQTFpNkNGcjBzYm9aTE1NVDJOV09RckxmR09CYWxzRUJjdWJWakVsQzFxd2hLYzdYNXNKZDhhUGxNOFBMREtVVDRKVg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cf5aea645bd5",
-      "title": "(+) Fra hasteforslag om datasenterstans til forlik: Dette skjer nå",
-      "published": "2026-12-04T15:26:49+00:00",
-      "summary": "(+) Fra hasteforslag om datasenterstans til forlik: Dette skjer nå&nbsp;&nbsp;digi.no",
-      "sources": [
-        {
-          "name": "digi.no",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSlJNNXJ4d1dJbmtvcUt6V0dvRnRSNW5Ta2tqRHNvR0c2bkdrclNyQTdBQkp0dmVBUE1sNDVrSEtFVHl6d1pZOW9lY1NONG4wempyMWcwNno0M0xHZXp1M1l6WnJ3UktkTEZtMFlrR0JDRlZWRjdSYV9vemM1SzM5aFpYNjV4YmVxdHpHSmtLbTVXc3g5ckk4d3l1eTc2ZG5mYVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ca42ca3d8e17",
-      "title": "Datasenter-forlik på Stortinget: Dette ble de enige om - Teknisk Ukeblad",
-      "published": "2026-12-03T14:09:10+00:00",
-      "summary": "Datasenter-forlik på Stortinget: Dette ble de enige om&nbsp;&nbsp;Teknisk Ukeblad",
-      "sources": [
-        {
-          "name": "Teknisk Ukeblad",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc0Q1Vl9jM3czNzdYdEhCa2ROVFpfODJDVjlreHN3Q1FVYUZ6ZFNlNnY0TDIxYVNhLXg2bGZwdTMtN2otVnJ3VDFFOUF2VDBtakFyVjVCc0htZGFzckszSlEtcG1EZ1RyczQ0a2FFVUhrNnRYRWUzOEVoMW9KVGNBWUppSnlMS1I0WVp1RWFQSnhpUQ?oc=5"
-        },
-        {
-          "name": "Teknisk Ukeblad",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44OFVLYlcwd19YWVVkWHhybTRpTEFsQjF2dDRBTUNSRFFnckkzaERwd1NvZWhGcl9aY3NmUVR3V3Y3b2RzU2YxUFZvWXdGZV9YTWNzbGhVdlcxQVZzOTFULUlaOEN3RnZDTGRyLU9EbFJROF90?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "12d54ff6eacf",
-      "title": "Vil at datasentre skal bidra med kraftproduksjon",
-      "published": "2026-12-03T18:06:51+00:00",
-      "summary": "Vil at datasentre skal bidra med kraftproduksjon&nbsp;&nbsp;Energiteknikk",
-      "sources": [
-        {
-          "name": "Energiteknikk",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTzZXY2J1YUZuS0pGOGktTjRwRGV4Y24tQUVuTUM5bk1DQlJsOGp3LW4yYzJmZHQ3V1FaRTdnV3NzOERSRzIzT1p5c090RklwODVDcEZMVk44WS1TTGJ6d0l4amhKU0ZibFEtOFRDcXJIejd1ZGtDTUJhVFJ5LWhpbkd1U3BiUmhFR3pn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cad76bc90ed4",
-      "title": "Flertall på Stortinget for datasenter-forlik",
-      "published": "2026-12-03T13:06:00+00:00",
-      "summary": "Flertall på Stortinget for datasenter-forlik&nbsp;&nbsp;Nettavisen",
+      "id": "7856f38c8603",
+      "title": "Mor kjemper mot klokken for å redde Leni (3) fra barnedemens",
+      "published": "2026-12-05T12:31:18+00:00",
+      "summary": "Mor kjemper mot klokken for å redde Leni (3) fra barnedemens&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
           "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMG5uX2tQb2IxeGtLdHlZckNKUDFzRFNnSDNZMmFWU0pUeVFTM3Jfd0wyTEVhQ196S0dZYjRuaXdfVnplVlRQYjRYeS1ReUZCT1FmVEVxcTRWMzkxTXNiLXJMUkk1OHQteHREUEZuWmsyaGVPWmZiMWlkLUVqQnBndi1OSUoyZUhxWDNwNDhHZGstT3dBWm5Ibg?oc=5"
-        },
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOE9JZFdDWW1mdUpqS2FlMHF2N0JLc2xXNVQtNVFqMl9LVDR1b3RHckVMekRSNDJfTm9pd1Nock8ta0FXa0Q2MGJFUzVBUHp6eENYaXJIcHB4Y0psVWQwbm5od2hCWFk2NFBvbVkxajlLeTJhYmhWMzItc0tXNnozNWJWeFA2Rk12T3pKRVUzaFc2QQ?oc=5"
-        },
-        {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXpoYThfUHl1UDVNZlBpMlBydzN1Z3JaV1J3QVE3cVl2X2Z2Qm5zWXJFOGN0SmZDVDVHempiSFZsTVBYR2ZaY2d0ZHY5UHJLZXhXMk1adEVrYXlyMk8ycE5veUVqQ2JMLTY1MmRoU0tHZlFiVHR1Wk1BM3BRRkRZclBneEVZc3M?oc=5"
-        },
-        {
-          "name": "Dagens Næringsliv",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSEhkR0YwLXZ5OTcwa2tzRm5Da3hRQTF6cERTeDhCT3l4SFN0d21FUm1WQzcyQy1rOU85RzktSmg1YUZkczZUTVNMNU5HaTBzT2I1RmE5T2FjNHNIS285dU5OTFRXeEY5cC1JQUhrNkdNV2ZoVkJLUGt0bGlaRnNqRzJVVTZYeVdWQlZyLU53eVp5RThCTnc5TG96OFZQemRPVUNOaGJB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVJVQTJmeUs4YWR2a0R3QmlxMERqLUFLY3g4NEgtWmphM1hfeUY4eFNKamZUOS1UODd2MENhMDQtSFBQWWZyQzdTcVpnWEZqUGh4ZVdtckJjNDEwZjFtcWJ0RE9HSXZsaVJBbzBqdkF3cU9JQXJVOV9KOEdfR2dXNXpMNDhaLWJTZXBRT0ViQ21xWmVrb1FqdHZDRzNxc1Fwd01BNU43Zw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "8e7d78a693c3",
-      "title": "Flertall på Stortinget: Konsesjonsordning for datasenter og avgift for å stå i nettkø (+)",
-      "published": "2026-12-03T15:31:34+00:00",
-      "summary": "Flertall på Stortinget: Konsesjonsordning for datasenter og avgift for å stå i nettkø (+)&nbsp;&nbsp;Europower",
+      "id": "799489f45d0d",
+      "title": "Tesla har storoppgradert FSD i Europa",
+      "published": "2026-12-05T09:06:13+00:00",
+      "summary": "Tesla har storoppgradert FSD i Europa&nbsp;&nbsp;ITavisen",
       "sources": [
         {
-          "name": "Europower",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMmpnZ2VxTG1pWE1KV25DaEdmM2pPZUF6T3Q0bnVfUHo0NzJDVXpnTE5COWlHZ2dFeW5iZTZHWWttcTE5TVI2UmoyYkVEZ1BWU0FaM3g0VWdRVW9lQ09FWjN1WEM3eFFKcnJRQ3N6ak1uaW8zNlBWUzJ5UzRhT1lPeTYtc0E3YlNIYmFaX29zT24wTHJjUGp6RjZuQnk5N1VlaEtaZFFzQU92Qk1oXzM3WDlLSF9WQU84NlM2RWZDUFl4cjczMlBfNXlR?oc=5"
+          "name": "ITavisen",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42M0hTN0htNmJ2cnVoQ0xSc2MtZVN1amotOFVhcll5SVllV1RMOFZQVVlMR2VRZS1xMmJVMUdWTFByM3daR0s4MnhqU3JVSGJJdjNSLXNsUFZ3NF9BcjhqVUJObW9MMGw2NUY4V2NadDhhaWlIY1hqNg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "33a88fa9f2b5",
-      "title": "Er helvetesild (herpes zoster) smittsomt?",
-      "published": "2026-12-02T08:08:37+00:00",
-      "summary": "Er helvetesild (herpes zoster) smittsomt?&nbsp;&nbsp;NHI.no",
+      "id": "04d5c4473eea",
+      "title": "Setetrekk best i test 2026 - mer komfort på sykkelturen",
+      "published": "2026-12-04T00:14:46+00:00",
+      "summary": "Setetrekk best i test 2026 - mer komfort på sykkelturen&nbsp;&nbsp;testix.no",
       "sources": [
         {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUZoUjNZcjB1dER5NFFuZHpXSEtETFhBNGFrZDRJTlJ6QXZteDR5elhtR0dtZXhqM0RpS190bXVnbWQtRnloWFhIQkQ5ckZMMi15UVJ3dnA0aFA3eWhRbkxpNjBOZlhrM2twNlpYTEhZcE9zdklZbUl0SGJlTTRiVVBqT083YzB0QXhKaDEzSQ?oc=5"
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lRzIxa0V4ZkdpeHNDNEZaZFNfbmNmdHFEaURpR25XNjg5TjEtTU5hUkJkSk9UaTREcUtaUl90dk1QNDZXa3l0S3JB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "7cd57121f316",
-      "title": "Forslag om å utvide listen over sjeldne legemidler for behandling av flere kreftformer.",
-      "published": "2026-12-02T08:03:39+00:00",
-      "summary": "Forslag om å utvide listen over sjeldne legemidler for behandling av flere kreftformer.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c865ee0f0a09",
+      "title": "Glansspray best i test 2026: blankt og sunt hår",
+      "published": "2026-12-03T18:37:27+00:00",
+      "summary": "Glansspray best i test 2026: blankt og sunt hår&nbsp;&nbsp;testix.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmJ1ZG5saGRBV0twWDcwaWhoQ2VKOHZWSGNrLS02dU5TaWFDZ0hiRW9YTXozVUJQYU9LeC0tMlpQeTFobDFyd0F3THB4RHhHNlg4VE5WQ0huNUR2ajA2cERod2RFVzVWWHdWRmkwOWV2MWFHaTdQNEd1ZVdOQjJya2tIVEdEd2tMWVdCSHFmbmlSNzQ?oc=5"
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04OGhGLWxYZDhsWWtXWEJVbzRHWjMwckdtTG1aZ1VmandaODdSaFI0VGlMUTRXMWZKVm0wbTU1TGktYWxrM0d5bQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "03492bcb86ba",
-      "title": "Klinikerne utfordrer Nye metoder – nå møtes de til debatt",
-      "published": "2026-12-01T14:38:59+00:00",
-      "summary": "Klinikerne utfordrer Nye metoder – nå møtes de til debatt&nbsp;&nbsp;HealthTalk",
+      "id": "a88f327251a8",
+      "title": "Intimbarbering best i test 2026: trygg og skånsom pleie",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Intimbarbering best i test 2026: trygg og skånsom pleie&nbsp;&nbsp;testix.no",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRF80UWN2T0hNd1l6R2o0YjZ1dHlvYk4yQURTbTlELWVsZ1JGUWZXelpGZjlmY1lJTDdKWGdOT1JBTjJsODRxQ3Z1bkhKRnlpRmdib0tHMTRlTEdnMk5hamdXUUxYQ29jSnZtZjlYaXAxVFV1R0d0cU0tWmJsYng4MlRCQmNtVkF0SWJ4VHdsSEtNTGZCbWx2UnVhcS10SWpLbGVkR29xeURYeTgt?oc=5"
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZNldRbFQxaVJBZDBobU5QOFRhQTRnRU0zcFk2VDJjZmhJY0J1T190OE53T29Id1pRbUtSYThmTHdqUzBUeUFfMEJrZmtOQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9fa769e0fceb",
+      "title": "139 intense minutter: HBO Max-seerne får ikke nok av denne thrilleren",
+      "published": "2026-12-03T05:00:00+00:00",
+      "summary": "139 intense minutter: HBO Max-seerne får ikke nok av denne thrilleren&nbsp;&nbsp;Moviezine.no",
+      "sources": [
+        {
+          "name": "Moviezine.no",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2JjM21sZGhfUlZtQmNQcGhqUkMwanByZWtoelRTZjJLSW9yOWE2ZEUwR01tME9OT3daSXNPcVUtLVJsV0ZMdFF6ZkN1ODdJRW1fU1hIcmVZN0IydFNkNTBIRDVOc2pjVUFEbzlncmtPdTFZOFRwX3hqdmhXYkV1OTRvXzNpbVhHa0RoMmR3Tk5JSVNqY1FKR1lWNTFyT192XzJF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f136ddb7d53e",
+      "title": "Barcelona mot Atlético Madrid - live resultater, forventede lagoppstillinger og H2H-statistikk",
+      "published": "2026-12-02T20:30:00+00:00",
+      "summary": "Barcelona mot Atlético Madrid - live resultater, forventede lagoppstillinger og H2H-statistikk&nbsp;&nbsp;FotMob",
+      "sources": [
+        {
+          "name": "FotMob",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMk9waGVIU3JDVk9sR3VFdlZxdEpPakN3ZkRkOFFqUkYtVGNIT0UwcTA3R0djUGtnX0M0X3VsVEZKdGVlNG5veTNpQ0s4TGItdmlOQ01UOTNwRlFHSXVmOENIVlZoTEFDWFNVeXgzR0t6azBQNjVnWQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -154,6 +112,62 @@
           "keyword": "after"
         }
       ]
+    },
+    {
+      "id": "99c66e6dcd38",
+      "title": "Invitation to presentation of Boliden's guidance 2027",
+      "published": "2026-11-30T13:07:00+00:00",
+      "summary": "Invitation to presentation of Boliden's guidance 2027&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTzBCbkRsZkRYMGhOM1pWZWw3MENiR0tZdks1bXFkVTFCR0NTRmtUQTR6eF9jbnAwT21Uclcya2R2NW1jRXpVaUdVMmNoUElhVXBrZGZmckRVTFI2Y0FsWHpCT21ic055NnhLaHRiSE5nSzBJOWFLeldUY1JuVkFPNDVzTERCcS16ZVJvUzFMMU9VMG1KUEJCMURqdEE5SURNWklFekdnN3VxU0I5bjhJdXdZRjY4eVNGeTJTMkNUYWtSZC1oSU01elktZFBjSlFHdEJfTDZpSWJnaHM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a3c1654468ae",
+      "title": "BAKKA: Share Savings Plan Transaction",
+      "published": "2026-11-30T12:58:17+00:00",
+      "summary": "BAKKA: Share Savings Plan Transaction&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXBrbThkd0Z5R3RDNE1oUkN0Y2drVUpYTEQxOVdKWEgzc3dKcHRNSVNwSXh5LUtXTTQ0T3luUjEzTy1sM202aDBLbE05eUtfVWpMTHdNYjNyZXN5WEo0LUJFWUcyMXRtSHJJMnJGdDBqRkhQU2NHdUNtQk1pc0RNSnI3SEtYN1FKRGNVcWJYSWdYcVE3aTRMRm16VG5LNjdwSTBDQnltZDBqMTl2NjhzTkI3TUpWOXJZejZLUkNxd3FNdnBL?oc=5"
+        },
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3hNVVZjYkRQbXRHbGlnMGx6QlJBOVhBWU5kSWFhUjdkand2bm1qWUFVWHpkeU50TnByenJEVFlEYk1NODNZdVBBZHZIMVJRNWlJQ202QmlsVjZqQVNJQ3VpWUNIdHRLdzJLS2J6Tmlta0RXN3BIdnJUd0dISHV0eXMxYl9EVVFlcEw5TjBnbV9zZjM1NGNsUk9Vc2xKMjZWeE5CaVkycGJvUlIwUUtBTUdacFFwR2ZjVU5INS01UW1FbDIzS1k1LVUySQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "244ca4fd5032",
+      "title": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller - Østlandets Blad",
+      "published": "2026-11-29T12:00:47+00:00",
+      "summary": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller&nbsp;&nbsp;Østlandets Blad",
+      "sources": [
+        {
+          "name": "Østlandets Blad",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0R5QzdaaGVMRm1uZWE0SEpNS18tQ0NBWHlHYXpxbjJOV3l4Sm5fZHZxaGpfcnpORlZLVk92bGVQMHRQMDYzTmNLMUdKdlI2UG04YTM5RmwtYXlxWnNnSjB2VUpzdGtTbFVvRWplRXAyUFJubllTQ3FHMkg5UTNwV0RrX0xIODl5R005dWxEVVpnMHNjb1FrWE9neXBoc1NUV1h1Rg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3f64d48cdb6f",
+      "title": "Alkohol-demens: De første tegnene",
+      "published": "2026-11-29T08:40:07+00:00",
+      "summary": "Alkohol-demens: De første tegnene&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "6eb5b3cfe8e5",
