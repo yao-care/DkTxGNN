@@ -1,95 +1,81 @@
 {
-  "last_updated": "2026-12-05T12:41:19.170633+00:00",
-  "total_count": 14,
-  "matched_count": 3,
+  "last_updated": "2026-12-05T20:57:28.901237+00:00",
+  "total_count": 8,
+  "matched_count": 5,
   "news": [
     {
-      "id": "7856f38c8603",
-      "title": "Mor kjemper mot klokken for å redde Leni (3) fra barnedemens",
-      "published": "2026-12-05T12:31:18+00:00",
-      "summary": "Mor kjemper mot klokken for å redde Leni (3) fra barnedemens&nbsp;&nbsp;Nettavisen",
+      "id": "6824cb49082d",
+      "title": "Matbutikker tilbakekaller populær kjøttdeig: Oppfordrer kundene til å reagere",
+      "published": "2026-12-03T08:58:47+00:00",
+      "summary": "Matbutikker tilbakekaller populær kjøttdeig: Oppfordrer kundene til å reagere&nbsp;&nbsp;Dagens.no",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVJVQTJmeUs4YWR2a0R3QmlxMERqLUFLY3g4NEgtWmphM1hfeUY4eFNKamZUOS1UODd2MENhMDQtSFBQWWZyQzdTcVpnWEZqUGh4ZVdtckJjNDEwZjFtcWJ0RE9HSXZsaVJBbzBqdkF3cU9JQXJVOV9KOEdfR2dXNXpMNDhaLWJTZXBRT0ViQ21xWmVrb1FqdHZDRzNxc1Fwd01BNU43Zw?oc=5"
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV29TWUQ0VklvLU9ZeGtLdE9FQ1pkYlAxaHVZQW16amUxa2c2d1BtMjgzaDFyLUxkUXRkZ3dhVDQydlNldkFYSG1ZUklITi1jZnRjd0RoaXhUaFdBd3NLWmpHTjVFZldKd2ZrRUNQTWVXN25pZ01Kc3FWcDBZTWpLQVptX21obmVxdlhZdktNaW1xU3NxZVFOQmFTbF9fdGkwb09FNndBb0E1ZHM?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "799489f45d0d",
-      "title": "Tesla har storoppgradert FSD i Europa",
-      "published": "2026-12-05T09:06:13+00:00",
-      "summary": "Tesla har storoppgradert FSD i Europa&nbsp;&nbsp;ITavisen",
+      "id": "42e378d4275a",
+      "title": "Mistet førerkortet på E6",
+      "published": "2026-12-02T05:26:16+00:00",
+      "summary": "Mistet førerkortet på E6&nbsp;&nbsp;adressa.no",
       "sources": [
         {
-          "name": "ITavisen",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42M0hTN0htNmJ2cnVoQ0xSc2MtZVN1amotOFVhcll5SVllV1RMOFZQVVlMR2VRZS1xMmJVMUdWTFByM3daR0s4MnhqU3JVSGJJdjNSLXNsUFZ3NF9BcjhqVUJObW9MMGw2NUY4V2NadDhhaWlIY1hqNg?oc=5"
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93TkNWbmZBU2J3d1M1Ti1vUG5OVmpQb1M2YXdLbmoxeXNvX3ZhR1MwUldfUXNlN0FnY25UbWI5UVFEQUZvLXZXOHp3Y0NBSVBIMmUzMGJ0N19yR3FJX3htNlh4RVZXcV9DY2FvTi1ZaElJZGYyTXNxSmFn?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "04d5c4473eea",
-      "title": "Setetrekk best i test 2026 - mer komfort på sykkelturen",
-      "published": "2026-12-04T00:14:46+00:00",
-      "summary": "Setetrekk best i test 2026 - mer komfort på sykkelturen&nbsp;&nbsp;testix.no",
+      "id": "b2198d257854",
+      "title": "Tilbakekaller svensk kjøttdeig etter salmonella­funn",
+      "published": "2026-12-01T21:03:50+00:00",
+      "summary": "Tilbakekaller svensk kjøttdeig etter salmonella­funn&nbsp;&nbsp;adressa.no",
       "sources": [
         {
-          "name": "testix.no",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1lRzIxa0V4ZkdpeHNDNEZaZFNfbmNmdHFEaURpR25XNjg5TjEtTU5hUkJkSk9UaTREcUtaUl90dk1QNDZXa3l0S3JB?oc=5"
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
     },
     {
-      "id": "c865ee0f0a09",
-      "title": "Glansspray best i test 2026: blankt og sunt hår",
-      "published": "2026-12-03T18:37:27+00:00",
-      "summary": "Glansspray best i test 2026: blankt og sunt hår&nbsp;&nbsp;testix.no",
+      "id": "ae5f37cddbe3",
+      "title": "Tilbakekaller produkt etter funn av salmonella",
+      "published": "2026-12-01T18:34:47+00:00",
+      "summary": "Tilbakekaller produkt etter funn av salmonella&nbsp;&nbsp;bladet.no",
       "sources": [
         {
-          "name": "testix.no",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04OGhGLWxYZDhsWWtXWEJVbzRHWjMwckdtTG1aZ1VmandaODdSaFI0VGlMUTRXMWZKVm0wbTU1TGktYWxrM0d5bQ?oc=5"
+          "name": "bladet.no",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a88f327251a8",
-      "title": "Intimbarbering best i test 2026: trygg og skånsom pleie",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Intimbarbering best i test 2026: trygg og skånsom pleie&nbsp;&nbsp;testix.no",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "testix.no",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZNldRbFQxaVJBZDBobU5QOFRhQTRnRU0zcFk2VDJjZmhJY0J1T190OE53T29Id1pRbUtSYThmTHdqUzBUeUFfMEJrZmtOQQ?oc=5"
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
-      "id": "9fa769e0fceb",
-      "title": "139 intense minutter: HBO Max-seerne får ikke nok av denne thrilleren",
-      "published": "2026-12-03T05:00:00+00:00",
-      "summary": "139 intense minutter: HBO Max-seerne får ikke nok av denne thrilleren&nbsp;&nbsp;Moviezine.no",
+      "id": "3a42a78f9b3e",
+      "title": "Tre barn med talassemi har unnsluppet blodoverføringer takket være stamcelletransplantasjon.",
+      "published": "2026-12-01T15:04:39+00:00",
+      "summary": "Tre barn med talassemi har unnsluppet blodoverføringer takket være stamcelletransplantasjon.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Moviezine.no",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2JjM21sZGhfUlZtQmNQcGhqUkMwanByZWtoelRTZjJLSW9yOWE2ZEUwR01tME9OT3daSXNPcVUtLVJsV0ZMdFF6ZkN1ODdJRW1fU1hIcmVZN0IydFNkNTBIRDVOc2pjVUFEbzlncmtPdTFZOFRwX3hqdmhXYkV1OTRvXzNpbVhHa0RoMmR3Tk5JSVNqY1FKR1lWNTFyT192XzJF?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f136ddb7d53e",
-      "title": "Barcelona mot Atlético Madrid - live resultater, forventede lagoppstillinger og H2H-statistikk",
-      "published": "2026-12-02T20:30:00+00:00",
-      "summary": "Barcelona mot Atlético Madrid - live resultater, forventede lagoppstillinger og H2H-statistikk&nbsp;&nbsp;FotMob",
-      "sources": [
-        {
-          "name": "FotMob",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMk9waGVIU3JDVk9sR3VFdlZxdEpPakN3ZkRkOFFqUkYtVGNIT0UwcTA3R0djUGtnX0M0X3VsVEZKdGVlNG5veTNpQ0s4TGItdmlOQ01UOTNwRlFHSXVmOENIVlZoTEFDWFNVeXgzR0t6azBQNjVnWQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR09JcEFQMFMyQWFvWmNRVkMyYnZzZkxZZ2taVjRQTDF4MXo3RUtJcnU0M05Cb1pMUEdfbnN2aWExbmQ3YVlTTzFsZHg0VXg2S3VDd1F5SEVYU1VRdTY2QnhYQ1otRzBBS0RWVTY3WlFYMTVRX1lYWnltZ2hkOFVFRm5uSHVId2Q4UmZWYUtOZk9KZnN5TmZYSFZSdU5venN5elZF?oc=5"
         }
       ],
       "matched_keywords": []
@@ -112,62 +98,6 @@
           "keyword": "after"
         }
       ]
-    },
-    {
-      "id": "99c66e6dcd38",
-      "title": "Invitation to presentation of Boliden's guidance 2027",
-      "published": "2026-11-30T13:07:00+00:00",
-      "summary": "Invitation to presentation of Boliden's guidance 2027&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTzBCbkRsZkRYMGhOM1pWZWw3MENiR0tZdks1bXFkVTFCR0NTRmtUQTR6eF9jbnAwT21Uclcya2R2NW1jRXpVaUdVMmNoUElhVXBrZGZmckRVTFI2Y0FsWHpCT21ic055NnhLaHRiSE5nSzBJOWFLeldUY1JuVkFPNDVzTERCcS16ZVJvUzFMMU9VMG1KUEJCMURqdEE5SURNWklFekdnN3VxU0I5bjhJdXdZRjY4eVNGeTJTMkNUYWtSZC1oSU01elktZFBjSlFHdEJfTDZpSWJnaHM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a3c1654468ae",
-      "title": "BAKKA: Share Savings Plan Transaction",
-      "published": "2026-11-30T12:58:17+00:00",
-      "summary": "BAKKA: Share Savings Plan Transaction&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXBrbThkd0Z5R3RDNE1oUkN0Y2drVUpYTEQxOVdKWEgzc3dKcHRNSVNwSXh5LUtXTTQ0T3luUjEzTy1sM202aDBLbE05eUtfVWpMTHdNYjNyZXN5WEo0LUJFWUcyMXRtSHJJMnJGdDBqRkhQU2NHdUNtQk1pc0RNSnI3SEtYN1FKRGNVcWJYSWdYcVE3aTRMRm16VG5LNjdwSTBDQnltZDBqMTl2NjhzTkI3TUpWOXJZejZLUkNxd3FNdnBL?oc=5"
-        },
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3hNVVZjYkRQbXRHbGlnMGx6QlJBOVhBWU5kSWFhUjdkand2bm1qWUFVWHpkeU50TnByenJEVFlEYk1NODNZdVBBZHZIMVJRNWlJQ202QmlsVjZqQVNJQ3VpWUNIdHRLdzJLS2J6Tmlta0RXN3BIdnJUd0dISHV0eXMxYl9EVVFlcEw5TjBnbV9zZjM1NGNsUk9Vc2xKMjZWeE5CaVkycGJvUlIwUUtBTUdacFFwR2ZjVU5INS01UW1FbDIzS1k1LVUySQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "244ca4fd5032",
-      "title": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller - Østlandets Blad",
-      "published": "2026-11-29T12:00:47+00:00",
-      "summary": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller&nbsp;&nbsp;Østlandets Blad",
-      "sources": [
-        {
-          "name": "Østlandets Blad",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0R5QzdaaGVMRm1uZWE0SEpNS18tQ0NBWHlHYXpxbjJOV3l4Sm5fZHZxaGpfcnpORlZLVk92bGVQMHRQMDYzTmNLMUdKdlI2UG04YTM5RmwtYXlxWnNnSjB2VUpzdGtTbFVvRWplRXAyUFJubllTQ3FHMkg5UTNwV0RrX0xIODl5R005dWxEVVpnMHNjb1FrWE9neXBoc1NUV1h1Rg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3f64d48cdb6f",
-      "title": "Alkohol-demens: De første tegnene",
-      "published": "2026-11-29T08:40:07+00:00",
-      "summary": "Alkohol-demens: De første tegnene&nbsp;&nbsp;Dagbladet",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "6eb5b3cfe8e5",

@@ -1,4 +1,16 @@
 {
+  "/drugs/amikacin/": [
+    {
+      "url": "/news/amikacin/",
+      "title": "Nyheder om Amikacin",
+      "count": 2
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nyheder om salmonella (salmonellosis)",
+      "count": 2
+    }
+  ],
   "/drugs/benzylpenicillin/": [
     {
       "url": "/news/benzylpenicillin/",
@@ -20,6 +32,42 @@
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Nyheder om vitaminmangel (vitamin deficiency disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/cilastatin/": [
+    {
+      "url": "/news/cilastatin/",
+      "title": "Nyheder om Cilastatin",
+      "count": 2
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nyheder om salmonella (salmonellosis)",
+      "count": 2
+    }
+  ],
+  "/drugs/imipenem/": [
+    {
+      "url": "/news/imipenem/",
+      "title": "Nyheder om Imipenem",
+      "count": 2
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nyheder om salmonella (salmonellosis)",
+      "count": 2
+    }
+  ],
+  "/drugs/vancomycin/": [
+    {
+      "url": "/news/vancomycin/",
+      "title": "Nyheder om Vancomycin",
+      "count": 2
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nyheder om salmonella (salmonellosis)",
       "count": 2
     }
   ]

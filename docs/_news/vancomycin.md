@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/vancomycin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheder om Vancomycin"
+parent: Sundhedsnyheder
 nav_exclude: true
+description: "Sundhedsnyheder om Vancomycin. 10 forudsagte indikationer."
+permalink: /news/vancomycin/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/vancomycin/">
-<meta http-equiv="refresh" content="0; url=/drugs/vancomycin/">
-<script>location="/drugs/vancomycin/"</script>
-<a href="/drugs/vancomycin/">/drugs/vancomycin/</a>
-</html>
+
+# Nyheder om Vancomycin
+
+[← Tilbage til nyhedsoversigten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheder er der om Vancomycin?">
+<strong>Vancomycin</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 10 forudsagte indikationer.
+</p>
+
+<div class="key-takeaway">
+Denne side kombinerer de AI-forudsagte indikationer for Vancomycin med de seneste sundhedsnyheder. Indikationer markeret med orange har været omtalt i nyhederne for nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Lægemiddeloplysninger</strong>
+<ul>
+<li><strong>Evidensniveau</strong>: L5</li>
+<li><strong>Forudsagte indikationer (10)</strong>:<ul>
+<li>Diffus sklerodermi (diffuse scleroderma)</li>
+<li>paratyfus (paratyphoid fever)</li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonella</span></li>
+<li>congenital analbuminemia</li>
+<li>Hyperamylasæmi (hyperamylasemia)</li>
+<li>polyklonalt hyperviskositetssyndrom (polyclonal hyperviscosity syndrome)</li>
+<li>typhoid fever</li>
+<li>blood group incompatibility</li>
+<li>streptococcal pneumonia</li>
+<li>premalignant hematological system disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/vancomycin/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
+</div>
+
+## Relaterede nyheder (2)
+
+### [Tilbakekaller svensk kjøttdeig etter salmonella­funn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5)
+
+2026-12-01 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Sammenhæng: “salmonella” → forudsagt indikation “salmonellosis” (L5)</span>
+
+Kilde: [adressa.no](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5)
+
+---
+
+### [Tilbakekaller produkt etter funn av salmonella](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5)
+
+2026-12-01 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Sammenhæng: “salmonella” → forudsagt indikation “salmonellosis” (L5)</span>
+
+Kilde: [bladet.no](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhederne på denne side indsamles automatisk og er kun til forskningsbrug; de udgør ikke medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
