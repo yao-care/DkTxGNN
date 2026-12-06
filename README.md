@@ -155,7 +155,7 @@ flowchart TD
 | node.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144482) |
 | kg.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144484) |
 | edges.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144483) |
-| model_ckpt.zip | [Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj) |
+| TwTxGNN-model_ckpt.tar.gz.part-* | [GitHub Release (TwTxGNN data-20261016)](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016) |
 
 ### Trin 2: Installer afhaengigheder
 
@@ -231,7 +231,7 @@ PYTHONPATH=src python -m dktxgnn.predict.txgnn_model
 
 | Fil | Download | Note |
 |------|------|------|
-| Fortraenet model | [Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj) | model_ckpt.zip |
+| Fortraenet model | [GitHub Release (TwTxGNN data-20261016)](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016) | TwTxGNN-model_ckpt.tar.gz.part-* |
 | node.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144482) | Knudedata |
 | kg.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144484) | Vidensgrafdata |
 | edges.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144483) | Kantdata (DL) |
