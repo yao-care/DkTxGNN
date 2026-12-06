@@ -1,135 +1,83 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-05T20:56:42.607735+00:00",
-  "count": 5,
+  "fetched_at": "2026-12-06T02:47:52.835241+00:00",
+  "count": 1,
   "queries": [
-    "protrombinmangel",
-    "præeklampsi",
-    "pseudoachondroplasi",
-    "pseudoallergi",
-    "pseudocroup",
-    "psoriasisgigt",
-    "pulsåreudvidelse i hjernen",
-    "pyruvatkinasemangel",
-    "rastløse ben",
-    "regnbuehindebetændelse",
-    "renal hypodysplasi",
-    "renal osteodystrofi",
-    "respirationsinsufficiens",
-    "respirationssvigt",
-    "restless legs",
-    "reumatoid artritis",
-    "reumatoid vaskulitis",
-    "rhesus-immunisering",
-    "rhesusuforlighed",
-    "ringorm",
-    "rygmarvsbetændelse",
-    "rygmarvskræft",
-    "salmonella",
-    "salmonellainfektion",
-    "salmonellose",
-    "schwannom",
-    "seboroisk dermatitis",
-    "seborrhoisk dermatitis",
-    "seborrhoisk eksem",
-    "seborrhoisk keratose",
-    "seglcelleanæmi",
-    "seglcellesygdom",
-    "sekretorisk otitis media",
-    "senfølger efter covid-19",
-    "septikæmisk pest",
-    "septisk artritis",
-    "septumdefekt",
-    "sick sinus syndrom",
-    "simian immundefektvirusinfektion",
-    "simpel grøn stær",
-    "sinoatrialt blok",
-    "sinuitis",
-    "sinus cavernosus trombose",
-    "sinusoidalt obstruktionssyndrom",
-    "skaldethed",
-    "skedesvamp",
-    "skin condition",
-    "skizofreni",
-    "skizofreniform psykose",
-    "skizotypi",
-    "skizotypisk personlighedsforstyrrelse",
-    "skoldkopper",
-    "slagtilfælde",
-    "slidgigt i nakken",
-    "smertefuld neuropati",
-    "smitsom blodmangel hos heste",
-    "smitsom leverbetændelse",
-    "smitsom øjenbetændelse",
-    "småcellet lungecancer",
-    "småcellet lungekræft"
+    "Paget-Schroetters syndrom",
+    "Pagets knoglesygdom",
+    "Pagets sygdom",
+    "Pagets sygdom i brystet",
+    "Pagets sygdom i brystvorten",
+    "Pancoast tumor",
+    "Perifert nerveskede-schwannom",
+    "Phelan-McDermid syndrom",
+    "Pladecellekarcinom",
+    "Plasmodium falciparum-malaria",
+    "Pleural empyem",
+    "Plummer-Vinson syndrom",
+    "Pneumocystose",
+    "Pompe sygdom",
+    "Pompes sygdom",
+    "Post-infektiøs neuralgi",
+    "Postinfektiøs vaskulitis",
+    "Potter syndrom",
+    "Potters sekvens",
+    "Primært pulmonalt lymfom",
+    "Prinzmetal-angina",
+    "Prinzmetals angina",
+    "Progeri-lav vækst-pigmenterede nævi-syndrom",
+    "Proksimalt 16p11.2-mikrodeletionssyndrom",
+    "Præmalign neoplasi",
+    "Pseudo-von Willebrand sygdom",
+    "Psykogene bevægelsesforstyrrelser",
+    "Pulmonal arteriel hypertension",
+    "Pulmonal arteriovenøs malformation",
+    "Pulmonal hypertension",
+    "Punktat epitelial keratokonjunktivitis",
+    "Pyelonefritis",
+    "Quinckes ødem",
+    "RRMS",
+    "RS-virus bronkiolitis",
+    "RSV bronkiolitis",
+    "Rasmussen subakut encefalitis",
+    "Rasmussens encefalitis",
+    "Raynauds fænomen",
+    "Raynauds sygdom",
+    "Raynauds syndrom",
+    "Reaktiv trombocytose",
+    "Recalcitrant atopisk dermatitis",
+    "Refraktær cytopeni hos børn",
+    "Renal hypouricæmi",
+    "Renal tubulær acidose",
+    "Reumatoid nodulose",
+    "Rhabdomyosarkom",
+    "Richter-transformation",
+    "Richters syndrom",
+    "Rosacea-konjunktivitis",
+    "SA-blok",
+    "SCAD",
+    "Sanfilippo syndrom",
+    "Sanfilippos syndrom",
+    "Scheie syndrom",
+    "Seboroisk keratose",
+    "Senebetændelse",
+    "Serpinopati med toksisk serpinpolymerisering",
+    "Skizoid personlighedsforstyrrelse"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "3a42a78f9b3e",
-      "title": "Tre barn med talassemi har unnsluppet blodoverføringer takket være stamcelletransplantasjon. - Vietnam.vn",
-      "published": "2026-12-01T15:04:39+00:00",
-      "summary": "Tre barn med talassemi har unnsluppet blodoverføringer takket være stamcelletransplantasjon.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7856f38c8603",
+      "title": "Mor kjemper mot klokken for å redde Leni (3) fra barnedemens - Nettavisen",
+      "published": "2026-12-05T12:31:18+00:00",
+      "summary": "Mor kjemper mot klokken for å redde Leni (3) fra barnedemens&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR09JcEFQMFMyQWFvWmNRVkMyYnZzZkxZZ2taVjRQTDF4MXo3RUtJcnU0M05Cb1pMUEdfbnN2aWExbmQ3YVlTTzFsZHg0VXg2S3VDd1F5SEVYU1VRdTY2QnhYQ1otRzBBS0RWVTY3WlFYMTVRX1lYWnltZ2hkOFVFRm5uSHVId2Q4UmZWYUtOZk9KZnN5TmZYSFZSdU5venN5elZF?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVJVQTJmeUs4YWR2a0R3QmlxMERqLUFLY3g4NEgtWmphM1hfeUY4eFNKamZUOS1UODd2MENhMDQtSFBQWWZyQzdTcVpnWEZqUGh4ZVdtckJjNDEwZjFtcWJ0RE9HSXZsaVJBbzBqdkF3cU9JQXJVOV9KOEdfR2dXNXpMNDhaLWJTZXBRT0ViQ21xWmVrb1FqdHZDRzNxc1Fwd01BNU43Zw?oc=5"
         }
       ],
-      "query": "pyruvatkinasemangel"
-    },
-    {
-      "id": "6824cb49082d",
-      "title": "Matbutikker tilbakekaller populær kjøttdeig: Oppfordrer kundene til å reagere - Dagens.no",
-      "published": "2026-12-03T08:58:47+00:00",
-      "summary": "Matbutikker tilbakekaller populær kjøttdeig: Oppfordrer kundene til å reagere&nbsp;&nbsp;Dagens.no",
-      "sources": [
-        {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV29TWUQ0VklvLU9ZeGtLdE9FQ1pkYlAxaHVZQW16amUxa2c2d1BtMjgzaDFyLUxkUXRkZ3dhVDQydlNldkFYSG1ZUklITi1jZnRjd0RoaXhUaFdBd3NLWmpHTjVFZldKd2ZrRUNQTWVXN25pZ01Kc3FWcDBZTWpLQVptX21obmVxdlhZdktNaW1xU3NxZVFOQmFTbF9fdGkwb09FNndBb0E1ZHM?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "42e378d4275a",
-      "title": "Mistet førerkortet på E6 - adressa.no",
-      "published": "2026-12-02T05:26:16+00:00",
-      "summary": "Mistet førerkortet på E6&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93TkNWbmZBU2J3d1M1Ti1vUG5OVmpQb1M2YXdLbmoxeXNvX3ZhR1MwUldfUXNlN0FnY25UbWI5UVFEQUZvLXZXOHp3Y0NBSVBIMmUzMGJ0N19yR3FJX3htNlh4RVZXcV9DY2FvTi1ZaElJZGYyTXNxSmFn?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "b2198d257854",
-      "title": "Tilbakekaller svensk kjøttdeig etter salmonella­funn - adressa.no",
-      "published": "2026-12-01T21:03:50+00:00",
-      "summary": "Tilbakekaller svensk kjøttdeig etter salmonella­funn&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "ae5f37cddbe3",
-      "title": "Tilbakekaller produkt etter funn av salmonella - bladet.no",
-      "published": "2026-12-01T18:34:47+00:00",
-      "summary": "Tilbakekaller produkt etter funn av salmonella&nbsp;&nbsp;bladet.no",
-      "sources": [
-        {
-          "name": "bladet.no",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5"
-        }
-      ],
-      "query": "salmonella"
+      "query": "Sanfilippos syndrom"
     }
   ]
 }
