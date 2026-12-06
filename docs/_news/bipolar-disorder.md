@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Nyheder om bipolar lidelse (bipolar disorder)"
+parent: Sundhedsnyheder
+nav_exclude: true
+description: "Sundhedsnyheder om bipolar lidelse (bipolar disorder). 1 artikler, 1 relaterede lægemidler."
+permalink: /news/bipolar-disorder/
+last_modified_at: 2026-12-06
+---
+
+# Nyheder om bipolar lidelse (bipolar disorder)
+
+[← Tilbage til nyhedsoversigten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheder er der om bipolar lidelse (bipolar disorder)?">
+<strong>bipolar lidelse (bipolar disorder)</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 1 relaterede lægemidler.
+</p>
+
+<div class="key-takeaway">
+Denne side samler de seneste sundhedsnyheder om “bipolar lidelse” og viser særskilt de lægemidler i DkTxGNN-databasen, hvis forudsagte indikationer omfatter denne sygdom, og dem, hvis oprindelige indikation nævner den.
+</div>
+
+<div class="related-drugs-card">
+<strong>Lægemidler med en relateret forudsagt indikation</strong>
+<p>De AI-forudsagte indikationer for følgende lægemidler omfatter denne sygdom. Forudsigelserne er ikke klinisk valideret:</p>
+<ul>
+<li><a href="{{ '/drugs/clozapine/' | relative_url }}">Clozapine</a></li>
+</ul>
+</div>
+
+## Relaterede nyheder (1)
+
+### [Seafood People-partneren snudde bipolar lidelse til en styrke. Nå vil hun ha mer takhøyde i havbruk.](https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWcyUzh6c0JRSDE5U1BzX3N2VHZrTENOVUxTdm9KMTY1eVNIQzBGZGRJZnNvRm9VWmR1VnMwYkxZYUVCcXY2Q214RnVlUGFfV1ZGc19kUHJGaHVuMmV1Sks2MFZfeld5WnJZd1VJdVNrZC1vTUJub1RnS2F2NkpFZkNSSTdUQmJ3TUxyZEUtdERITVktMFhJQlU3cWEtaUd3NG90Vk53RW5CQ3BXakdYSnVrYm5oS3M?oc=5)
+
+2026-11-30
+
+Kilde: [iLaks](https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWcyUzh6c0JRSDE5U1BzX3N2VHZrTENOVUxTdm9KMTY1eVNIQzBGZGRJZnNvRm9VWmR1VnMwYkxZYUVCcXY2Q214RnVlUGFfV1ZGc19kUHJGaHVuMmV1Sks2MFZfeld5WnJZd1VJdVNrZC1vTUJub1RnS2F2NkpFZkNSSTdUQmJ3TUxyZEUtdERITVktMFhJQlU3cWEtaUd3NG90Vk53RW5CQ3BXakdYSnVrYm5oS3M?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhederne på denne side indsamles automatisk og er kun til forskningsbrug; de udgør ikke medicinsk rådgivning.
+</div>

@@ -1,7 +1,57 @@
 {
-  "generated": "2026-12-06T10:57:59.647696+00:00",
-  "count": 5,
+  "generated": "2026-12-06T19:31:35.392154+00:00",
+  "count": 7,
   "news": [
+    {
+      "id": "9e8738d346a0",
+      "title": "Doblet risiko for angst: Ny forskning kaster lys over stoff i hverdagsmaten",
+      "published": "2026-12-05T18:05:31+00:00",
+      "sources": [
+        {
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzdvNkJCaGxhVXN3S3ByeDg4WWd0NW9tTHNrMFJGVFcycGp3RDhjVFNYN0NxVjEwdzdsQWxlTW9QRG54aUtFd0NwSVVGamtnWlI0Sm5kVExIRWtIajBlem0yWHBFbXE1NjR5YmdWZTdya0tHYzdsci1WNEhfM1o3dmE0R0xyZF9yeFRiejBwMXl5VzUzdk9zODAtclhqOHNmajdCdnlMR0g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3d0e960307d8",
+      "title": "Seafood People-partneren snudde bipolar lidelse til en styrke. Nå vil hun ha mer takhøyde i havbruk.",
+      "published": "2026-11-30T14:11:41+00:00",
+      "sources": [
+        {
+          "name": "iLaks",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWcyUzh6c0JRSDE5U1BzX3N2VHZrTENOVUxTdm9KMTY1eVNIQzBGZGRJZnNvRm9VWmR1VnMwYkxZYUVCcXY2Q214RnVlUGFfV1ZGc19kUHJGaHVuMmV1Sks2MFZfeld5WnJZd1VJdVNrZC1vTUJub1RnS2F2NkpFZkNSSTdUQmJ3TUxyZEUtdERITVktMFhJQlU3cWEtaUd3NG90Vk53RW5CQ3BXakdYSnVrYm5oS3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar lidelse",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "b2198d257854",
       "title": "Tilbakekaller svensk kjøttdeig etter salmonella­funn",
