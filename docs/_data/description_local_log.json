@@ -1447,9 +1447,9 @@
       "date": "2026-11-19"
     },
     "posaconazole": {
-      "tail": "I Danmark, markedsføringstilladelser: 13 (gyldige: 13)",
+      "tail": "I Danmark, markedsføringstilladelser: 14 (gyldige: 14)",
       "original": "Oprindelig indikation: Ikke registreret i de lokale data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "povidone": {
       "tail": "I Danmark, markedsføringstilladelser: 1 (gyldige: 1)",
@@ -1722,9 +1722,9 @@
       "date": "2026-11-19"
     },
     "teriparatide": {
-      "tail": "I Danmark, markedsføringstilladelser: 11 (gyldige: 11)",
+      "tail": "I Danmark, markedsføringstilladelser: 12 (gyldige: 12)",
       "original": "Oprindelig indikation: Ikke registreret i de lokale data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "terlipressin": {
       "tail": "I Danmark, markedsføringstilladelser: 1 (gyldige: 1)",
@@ -1777,9 +1777,9 @@
       "date": "2026-11-19"
     },
     "tranylcypromine": {
-      "tail": "I Danmark, markedsføringstilladelser: 3 (gyldige: 3)",
+      "tail": "I Danmark, markedsføringstilladelser: 3 (gyldige: 1)",
       "original": "Oprindelig indikation: Ikke registreret i de lokale data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "trastuzumab": {
       "tail": "I Danmark, markedsføringstilladelser: mindst 20",
@@ -1872,9 +1872,9 @@
       "date": "2026-11-19"
     },
     "ziprasidone": {
-      "tail": "I Danmark, markedsføringstilladelser: 18 (gyldige: 18)",
+      "tail": "I Danmark, markedsføringstilladelser: 18 (gyldige: 17)",
       "original": "Oprindelig indikation: Ikke registreret i de lokale data",
-      "date": "2026-11-19"
+      "date": "2026-12-07"
     },
     "zolmitriptan": {
       "tail": "I Danmark, markedsføringstilladelser: 10 (gyldige: 10)",
@@ -4623,6 +4623,34 @@
       "date": "2026-11-30",
       "from": "\"Thiopental: forudsagt ny indikation Trichotillomania (evidensniveau L5). I Danmark, markedsføringstilladelser: 5 (gyldige: 5)\"",
       "to": "\"Thiopental: forudsagt ny indikation Trichotillomania (evidensniveau L5). I Danmark, markedsføringstilladelser: 5 (gyldige: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/posaconazole.md",
+      "date": "2026-12-07",
+      "from": "\"Posaconazole: forudsagt ny indikation Pneumocystose (pneumocystosis) (evidensniveau L5). I Danmark, markedsføringstilladelser: 13 (gyldige: 13)\"",
+      "to": "\"Posaconazole: forudsagt ny indikation Pneumocystose (pneumocystosis) (evidensniveau L5). I Danmark, markedsføringstilladelser: 14 (gyldige: 14)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/teriparatide.md",
+      "date": "2026-12-07",
+      "from": "\"Teriparatide: forudsagt ny indikation Duodenalsår (duodenal ulcer (disease)) (evidensniveau L5). I Danmark, markedsføringstilladelser: 11 (gyldige: 11)\"",
+      "to": "\"Teriparatide: forudsagt ny indikation Duodenalsår (duodenal ulcer (disease)) (evidensniveau L5). I Danmark, markedsføringstilladelser: 12 (gyldige: 12)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tranylcypromine.md",
+      "date": "2026-12-07",
+      "from": "\"Tranylcypromine: forudsagt ny indikation Benign paroxysmal torticollis of infancy (evidensniveau L5). I Danmark, markedsføringstilladelser: 3 (gyldige: 3)\"",
+      "to": "\"Tranylcypromine: forudsagt ny indikation Benign paroxysmal torticollis of infancy (evidensniveau L5). I Danmark, markedsføringstilladelser: 3 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ziprasidone.md",
+      "date": "2026-12-07",
+      "from": "\"Ziprasidone: forudsagt ny indikation Trikotillomani (trichotillomania) (evidensniveau L5). I Danmark, markedsføringstilladelser: 18 (gyldige: 18)\"",
+      "to": "\"Ziprasidone: forudsagt ny indikation Trikotillomani (trichotillomania) (evidensniveau L5). I Danmark, markedsføringstilladelser: 18 (gyldige: 17)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

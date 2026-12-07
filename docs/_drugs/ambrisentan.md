@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "AMBRISENTAN"
 predicted_indications: ["pulmonary arteriovenous malformation (disease)", "malformation syndrome with odontal and/or periodontal component", "hypotrichosis simplex of the scalp", "hypertrichosis (disease)", "syndrome with a Dandy-Walker malformation as major feature"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Ambrisentan: forudsagt ny indikation Pulmonal arteriovenøs malformation (evidensniveau L5). Oprindelig indikation: Pulmonal arteriel hypertension"
 ---
 
@@ -50,8 +50,8 @@ Ambrisentan er en selektiv endothelin-A-receptorantagonist, der oprindeligt er k
 | Forudsagt ny indikation | Pulmonal arteriovenøs malformation |
 | TxGNN-forudsigelsesscore | 0,9941 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 13 af 13) |
-| Antal markedsføringstilladelser | 13 (gyldige: 13) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 11 af 13) |
+| Antal markedsføringstilladelser | 13 (gyldige: 11) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -92,7 +92,7 @@ Der er i øjeblikket ingen relaterede kliniske forsøg registreret.
 | 28106116818 | Ambrisentan "Accord" | filmovertrukne tabletter | Ambrisentan | Gyldig |
 | 28107018923 | Ambrisentan "Olpha" | filmovertrukne tabletter | Ambrisentan | Gyldig |
 | 28107018723 | Ambrisentan "Olpha" | filmovertrukne tabletter | Ambrisentan | Gyldig |
-| 28106119718 | Ambrisentan "Sandoz" | filmovertrukne tabletter | Ambrisentan | Gyldig |
+| 28106116518 | Ambrisentan "Teva" | filmovertrukne tabletter | Ambrisentan | Gyldig |
 
 Tabellen viser 5 af 13 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

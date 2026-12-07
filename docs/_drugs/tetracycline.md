@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 817
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "tetracycline"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "chronic ethmoidal sinusitis", "chronic rhinosinusitis", "paranasal sinus neoplasm (disease)"]
 description: "Tetracycline: forudsagt ny indikation Punktformet epitelial keratokonjunktivitis (punctate epithelial keratoconjunctivitis) (evidensniveau L5). Oprindelig indikation: Ikke registreret i de lokale dat"
@@ -54,8 +54,8 @@ Bemærk: Rapporten dækker den højest rangerede forudsigelse (punktformet epite
 | Forudsagt ny indikation | Punktformet epitelial keratokonjunktivitis (punctate epithelial keratoconjunctivitis) |
 | TxGNN-forudsigelsesscore | 0.9958 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 6 af 6) |
-| Antal markedsføringstilladelser | 6 (gyldige: 6) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 5 af 6) |
+| Antal markedsføringstilladelser | 6 (gyldige: 5) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -108,9 +108,9 @@ Ingen af disse studier omhandler tetracyclin direkte som effektbehandling ved rh
 |---------|------|------|------|------|
 | 28101943797 | Tetracyclin "Actavis" | filmovertrukne tabletter | TETRACYCLINHYDROCHLORID | Gyldig |
 | 28100994178 | Tetracyclin "Actavis" | filmovertrukne tabletter | TETRACYCLINHYDROCHLORID | Gyldig |
-| 28106805322 | Tetracyclin Actavis | filmovertrukne tabletter | TETRACYCLINHYDROCHLORID | Gyldig |
 | 28100753476 | Tetracyklin "DAK" | filmovertrukne tabletter | TETRACYCLINHYDROCHLORID | Gyldig |
 | 28100753576 | Tetracyklin "DAK" | filmovertrukne tabletter | TETRACYCLINHYDROCHLORID | Gyldig |
+| 28107473725 | Pylera | kapsler, hårde | Bismuthsubcitratkalium, METRONIDAZOL, TETRACYCLINHYDROCHLORID | Gyldig |
 
 Tabellen viser 5 af 6 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

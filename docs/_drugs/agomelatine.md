@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "agomelatine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "neurotic disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type", "Keppen-Lubinsky syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Agomelatine: forudsagt ny indikation Benign paroksysmal torticollis i spædbarnsalderen (benign paroxysmal torticollis of infancy) (evidensniveau L5). Oprindelig indikation: Ikke registreret i de loka…"
 ---
 
@@ -48,8 +48,8 @@ Agomelatin er et antidepressivt lægemiddel, der virker på melatonin- og seroto
 | Forudsagt ny indikation | Benign paroksysmal torticollis i spædbarnsalderen (benign paroxysmal torticollis of infancy) |
 | TxGNN-forudsigelsesscore | 0,9996 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 4 af 4) |
-| Antal markedsføringstilladelser | 4 (gyldige: 4) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 4) |
+| Antal markedsføringstilladelser | 4 (gyldige: 3) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?
@@ -73,9 +73,9 @@ Der er i øjeblikket ingen relateret litteratur tilgængelig for den forudsagte 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28105949617 | Agomelatin "Glenmark" | filmovertrukne tabletter | Agomelatin | Gyldig |
-| 28105923317 | Agomelatin "Mylan" | filmovertrukne tabletter | Agomelatin | Gyldig |
 | 28105923417 | Agomelatin "Stada" | filmovertrukne tabletter | Agomelatin | Gyldig |
 | 28104219507 | Valdoxan | filmovertrukne tabletter | Agomelatin | Gyldig |
+| 28105923317 | Agomelatin "Mylan" | filmovertrukne tabletter | Agomelatin | Afregistreret |
 
 Tabellen viser alle 4 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

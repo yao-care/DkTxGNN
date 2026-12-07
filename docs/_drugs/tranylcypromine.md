@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 849
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "tranylcypromine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "Ohdo syndrome and variants", "agoraphobia", "blepharophimosis - intellectual disability syndrome, Ohdo type", "neurotic disorder", "ligneous conjunctivitis", "Keppen-Lubinsky syndrome"]
-description: "Tranylcypromine: forudsagt ny indikation Benign paroxysmal torticollis of infancy (evidensniveau L5). I Danmark, markedsføringstilladelser: 3 (gyldige: 3)"
+description: "Tranylcypromine: forudsagt ny indikation Benign paroxysmal torticollis of infancy (evidensniveau L5). I Danmark, markedsføringstilladelser: 3 (gyldige: 1)"
 ---
 
 # Tranylcypromine
@@ -54,8 +54,8 @@ Bemærk: Den højest rangerede forudsigelse i modellen er *benign paroksystisk t
 | Forudsagt ny indikation | Benign paroxysmal torticollis of infancy |
 | TxGNN-forudsigelsesscore | 0.9967 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 3) |
-| Antal markedsføringstilladelser | 3 (gyldige: 3) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 1 af 3) |
+| Antal markedsføringstilladelser | 3 (gyldige: 1) |
 | Anbefalet beslutning | Hold (forskningsspørgsmål) |
 
 ---
@@ -93,8 +93,8 @@ Der er i øjeblikket ingen relaterede kliniske forsøg registreret.
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28107038423 | Abbonate | filmovertrukne tabletter | TRANYLCYPROMINSULFAT | Gyldig |
-| 28107241224 | Tranylcypromin "Holsten" | filmovertrukne tabletter | TRANYLCYPROMINSULFAT | Gyldig |
-| 28107241524 | Tranylcypromin "Holsten" | filmovertrukne tabletter | TRANYLCYPROMINSULFAT | Gyldig |
+| 28107241224 | Tranylcypromin "Holsten" | filmovertrukne tabletter | TRANYLCYPROMINSULFAT | Afregistreret |
+| 28107241524 | Tranylcypromin "Holsten" | filmovertrukne tabletter | TRANYLCYPROMINSULFAT | Afregistreret |
 
 Tabellen viser alle 3 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

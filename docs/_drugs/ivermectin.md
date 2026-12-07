@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Ivermectin"
 predicted_indications: ["vulvovaginal candidiasis", "esophageal candidiasis", "anogenital human papillomavirus infection", "vulvovaginitis", "neonatal candidiasis", "candida glabrata", "congenital candidiasis", "postmenopausal atrophic vaginitis", "candidiasis, invasive"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Ivermectin: forudsagt ny indikation Vulvovaginal candidiasis (evidensniveau L5). Oprindelig indikation: Strongyloidiasis og onchocerciasis"
 ---
 
@@ -48,8 +48,8 @@ Ivermectin er et middel mod parasitter, og i videnskabsgrafen er det registreret
 | Forudsagt ny indikation | Vulvovaginal candidiasis |
 | TxGNN-forudsigelsesscore | 0,9995 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 18 af 18) |
-| Antal markedsføringstilladelser | 18 (gyldige: 18) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 17 af 18) |
+| Antal markedsføringstilladelser | 18 (gyldige: 17) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen (ikke) rimelig?
@@ -80,11 +80,11 @@ Bemærk: For andre forudsagte candidiasis-indikationer er der fundet to artikler
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28106797922 | Ivermectin "Carefarm" | tabletter | Ivermectin | Gyldig |
 | 28107602026 | Ivermectin "Epione" | tabletter | Ivermectin | Gyldig |
 | 28106780422 | Ivermectin "Mashal" | tabletter | Ivermectin | Gyldig |
 | 28107073723 | Ivermectin "Medartuum" | tabletter | Ivermectin | Gyldig |
 | 28106601321 | Ivermectin "Medical Valley" | tabletter | Ivermectin | Gyldig |
+| 28106950423 | Ivermectin "Newbury" | creme | Ivermectin | Gyldig |
 
 Tabellen viser 5 af 18 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

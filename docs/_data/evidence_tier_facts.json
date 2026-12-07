@@ -1048,8 +1048,8 @@
     "u": "/drugs/minoxidil/",
     "l": "L4",
     "i": "hypotrichosis simplex of the scalp",
-    "lt": 10,
-    "lv": 10,
+    "lt": 11,
+    "lv": 11,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
@@ -2346,17 +2346,6 @@
     "x": 0
    },
    {
-    "t": "Ticagrelor",
-    "u": "/drugs/ticagrelor/",
-    "l": "L5",
-    "i": "intracranial arteriosclerosis",
-    "lt": 0,
-    "lv": 20,
-    "r": 3,
-    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
-    "x": 0
-   },
-   {
     "t": "Topiramate",
     "u": "/drugs/topiramate/",
     "l": "L5",
@@ -2365,17 +2354,6 @@
     "lv": 20,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Tramadol",
-    "u": "/drugs/tramadol/",
-    "l": "L5",
-    "i": "Hunter-Thompson-type",
-    "lt": 0,
-    "lv": 20,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -2522,6 +2500,17 @@
     "x": 0
    },
    {
+    "t": "Tramadol",
+    "u": "/drugs/tramadol/",
+    "l": "L5",
+    "i": "Hunter-Thompson-type",
+    "lt": 0,
+    "lv": 19,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Azithromycin",
     "u": "/drugs/azithromycin/",
     "l": "L5",
@@ -2541,17 +2530,6 @@
     "lv": 18,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Ivermectin",
-    "u": "/drugs/ivermectin/",
-    "l": "L5",
-    "i": "vulvovaginal candidiasis",
-    "lt": 18,
-    "lv": 18,
-    "r": 2,
-    "rs": "Fjernet: \"Den eneste godkendelse er et veterinærlægemiddel (Bimeda Animal Health Limited). Listen er…",
     "x": 0
    },
    {
@@ -2588,6 +2566,17 @@
     "x": 0
    },
    {
+    "t": "Ticagrelor",
+    "u": "/drugs/ticagrelor/",
+    "l": "L5",
+    "i": "intracranial arteriosclerosis",
+    "lt": 0,
+    "lv": 18,
+    "r": 3,
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+    "x": 0
+   },
+   {
     "t": "Trandolapril",
     "u": "/drugs/trandolapril/",
     "l": "L5",
@@ -2595,17 +2584,6 @@
     "lt": 18,
     "lv": 18,
     "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Ziprasidone",
-    "u": "/drugs/ziprasidone/",
-    "l": "L5",
-    "i": "Trikotillomani",
-    "lt": 18,
-    "lv": 18,
-    "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
@@ -2651,6 +2629,17 @@
     "lv": 17,
     "r": 1,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Ivermectin",
+    "u": "/drugs/ivermectin/",
+    "l": "L5",
+    "i": "vulvovaginal candidiasis",
+    "lt": 18,
+    "lv": 17,
+    "r": 2,
+    "rs": "Fjernet: \"Den eneste godkendelse er et veterinærlægemiddel (Bimeda Animal Health Limited). Listen er…",
     "x": 0
    },
    {
@@ -2717,6 +2706,17 @@
     "lv": 17,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Ziprasidone",
+    "u": "/drugs/ziprasidone/",
+    "l": "L5",
+    "i": "Trikotillomani",
+    "lt": 18,
+    "lv": 17,
+    "r": 2,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -2962,6 +2962,17 @@
     "x": 0
    },
    {
+    "t": "Posaconazole",
+    "u": "/drugs/posaconazole/",
+    "l": "L5",
+    "i": "Pneumocystose",
+    "lt": 14,
+    "lv": 14,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Prasugrel",
     "u": "/drugs/prasugrel/",
     "l": "L5",
@@ -2992,17 +3003,6 @@
     "lv": 13,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Ambrisentan",
-    "u": "/drugs/ambrisentan/",
-    "l": "L5",
-    "i": "pulmonary arteriovenous malformation (disease)",
-    "lt": 13,
-    "lv": 13,
-    "r": 1,
-    "rs": "",
     "x": 0
    },
    {
@@ -3080,17 +3080,6 @@
     "lv": 13,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Posaconazole",
-    "u": "/drugs/posaconazole/",
-    "l": "L5",
-    "i": "Pneumocystose",
-    "lt": 13,
-    "lv": 13,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -3281,6 +3270,17 @@
     "x": 0
    },
    {
+    "t": "Teriparatide",
+    "u": "/drugs/teriparatide/",
+    "l": "L5",
+    "i": "Duodenalsår",
+    "lt": 12,
+    "lv": 12,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Tiotropium",
     "u": "/drugs/tiotropium/",
     "l": "L5",
@@ -3300,6 +3300,17 @@
     "lv": 11,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+    "x": 0
+   },
+   {
+    "t": "Ambrisentan",
+    "u": "/drugs/ambrisentan/",
+    "l": "L5",
+    "i": "pulmonary arteriovenous malformation (disease)",
+    "lt": 13,
+    "lv": 11,
+    "r": 1,
+    "rs": "",
     "x": 0
    },
    {
@@ -3454,17 +3465,6 @@
     "lv": 11,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Teriparatide",
-    "u": "/drugs/teriparatide/",
-    "l": "L5",
-    "i": "Duodenalsår",
-    "lt": 11,
-    "lv": 11,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -4117,17 +4117,6 @@
     "x": 0
    },
    {
-    "t": "Orlistat",
-    "u": "/drugs/orlistat/",
-    "l": "L5",
-    "i": "hypervitaminosis",
-    "lt": 7,
-    "lv": 7,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Perampanel",
     "u": "/drugs/perampanel/",
     "l": "L5",
@@ -4352,17 +4341,6 @@
     "u": "/drugs/silodosin/",
     "l": "L5",
     "i": "Ambras type hypertrichosis universalis congenita",
-    "lt": 6,
-    "lv": 6,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Tetracycline",
-    "u": "/drugs/tetracycline/",
-    "l": "L5",
-    "i": "Punktformet epitelial keratokonjunktivitis",
     "lt": 6,
     "lv": 6,
     "r": 0,
@@ -4733,6 +4711,17 @@
     "x": 0
    },
    {
+    "t": "Orlistat",
+    "u": "/drugs/orlistat/",
+    "l": "L5",
+    "i": "hypervitaminosis",
+    "lt": 7,
+    "lv": 5,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Pertuzumab",
     "u": "/drugs/pertuzumab/",
     "l": "L5",
@@ -4810,6 +4799,17 @@
     "x": 0
    },
    {
+    "t": "Tetracycline",
+    "u": "/drugs/tetracycline/",
+    "l": "L5",
+    "i": "Punktformet epitelial keratokonjunktivitis",
+    "lt": 6,
+    "lv": 5,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Theophylline",
     "u": "/drugs/theophylline/",
     "l": "L5",
@@ -4829,17 +4829,6 @@
     "lv": 5,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
-    "x": 0
-   },
-   {
-    "t": "Agomelatine",
-    "u": "/drugs/agomelatine/",
-    "l": "L5",
-    "i": "Benign paroksysmal torticollis i spædbarnsalderen",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -5346,6 +5335,17 @@
     "lv": 4,
     "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Agomelatine",
+    "u": "/drugs/agomelatine/",
+    "l": "L5",
+    "i": "Benign paroksysmal torticollis i spædbarnsalderen",
+    "lt": 4,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -5885,17 +5885,6 @@
     "lv": 3,
     "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
-    "x": 0
-   },
-   {
-    "t": "Tranylcypromine",
-    "u": "/drugs/tranylcypromine/",
-    "l": "L5",
-    "i": "benign paroxysmal torticollis of infancy",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -6820,17 +6809,6 @@
     "lv": 2,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
-    "x": 0
-   },
-   {
-    "t": "Zanamivir",
-    "u": "/drugs/zanamivir/",
-    "l": "L5",
-    "i": "pyelonephritis",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -7780,6 +7758,17 @@
     "x": 0
    },
    {
+    "t": "Tranylcypromine",
+    "u": "/drugs/tranylcypromine/",
+    "l": "L5",
+    "i": "benign paroxysmal torticollis of infancy",
+    "lt": 3,
+    "lv": 1,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Trastuzumab Deruxtecan",
     "u": "/drugs/trastuzumab-deruxtecan/",
     "l": "L5",
@@ -7854,6 +7843,17 @@
     "lv": 1,
     "r": 1,
     "rs": "„markedsføres i Danmark som Waylivra“ → „findes i Lægemiddelstyrelsens data som Waylivra“",
+    "x": 0
+   },
+   {
+    "t": "Zanamivir",
+    "u": "/drugs/zanamivir/",
+    "l": "L5",
+    "i": "pyelonephritis",
+    "lt": 2,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "TICAGRELOR"
 predicted_indications: ["intracranial arteriosclerosis", "Monckeberg arteriosclerosis", "priapism", "ischemic disease", "May-Thurner syndrome", "livedo reticularis", "vascular ectasia", "angiodysplasia", "fibrocartilaginous embolism"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Ticagrelor: forudsagt ny indikation Intrakraniel arteriosklerose (evidensniveau L5). Oprindelig indikation: Akut koronarsyndrom, perifer karsygdom…"
 ---
 
@@ -52,7 +52,7 @@ Der er p.t. **2 kliniske forsøg** og **2 publikationer** om netop denne sygdom,
 | Forudsagt ny indikation | Intrakraniel arteriosklerose |
 | TxGNN-forudsigelsesscore | 0,9997 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 

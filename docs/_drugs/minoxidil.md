@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 10
 monitor_inn: "Minoxidil"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "pseudopelade of Brocq", "pulmonary arterial hypertension", "pulmonary arteriovenous malformation (disease)", "pulmonary arterial hypertension associated with congenital heart disease", "primary hereditary glaucoma", "pulmonary arterial hypertension associated with HIV infection", "pulmonary arterial hypertension associated with connective tissue disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Minoxidil: forudsagt ny indikation Hypotrichosis simplex i hovedbunden (evidensniveau L4). Oprindelig indikation: Ikke oplyst i de danske godkendelsesdata (godkendelsesteksten er tom)…"
 ---
 
@@ -48,8 +48,8 @@ Minoxidil er i videnskabsgrafen registreret med relationer til forhøjet blodtry
 | Forudsagt ny indikation | Hypotrichosis simplex i hovedbunden |
 | TxGNN-forudsigelsesscore | 1.0000 |
 | Evidensniveau | L4 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 10 af 10) |
-| Antal markedsføringstilladelser | 10 (gyldige: 10) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 11 af 11) |
+| Antal markedsføringstilladelser | 11 (gyldige: 11) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?
@@ -82,7 +82,7 @@ Der er for øjeblikket ingen relaterede kliniske forsøg registreret.
 | 28101528092 | Regaine Forte | kutanopløsning | Minoxidil | Gyldig |
 | 28106087518 | Regaine Forte | kutanopløsning | Minoxidil | Gyldig |
 
-Tabellen viser 5 af 10 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 11 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

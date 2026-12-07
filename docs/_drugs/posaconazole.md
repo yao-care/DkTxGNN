@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 673
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 monitor_inn: "posaconazole"
 predicted_indications: ["pneumocystosis"]
-description: "Posaconazole: forudsagt ny indikation Pneumocystose (pneumocystosis) (evidensniveau L5). I Danmark, markedsføringstilladelser: 13 (gyldige: 13)"
+description: "Posaconazole: forudsagt ny indikation Pneumocystose (pneumocystosis) (evidensniveau L5). I Danmark, markedsføringstilladelser: 14 (gyldige: 14)"
 ---
 
 # Posaconazole
@@ -52,8 +52,8 @@ Forudsigelsen bygger primært på lægemiddelklassen og vurderes som mekanistisk
 | Forudsagt ny indikation | Pneumocystose (pneumocystosis) |
 | TxGNN-forudsigelsesscore | 0.9977 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 13 af 13) |
-| Antal markedsføringstilladelser | 13 (gyldige: 13) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 14 af 14) |
+| Antal markedsføringstilladelser | 14 (gyldige: 14) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -102,7 +102,7 @@ Ingen af publikationerne viser direkte, at posaconazol er effektivt mod pneumocy
 | 28103701404 | Noxafil | oral suspension | POSACONAZOL | Gyldig |
 | 28106133018 | Posaconazol "Teva B.V." | oral suspension | POSACONAZOL | Gyldig |
 
-Tabellen viser 5 af 13 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 14 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 Dataene indeholder desuden 2 tilladelser til veterinærlægemidler (ATC-kode Q eller »Vet.« i navnet), som ikke er medtaget i tabellen eller i antallet ovenfor.
 

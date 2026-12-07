@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 899
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Zanamivir: forudsagt ny indikation Pyelonefritis (evidensniveau L5). Oprindelig indikation: Influenza"
 monitor_inn: "Zanamivir"
 predicted_indications: ["pyelonephritis", "disorder of tyrosine metabolism"]
@@ -50,8 +50,8 @@ Zanamivir er en neuraminidasehæmmer, som oprindeligt bruges til behandling af i
 | Forudsagt ny indikation | Pyelonefritis |
 | TxGNN-forudsigelsesscore | 0,9984 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 2 af 2) |
-| Antal markedsføringstilladelser | 2 (gyldige: 2) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 1 af 2) |
+| Antal markedsføringstilladelser | 2 (gyldige: 1) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -85,7 +85,7 @@ Der er på nuværende tidspunkt ingen relateret litteratur for pyelonefritis.
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28106043117 | Dectova | infusionsvæske, opløsning | Zanamivir | Gyldig |
-| 28103068599 | Relenza | inhalationspulver, afdelt | Zanamivir | Gyldig |
+| 28103068599 | Relenza | inhalationspulver, afdelt | Zanamivir | Afregistreret |
 
 Tabellen viser alle 2 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

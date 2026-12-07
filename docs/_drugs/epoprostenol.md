@@ -7,7 +7,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 316
 evidence_level: L5
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 predicted_indications: []
 ---
 
@@ -54,8 +54,8 @@ Denne rapport dokumenterer de identificerede datakløfter og anbefaler en strukt
 | Forudsagt ny indikation | Ingen forudsigelsesdata tilgængelige |
 | TxGNN-forudsigelsesscore | Ingen forudsigelsesdata tilgængelige |
 | Evidensniveau | Ikke vurderbart |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 3) |
-| Antal markedsføringstilladelser | 3 (gyldige: 3) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 4 af 4) |
+| Antal markedsføringstilladelser | 4 (gyldige: 4) |
 | Anbefalet beslutning | **Afvent** — kritiske datakløfter skal løses først |
 
 ---
@@ -93,7 +93,7 @@ Epoprostenol er tilgængelig i EU under centraliserede EMA-procedurer (f.eks. *F
 | 28101390089 | Flolan | pulver og solvens til infusionsvæske, opløsning | EPOPROSTENOL | Gyldig |
 | 28107237024 | Flolan | pulver og solvens til infusionsvæske, opløsning | EPOPROSTENOL | Gyldig |
 
-Tabellen viser alle 3 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 3 af 4 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 
