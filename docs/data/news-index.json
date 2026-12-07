@@ -1,32 +1,7 @@
 {
-  "generated": "2026-12-07T01:31:31.371897+00:00",
+  "generated": "2026-12-07T10:34:47.835578+00:00",
   "count": 7,
   "news": [
-    {
-      "id": "9e8738d346a0",
-      "title": "Doblet risiko for angst: Ny forskning kaster lys over stoff i hverdagsmaten",
-      "published": "2026-12-05T18:05:31+00:00",
-      "sources": [
-        {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzdvNkJCaGxhVXN3S3ByeDg4WWd0NW9tTHNrMFJGVFcycGp3RDhjVFNYN0NxVjEwdzdsQWxlTW9QRG54aUtFd0NwSVVGamtnWlI0Sm5kVExIRWtIajBlem0yWHBFbXE1NjR5YmdWZTdya0tHYzdsci1WNEhfM1o3dmE0R0xyZF9yeFRiejBwMXl5VzUzdk9zODAtclhqOHNmajdCdnlMR0g?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "angst",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "3d0e960307d8",
       "title": "Seafood People-partneren snudde bipolar lidelse til en styrke. Nå vil hun ha mer takhøyde i havbruk.",
@@ -47,6 +22,31 @@
               "slug": "clozapine",
               "name": "Clozapine",
               "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e8738d346a0",
+      "title": "Doblet risiko for angst: Ny forskning kaster lys over stoff i hverdagsmaten",
+      "published": "2026-12-05T18:05:31+00:00",
+      "sources": [
+        {
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzdvNkJCaGxhVXN3S3ByeDg4WWd0NW9tTHNrMFJGVFcycGp3RDhjVFNYN0NxVjEwdzdsQWxlTW9QRG54aUtFd0NwSVVGamtnWlI0Sm5kVExIRWtIajBlem0yWHBFbXE1NjR5YmdWZTdya0tHYzdsci1WNEhfM1o3dmE0R0xyZF9yeFRiejBwMXl5VzUzdk9zODAtclhqOHNmajdCdnlMR0g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
             }
           ]
         }
