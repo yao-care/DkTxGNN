@@ -1,382 +1,265 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T00:04:35.375303+00:00",
-  "count": 24,
+  "fetched_at": "2026-12-08T11:19:30.443110+00:00",
+  "count": 15,
   "queries": [
-    "Ureter-tuberkulose",
-    "Urinblærekarcinom",
-    "Urinvejsinfektion",
-    "Uroligt bensyndrom",
-    "Urotelcarcinom i urethra prostatica",
-    "Variabelt proteasefølsom prionopati",
-    "Vulvær inverteret follikulær keratose",
-    "WHIM-syndrom",
-    "Wernicke-Korsakoffs syndrom",
-    "Wernickes encefalopati",
-    "Wildervancks syndrom",
-    "X-bundet ichthyosis uden steroidsulfatase-mangel",
-    "X-bundet iktyose",
-    "abdominal graviditet",
-    "abstinensdelirium",
-    "acne keloidalis",
-    "acne vulgaris",
-    "adenosarkom",
-    "adenosindeaminase-mangel",
-    "afhængig personlighedsforstyrrelse",
-    "afhængighed",
-    "after",
-    "aggressiv systemisk mastocytose",
-    "aklorhydri",
-    "akne",
-    "aksial spondylometafyseal dysplasi",
-    "akut cor pulmonale",
-    "akut monocytleukæmi",
-    "akut myeloid leukæmi",
-    "akut uratnefropati",
-    "alderdomsvorter",
-    "aldersbetinget grå stær",
-    "allergisk astma",
-    "allergisk chok",
-    "allergisk nældefeber",
-    "allergisk urticaria",
-    "allergisk øjenbetændelse",
-    "almindelig forkølelse",
-    "amyotrofisk lateral sklerose",
-    "amøbedysenteri",
-    "amøbedysenteri infektion",
-    "anafylaktisk chok",
-    "analatresi",
-    "analpolyp",
-    "aneurisme i hjernen",
-    "angiodysplasi",
-    "angiolipom",
-    "angioødem",
-    "angst",
-    "angstfobi",
-    "angsttilstand",
-    "ankyloserende spondylitis",
-    "ansigtsneuralgi",
-    "anstrengelsesudløst anafylaksi",
-    "antisyntetasesyndrom",
-    "anxiety disorder",
-    "apopleksi",
-    "aregenerativ anæmi",
-    "arthritis",
-    "artrose"
+    "Brachydactyly-syndactyly-syndrom",
+    "Brachydaktyli-syndaktyli-syndrom",
+    "Bronkitis",
+    "C1-hæmmermangel",
+    "CETP-mangel",
+    "CPVT",
+    "CRION",
+    "Carney kompleks",
+    "Cauda equina-neoplasme",
+    "Choroideremi",
+    "Crohns sygdom i tyndtarmen",
+    "Cyklisk hæmatopoese",
+    "Cøcal villøst adenom",
+    "Diabetisk katarakt",
+    "Diffus kutan leishmaniasis",
+    "Diffus sklerodermi",
+    "Duodenalsår",
+    "Duodenogastrisk refluks",
+    "Dyspepsi",
+    "Dysthymi",
+    "Eksponeringskeratitis",
+    "Ektotrix-infektionssygdom",
+    "Ewing-sarkom",
+    "Ewings sarkom",
+    "FIRES",
+    "FNAIT",
+    "Familiær generaliseret lentiginose",
+    "Familiær horisontal blikparese med progressiv skoliose",
+    "Familiær visceral myopati",
+    "Faryngitis",
+    "Fedme",
+    "Follikulært lymfom",
+    "Forstyrrelse af tyrosinmetabolismen",
+    "GAPPS",
+    "Galdeblære-adenoskvamøst karcinom",
+    "Gastroparese",
+    "Gauchers sygdom",
+    "Gigt",
+    "Gingival fibromatose",
+    "Glanzmanns trombasteni",
+    "Glaukom",
+    "Godartet tumor i tungen",
+    "Griscellis syndrom",
+    "HBOC",
+    "HER2-positiv brystcancer",
+    "HER2-positiv brystkarcinom",
+    "HER2-positiv brystkræft",
+    "HIV-infektion",
+    "Heparin-cofaktor-2-mangel",
+    "Hepatisk porfyri",
+    "Hepatitis E-virusinfektion",
+    "Hjernestammeinfarkt",
+    "Hjertesygdom",
+    "Hjertetumor",
+    "Hodgkin lymfom",
+    "Hodgkins lymfom",
+    "Homozygot familiær hyperkolesterolæmi",
+    "Hovedpine",
+    "Humant herpesvirus 8-relateret tumor",
+    "Hurlers syndrom"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "fd7927474790",
-      "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement - Finansavisen",
-      "published": "2026-12-07T13:00:00+00:00",
-      "summary": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement&nbsp;&nbsp;Finansavisen",
+      "id": "71fb296c3d2a",
+      "title": "Fem oljetankere er rammet av eksplosjoner i Hormuzstredet - inyheter.no",
+      "published": "2026-12-07T16:35:26+00:00",
+      "summary": "Fem oljetankere er rammet av eksplosjoner i Hormuzstredet&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcDFHOW44RnNYZFZoRDhGS2ozNTNhVktXNFM5eW1nWmdJNjRWWmFxbG9vS2pONmhmS2l3TUR1SDZYLXVQV3lzUVROVDA3OFhFUzRyWG9zbzBKd3gyeDN1Z2pMSjlXMF9KZ1k1dGdVXzJTUmZCWkViQzJ6NE8tRS1UTlMzeHdFTXJXanBLUE04N2lnck84UzdhNTVJSFk3SmxKUDhBMm5GdWhfZWZhZTl2NWxjVEFjQmNIM3J4SGxiYmkwQ3Q2b1hpdmxfVW50Z2RKUEF2RlNpM3V0T0NMVU9JOHNsUkdVRjktZ3ExbUMwYm5za01md3JGQ0VOcll3dkxSeHc?oc=5"
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXYwRHl4Y09qWXFDTFNucDhUeGlkc19tdzdfb2dxeGpTNzNoOFM2bmtqSUNLVjQ2WXJNUWpDQXczNUNILVZTNDk5dEJVLTVTWm5lR0V4Q0ZBX21mN1lIUkVSWjkzeko1VDlZRm1FdXhpSS1ZRnVWdHVKdmhsNzh3SXVVY0czZUx6V3pPcG9XSHY1VDk4ZW11SjNkMjgzNFNoMXow?oc=5"
         }
       ],
-      "query": "after"
+      "query": "FIRES"
     },
     {
-      "id": "50ba0d25de82",
-      "title": "SB1NO: Status of share buy-back programme after week 49 - Finansavisen",
-      "published": "2026-12-07T07:30:00+00:00",
-      "summary": "SB1NO: Status of share buy-back programme after week 49&nbsp;&nbsp;Finansavisen",
+      "id": "4cd619ebdb99",
+      "title": "Chicago Fire tropp 2020: MLS-spillere, draktnummer og statistikk | All Football - 懂球帝",
+      "published": "2026-12-05T17:17:54+00:00",
+      "summary": "Chicago Fire tropp 2020: MLS-spillere, draktnummer og statistikk | All Football&nbsp;&nbsp;懂球帝",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeW9FVGp2OEE4TGlGeFpZYkJSVHhPVGhVTVU4bmx5bnpSZFVCVHVvSkh5VXdFalNIWGUxZ0VRcS1OWUVjNi1seVBMekFTOTdaUDhIRjVDOXJmbVhqTGEtS25sUm9NN0l2X3d0Vy03SmM4c1JuRktCbTFBS3VIYXVvRHNfTE9DZUR0QUQ3bTh3ZjU5UVY3aHJGelZfcnB4NHY0NHFXUGhXNU5fUzBkazZpM0djem5saHFHWWI3VlU4YVZxWXd5NVc5dUdXVl9wZTJ2TnB4c1VmN0FrS2NN?oc=5"
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VVFlKYnBDeGdmRWh4TDBlS3NkVFJkZ2R3X0VPaHBpN194UW5LQmRRbzBHOHlPRmlLOTVzNXZPWExIblkweW5KSlZRTlRLMXA4dkZfX0tReVFmU0k?oc=5"
         }
       ],
-      "query": "after"
+      "query": "FIRES"
     },
     {
-      "id": "4ec7311e90bc",
-      "title": "ABG: ABGSC appoints Solveig Walmann as CFO - Finansavisen",
-      "published": "2026-12-07T07:00:10+00:00",
-      "summary": "ABG: ABGSC appoints Solveig Walmann as CFO&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFdod1B2T1ZMeGMwV29ncDE1MlR1VlJfbmpOMFh5dndiUGxNY2pKbnVWZ2JsRGYzeVFyQWhwcXB2QjgzT0lGX2NtZlVETU55dzNBeldIdTBtU1ZraV9WblhGUDVtT05uVGYwYUZGbkVZUVZNSHVwTHRsdDdwUklnSXlNX0dyRVZYNHBHM2NCM2dtVGplRE1hSnktWkItRktNMnFVb3ZGSkd3akpBZ3B1U05QRFZMTkpnQ0Jod2h0STNiUEpjZGRscXk1Zw?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "17551e393831",
-      "title": "SpareBank 1 SMN: Mandatory notification of trade - Savings programme - Finansavisen",
-      "published": "2026-12-07T07:00:00+00:00",
-      "summary": "SpareBank 1 SMN: Mandatory notification of trade - Savings programme&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaGVqcFp6YWxhYWZxelJHT3lFU3Vja3hkSXU0V0dqWDJaMnQ0WTI1T3JDLVpvWFdBb29IRzlVQjAzS0owcW5NOVkxNWNMTUt5ZWN0OWNBbVExMFR3TE1PSWd2N01VVnA3aVpLaDNENmNWT2xvQmNsa3VWVFRULW5uTUUtb0haVDVkZ1BEb09kVEZlNDE0aEhRNmhfNEMzMU53Qlc3Q1N4aURjUjkyMXFuR2VOc2xySHZhZng4cU9lWWlFaU5DcU1ITUZYblA0UzR4TWFEd3l1dGVCQWstaVgwdTZZeHZWVGR5U2xn?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "9faff92a4a60",
-      "title": "Dødball reddet Arsenal mot rivalen - Nettavisen",
-      "published": "2026-12-06T18:40:02+00:00",
-      "summary": "Dødball reddet Arsenal mot rivalen&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMm9tdlIwaWhSWnpLNk9YMHNlVjdpZWM5dWp5QlByZWZybnluQ2I4ZDVQUG5fXzc0UnBNTXd0UWwwcWNoRWFOdFVhb0dzeTRzU2NZRjRKVEZhR2U5VTB0UEhSVkJUQWdHdWtOTEQwd19VRWJRMjJoTGNjVGdTeXI0ak9DTHNuSms0ODM5c215MHpGaXUtLTRpak8tS1I0MFNGbzFKVXhwbEE?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "c3e455afd61c",
-      "title": "Politiet: – Færre biler stjålet etter GTA 6-lanseringen - ITavisen",
-      "published": "2026-12-06T11:21:25+00:00",
-      "summary": "Politiet: – Færre biler stjålet etter GTA 6-lanseringen&nbsp;&nbsp;ITavisen",
-      "sources": [
-        {
-          "name": "ITavisen",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLRjJyTm95T09vcXlqZUpJaFRCSTJxbFJSNy1ZUVUzVUtSTklfNENpNkZ4bm1sckFLZDFORnVqTEdScU1vaWVCQ0dxU1haS1QyT21jUl9qb3FNeWJiSlI2cm45NG9zOHZYV3dZUk5KWEV5MUVwdm5zNGY5Zw?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "8d6f70196911",
-      "title": "Hedret 50 frivillige: – Gjør Farsund til et bedre sted å leve - lister24.no",
-      "published": "2026-12-06T09:15:03+00:00",
-      "summary": "Hedret 50 frivillige: – Gjør Farsund til et bedre sted å leve&nbsp;&nbsp;lister24.no",
-      "sources": [
-        {
-          "name": "lister24.no",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaHIwVDdxMjh5Y0pxcnVRY1lvQ0RjUEQtejV3TUJocmtvcW1FRzhFN2JuWkhRRjlBOThwbmVQZXRjQTRFVkFnMzQ1OXUzenpPWGZMbHRKcHpoYXA5XzJ0M0lNT1l6NTNlYUtYOWllUTRJbmhTU2Vxb3hMTEZPOEtnQkZ1UnVWS2tOQTl2OE9XTElyV0VHenh4RXlDSFBLZXROblI2RXBn?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "c5fb15132519",
-      "title": "Anmeldelse av «Wild Horse Nine» med John Malkovich: Har kanskje aldri vært bedre - Vink fra Aftenposten",
-      "published": "2026-12-06T07:09:24+00:00",
-      "summary": "Anmeldelse av «Wild Horse Nine» med John Malkovich: Har kanskje aldri vært bedre&nbsp;&nbsp;Vink fra Aftenposten",
-      "sources": [
-        {
-          "name": "Vink fra Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM2ZmYmhDbUMzR2FkcGVGM0tFMkpNWkZJYmxSR1BJRWFzVDBkTGI0NmVRQnBLUUk4MmYwYjE1U3JrbzFsU3hrVWlMMGxic3lFTmNTbkZZRXJUamY3NW8wOXVmV3RBcDByTGJ3TkIwcUhFb0s2dDJQNEdVN0FXbTVrazVkX3JQWkZnVENJRDFNbzA3YVZDMFM1Y05fdU9NcEc2ZlZVZ0hvSk51aGRodWJOZlZ6RGxJWmk3RnJfWVl0cw?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "1869fde97494",
-      "title": "One Million Cubes - PressFire.no",
-      "published": "2026-12-06T00:10:40+00:00",
-      "summary": "One Million Cubes&nbsp;&nbsp;PressFire.no",
-      "sources": [
-        {
-          "name": "PressFire.no",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PdXJsNE1fR3BRbkoxLWJDbXhZVGpCajZPcFVBQjZIa2E3d0lmYjdldmIzZ3hhV2x0QUlWMHh4SGdqZTlFcnpZbTRZTXFMSUlsRExQRDNaUDVRbUs1ZTJJaDkxcmM?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "c68a6477b45d",
-      "title": "Demonstranter snakket med Pochettino –⁠ Laget på vei i minibusser - United - forsiden",
-      "published": "2026-12-05T12:49:33+00:00",
-      "summary": "Demonstranter snakket med Pochettino –⁠ Laget på vei i minibusser&nbsp;&nbsp;United - forsiden",
-      "sources": [
-        {
-          "name": "United - forsiden",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWkpCclF0OVFVUWJubEM3QkRHT29uYURVZ1FuS0tIbTkyRXNIMHZyZTdQQkd6a0NwNFgtSHJDS1JvRzdxd09sd0hPZ0RvYUc2UWlLeW5BcmV4Sll6bmNYWUV3Wm80LUJOdi1hOHdoUEVuT0ZLUm4xMlVxNWVrdmo3U1J3dmlrOWJWcFQ0YmxUaUg1b2x3Q0llLXBJNEJ3S2JOcFE?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "f7f75b61d048",
-      "title": "Ansiktspeeling best i test 2026: jevnere og klarere hud - testix.no",
+      "id": "0c7d1321ae1e",
+      "title": "Hanwha Aerospace og Nammo signerer avtale om artillerittesting - Nordic Defence Sector",
       "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Ansiktspeeling best i test 2026: jevnere og klarere hud&nbsp;&nbsp;testix.no",
+      "summary": "Hanwha Aerospace og Nammo signerer avtale om artillerittesting&nbsp;&nbsp;Nordic Defence Sector",
       "sources": [
         {
-          "name": "testix.no",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBudEN2TTI5WGMxdk91Ri01WFdfU0NES29mc0tlUlU2QzRWbHhMZVFPaE1rbFFackJFSkZZNzVzdkpSVkR0UzVtSkJlOGhGQQ?oc=5"
+          "name": "Nordic Defence Sector",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHY2THRYODF5SHMzb3hDYTdPcW1qRXVTV3ZqSkduTXEzT3ZXWGtqRWQ2Ulk4MWdxSzhGWXppQzlDR3RUSFU5ZjZMa3Q2QUE1SXp2RHFIRG5RdEt2ZFktYTFvWkYzQ05aQ3FyNktqQVVKdVZlNlVfckFMWE1ycFNzV29wT3JxWkRLc011UkkxS0pwZlBmMWpXcmV6QTV3SFhnR2JIOQ?oc=5"
         }
       ],
-      "query": "akne"
+      "query": "FIRES"
     },
     {
-      "id": "b4eec6b2fb60",
-      "title": "Fikk skrekkbeskjed fra legen: – De to mest skremmende ordene - Nettavisen",
-      "published": "2026-12-01T12:27:38+00:00",
-      "summary": "Fikk skrekkbeskjed fra legen: – De to mest skremmende ordene&nbsp;&nbsp;Nettavisen",
+      "id": "c1e4a62c6019",
+      "title": "Ny fedmemedisin fra Lilly slår Mounjaro i direkte sammenligning - HealthTalk",
+      "published": "2026-12-08T09:22:04+00:00",
+      "summary": "Ny fedmemedisin fra Lilly slår Mounjaro i direkte sammenligning&nbsp;&nbsp;HealthTalk",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTkpoNjNNdFdJWm5obXp2UFczZkc1NG90Z0lyM2c1N04zSElEMmpZdnFwZkxMdkxEWUt6UzNPcXJzNG1CU21MZzl4UVdNOFVseGw5ZHR1X1AwUmxSM3JVYnBzUXQ1empKdlNnTklvQUlNeTRnX3Uzb29fZVJKOGNJYkVtajludzhyenZUazU1NGFXX19YRXppYk84a2x4UmRhcDh1TzRwano1ZkNpNlFfd1E5UlpNZTdXeTJyS3ZRYXdjUGFWY0RRZi1lY25EQ3ctNGR5Y1BKYmM?oc=5"
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWHFXWm5PUGRNcHFObUE4Ul9SYUQ2MjBHWk84MWpwQURzVWtNc2ZKeUNZbUF4ZFFkT2hkX1ZhYUhuSUZDeU84UEhFdlJNSDBwaVR5VHp4UlBjS0tGUlg5Q0NOOVNxb2U4X0htTzF2cVlyWS1DOFdoaFd1NUlkRGwza0p0QWc2MUxZMnBkalVhdUJrSGdkRENXalBTeVI5UFdNLTcweURXeVhac0ZWd3JZNFotX1c?oc=5"
         }
       ],
-      "query": "aneurisme i hjernen"
+      "query": "Fedme"
     },
     {
-      "id": "8eee452ea6b6",
-      "title": "Fikk sjokkbeskjed fra legen - Seoghør.no",
-      "published": "2026-12-01T11:16:38+00:00",
-      "summary": "Fikk sjokkbeskjed fra legen&nbsp;&nbsp;Seoghør.no",
+      "id": "93a8c63e8270",
+      "title": "Novo: Wegovy gir «betydelig» vekttap hos kvinner rundt overgangsalderen - Medwatch.no",
+      "published": "2026-12-08T08:06:14+00:00",
+      "summary": "Novo: Wegovy gir «betydelig» vekttap hos kvinner rundt overgangsalderen&nbsp;&nbsp;Medwatch.no",
       "sources": [
         {
-          "name": "Seoghør.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QenljeWRUemM3U2d1UnR3Vzhqd3NtQ3NIbDdtODZVNEhvN1IwMUl4UE03ZG5tdzlvdjhRMGVYWUl6ZVBWOVBHaHV5VzY1ZXY2ZnlCZFdleEFqenBNaEVQMzZsUTVEUjE0YlVadE55RndVcE0?oc=5"
+          "name": "Medwatch.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zOE5KTEhYWHVrcmtOSHZCYWFxSDQtcTU4YVVMR1NTdE5xdVZ2VjNWcDl6REgwYkdGSjd4eGtjMXVMZU9FWDlkZU5NcTlFcFNKN3pxSjI4VzNZZnFYbTUyVDJ6TlpvQVJEU1JjRG81Q0l2ZFk?oc=5"
         }
       ],
-      "query": "aneurisme i hjernen"
+      "query": "Fedme"
     },
     {
-      "id": "615d8dbc619a",
-      "title": "Caroline var ensom. Så søkte hun fastlegen om å få en helt spesiell resept. - Bergensavisen",
-      "published": "2026-12-07T22:15:00+00:00",
-      "summary": "Caroline var ensom. Så søkte hun fastlegen om å få en helt spesiell resept.&nbsp;&nbsp;Bergensavisen",
+      "id": "fcb0edc4410c",
+      "title": "Wegovy-refusjon lar vente på seg - dette sier helseministeren - HealthTalk",
+      "published": "2026-12-08T06:52:27+00:00",
+      "summary": "Wegovy-refusjon lar vente på seg - dette sier helseministeren&nbsp;&nbsp;HealthTalk",
       "sources": [
         {
-          "name": "Bergensavisen",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUE9WMmdxUThfeVQyYWVjY3owZm5taFZlVG1GeE9ZeTM2SXE0QkJQU3luQ2FnSS12b0xXbUhwUEhwdVZ0Vy1icFhHM3N2RVdWR0lLeDJFZW5McnAwaVE5Wmx3Y1RKbEU0ZG1HQzFSNUN0aHVQSXRWSVhiVTRLOXYtYWMzZkl5QlVxczZ4QzJCWFJnVzRpbFh0bzVzcHhGRm9jOE5xMFpFVHdLb1Jrb0JNOFhOei1kLTJWVGIzcFB3bGxldHBKZzRUSnF1akNybTQ?oc=5"
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0x3dEpKZmNNODM2NXlkS2dkZV9TZWloWjJVOW9kQ182eVgzUHVuS3JOZnYxSVBoVGREemhPaGpJLUlBa1hHQk9lUzZOY0owWTcwdk1PSHlIdFFLYS1PbnU1TVZLN2p6VGdkbEZjdWpJSFFGN1YzOHZmZkJzZHZybFM2a2ZYMlExNzJUZU1qY2JDVWc1VlRacndiNVZRR3E1ZXoyRkViMl8zcVZLV0E?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "Fedme"
     },
     {
-      "id": "af6dbf712315",
-      "title": "De skadelige effektene av utroskap - Vietnam.vn",
-      "published": "2026-12-07T17:56:33+00:00",
-      "summary": "De skadelige effektene av utroskap&nbsp;&nbsp;Vietnam.vn",
+      "id": "bbad4fc49dc4",
+      "title": "Fedmeekspert: – Uheldig at vi fortsatt ikke har fått på plass en refusjonsordning - HealthTalk",
+      "published": "2026-12-08T06:49:30+00:00",
+      "summary": "Fedmeekspert: – Uheldig at vi fortsatt ikke har fått på plass en refusjonsordning&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlNvd0RLQTFoQWpSSlhaNXpjdTNrTFNKSlhPWGxHRER6cjVhQnFoR09uT3N5N1hjeklIcFZfRV9fTzlhWHl2di1LXzF2Z1ZSSlRSV05jZUJUUWU4alAyM1NyNjN6WmdjSHhaeWJKZldOei1MV3YtalN2dTVyRXRsRXpMajBnUXhIcDNlRzViUkF5azRmSlB6T0R6RnhUcjgzSEdId25vR0tGYTZManJWRGhuM0dXTENQOF9lR0c2Nk8tOHExMDF1cmJsM19taVE?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "731936510101",
+      "title": "Ny slankemedisin knuser bestselgeren - Finansavisen",
+      "published": "2026-12-07T12:41:10+00:00",
+      "summary": "Ny slankemedisin knuser bestselgeren&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "0c1ea5a5b685",
+      "title": "Eli Lillys retatrutid slår selskapets egen Zepbound med 25,7 prosent vekttap - Martin Cid Magazine",
+      "published": "2026-12-07T11:51:06+00:00",
+      "summary": "Eli Lillys retatrutid slår selskapets egen Zepbound med 25,7 prosent vekttap&nbsp;&nbsp;Martin Cid Magazine",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOENxUDl5ckpycGxtV2haRkRuMXB4ekl3QXdEcmUxbGwxMFVOVVdHVjFFR1hnSEJhbU5xZlkyRXl0UUZqVy1HOEZydHFydFJObERYRTBwX0JKTTJBLWJ0bE4xNjNETnJUUVhCY3N0M3dWYnpGdmdpSU5qRUdZYjgyMm10UElyZ1k2TjBNdEVlX09EWFAtTWVRMm8xRGk4OXJxT0NGMGxSbGw4dG5fUks3M3pWVQ?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "9e51d7b6e02a",
+      "title": "Vanen med å sitte i 10 timer om dagen fører til at kontoransatte lider av sykdommer som er vanlige hos eldre. - Vietnam.vn",
+      "published": "2026-12-07T04:13:35+00:00",
+      "summary": "Vanen med å sitte i 10 timer om dagen fører til at kontoransatte lider av sykdommer som er vanlige hos eldre.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Wd05pZEtCRzZibGUtVS10U0xmMUxjanN5akVvdjJkLVBiMGhIcDg4OHNTMXlGSmNyaEhRQmY0ckl3b3EzWVpmS1UzS000MVRNcjZoNXBDOUVXZU1I?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcHNPU003LTVKY0VDd0dYd2FnM1ZzSC1XYks5dTkxdngzak1CcUdMZDYtU2Z1MEp6cVZxakhEOWljNFpuZTlXQ2xEdXQtOXpwWW5oZXUxbXd6T1Y1czIyVGxHeEZtemg2YS1jUUdsX3Vxdkc3T2x6by1LVURYRmdrZVNtMmRPeEExV25Td2pFdS13SEF2UEkyQlk3blVfSllwNFNEU1FCZVFHQklKVllNWVlHSQ?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "Fedme"
     },
     {
-      "id": "7395655a0594",
-      "title": "En av tre nordmenn er psykisk utmattet etter jobb minst en dag i uka - Psykologisk.no",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "En av tre nordmenn er psykisk utmattet etter jobb minst en dag i uka&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEFvdE90NDlUVTVIN3BaWmNwOGFxS0txUnRhWmRCak9yUGwyQkQ4REtTd2paNUpFb0M0UUtrQjlPaE9paW80SEF4SUQ5V1JYVXNxT2E4b0R3WEtRME5TOVlHSGZBSzlCSFVpTU50RVNackRvNXd1eG9FcFBqdWxqSDhYRHRJQndDbDhiSVh3VHh2SVpTZWxhc25aMkZLX2praExKYko1Nm1sWks5TXow?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "2a5cf3bed2ef",
-      "title": "Foreldre må være forsiktige med en ny svindel forkledd som elektroniske skolekarakterer. - Vietnam.vn",
-      "published": "2026-12-07T04:42:25+00:00",
-      "summary": "Foreldre må være forsiktige med en ny svindel forkledd som elektroniske skolekarakterer.&nbsp;&nbsp;Vietnam.vn",
+      "id": "29d8e6d7305d",
+      "title": "Hva selger løftet om «raskt vekttap» foruten en mindre midje? - Vietnam.vn",
+      "published": "2026-12-06T08:00:00+00:00",
+      "summary": "Hva selger løftet om «raskt vekttap» foruten en mindre midje?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDhPNk1kOW1IUUlheGNmd21QbmxJb3F0R1NzWWZaaXl0UDJPVnNkbFFwRmVjTl8wR24waFFwbElYVE9BUzk4bHdFY1lwTjRuS25mbmstUDJOZjZDZmVHeFc4YTMwYkhHalJabTF2dDQ5SjRQZ1JDdEI3N1N0MnVEYWVBc0tTd0VPY0RqUUx4WmFyMTNYdTlYNWhadXlMd1hP?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVEtpQUl3R29vMWhqREV5S0laT2tzbFZYVEZScDkxVEJOLTRMNHhFcVBrVjJ2Vm5xRTR4UUhjVU5CZkM1dHBLTWdwVVhMVjNuS2g5T3pmN2Z3T2R5dGgwWllrQndEYVRRSjZxTjZqazQzeWkwanpDTW8tQTRMSmFmNW13?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "Fedme"
     },
     {
-      "id": "adfa0bf9a995",
-      "title": "4 helserisikoer ved å prøve å glede andre - Vietnam.vn",
-      "published": "2026-12-06T19:09:47+00:00",
-      "summary": "4 helserisikoer ved å prøve å glede andre&nbsp;&nbsp;Vietnam.vn",
+      "id": "6ba95c450607",
+      "title": "Hvorfor har mange som spiser lite og ikke er overvektige fortsatt høyt kolesterol og fettlever? - Vietnam.vn",
+      "published": "2026-12-06T05:24:31+00:00",
+      "summary": "Hvorfor har mange som spiser lite og ikke er overvektige fortsatt høyt kolesterol og fettlever?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qU2JRd2h2Sm1mTW92eklKWW9JOThTSURKZDV3QUUtcVNlQjNMbDlWbUtRZEdyTDU3UHhEODlWd3Z3UGlWcjVSWWNSNmJWTGVrVEFNaUdqOWI0Yld0TVV6MC1RaEVINlpPVE9WbDhCbWNhajdTS2Zyc2NVcV8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkFRSk1BVl9PcUJzTmlfTllsVWpoeExvWmtMYVhaTXpteUw1bUFsaFJ5b3BkTnNUTVhsWjduTk1hUUp2cGNQbFBCWjNRY0JfTkhFa2Q0QmNxNU5JX3BUTlJhTnRXTzhfRzI2Y1I5M3ZudHdHT0RhNkVnUVNUNDk1Z2lBOGpKdTNk?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "Fedme"
     },
     {
-      "id": "9e8738d346a0",
-      "title": "Doblet risiko for angst: Ny forskning kaster lys over stoff i hverdagsmaten - Dagens.no",
-      "published": "2026-12-05T18:05:31+00:00",
-      "summary": "Doblet risiko for angst: Ny forskning kaster lys over stoff i hverdagsmaten&nbsp;&nbsp;Dagens.no",
+      "id": "1b2926b98956",
+      "title": "Personer som ikke er overvektige kan fortsatt utvikle fettleversykdom så tidlig som 16 år. - Vietnam.vn",
+      "published": "2026-12-06T04:13:20+00:00",
+      "summary": "Personer som ikke er overvektige kan fortsatt utvikle fettleversykdom så tidlig som 16 år.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzdvNkJCaGxhVXN3S3ByeDg4WWd0NW9tTHNrMFJGVFcycGp3RDhjVFNYN0NxVjEwdzdsQWxlTW9QRG54aUtFd0NwSVVGamtnWlI0Sm5kVExIRWtIajBlem0yWHBFbXE1NjR5YmdWZTdya0tHYzdsci1WNEhfM1o3dmE0R0xyZF9yeFRiejBwMXl5VzUzdk9zODAtclhqOHNmajdCdnlMR0g?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS2pyNEF0WTBJcHBHaGdZQlJhVWZybmxKckk0U0lqVVJSTWNiaWpWMl93SGVtX2hLa0oxVGJQNlUwYlFtQVFKdzFIYkQ2TThaaVFKekNSVklDaV9kRmxXLW5sdHd3WEQtN2haT3pZVGdxNzZual83RU5Md3lNVmpCWERaSFVJeVhRVGpQTWNB?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "Fedme"
     },
     {
-      "id": "b4609607eb4a",
-      "title": "Styring av offentlige sykehus - altaposten.no",
-      "published": "2026-12-05T16:45:00+00:00",
-      "summary": "Styring av offentlige sykehus&nbsp;&nbsp;altaposten.no",
+      "id": "96e975c97bc9",
+      "title": "TikTokeren Dan Thy døde av leukemi i en alder av 23 år: Lett oversette tegn på huden. - Vietnam.vn",
+      "published": "2026-12-07T04:13:30+00:00",
+      "summary": "TikTokeren Dan Thy døde av leukemi i en alder av 23 år: Lett oversette tegn på huden.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "altaposten.no",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40SHZyb3lzMEhBbG0zNWRiN1B1VEhVamRHLWZYN2x4bGhJejlxSmdXLU1LSGxyX2kwaVg0cFVxdzZPMzZjZFpMaHVXQVBkOG4zYTFoRHZ1SzVnaTF0YTJwcEJmMklBRkFNYkp4V2R4SHp2ODdKOFlWRWNQMlBOZw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONUZlSjZoaVlDYVlQX3l2S3B1VHRick9EQm12TF8xcWR0MUx4NExZa0w5ajdkYXE5cERfZG5kc2E0eWx3VXNxV0xtYjhwWXpzTGFhQlJ0dXA5SXhLUlZ5bFJyMGtMWVlBOThuWk5GRHhEc1RXZ3Rha24zOF9nN3pxeDJVUEhvVHdqZTQzb3ZfM2dTbXd4UHZ3RXFJOEpQSDQ?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "Hodgkin lymfom"
     },
     {
-      "id": "cb24935e3eb7",
-      "title": "Bestemoren ble alvorlig syk og døde. Da tok Jørgen et valg: – Dette vil jeg gjøre for henne - bladet.no",
-      "published": "2026-12-05T16:00:00+00:00",
-      "summary": "Bestemoren ble alvorlig syk og døde. Da tok Jørgen et valg: – Dette vil jeg gjøre for henne&nbsp;&nbsp;bladet.no",
+      "id": "d45dc27f9ef9",
+      "title": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år. - Vietnam.vn",
+      "published": "2026-12-06T22:10:14+00:00",
+      "summary": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "bladet.no",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZkk1S0VocjJPaVgxSzlJanMzbEgzWnpKeVhLdHMxbFg0Si1YQWlYNUJlVEtxY1NyQjhJcDdnM0Z1MXJKc2dyN01LUDJuNzNVUlZheWIteGVKU0VCd3Vwb0NzaVY5X0llSnppMUZmbEVFbGVoT3VHbVktc0lOQlczY2Z2N0dhbTdNN3lVQkt0NW5FVlY3X0lkaFUySFYzVlBERFhUOF9BZmxJZzlpZU1Zb1BTZ05EcVpjVzNqQUxBZVNmZW11Smc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVBJMG9SbzhrbjJRckVrZEt1R1dhU1lUMU9FLUJiMDZGVjVyUFpUOEhydkFRdWtzX0Z3dXhfSEo3alJGc2ZZODdWNVpJeVhJaE9QdGJlQlZzYTVqaEQ4S01vbkxtek1kSFNwMDAxZFJGYlVpeGlPeWhRNW9Dakl3cmdmaFplQThpbDQ3MkRodjhWRFZxeG80b3Jn?oc=5"
         }
       ],
-      "query": "angst"
-    },
-    {
-      "id": "6f25474b5d26",
-      "title": "Eiere av veldig syke kjæledyr rapporterte om psykiske plager - Dagens Medisin",
-      "published": "2026-12-04T13:03:45+00:00",
-      "summary": "Eiere av veldig syke kjæledyr rapporterte om psykiske plager&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZU4tS0lPWllFOEoweGM4U1ltVHdyZXBvR0tmV3hjcGxrelhlVktmOGFkZlJrcFdKTC1nS21ib0ZWWnhaMVV1RWM0NXJZeEpJbkRwR3g4amxybEdFS1JhTFhKb0UxQUxUaUpUYkNyUHVfZUZBUGtodkhGNFl2ekU2d19UZ3BqTW8tNExYQVVSVXRIajJmaUxPc2pMTzJSR000aGgtNzZOUVp2ajQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "bda6413e6642",
-      "title": "Christoffer Schjelderup åpner opp om datterens død: – Da var det for sent - Nettavisen",
-      "published": "2026-12-03T09:36:09+00:00",
-      "summary": "Christoffer Schjelderup åpner opp om datterens død: – Da var det for sent&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOW1yTkZib0ZvajRubW1MQjlPQ01pT09SeDlOMWNmRnBCa3NZUVhhQlJWZmJoVDhRbE1IcDN5ODF5TUtmVV9GS3ZNY3RUR3NaYXMzZFFwekJFd2lQSHRqUGI1UFlIUTBuVUJid1U5Q0FoMkM2TXNPZ0VYa3lxcTlVSnlBLTdqUUFMWmlRamR2cTNZTU13Nm1PcDc1czBKTzdaYTNUQWdGemhTOXpuNjRVaHl3?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "7ac881464475",
-      "title": "Asymptomatiske funn ved MR av skulderen - NHI.no",
-      "published": "2026-12-07T10:05:38+00:00",
-      "summary": "Asymptomatiske funn ved MR av skulderen&nbsp;&nbsp;NHI.no",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2podzdEWG56bjN3bUtQZWhjQ1FpMFppSDBDNG8yVXg1QlE5aU9zd1RGeDBQYkd5QmVwX0tfMmJiR2lyMGkwOG9WSVRPdDJyYWpPdmZDRy1HdUlSem1kNVIzWWg1OVE0alk1b08tSkhkZ1E0X29uVDl3SVlPcWFfOHdJYzlvLXVpeEtkYkdYS2k0bGJf?oc=5"
-        }
-      ],
-      "query": "artrose"
+      "query": "Hodgkins lymfom"
     }
   ]
 }
