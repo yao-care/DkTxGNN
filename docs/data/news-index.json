@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-07T10:34:47.835578+00:00",
-  "count": 7,
+  "generated": "2026-12-08T00:05:34.629127+00:00",
+  "count": 8,
   "news": [
     {
-      "id": "3d0e960307d8",
-      "title": "Seafood People-partneren snudde bipolar lidelse til en styrke. Nå vil hun ha mer takhøyde i havbruk.",
-      "published": "2026-11-30T14:11:41+00:00",
+      "id": "50ba0d25de82",
+      "title": "SB1NO: Status of share buy-back programme after week 49",
+      "published": "2026-12-07T07:30:00+00:00",
       "sources": [
         {
-          "name": "iLaks",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWcyUzh6c0JRSDE5U1BzX3N2VHZrTENOVUxTdm9KMTY1eVNIQzBGZGRJZnNvRm9VWmR1VnMwYkxZYUVCcXY2Q214RnVlUGFfV1ZGc19kUHJGaHVuMmV1Sks2MFZfeld5WnJZd1VJdVNrZC1vTUJub1RnS2F2NkpFZkNSSTdUQmJ3TUxyZEUtdERITVktMFhJQlU3cWEtaUd3NG90Vk53RW5CQ3BXakdYSnVrYm5oS3M?oc=5"
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeW9FVGp2OEE4TGlGeFpZYkJSVHhPVGhVTVU4bmx5bnpSZFVCVHVvSkh5VXdFalNIWGUxZ0VRcS1OWUVjNi1seVBMekFTOTdaUDhIRjVDOXJmbVhqTGEtS25sUm9NN0l2X3d0Vy03SmM4c1JuRktCbTFBS3VIYXVvRHNfTE9DZUR0QUQ3bTh3ZjU5UVY3aHJGelZfcnB4NHY0NHFXUGhXNU5fUzBkazZpM0djem5saHFHWWI3VlU4YVZxWXd5NVc5dUdXVl9wZTJ2TnB4c1VmN0FrS2NN?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar lidelse",
+          "name": "canker sore",
+          "keyword": "after",
           "related_drugs": [
             {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
             }
           ]
         }
@@ -47,6 +47,31 @@
               "slug": "iohexol",
               "name": "Iohexol",
               "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3d0e960307d8",
+      "title": "Seafood People-partneren snudde bipolar lidelse til en styrke. Nå vil hun ha mer takhøyde i havbruk.",
+      "published": "2026-11-30T14:11:41+00:00",
+      "sources": [
+        {
+          "name": "iLaks",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWcyUzh6c0JRSDE5U1BzX3N2VHZrTENOVUxTdm9KMTY1eVNIQzBGZGRJZnNvRm9VWmR1VnMwYkxZYUVCcXY2Q214RnVlUGFfV1ZGc19kUHJGaHVuMmV1Sks2MFZfeld5WnJZd1VJdVNrZC1vTUJub1RnS2F2NkpFZkNSSTdUQmJ3TUxyZEUtdERITVktMFhJQlU3cWEtaUd3NG90Vk53RW5CQ3BXakdYSnVrYm5oS3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar lidelse",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
             }
           ]
         }

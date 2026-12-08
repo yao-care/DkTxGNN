@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Benzylpenicillin. 7 forudsagte indikationer."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Nyheder om Benzylpenicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 7 forudsagte indikationer.
+<strong>Benzylpenicillin</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 7 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Benzylpenicillin med de 
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (1)
+## Relaterede nyheder (2)
+
+### [SB1NO: Status of share buy-back programme after week 49](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeW9FVGp2OEE4TGlGeFpZYkJSVHhPVGhVTVU4bmx5bnpSZFVCVHVvSkh5VXdFalNIWGUxZ0VRcS1OWUVjNi1seVBMekFTOTdaUDhIRjVDOXJmbVhqTGEtS25sUm9NN0l2X3d0Vy03SmM4c1JuRktCbTFBS3VIYXVvRHNfTE9DZUR0QUQ3bTh3ZjU5UVY3aHJGelZfcnB4NHY0NHFXUGhXNU5fUzBkazZpM0djem5saHFHWWI3VlU4YVZxWXd5NVc5dUdXVl9wZTJ2TnB4c1VmN0FrS2NN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">after</span>
+
+<span class="news-basis">Sammenhæng: “after” → forudsagt indikation “Aftøs stomatitis (canker sore)” (L5)</span>
+
+Kilde: [Finansavisen](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeW9FVGp2OEE4TGlGeFpZYkJSVHhPVGhVTVU4bmx5bnpSZFVCVHVvSkh5VXdFalNIWGUxZ0VRcS1OWUVjNi1seVBMekFTOTdaUDhIRjVDOXJmbVhqTGEtS25sUm9NN0l2X3d0Vy03SmM4c1JuRktCbTFBS3VIYXVvRHNfTE9DZUR0QUQ3bTh3ZjU5UVY3aHJGelZfcnB4NHY0NHFXUGhXNU5fUzBkazZpM0djem5saHFHWWI3VlU4YVZxWXd5NVc5dUdXVl9wZTJ2TnB4c1VmN0FrS2NN?oc=5)
+
+---
 
 ### [«After Work Blues» sparker i gang førjulshelga](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRjBVVU5zRUdlTUREb3hTSndybU5lTUN0LWliV1lRLU5SbzdTZ3ZjU2pqUkh1U3g2RHRXSTRIZ0JNWjgxZ0VOSmNqbkRQQXRpOUdIRmx3ZEpxeHgtVk9Jd1h6dnJDTUZGUnZURC1SOWtFRjhFdy02Wlp0WUMybnRmWkxFWmlYclpZMDMzU205VnRBZUV4SURjMlRZRFBSMzVRU0dkakp3a1VzenlYcWtTcGQ4cWpOaFdsT0E?oc=5)
 
