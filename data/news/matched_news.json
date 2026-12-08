@@ -1,199 +1,134 @@
 {
-  "last_updated": "2026-12-08T11:20:18.775509+00:00",
-  "total_count": 23,
+  "last_updated": "2026-12-08T22:40:08.794298+00:00",
+  "total_count": 18,
   "matched_count": 8,
   "news": [
     {
-      "id": "c1e4a62c6019",
-      "title": "Ny fedmemedisin fra Lilly slår Mounjaro i direkte sammenligning",
-      "published": "2026-12-08T09:22:04+00:00",
-      "summary": "Ny fedmemedisin fra Lilly slår Mounjaro i direkte sammenligning&nbsp;&nbsp;HealthTalk",
+      "id": "bfbaaf096026",
+      "title": "Caris Life Sciences planlegger en tiårig KI-studie av 1 million voksne",
+      "published": "2026-12-08T11:29:03+00:00",
+      "summary": "Caris Life Sciences planlegger en tiårig KI-studie av 1 million voksne&nbsp;&nbsp;Unite.AI",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWHFXWm5PUGRNcHFObUE4Ul9SYUQ2MjBHWk84MWpwQURzVWtNc2ZKeUNZbUF4ZFFkT2hkX1ZhYUhuSUZDeU84UEhFdlJNSDBwaVR5VHp4UlBjS0tGUlg5Q0NOOVNxb2U4X0htTzF2cVlyWS1DOFdoaFd1NUlkRGwza0p0QWc2MUxZMnBkalVhdUJrSGdkRENXalBTeVI5UFdNLTcweURXeVhac0ZWd3JZNFotX1c?oc=5"
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQenpMVzJWcWtQQnp3dzJQRkpjNmh6WGJiUGh1X0ZYNlZxdVZTTUZXNk5sa21mLTcyaUw1MlF4NXNRSGllQ3FndUR0TzVzTXU1NDhfMENwWkl3dnhaVkxPSTN2UUNkcEcwQkp0ZkdJc0ZqcDRydGlKSEFSNHViR240OEloc0Etb2o1M0hraml3VkQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "93a8c63e8270",
-      "title": "Novo: Wegovy gir «betydelig» vekttap hos kvinner rundt overgangsalderen",
-      "published": "2026-12-08T08:06:14+00:00",
-      "summary": "Novo: Wegovy gir «betydelig» vekttap hos kvinner rundt overgangsalderen&nbsp;&nbsp;Medwatch.no",
+      "id": "7fe1900f49a7",
+      "title": "Celine Isberg-Haaheim knuste et glass i ansiktet på naboen sin - Uten Filter",
+      "published": "2026-12-08T10:45:36+00:00",
+      "summary": "Celine Isberg-Haaheim knuste et glass i ansiktet på naboen sin&nbsp;&nbsp;Uten Filter",
       "sources": [
         {
-          "name": "Medwatch.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zOE5KTEhYWHVrcmtOSHZCYWFxSDQtcTU4YVVMR1NTdE5xdVZ2VjNWcDl6REgwYkdGSjd4eGtjMXVMZU9FWDlkZU5NcTlFcFNKN3pxSjI4VzNZZnFYbTUyVDJ6TlpvQVJEU1JjRG81Q0l2ZFk?oc=5"
+          "name": "Uten Filter",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHpnZGludnU0VGU2bXFablAwdDQ4enl5QkYwcUN2R2ctOUNQOElvcUlqZFo3ZWFiT3dOcWRWYjVrTGNudlNpdVZXc2NSeVVoQ2xOY3FreG9qZUQ3bDZMOXFoV3lsd1VBMHFYNkRMUnlWTjdCbFJWQ01FTVBadWt3UG9OdlpBNlpNdGJVWDgyRWxsUTRqVGNkRkk3Yzc2aEoxR3c?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "fcb0edc4410c",
-      "title": "Wegovy-refusjon lar vente på seg - dette sier helseministeren",
-      "published": "2026-12-08T06:52:27+00:00",
-      "summary": "Wegovy-refusjon lar vente på seg - dette sier helseministeren&nbsp;&nbsp;HealthTalk",
+      "id": "f6d2c6fae151",
+      "title": "Nasjonalt tilsynsprogram for produksjon av skjell og andre bløtdyr – prøver analysert i 2025 for kjemiske forurensende stoffer og mikroorganismer",
+      "published": "2026-12-08T07:36:59+00:00",
+      "summary": "Nasjonalt tilsynsprogram for produksjon av skjell og andre bløtdyr – prøver analysert i 2025 for kjemiske forurensende stoffer og mikroorganismer&nbsp;&nbsp;Havforskningsinstituttet",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc0x3dEpKZmNNODM2NXlkS2dkZV9TZWloWjJVOW9kQ182eVgzUHVuS3JOZnYxSVBoVGREemhPaGpJLUlBa1hHQk9lUzZOY0owWTcwdk1PSHlIdFFLYS1PbnU1TVZLN2p6VGdkbEZjdWpJSFFGN1YzOHZmZkJzZHZybFM2a2ZYMlExNzJUZU1qY2JDVWc1VlRacndiNVZRR3E1ZXoyRkViMl8zcVZLV0E?oc=5"
+          "name": "Havforskningsinstituttet",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6d1p5LWZLWlJDWEdsUzU2MERnOXhxU2R2X3BOVWI5cjR5eU1PRXJnQXVlSjFLSGFScW1nbkR1aDI3cU9zeVFJRWhqWmgyZ0VOY3d3SVBLSDhJUEVERDVwQ190ZHhUenRESExIOVRhRTFfdnNsWk9lNQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "bbad4fc49dc4",
-      "title": "Fedmeekspert: – Uheldig at vi fortsatt ikke har fått på plass en refusjonsordning",
-      "published": "2026-12-08T06:49:30+00:00",
-      "summary": "Fedmeekspert: – Uheldig at vi fortsatt ikke har fått på plass en refusjonsordning&nbsp;&nbsp;HealthTalk",
+      "id": "da586caf84a9",
+      "title": "Storbritannia sendte tamilsk flyktning til Eswatini – døde der",
+      "published": "2026-12-07T12:23:38+00:00",
+      "summary": "Storbritannia sendte tamilsk flyktning til Eswatini – døde der&nbsp;&nbsp;Utrop",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlNvd0RLQTFoQWpSSlhaNXpjdTNrTFNKSlhPWGxHRER6cjVhQnFoR09uT3N5N1hjeklIcFZfRV9fTzlhWHl2di1LXzF2Z1ZSSlRSV05jZUJUUWU4alAyM1NyNjN6WmdjSHhaeWJKZldOei1MV3YtalN2dTVyRXRsRXpMajBnUXhIcDNlRzViUkF5azRmSlB6T0R6RnhUcjgzSEdId25vR0tGYTZManJWRGhuM0dXTENQOF9lR0c2Nk8tOHExMDF1cmJsM19taVE?oc=5"
+          "name": "Utrop",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KLVd4OUNTSVluQmluTFdpUE95ODFqY3BqdV9tb3lQanZISVd6eGI0TU9BUVA2eXFHZVNaYXFNSWV4OW1RQl8zYlV2Q3dsanNGTElFWTdn?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "71fb296c3d2a",
-      "title": "Fem oljetankere er rammet av eksplosjoner i Hormuzstredet",
-      "published": "2026-12-07T16:35:26+00:00",
-      "summary": "Fem oljetankere er rammet av eksplosjoner i Hormuzstredet&nbsp;&nbsp;inyheter.no",
+      "id": "13f35a6795d2",
+      "title": "Krigen slapp aldri taket i Beile",
+      "published": "2026-12-07T10:52:46+00:00",
+      "summary": "Krigen slapp aldri taket i Beile&nbsp;&nbsp;adressa.no",
       "sources": [
         {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXYwRHl4Y09qWXFDTFNucDhUeGlkc19tdzdfb2dxeGpTNzNoOFM2bmtqSUNLVjQ2WXJNUWpDQXczNUNILVZTNDk5dEJVLTVTWm5lR0V4Q0ZBX21mN1lIUkVSWjkzeko1VDlZRm1FdXhpSS1ZRnVWdHVKdmhsNzh3SXVVY0czZUx6V3pPcG9XSHY1VDk4ZW11SjNkMjgzNFNoMXow?oc=5"
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqZWhHZXNIX0l5anI4ek9ncHJwLWYzQU05Mi1IZHJnNC1UeVBSMWsyQlhOWXVNcmEtYWt1a3M0VzBGNUFidGg1UkMyNWhZQUl4YkRUd3FTd1pnQzBUR240MkZ4VXNZT01nTmNCLTJWM0gyYWtXcldydzZuaw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "731936510101",
-      "title": "Ny slankemedisin knuser bestselgeren",
-      "published": "2026-12-07T12:41:10+00:00",
-      "summary": "Ny slankemedisin knuser bestselgeren&nbsp;&nbsp;Finansavisen",
+      "id": "cec2f2d9b0d8",
+      "title": "Stathelle, Bamble | Emilie (26) ble ikke hørt på sykehuset i Skien – nå endres rutinene for alle fødende",
+      "published": "2026-12-07T10:38:47+00:00",
+      "summary": "Stathelle, Bamble | Emilie (26) ble ikke hørt på sykehuset i Skien – nå endres rutinene for alle fødende&nbsp;&nbsp;Telemarksavisa",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkduR1JNTUlHX041cTFvRDF2WVJydk9YdWUwVXA4T2tZbFBkUWVlMWowR3BKMEp5TURUbXJCRmhSQUt3X01GTGhqMXpWZ3pYYUU5STFlMTAxSWVrWGw5TXZaa0xOa0pYcDFxeGV4bXljVWswM3N2ZklfeV9XZW9BekNQQWtoM0EzUzVjVHIwT1dmU0E?oc=5"
+          "name": "Telemarksavisa",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTDdqOFJKWVJONHB1OUthYktvZ3NMaWQxb21rZTh5ZEFDSmJ2dTNHTHI3SVZ0SWttdGdBazBUVWRzNzNBNmU5cUtQYWw2ZnJ1b2tzczl1UWtwQl9lNWRXYS0xTEVCQUMyS3o0TzVsSEtCTWtnVnRVWDBsWFlWVUZXWVNjdWk5Sk9SZUV3b2VTM3RHNXJ2aXZUdTRSYUxQek9KeUpSX1ZXeW01bUFUMkhlSWJ3?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "0c1ea5a5b685",
-      "title": "Eli Lillys retatrutid slår selskapets egen Zepbound med 25,7 prosent vekttap - Martin Cid Magazine",
-      "published": "2026-12-07T11:51:06+00:00",
-      "summary": "Eli Lillys retatrutid slår selskapets egen Zepbound med 25,7 prosent vekttap&nbsp;&nbsp;Martin Cid Magazine",
+      "id": "8b097b51e1e8",
+      "title": "Tre søstre frikjent for drapet på voldelig far - Newsner Norge",
+      "published": "2026-12-05T15:30:00+00:00",
+      "summary": "Tre søstre frikjent for drapet på voldelig far&nbsp;&nbsp;Newsner Norge",
       "sources": [
         {
-          "name": "Martin Cid Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOENxUDl5ckpycGxtV2haRkRuMXB4ekl3QXdEcmUxbGwxMFVOVVdHVjFFR1hnSEJhbU5xZlkyRXl0UUZqVy1HOEZydHFydFJObERYRTBwX0JKTTJBLWJ0bE4xNjNETnJUUVhCY3N0M3dWYnpGdmdpSU5qRUdZYjgyMm10UElyZ1k2TjBNdEVlX09EWFAtTWVRMm8xRGk4OXJxT0NGMGxSbGw4dG5fUks3M3pWVQ?oc=5"
+          "name": "Newsner Norge",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFN2U0o0SzhmdzZPVmwyVjhpeU80YlFSUjg3RFFTNmt1MU1oYm5hQWdkNTZaaVA3RXdhcXk1VUlVQ3pweVVyN01JbkFnTGc4enFxaWFWVV9TRFRPODhPd1kxTUxqQmRuM3ZleExkVEtVY0Y4WlJmRWt0Q1VvMWFmYk82anQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "9e51d7b6e02a",
-      "title": "Vanen med å sitte i 10 timer om dagen fører til at kontoransatte lider av sykdommer som er vanlige hos eldre.",
-      "published": "2026-12-07T04:13:35+00:00",
-      "summary": "Vanen med å sitte i 10 timer om dagen fører til at kontoransatte lider av sykdommer som er vanlige hos eldre.&nbsp;&nbsp;Vietnam.vn",
+      "id": "564c7407df2c",
+      "title": "(+) Trenger vi å fikse nervesystemet vårt?",
+      "published": "2026-12-05T05:00:00+00:00",
+      "summary": "(+) Trenger vi å fikse nervesystemet vårt?&nbsp;&nbsp;klartale",
+      "sources": [
+        {
+          "name": "klartale",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZmNLSm05U1VRSC1WTkhUY2NfYk90b3VZX1VjT3BLa2RqczJfcnQ2ODZDampxT0NsQl9FdDl0VEV3SmR4dDdTWm9qUHJOeUZwbkdOcUt6ZjN6YjJ5TnZtUzV0MW43TDJLV2hXQ1FFUnNEZ2h3NnFmTUxQUXZfSndBOGxB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ec07d16b184e",
+      "title": "Gir mer glede i behandlingsprosessen.",
+      "published": "2026-12-04T01:02:20+00:00",
+      "summary": "Gir mer glede i behandlingsprosessen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcHNPU003LTVKY0VDd0dYd2FnM1ZzSC1XYks5dTkxdngzak1CcUdMZDYtU2Z1MEp6cVZxakhEOWljNFpuZTlXQ2xEdXQtOXpwWW5oZXUxbXd6T1Y1czIyVGxHeEZtemg2YS1jUUdsX3Vxdkc3T2x6by1LVURYRmdrZVNtMmRPeEExV25Td2pFdS13SEF2UEkyQlk3blVfSllwNFNEU1FCZVFHQklKVllNWVlHSQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mWTREWkZISUVHdXNKazVHX1h6X0FScXBfRk5EV2FPSE1OaTFGclRsTzRCdnNET2N0SEUweGVUUEFEbHNNR3hMTmpENmhfTkJmMTZ4SGZhYnNwZi1vS20wU2xXakp1c09qakNmcW05MTB6SUU?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "96e975c97bc9",
-      "title": "TikTokeren Dan Thy døde av leukemi i en alder av 23 år: Lett oversette tegn på huden.",
-      "published": "2026-12-07T04:13:30+00:00",
-      "summary": "TikTokeren Dan Thy døde av leukemi i en alder av 23 år: Lett oversette tegn på huden.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6e2de62f1ee3",
+      "title": "USAs militære: Jordas største trussel",
+      "published": "2026-12-02T04:50:51+00:00",
+      "summary": "USAs militære: Jordas største trussel&nbsp;&nbsp;Steigan.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONUZlSjZoaVlDYVlQX3l2S3B1VHRick9EQm12TF8xcWR0MUx4NExZa0w5ajdkYXE5cERfZG5kc2E0eWx3VXNxV0xtYjhwWXpzTGFhQlJ0dXA5SXhLUlZ5bFJyMGtMWVlBOThuWk5GRHhEc1RXZ3Rha24zOF9nN3pxeDJVUEhvVHdqZTQzb3ZfM2dTbXd4UHZ3RXFJOEpQSDQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d45dc27f9ef9",
-      "title": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år.",
-      "published": "2026-12-06T22:10:14+00:00",
-      "summary": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVBJMG9SbzhrbjJRckVrZEt1R1dhU1lUMU9FLUJiMDZGVjVyUFpUOEhydkFRdWtzX0Z3dXhfSEo3alJGc2ZZODdWNVpJeVhJaE9QdGJlQlZzYTVqaEQ4S01vbkxtek1kSFNwMDAxZFJGYlVpeGlPeWhRNW9Dakl3cmdmaFplQThpbDQ3MkRodjhWRFZxeG80b3Jn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "29d8e6d7305d",
-      "title": "Hva selger løftet om «raskt vekttap» foruten en mindre midje?",
-      "published": "2026-12-06T08:00:00+00:00",
-      "summary": "Hva selger løftet om «raskt vekttap» foruten en mindre midje?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVEtpQUl3R29vMWhqREV5S0laT2tzbFZYVEZScDkxVEJOLTRMNHhFcVBrVjJ2Vm5xRTR4UUhjVU5CZkM1dHBLTWdwVVhMVjNuS2g5T3pmN2Z3T2R5dGgwWllrQndEYVRRSjZxTjZqazQzeWkwanpDTW8tQTRMSmFmNW13?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6ba95c450607",
-      "title": "Hvorfor har mange som spiser lite og ikke er overvektige fortsatt høyt kolesterol og fettlever?",
-      "published": "2026-12-06T05:24:31+00:00",
-      "summary": "Hvorfor har mange som spiser lite og ikke er overvektige fortsatt høyt kolesterol og fettlever?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkFRSk1BVl9PcUJzTmlfTllsVWpoeExvWmtMYVhaTXpteUw1bUFsaFJ5b3BkTnNUTVhsWjduTk1hUUp2cGNQbFBCWjNRY0JfTkhFa2Q0QmNxNU5JX3BUTlJhTnRXTzhfRzI2Y1I5M3ZudHdHT0RhNkVnUVNUNDk1Z2lBOGpKdTNk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1b2926b98956",
-      "title": "Personer som ikke er overvektige kan fortsatt utvikle fettleversykdom så tidlig som 16 år.",
-      "published": "2026-12-06T04:13:20+00:00",
-      "summary": "Personer som ikke er overvektige kan fortsatt utvikle fettleversykdom så tidlig som 16 år.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS2pyNEF0WTBJcHBHaGdZQlJhVWZybmxKckk0U0lqVVJSTWNiaWpWMl93SGVtX2hLa0oxVGJQNlUwYlFtQVFKdzFIYkQ2TThaaVFKekNSVklDaV9kRmxXLW5sdHd3WEQtN2haT3pZVGdxNzZual83RU5Md3lNVmpCWERaSFVJeVhRVGpQTWNB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4cd619ebdb99",
-      "title": "Chicago Fire tropp 2020: MLS-spillere, draktnummer og statistikk | All Football",
-      "published": "2026-12-05T17:17:54+00:00",
-      "summary": "Chicago Fire tropp 2020: MLS-spillere, draktnummer og statistikk | All Football&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VVFlKYnBDeGdmRWh4TDBlS3NkVFJkZ2R3X0VPaHBpN194UW5LQmRRbzBHOHlPRmlLOTVzNXZPWExIblkweW5KSlZRTlRLMXA4dkZfX0tReVFmU0k?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0c7d1321ae1e",
-      "title": "Hanwha Aerospace og Nammo signerer avtale om artillerittesting - Nordic Defence Sector",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Hanwha Aerospace og Nammo signerer avtale om artillerittesting&nbsp;&nbsp;Nordic Defence Sector",
-      "sources": [
-        {
-          "name": "Nordic Defence Sector",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHY2THRYODF5SHMzb3hDYTdPcW1qRXVTV3ZqSkduTXEzT3ZXWGtqRWQ2Ulk4MWdxSzhGWXppQzlDR3RUSFU5ZjZMa3Q2QUE1SXp2RHFIRG5RdEt2ZFktYTFvWkYzQ05aQ3FyNktqQVVKdVZlNlVfckFMWE1ycFNzV29wT3JxWkRLc011UkkxS0pwZlBmMWpXcmV6QTV3SFhnR2JIOQ?oc=5"
+          "name": "Steigan.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uZ19sX1RKM0tMZUw0VGR4aXVmbFQ4Q0Mxd1NVQ0I5SnZKR1E0T2Z1UnJJVG1TUmxVU3pKeUNrNlRieURiSFJLM2NaZGN2UktyQjdkVWdVNENwa2JmUlpZdnhoMFhCOTVmZU9oQXJVSWVpcDg?oc=5"
         }
       ],
       "matched_keywords": []
