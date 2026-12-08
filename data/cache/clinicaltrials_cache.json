@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-07T07:15:43.373194",
+  "last_check": "2026-12-08T01:43:25.784080",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -4013,6 +4013,12 @@
     ],
     "Nepafenac": [
       "NCT07962981"
+    ],
+    "Acyclovir": [
+      "NCT07978256"
+    ],
+    "Vilanterol": [
+      "NCT04536675"
     ]
   }
 }
