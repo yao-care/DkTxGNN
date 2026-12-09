@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-09T07:14:04.703848+00:00",
+  "generated": "2026-12-09T15:28:31.831783+00:00",
   "count": 8,
   "news": [
+    {
+      "id": "f6f403853fbd",
+      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
+      "published": "2026-12-02T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "vitaminmangel",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "50ba0d25de82",
       "title": "SB1NO: Status of share buy-back programme after week 49",
@@ -190,31 +215,6 @@
         {
           "name": "Radio Haugaland",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91M1FwSXltdGR6YWh2WlFZMkVJMlNkU0JmSjRoVWRBc1VlWktqaDYydmd1SmJ6OUVocE1YS0NsS2ZqYkM3RHotcjA3Mmdidlk5V3N2ZnF0cmcwUmEzMHFZNlRId3FiR0U?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vitamin deficiency disorder",
-          "keyword": "vitaminmangel",
-          "related_drugs": [
-            {
-              "slug": "brodalumab",
-              "name": "Brodalumab",
-              "url": "/drugs/brodalumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f6f403853fbd",
-      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
-      "published": "2026-12-02T21:30:00+00:00",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
         }
       ],
       "keywords": [

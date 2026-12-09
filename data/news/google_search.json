@@ -1,200 +1,135 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-09T07:13:15.747717+00:00",
-  "count": 10,
+  "fetched_at": "2026-12-09T15:27:40.549479+00:00",
+  "count": 5,
   "queries": [
-    "attakvis sklerose",
-    "autoimmun trombocytopeni",
-    "bakteriel artritis",
-    "bakteriel ledbetændelse",
-    "barbituratmisbrug",
-    "basilarismigræne",
-    "betændelse i hjertets inderhinde",
-    "bihulebetændelse",
-    "bindehindebetændelse",
-    "binyreadenom",
-    "biotinstofskiftesygdom",
-    "bipolar affektiv sindslidelse",
-    "bipolar lidelse",
-    "blandet gonadal dysgenesi",
-    "blindtarmsbetændelse",
-    "blodtypeuforlighed",
-    "blærebilharziose",
-    "blærecancer",
-    "blæreekstrofi",
-    "blærekræft",
-    "blæresvulst",
-    "blæretumor",
-    "blødende mavesår",
-    "blødende øsofagusvaricer",
-    "blødersygdom",
-    "borreliose",
-    "botulisme",
-    "brystbyld",
-    "brystkarcinom i brystvorten",
-    "brysttumor luminal A eller B",
-    "brændende mund syndrom",
-    "brændende mundsyndrom",
-    "bughindebetændelse",
-    "bugspytkirtelbetændelse",
-    "bulbær polio",
-    "bulløs impetigo",
-    "bumser",
-    "burning mouth syndrom",
-    "bygkorn",
-    "byld i brystet",
-    "bækkenvaricer",
-    "børnegigt",
-    "børnelupus",
-    "børnesår",
-    "cauda equina syndrom",
-    "cauda equina-syndrom",
-    "central core myopati",
-    "centronukleær myopati",
-    "cerebellar ataksi",
-    "cervikal spondylose",
-    "cirrotisk kardiomyopati",
-    "coccygodyni",
-    "cor pulmonale",
-    "cyklisk neutropeni",
-    "cyster i brystet",
-    "cystinose",
-    "cystisk echinokokkose",
-    "cytomegalovirus",
-    "delirium tremens",
-    "demens med Lewy-legemer"
+    "tandkødsretraktion",
+    "tarmobstruktion",
+    "tarmslyng",
+    "telogent effluvium",
+    "testotoksikose",
+    "thyroideahormonresistens",
+    "tilbagetrukket tandkød",
+    "torveskræk",
+    "trakealstenose",
+    "transversel myelitis",
+    "traumatisk glaukom",
+    "trigeminale autonome hovedpiner",
+    "trigeminusneuralgi",
+    "trigeminusschwannom",
+    "triggerpunkter",
+    "trombocytopeni",
+    "trombocytopeni på grund af immundestruktion",
+    "trombocytopenisk purpura",
+    "trombofili",
+    "trombotisk sygdom",
+    "trombotisk trombocytopenisk purpura",
+    "tropisk malaria",
+    "tvangslidelse",
+    "tvangstanker",
+    "tyfoidfeber",
+    "tyfus",
+    "tyføs feber",
+    "tørre øjne",
+    "tørøjesyndrom",
+    "udeblevet menstruation",
+    "ulcerøs proktosigmoiditis",
+    "ulcus",
+    "ulmende myelomatose",
+    "underlivsbetændelse",
+    "ureaplasma",
+    "urinblærekræft",
+    "urinsyregigt",
+    "uro i benene",
+    "urogenital schistosomiasis",
+    "urogenital tuberkulose",
+    "urotelialt karcinom",
+    "urotelkræft",
+    "uterint ligament-adenokarcinom",
+    "vaginal atrofi",
+    "vaginal svampeinfektion",
+    "varicella",
+    "varicer",
+    "varulvesyndrom",
+    "vasospastisk angina",
+    "veno-okklusiv leversygdom",
+    "ventrikelseptumdefekt",
+    "venøs tromboemboli",
+    "vibrio",
+    "vibrioinfektion",
+    "vinkelblokglaukom",
+    "vitaminmangel",
+    "voksent astrocytært tumor",
+    "von Gierkes sygdom",
+    "vorter",
+    "væske i mellemøret"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "0e835f0cd564",
-      "title": "(+) Psykisk utmattelse er ikke alltid synlig i kroppen - Psykologisk.no",
-      "published": "2026-12-08T17:00:00+00:00",
-      "summary": "(+) Psykisk utmattelse er ikke alltid synlig i kroppen&nbsp;&nbsp;Psykologisk.no",
+      "id": "6dab815046ac",
+      "title": "Beslutningsforum innfører ny Crohns-behandling - Medwatch.no",
+      "published": "2026-12-07T09:01:45+00:00",
+      "summary": "Beslutningsforum innfører ny Crohns-behandling&nbsp;&nbsp;Medwatch.no",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR1psOU41ZDJMcUxZZU1OVXNqY2tfT19JMlR0NTZkN0d0aElOM2dNTVFJRkhfV1ZyVXFmRTlCaXI1YmFUbjBrTkdSSTFGdU9wRlRBVHNYeEJhdkhwMDl6WWdySHAtdUFlX1ZiMU84T3FFOFZjUHBmWW04ZDcySnVkQ3lwRG80VE5Va1JTMGZuMWZpektTNzJZ?oc=5"
+          "name": "Medwatch.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02dk5zZk5hd2V0WUl4T2tXb1BlbXZhRHZJeDJIWkR1NXhqWjFTTENfVTVUbUtyUDc0VnVtLTFZVkEyeXI0NjhZM1NWb2piYW0xVTZrWkZYdWQ3ajN3VWZKVG40dWRnTGx3X3F4ckdnNlZ6dDg?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "trombocytopenisk purpura"
     },
     {
-      "id": "0d7f55d9c29e",
-      "title": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders) - Oslo Universitetssykehus",
-      "published": "2026-12-08T13:09:40+00:00",
-      "summary": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders)&nbsp;&nbsp;Oslo Universitetssykehus",
+      "id": "98633d8bcdd4",
+      "title": "(+) 10 metoder fikk ja og 4 metoder fikk nei til innføring - Dagens Medisin",
+      "published": "2026-12-07T09:00:08+00:00",
+      "summary": "(+) 10 metoder fikk ja og 4 metoder fikk nei til innføring&nbsp;&nbsp;Dagens Medisin",
       "sources": [
         {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmhVUkVVLUoyUHJmQnd1VzRTTzBRTDZza01ITEVpWXZmTUpOaTg0UFpZQ3c0SEgyd1Fib2E2UlJYSGgwaGhoZVNqR3ltRTBKU3JBWWpteXlOdDlUZGlpRGNRSXBzaGk3N25uVmVONVk1aVpBRUJXREdXdGtBc1VIby1wbHIwVnRVVDdnVGRJdnpuUkhoZVhleWhLM21sXzlQSXc2NkRNQTdrMElhTWJzcHU2dGg2d2hubEtV?oc=5"
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcjVpOFJDZXowOXFPdzdCRktiR2hIUU10UWFDeEh6cXJpcEw3S1l3bC1KTFIxa19nemd2cWh3UzMteHRQMGRlT1lYZndFYk1qRmVkTFcwdEgwUGJzZEd0SURvNHMwcGZWd1BwOG1vYUpRTG9HRXNVSEJLT3FER2NHWkRsY2NqbnZ3cEhpU29saDhBQ1N4Y3ZldGFyMGtIanNONEozQmNNaVVxUG9aaHQzdEVZRS1PNmpyWFZ6bF9kQ2E5SWd3N2tQQ0FoVWZEd2h4V3JWVDlrZ2s?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "trombocytopenisk purpura"
     },
     {
-      "id": "30394588404e",
-      "title": "Nedslående søvntall: Disse to tingene er store søvnfiender - Klikk.no",
-      "published": "2026-12-07T18:05:41+00:00",
-      "summary": "Nedslående søvntall: Disse to tingene er store søvnfiender&nbsp;&nbsp;Klikk.no",
+      "id": "f2f45a246ea5",
+      "title": "Ebola-mistanke i Australia - VG",
+      "published": "2026-12-07T00:06:03+00:00",
+      "summary": "Ebola-mistanke i Australia&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkNIUWtYNjU0YmpfTjhFZUJ3a0djZkNXYjFrRGF5Wlg4bFFkeFZjSkwwaU1xdEV2eUpVRUJlSDk3dzl4MnRzN3JrdUZnWFliX0ZDb0ZoOWM3X3E1MkNyaGhmMmxfSHp5TXJ1ZlhmYmJGU014M0pJNm5EVzhtS2ZXMnF5TU1SZVkwRnp3RlBwQQ?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yZUFyTDA3Ym1lODN3RVlBb0xOWGRqZHR0S0hYQ0dVVGVVTk96aUkwY3A1aHE1Z2QwV3Z1NTZXVkh6allUNzZiRGR1OG1WMkxGOWZHeVhjVXZ2TU9pY0xYUUMwN2szYm5JdTh2a1FB?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "tyfoidfeber"
     },
     {
-      "id": "e1d743faa0e9",
-      "title": "Jeg har gått på Wegovy lenge, men nå har den sluttet å virke - Klikk.no",
-      "published": "2026-12-07T07:14:30+00:00",
-      "summary": "Jeg har gått på Wegovy lenge, men nå har den sluttet å virke&nbsp;&nbsp;Klikk.no",
+      "id": "b55e85f9cc1e",
+      "title": "Overraskende funn om kjent vaksine: Kobles til 51 prosent lavere risiko for demens - Dagens.no",
+      "published": "2026-12-04T14:58:20+00:00",
+      "summary": "Overraskende funn om kjent vaksine: Kobles til 51 prosent lavere risiko for demens&nbsp;&nbsp;Dagens.no",
       "sources": [
         {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOTBDanJPdEpadU1BS0NkZ0FlZHNiYXhlRzgwbEZwTkNrdHFhOHVOdmNNLTRJTVQ4WUZBa2lmQWFPaHpWUkRXWUFMRFZKWUhzWHdEWDN5a0ZEVFNRdFRJUk13SzVFN3pfLWRaMVBjbUxadTZma2ROVHRma2ZGQzNuN2pGVW1jQUR1ZF9LWUJDdjYxOXFiYzVDSmh3?oc=5"
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOG9YbEtSYkxXRWxWOEhxZ2cwS0JDbFpMdFhyS19aZlZacWd2bU9UdXJRN3dta0xHZjVFRGhtUEJ1Nlk1SmgteXBjV3JHZFhVOVFnV0lSMDZyWmM3OVBHLVpqeUxWWjBicm9xUFBNR2lUd2lsNzlvcGp1SXgwRGhkV1pwM1J5UmtDdlBFUDJXSzFPVFpoNjIxTXdxN0pKajlBaVRSSnNRdjBxNjFmak9sMA?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "varicella"
     },
     {
-      "id": "6eb5ca7b2c4d",
-      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har - Gemini.no",
-      "published": "2026-12-07T03:07:13+00:00",
-      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Gemini.no",
+      "id": "f6f403853fbd",
+      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak - kk.no",
+      "published": "2026-12-02T21:30:00+00:00",
+      "summary": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak&nbsp;&nbsp;kk.no",
       "sources": [
         {
-          "name": "Gemini.no",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5"
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "b0716f47fe0b",
-      "title": "Heggedal, Løping | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk - Budstikka",
-      "published": "2026-12-05T23:20:00+00:00",
-      "summary": "Heggedal, Løping | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk&nbsp;&nbsp;Budstikka",
-      "sources": [
-        {
-          "name": "Budstikka",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV2NPWGl3N2d2VmFiVjJWT3VjQXFzX2Fpa1hSVGFtTWM3VGNUZlhzRmVVa2ZqVUt4a1A1b2xSd004QjVOZFBLZ0pUWUZ5UjZ1a05JWHl5NTFBRnlvbDRGWmNzNTVNRFZwX3I2UGRlWkJHRDl1eHBtLWlHYXBwellGZXhNVjdFcE52VGFJRWpVdVNWSzl2Mm5MWnc0OXA1cGdIdm9pWnBIWQ?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "e74631d52454",
-      "title": "Hvordan behandle muskelsmerter: – Disse legemidlene må du ikke kombinere - Klikk.no",
-      "published": "2026-12-04T21:01:00+00:00",
-      "summary": "Hvordan behandle muskelsmerter: – Disse legemidlene må du ikke kombinere&nbsp;&nbsp;Klikk.no",
-      "sources": [
-        {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW1lNklOSXlaa1luaGZWbjl1ajNSQzU5S1piV1dyOTJiMk01aVRwVERHb1FDLS1Ock5ueTc4QWpaSFRVNXZ0dTlfclRtcmx5SmlSTmFacDE2dEZCYl9sUlZaV2hvYmpVUjdpbFJMZXVwUFRuc3Vybm9abXI5SXNZYUdzYzlSV3l4QjdCVkhLVk94UERRSWp0a2d4czdKa2J6VHBMNkcyQQ?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "477bed2798eb",
-      "title": "Hedret for innsatsen under Krokstadelva-brannen: Vant nasjonal frivillighetspris - Eikernytt.no",
-      "published": "2026-12-02T21:06:19+00:00",
-      "summary": "Hedret for innsatsen under Krokstadelva-brannen: Vant nasjonal frivillighetspris&nbsp;&nbsp;Eikernytt.no",
-      "sources": [
-        {
-          "name": "Eikernytt.no",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFNPRC1wODlVWHQ0eERmeFB3UmZvZVVPRElyNktNZzZvT2pvN3FCanZkTTlVWG1WR0ljYVQ3ckxKLUluYXpzUnYyVHhlQl9QWmVDZ0prLWpsTzVET0taMmFKYkdkekdjYVAwa3Y4T0k0eWF2ZkNiRDVHUUVBOG42QndiT3BIZVViMjFfMTNsOGh5elowM0xicFhCWXo4US1IVTdhWklBVDloejJsRi1LRUFYRDV6T2s?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "9e2b39765053",
-      "title": "Frivillighet, Psykisk helse | Ble «Årets nykommer»: – Det har hjulpet meg like mye som det har hjulpet andre - Romerikes Blad",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Frivillighet, Psykisk helse | Ble «Årets nykommer»: – Det har hjulpet meg like mye som det har hjulpet andre&nbsp;&nbsp;Romerikes Blad",
-      "sources": [
-        {
-          "name": "Romerikes Blad",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXZ5dklIbkFqN1FDRldmRXZrYVRfR0l1NmdJSjhwTFZRblk0WnNLUTYwQ2ZnQzNnTXJ1VnFzWnphSDVyclBTNFZoN2RycHJ4NGpoaWZQOWpuUFZwcVBNSTdxQ1JLZFZHZ1dRTzh1RWVZMV90R3BRSzhiSEh3ak0xUktrX1lSa0FucHhRalBZY0lEeE8tSm40UUlUNEsycTNLeXgza3NlLWhJZw?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "e017306d892d",
-      "title": "Den 42 år gamle mannen gjenvant helsen sin ved å løpe barbeint. - Vietnam.vn",
-      "published": "2026-12-04T23:40:26+00:00",
-      "summary": "Den 42 år gamle mannen gjenvant helsen sin ved å løpe barbeint.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlF3M2ZfQnZWOTVCTHNvbHRNVUNVVGozR0xWU1dLNks3Y01nd2xqWFFzb1RqTW8yMFhLc2lhekZkZDRGVzVwSTdXOXAyUkJVakJFc2NFRlRsWk5leUU5SVBCM0xJRkY4YXdpMkcyVGtacjNfZjRTWjFCRjIzS2hZc2tidnMzODBYemtTVXhpTDRnNUpuc1NzdnRoQQ?oc=5"
-        }
-      ],
-      "query": "cervikal spondylose"
+      "query": "vitaminmangel"
     }
   ]
 }
