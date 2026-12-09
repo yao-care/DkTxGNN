@@ -35,6 +35,18 @@
       "count": 2
     }
   ],
+  "/drugs/catumaxomab/": [
+    {
+      "url": "/news/catumaxomab/",
+      "title": "Nyheder om Catumaxomab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/cilastatin/": [
     {
       "url": "/news/cilastatin/",
@@ -56,6 +68,78 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "Nyheder om bipolar lidelse (bipolar disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/denosumab/": [
+    {
+      "url": "/news/denosumab/",
+      "title": "Nyheder om Denosumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/felypressin/": [
+    {
+      "url": "/news/felypressin/",
+      "title": "Nyheder om Felypressin",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/glucarpidase/": [
+    {
+      "url": "/news/glucarpidase/",
+      "title": "Nyheder om Glucarpidase",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/guselkumab/": [
+    {
+      "url": "/news/guselkumab/",
+      "title": "Nyheder om Guselkumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/halofuginone/": [
+    {
+      "url": "/news/halofuginone/",
+      "title": "Nyheder om Halofuginone",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/hyaluronidase/": [
+    {
+      "url": "/news/hyaluronidase/",
+      "title": "Nyheder om Hyaluronidase",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
       "count": 1
     }
   ],
@@ -83,6 +167,18 @@
       "count": 1
     }
   ],
+  "/drugs/lipegfilgrastim/": [
+    {
+      "url": "/news/lipegfilgrastim/",
+      "title": "Nyheder om Lipegfilgrastim",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/midazolam/": [
     {
       "url": "/news/midazolam/",
@@ -92,6 +188,66 @@
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
+      "count": 1
+    }
+  ],
+  "/drugs/pegfilgrastim/": [
+    {
+      "url": "/news/pegfilgrastim/",
+      "title": "Nyheder om Pegfilgrastim",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/pegvaliase/": [
+    {
+      "url": "/news/pegvaliase/",
+      "title": "Nyheder om Pegvaliase",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/pioglitazone/": [
+    {
+      "url": "/news/pioglitazone/",
+      "title": "Nyheder om Pioglitazone",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nyheder om diabetes (diabetes mellitus)",
+      "count": 2
+    }
+  ],
+  "/drugs/sotatercept/": [
+    {
+      "url": "/news/sotatercept/",
+      "title": "Nyheder om Sotatercept",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/tildrakizumab/": [
+    {
+      "url": "/news/tildrakizumab/",
+      "title": "Nyheder om Tildrakizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
       "count": 1
     }
   ],
