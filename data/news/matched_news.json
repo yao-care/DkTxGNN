@@ -1,17 +1,43 @@
 {
-  "last_updated": "2026-12-09T22:48:25.695741+00:00",
-  "total_count": 22,
+  "last_updated": "2026-12-10T06:27:47.733266+00:00",
+  "total_count": 14,
   "matched_count": 11,
   "news": [
     {
-      "id": "1839bbc71516",
-      "title": "Ny «supermedisin» med oppsiktsvekkende effekt mot søvnapné",
-      "published": "2026-12-09T19:55:24+00:00",
-      "summary": "Ny «supermedisin» med oppsiktsvekkende effekt mot søvnapné&nbsp;&nbsp;Klikk.no",
+      "id": "6dab815046ac",
+      "title": "Beslutningsforum innfører ny Crohns-behandling",
+      "published": "2026-12-07T09:01:45+00:00",
+      "summary": "Beslutningsforum innfører ny Crohns-behandling&nbsp;&nbsp;Medwatch.no",
       "sources": [
         {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1NMV29mdlloYmptOGxlaVRJNmMxZS10S0t2VDQ0X1JWdzhibDVkSlR4X3hRM1BmcVhqQ2laUzZrRmM0ZDhEUWVCOW1RZ01nZXZzVmsxSU9xUzRmUHY2Sy14cTlsbWQyS3RJWktCQjNvbFR1UWhWNUJQY1I0Y2s1MHNodGJ2YURLWEhfS3Y4Qmk?oc=5"
+          "name": "Medwatch.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02dk5zZk5hd2V0WUl4T2tXb1BlbXZhRHZJeDJIWkR1NXhqWjFTTENfVTVUbUtyUDc0VnVtLTFZVkEyeXI0NjhZM1NWb2piYW0xVTZrWkZYdWQ3ajN3VWZKVG40dWRnTGx3X3F4ckdnNlZ6dDg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "98633d8bcdd4",
+      "title": "(+) 10 metoder fikk ja og 4 metoder fikk nei til innføring - Dagens Medisin",
+      "published": "2026-12-07T09:00:08+00:00",
+      "summary": "(+) 10 metoder fikk ja og 4 metoder fikk nei til innføring&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcjVpOFJDZXowOXFPdzdCRktiR2hIUU10UWFDeEh6cXJpcEw3S1l3bC1KTFIxa19nemd2cWh3UzMteHRQMGRlT1lYZndFYk1qRmVkTFcwdEgwUGJzZEd0SURvNHMwcGZWd1BwOG1vYUpRTG9HRXNVSEJLT3FER2NHWkRsY2NqbnZ3cEhpU29saDhBQ1N4Y3ZldGFyMGtIanNONEozQmNNaVVxUG9aaHQzdEVZRS1PNmpyWFZ6bF9kQ2E5SWd3N2tQQ0FoVWZEd2h4V3JWVDlrZ2s?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b55e85f9cc1e",
+      "title": "Overraskende funn om kjent vaksine: Kobles til 51 prosent lavere risiko for demens",
+      "published": "2026-12-04T14:58:20+00:00",
+      "summary": "Overraskende funn om kjent vaksine: Kobles til 51 prosent lavere risiko for demens&nbsp;&nbsp;Dagens.no",
+      "sources": [
+        {
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOG9YbEtSYkxXRWxWOEhxZ2cwS0JDbFpMdFhyS19aZlZacWd2bU9UdXJRN3dta0xHZjVFRGhtUEJ1Nlk1SmgteXBjV3JHZFhVOVFnV0lSMDZyWmM3OVBHLVpqeUxWWjBicm9xUFBNR2lUd2lsNzlvcGp1SXgwRGhkV1pwM1J5UmtDdlBFUDJXSzFPVFpoNjIxTXdxN0pKajlBaVRSSnNRdjBxNjFmak9sMA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -72,136 +98,6 @@
           "keyword": "diabetes"
         }
       ]
-    },
-    {
-      "id": "173c6271c92b",
-      "title": "Boje kjøper på Moan - Ronny blir sjefen for store planer",
-      "published": "2026-12-08T18:00:03+00:00",
-      "summary": "Boje kjøper på Moan - Ronny blir sjefen for store planer&nbsp;&nbsp;mn24.no",
-      "sources": [
-        {
-          "name": "mn24.no",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS2hRdFM2RHl2NWluSW9JUFBLZ25ic1N1RVd4a1NmTzhSQm1SU0lCMEZkZUhGckRwdWVrWkJ5aDYwc25DRTlmdS1sU0xCM21nalBSUllkNXZmUGRNcTVOeVBKSE1PVjJFU0RQTFpGV2hEbWp2MVJUTE5IVGFMam5RaUsyNkdMTlk3ak5rdThYZjdMa3FLcXdPT3BBR0k?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4df3e87a9d4c",
-      "title": "Er det verdt å kjempe for å leve lenge? Forsker har et klart råd",
-      "published": "2026-12-08T14:15:00+00:00",
-      "summary": "Er det verdt å kjempe for å leve lenge? Forsker har et klart råd&nbsp;&nbsp;Klikk.no",
-      "sources": [
-        {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3ZieXlJN3BISXVKcTBDREoyaDVqdjZza0VUN21EM3p0Y080VzRQLXhtSlU5VWtQYzRBVnRaRTlVTlRqLVlLMWJSU1JsdmtoWEhpTHd6cjVkUVVCT3JRcnN5WjVJMWtGRTRJektsWGhDVHU1amhXN2VmZjJJN1NjOVlYXzVua0V1OFdGVjBzbkFFRnZTbEs4c3U1Wll3Tlk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0d7f55d9c29e",
-      "title": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders) - Oslo Universitetssykehus",
-      "published": "2026-12-08T13:09:40+00:00",
-      "summary": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders)&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmhVUkVVLUoyUHJmQnd1VzRTTzBRTDZza01ITEVpWXZmTUpOaTg0UFpZQ3c0SEgyd1Fib2E2UlJYSGgwaGhoZVNqR3ltRTBKU3JBWWpteXlOdDlUZGlpRGNRSXBzaGk3N25uVmVONVk1aVpBRUJXREdXdGtBc1VIby1wbHIwVnRVVDdnVGRJdnpuUkhoZVhleWhLM21sXzlQSXc2NkRNQTdrMElhTWJzcHU2dGg2d2hubEtV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "30394588404e",
-      "title": "Nedslående søvntall: Disse to tingene er store søvnfiender",
-      "published": "2026-12-07T18:05:41+00:00",
-      "summary": "Nedslående søvntall: Disse to tingene er store søvnfiender&nbsp;&nbsp;Klikk.no",
-      "sources": [
-        {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkNIUWtYNjU0YmpfTjhFZUJ3a0djZkNXYjFrRGF5Wlg4bFFkeFZjSkwwaU1xdEV2eUpVRUJlSDk3dzl4MnRzN3JrdUZnWFliX0ZDb0ZoOWM3X3E1MkNyaGhmMmxfSHp5TXJ1ZlhmYmJGU014M0pJNm5EVzhtS2ZXMnF5TU1SZVkwRnp3RlBwQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e1d743faa0e9",
-      "title": "Jeg har gått på Wegovy lenge, men nå har den sluttet å virke",
-      "published": "2026-12-07T07:14:30+00:00",
-      "summary": "Jeg har gått på Wegovy lenge, men nå har den sluttet å virke&nbsp;&nbsp;Klikk.no",
-      "sources": [
-        {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOTBDanJPdEpadU1BS0NkZ0FlZHNiYXhlRzgwbEZwTkNrdHFhOHVOdmNNLTRJTVQ4WUZBa2lmQWFPaHpWUkRXWUFMRFZKWUhzWHdEWDN5a0ZEVFNRdFRJUk13SzVFN3pfLWRaMVBjbUxadTZma2ROVHRma2ZGQzNuN2pGVW1jQUR1ZF9LWUJDdjYxOXFiYzVDSmh3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b0716f47fe0b",
-      "title": "Heggedal, Løping | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk",
-      "published": "2026-12-07T06:17:51+00:00",
-      "summary": "Heggedal, Løping | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk&nbsp;&nbsp;Budstikka",
-      "sources": [
-        {
-          "name": "Budstikka",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV2NPWGl3N2d2VmFiVjJWT3VjQXFzX2Fpa1hSVGFtTWM3VGNUZlhzRmVVa2ZqVUt4a1A1b2xSd004QjVOZFBLZ0pUWUZ5UjZ1a05JWHl5NTFBRnlvbDRGWmNzNTVNRFZwX3I2UGRlWkJHRDl1eHBtLWlHYXBwellGZXhNVjdFcE52VGFJRWpVdVNWSzl2Mm5MWnc0OXA1cGdIdm9pWnBIWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6eb5ca7b2c4d",
-      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
-      "published": "2026-12-07T03:07:13+00:00",
-      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Gemini.no",
-      "sources": [
-        {
-          "name": "Gemini.no",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e017306d892d",
-      "title": "Den 42 år gamle mannen gjenvant helsen sin ved å løpe barbeint.",
-      "published": "2026-12-04T23:40:26+00:00",
-      "summary": "Den 42 år gamle mannen gjenvant helsen sin ved å løpe barbeint.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlF3M2ZfQnZWOTVCTHNvbHRNVUNVVGozR0xWU1dLNks3Y01nd2xqWFFzb1RqTW8yMFhLc2lhekZkZDRGVzVwSTdXOXAyUkJVakJFc2NFRlRsWk5leUU5SVBCM0xJRkY4YXdpMkcyVGtacjNfZjRTWjFCRjIzS2hZc2tidnMzODBYemtTVXhpTDRnNUpuc1NzdnRoQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e74631d52454",
-      "title": "Hvordan behandle muskelsmerter: – Disse legemidlene må du ikke kombinere",
-      "published": "2026-12-04T21:01:00+00:00",
-      "summary": "Hvordan behandle muskelsmerter: – Disse legemidlene må du ikke kombinere&nbsp;&nbsp;Klikk.no",
-      "sources": [
-        {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW1lNklOSXlaa1luaGZWbjl1ajNSQzU5S1piV1dyOTJiMk01aVRwVERHb1FDLS1Ock5ueTc4QWpaSFRVNXZ0dTlfclRtcmx5SmlSTmFacDE2dEZCYl9sUlZaV2hvYmpVUjdpbFJMZXVwUFRuc3Vybm9abXI5SXNZYUdzYzlSV3l4QjdCVkhLVk94UERRSWp0a2d4czdKa2J6VHBMNkcyQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b1a227eba4b5",
-      "title": "Kampdronen Valkyrie testet i europeisk luftrom",
-      "published": "2026-12-04T08:46:18+00:00",
-      "summary": "Kampdronen Valkyrie testet i europeisk luftrom&nbsp;&nbsp;Klikk.no",
-      "sources": [
-        {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMWpxSERRNHRsOHQ5SXBNY2pqOG56Y1hnckdfZ0x6dGRXU2ZXdmpUVy1MRjZPei1LQjNHNEV1ZDZFdFpJMUZ2b0JwQ1VqTEdHQmd4SDNpSXRJbG43OF9oaGViN1I0aE9pRnp4UGtoU3NiNTJZS3l1NzV1NDRnSXhwd3YxVzF4UGw0X1RjTDNBQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "f6f403853fbd",
