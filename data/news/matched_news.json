@@ -1,47 +1,190 @@
 {
-  "last_updated": "2026-12-10T10:51:48.675165+00:00",
-  "total_count": 16,
+  "last_updated": "2026-12-10T23:30:31.593551+00:00",
+  "total_count": 26,
   "matched_count": 12,
   "news": [
     {
-      "id": "1ab6f80923ea",
-      "title": "Sjuk etter koronavaksine – mista alt",
-      "published": "2026-12-08T13:57:44+00:00",
-      "summary": "Sjuk etter koronavaksine – mista alt&nbsp;&nbsp;Steigan.no",
+      "id": "1839bbc71516",
+      "title": "Ny «supermedisin» med oppsiktsvekkende effekt mot søvnapné",
+      "published": "2026-12-10T18:23:52+00:00",
+      "summary": "Ny «supermedisin» med oppsiktsvekkende effekt mot søvnapné&nbsp;&nbsp;Klikk.no",
       "sources": [
         {
-          "name": "Steigan.no",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mUWhMODB3N0FQdUlfRmxPbzJzc1M1UDlqZ0RLOG5DQzJTS0VUUFNUN1V0OXFEQXZ0LXFPTHRnRDVlVTNQQkwtTjJ2OGJEV0drQ211T0xmT0kwNEljcVZjQnBJZ3YtWTJsZXUwSVdhTQ?oc=5"
+          "name": "Klikk.no",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1NMV29mdlloYmptOGxlaVRJNmMxZS10S0t2VDQ0X1JWdzhibDVkSlR4X3hRM1BmcVhqQ2laUzZrRmM0ZDhEUWVCOW1RZ01nZXZzVmsxSU9xUzRmUHY2Sy14cTlsbWQyS3RJWktCQjNvbFR1UWhWNUJQY1I0Y2s1MHNodGJ2YURLWEhfS3Y4Qmk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2a938899bcaf",
+      "title": "Datoen klar: Wegovy-pille til Norge",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "Datoen klar: Wegovy-pille til Norge&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnpCdDM2WHRjdE5ac0dPUFJ2YmVQaFJkNU9JQ09GLXhkUUZYd2ZWY2R1c0QtQzZIWmJ6MWNpMEJwUlNQSFB5M0dhOHVyZkNoOGdEbmNscGtncGtMeENKYUo5RDU0Z2dFMkJXdkFZQldsTzdqWm9VVTROeVdER1duR1d1SGNNNTgycEhJ?oc=5"
         },
         {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFFVUkY4LXgtaFI1bEtiLXNZb0YtdVFPT0VaamwxTGdpbFMxQWhUQmFzMlFhenkxcmFwRWZrX2V6ZFZqeDF0enpUMkgyZFFhUGpPOWloQjhYQl9FZDQ3eHhjR2x2NVdkZlNxaldTT2xJY1lHUXJ0cUh1Z19GNHpiX2tR?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM09fSmlEak95SXZ3aVdjUm1FejJudGc2WVUtMFhnM3NDeTBia0t5ZldFUzYwX1BNVlJ6VmMtOW5EVTk5anFpdktxTjRxR1NTRnR6Qm1oZ1FfSnMwSmlSX3gwUXVmeGRqMlZmLTYyWG4xVTh2WHNYdzVLYTJUUXVoVm16V1UtcS1WcGpoOVduZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "76ee3bc9ff2a",
-      "title": "En av tre arbeidsulykker i undervisningsektoren blir ikke godkjent som yrkesskade",
-      "published": "2026-12-05T15:43:33+00:00",
-      "summary": "En av tre arbeidsulykker i undervisningsektoren blir ikke godkjent som yrkesskade&nbsp;&nbsp;Utdanningsnytt",
+      "id": "ac7fbabfda8e",
+      "title": "Ny slankepille kommer til Norge: – Viktig å understreke - TV 2",
+      "published": "2026-12-10T16:59:53+00:00",
+      "summary": "Ny slankepille kommer til Norge: – Viktig å understreke&nbsp;&nbsp;TV 2",
       "sources": [
         {
-          "name": "Utdanningsnytt",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVnNkQlBRYlBJTWFFMHNiREk4bkVBNnZ6WnNxVVQ3MUgwNjYwR3ZpdVZzSGIyRjVlcEJLUUZFSkxCdVBSRWlZSUZfRF9IQXJmS2wtQkpRZ0FwSGplSHJXZmcwU3N5ZXN6bklFU0ZjT1p5OHF3M052WUo4VkZYeUU1T3dWYUN2eVN1YUNxeFIxOVpYU2lsTTQwTFBYbjhsTFdnYmpuNWh5cFA5LW4zbG41OXNycllmZ20wdWJjaWVleGZkc0RmazdZVjJGSVVqcXN0NWRyQk5HUHYxcDBw?oc=5"
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVdtcEtFeU1ram9falNNVGNGcDk0UXM2cmtFcGw0REdqVjFvbE05TEcxUE1idjRkUVNsVHhqb0lQZFpiaHBHTnhQWGlpUTVpR0RTeUhRMmhHVVlCa0FzQjlxbjFtTU1LVDd3SVVicGRTcWxVZXZmWHZhelFXeS1iOU9mNXlOOHl5S3B4R2pZVEJvMkU?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "564c7407df2c",
-      "title": "(+) Trenger vi å fikse nervesystemet vårt?",
-      "published": "2026-12-05T05:00:00+00:00",
-      "summary": "(+) Trenger vi å fikse nervesystemet vårt?&nbsp;&nbsp;klartale",
+      "id": "d70aa584823d",
+      "title": "Kan eldre med lymfom snart slippe cellegift?",
+      "published": "2026-12-10T07:52:33+00:00",
+      "summary": "Kan eldre med lymfom snart slippe cellegift?&nbsp;&nbsp;HealthTalk",
       "sources": [
         {
-          "name": "klartale",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZmNLSm05U1VRSC1WTkhUY2NfYk90b3VZX1VjT3BLa2RqczJfcnQ2ODZDampxT0NsQl9FdDl0VEV3SmR4dDdTWm9qUHJOeUZwbkdOcUt6ZjN6YjJ5TnZtUzV0MW43TDJLV2hXQ1FFUnNEZ2h3NnFmTUxQUXZfSndBOGxB?oc=5"
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVZBMmVOVjNhNDVTZFF1LXlTSjNKQTRUc1BlNVdOUmxRbjVaT2lHSDhwekZhdWtJQ1ktb0ZDRTB1SGdGekJLMXZzQ1AxRm50MC0yaWhSN2wzUGdsR3BPbmxDS3VvcUpNOFRlajB3QTVCQ3RHbEM2dUFBU3hMMm5lZkJERkhkQkRfWVVjSVBBS1RJbzVZSGZvQWhkS29QdXI4WW5TVWI0RQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "338df72ad23f",
+      "title": "Søvn: Helsetabben kan øke vekten og forkorte livet",
+      "published": "2026-12-10T06:19:00+00:00",
+      "summary": "Søvn: Helsetabben kan øke vekten og forkorte livet&nbsp;&nbsp;Klikk.no",
+      "sources": [
+        {
+          "name": "Klikk.no",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXB1cDJ2SmlfbU5QWU5CY3ktZGpERm1hZDRWYkVnRlk3aFhpTmtZTFAzRFJiSkdjckM4WUpjR0VWczBvVUdJSW9GMnREMEdIYkN3QkJoaHkwYmtYcGVnOWtCbFB1UzdKdkR2dWNPU1dwbHBfeWdfZVY3SkFGRTlCZmVaYkxPbXVGaTZGcA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "33ce9b6c6568",
+      "title": "Leger advarer om pickleball.",
+      "published": "2026-12-10T00:38:11+00:00",
+      "summary": "Leger advarer om pickleball.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRenFUeGo3Y0tCaXNlaFVJLWZNRGlDZDRzMU5kY2V2NC0ybmhmdkwzelFJS0F2TkROX2FHZ0MtNHVTRFFBTHAyNU9RSkp5TUVBTGtRcEtHQVFmNUpwX1RyeFBDdmYtQUt2WUJ0YV8wRTBGaC1RekhXV3NB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "97db5844f37d",
+      "title": "Novo venter godkjenning av Cagrisema i desember",
+      "published": "2026-12-09T13:40:02+00:00",
+      "summary": "Novo venter godkjenning av Cagrisema i desember&nbsp;&nbsp;Medwatch.no",
+      "sources": [
+        {
+          "name": "Medwatch.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FSExpN3BpMDhHSHc0ZXJQZ1lHMmNyQ3QzbEVCUUJhanB2UTgwbjljYlpWclVDeDA0TFFqcllEUHRYSkN1eV9FYVNObVUxTlhGZjd1aUxTQW9TRDluOHY0SEVyMkZHNHYyVWFsczhVM01tNVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8c0c0fdae3e1",
+      "title": "(+) Studie: Ny slankemedisin slår etablert medisin - Dagens Medisin",
+      "published": "2026-12-08T11:41:27+00:00",
+      "summary": "(+) Studie: Ny slankemedisin slår etablert medisin&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFJFVnFBTGU3QnNxZEM3R2dZTUw3cF9VVkotWFJsVFEwY2JoQU9wbUxLZWtTRGFNVkQzN3hpb2U0YUFKM1R5djRXam9GUjhOTGNiUVpGd25UNWEzdWNsMDBlZVZadFVKcnk3U05rSE1WLVk4aFRvd3FfM0tJcHIwU1BaMG1aa3laTFdFV05HdWphMUdOMW5QM3F0QzNpcGY1VTF2RTd1d0NqbHp1RkxmQU9JdkpUamc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8abf97d6aab2",
+      "title": "(+) Studie på tidsbegrenset spising sammenligner vekttap med sent og tidlig spisevindu - Dagens Medisin",
+      "published": "2026-12-08T11:29:24+00:00",
+      "summary": "(+) Studie på tidsbegrenset spising sammenligner vekttap med sent og tidlig spisevindu&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPU3Z6YUtiOVZ2U0pyMHlsRjZKLXR4UFczRzdkb2lKUVA1T3NaLVNhOENHYUl6amJ3NmZ2dUhzQkg2WFVHOWVabU9ObU01TDZVR1huR1ZRTnNOejhYY3J5LXVkT01jcGZIcVhvdk5taHBsaDRmR2RfMXh1bFp5VVc5RGdMYkRBNWlDN1VKRTdIaHpQZ0V1VlZjRWtuQk5Wc0VjUVBCVTlHUlhtTzZlZWFRWnpKcEV3bjRzdzY3R3pOUk1SZVJiQ2pGc216WGVwOGFCMHIzVzU3U2dkYndXZ3ZFcUV0cmZYUXQzT3EwR0JkOGtRQXQ0a19wNUJBam51UGNTbDZDaVlKWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c1e4a62c6019",
+      "title": "Ny fedmemedisin fra Lilly slår Mounjaro i direkte sammenligning",
+      "published": "2026-12-08T09:22:04+00:00",
+      "summary": "Ny fedmemedisin fra Lilly slår Mounjaro i direkte sammenligning&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWHFXWm5PUGRNcHFObUE4Ul9SYUQ2MjBHWk84MWpwQURzVWtNc2ZKeUNZbUF4ZFFkT2hkX1ZhYUhuSUZDeU84UEhFdlJNSDBwaVR5VHp4UlBjS0tGUlg5Q0NOOVNxb2U4X0htTzF2cVlyWS1DOFdoaFd1NUlkRGwza0p0QWc2MUxZMnBkalVhdUJrSGdkRENXalBTeVI5UFdNLTcweURXeVhac0ZWd3JZNFotX1c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "93a8c63e8270",
+      "title": "Novo: Wegovy gir «betydelig» vekttap hos kvinner rundt overgangsalderen",
+      "published": "2026-12-08T08:06:14+00:00",
+      "summary": "Novo: Wegovy gir «betydelig» vekttap hos kvinner rundt overgangsalderen&nbsp;&nbsp;Medwatch.no",
+      "sources": [
+        {
+          "name": "Medwatch.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zOE5KTEhYWHVrcmtOSHZCYWFxSDQtcTU4YVVMR1NTdE5xdVZ2VjNWcDl6REgwYkdGSjd4eGtjMXVMZU9FWDlkZU5NcTlFcFNKN3pxSjI4VzNZZnFYbTUyVDJ6TlpvQVJEU1JjRG81Q0l2ZFk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "71fb296c3d2a",
+      "title": "Fem oljetankere er rammet av eksplosjoner i Hormuzstredet",
+      "published": "2026-12-07T16:35:26+00:00",
+      "summary": "Fem oljetankere er rammet av eksplosjoner i Hormuzstredet&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXYwRHl4Y09qWXFDTFNucDhUeGlkc19tdzdfb2dxeGpTNzNoOFM2bmtqSUNLVjQ2WXJNUWpDQXczNUNILVZTNDk5dEJVLTVTWm5lR0V4Q0ZBX21mN1lIUkVSWjkzeko1VDlZRm1FdXhpSS1ZRnVWdHVKdmhsNzh3SXVVY0czZUx6V3pPcG9XSHY1VDk4ZW11SjNkMjgzNFNoMXow?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d45dc27f9ef9",
+      "title": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år.",
+      "published": "2026-12-06T22:10:14+00:00",
+      "summary": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVBJMG9SbzhrbjJRckVrZEt1R1dhU1lUMU9FLUJiMDZGVjVyUFpUOEhydkFRdWtzX0Z3dXhfSEo3alJGc2ZZODdWNVpJeVhJaE9QdGJlQlZzYTVqaEQ4S01vbkxtek1kSFNwMDAxZFJGYlVpeGlPeWhRNW9Dakl3cmdmaFplQThpbDQ3MkRodjhWRFZxeG80b3Jn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4cd619ebdb99",
+      "title": "Chicago Fire tropp 2020: MLS-spillere, draktnummer og statistikk | All Football",
+      "published": "2026-12-05T17:17:54+00:00",
+      "summary": "Chicago Fire tropp 2020: MLS-spillere, draktnummer og statistikk | All Football&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VVFlKYnBDeGdmRWh4TDBlS3NkVFJkZ2R3X0VPaHBpN194UW5LQmRRbzBHOHlPRmlLOTVzNXZPWExIblkweW5KSlZRTlRLMXA4dkZfX0tReVFmU0k?oc=5"
         }
       ],
       "matched_keywords": []
@@ -64,19 +207,6 @@
           "keyword": "PTSD"
         }
       ]
-    },
-    {
-      "id": "f6efc454e148",
-      "title": "Grytekluter best i test 2026, trygg varmebeskyttelse og grep",
-      "published": "2026-12-04T08:15:32+00:00",
-      "summary": "Grytekluter best i test 2026, trygg varmebeskyttelse og grep&nbsp;&nbsp;testix.no",
-      "sources": [
-        {
-          "name": "testix.no",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jRC1GWFA0NG5TczZiYmxWekQ4ZE5uUldtNndRV1ZBRnNTQm00SXozVXVHN0U3UEpoWlJwU1RmWi1NXzJic1R6dVln?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "c2a153fff8c1",
