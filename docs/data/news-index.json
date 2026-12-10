@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-10T06:27:47.770201+00:00",
-  "count": 11,
+  "generated": "2026-12-10T10:51:48.713413+00:00",
+  "count": 12,
   "news": [
+    {
+      "id": "7dcd226a4c75",
+      "title": "Fra LSD til PTSD - Ny Tid",
+      "published": "2026-12-04T23:00:00+00:00",
+      "sources": [
+        {
+          "name": "Ny Tid",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kWlZqT1dRcE5Fa2F3ck1CRlU5WGM1ZFRGTWsxSDRwRFJTRi1xZzFXMWxfQ1F2Y21lWDFSbVJ3T0NEVWppTkFFcVZoNUdqeUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "c2a153fff8c1",
       "title": "Diabetisk retinopati rammer yngre mennesker, med risiko for synstap hvis det oppdages sent.",

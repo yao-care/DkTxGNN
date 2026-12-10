@@ -1,109 +1,148 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T06:27:01.968519+00:00",
-  "count": 3,
+  "fetched_at": "2026-12-10T10:51:06.852401+00:00",
+  "count": 6,
   "queries": [
-    "tilbagetrukket tandkød",
-    "torveskræk",
-    "trakealstenose",
-    "transversel myelitis",
-    "traumatisk glaukom",
-    "trigeminale autonome hovedpiner",
-    "trigeminusneuralgi",
-    "trigeminusschwannom",
-    "triggerpunkter",
-    "trombocytopeni",
-    "trombocytopeni på grund af immundestruktion",
-    "trombocytopenisk purpura",
-    "trombofili",
-    "trombotisk sygdom",
-    "trombotisk trombocytopenisk purpura",
-    "tropisk malaria",
-    "tvangslidelse",
-    "tvangstanker",
-    "tyfoidfeber",
-    "tyfus",
-    "tyføs feber",
-    "tørre øjne",
-    "tørøjesyndrom",
-    "udeblevet menstruation",
-    "ulcerøs proktosigmoiditis",
-    "ulcus",
-    "ulmende myelomatose",
-    "underlivsbetændelse",
-    "ureaplasma",
-    "urinblærekræft",
-    "urinsyregigt",
-    "uro i benene",
-    "urogenital schistosomiasis",
-    "urogenital tuberkulose",
-    "urotelialt karcinom",
-    "urotelkræft",
-    "uterint ligament-adenokarcinom",
-    "vaginal atrofi",
-    "vaginal svampeinfektion",
-    "varicella",
-    "varicer",
-    "varulvesyndrom",
-    "vasospastisk angina",
-    "veno-okklusiv leversygdom",
-    "ventrikelseptumdefekt",
-    "venøs tromboemboli",
-    "vibrio",
-    "vibrioinfektion",
-    "vinkelblokglaukom",
-    "vitaminmangel",
-    "voksent astrocytært tumor",
-    "von Gierkes sygdom",
-    "vorter",
-    "væske i mellemøret",
-    "xantogranulomatøs pyelonefritis",
-    "Øjensygdom",
-    "åbenvinkelglaukom",
-    "åbenvinklet grøn stær",
-    "åreknuder",
-    "åreknuder i bækkenet"
+    "Nervøs lidelse",
+    "Neuralgi",
+    "Neurotrofisk keratopati",
+    "Non-syndromisk esofagusmisdannelse",
+    "Obsolet grenblok",
+    "Obstruktiv lungesygdom",
+    "Ohdo-syndrom",
+    "Ohdo-syndrom og varianter",
+    "Omsk hæmoragisk feber",
+    "Opmærksomhedsforstyrrelse med hyperaktivitet",
+    "Opsismodysplasi",
+    "Overgangscellekarcinom",
+    "PAPA syndrom",
+    "PLA2G6-associeret neurodegeneration",
+    "PLEVA",
+    "POTS",
+    "PPHN",
+    "PTSD",
+    "Paget-Schroetters syndrom",
+    "Pagets knoglesygdom",
+    "Pagets sygdom",
+    "Pagets sygdom i brystet",
+    "Pagets sygdom i brystvorten",
+    "Pancoast tumor",
+    "Perifert nerveskede-schwannom",
+    "Phelan-McDermid syndrom",
+    "Pladecellekarcinom",
+    "Plasmodium falciparum-malaria",
+    "Pleural empyem",
+    "Plummer-Vinson syndrom",
+    "Pneumocystose",
+    "Pompe sygdom",
+    "Pompes sygdom",
+    "Post-infektiøs neuralgi",
+    "Postinfektiøs vaskulitis",
+    "Potter syndrom",
+    "Potters sekvens",
+    "Primært pulmonalt lymfom",
+    "Prinzmetal-angina",
+    "Prinzmetals angina",
+    "Progeri-lav vækst-pigmenterede nævi-syndrom",
+    "Proksimalt 16p11.2-mikrodeletionssyndrom",
+    "Præmalign neoplasi",
+    "Pseudo-von Willebrand sygdom",
+    "Psykogene bevægelsesforstyrrelser",
+    "Pulmonal arteriel hypertension",
+    "Pulmonal arteriovenøs malformation",
+    "Pulmonal hypertension",
+    "Punktat epitelial keratokonjunktivitis",
+    "Pyelonefritis",
+    "Quinckes ødem",
+    "RRMS",
+    "RS-virus bronkiolitis",
+    "RSV bronkiolitis",
+    "Rasmussen subakut encefalitis",
+    "Rasmussens encefalitis",
+    "Raynauds fænomen",
+    "Raynauds sygdom",
+    "Raynauds syndrom",
+    "Reaktiv trombocytose"
   ],
-  "failed": 0,
+  "failed": 12,
   "news": [
     {
-      "id": "6dab815046ac",
-      "title": "Beslutningsforum innfører ny Crohns-behandling - Medwatch.no",
-      "published": "2026-12-07T09:01:45+00:00",
-      "summary": "Beslutningsforum innfører ny Crohns-behandling&nbsp;&nbsp;Medwatch.no",
+      "id": "1ab6f80923ea",
+      "title": "Sjuk etter koronavaksine – mista alt - Steigan.no",
+      "published": "2026-12-09T04:55:55+00:00",
+      "summary": "Sjuk etter koronavaksine – mista alt&nbsp;&nbsp;Steigan.no",
       "sources": [
         {
-          "name": "Medwatch.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02dk5zZk5hd2V0WUl4T2tXb1BlbXZhRHZJeDJIWkR1NXhqWjFTTENfVTVUbUtyUDc0VnVtLTFZVkEyeXI0NjhZM1NWb2piYW0xVTZrWkZYdWQ3ajN3VWZKVG40dWRnTGx3X3F4ckdnNlZ6dDg?oc=5"
+          "name": "Steigan.no",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mUWhMODB3N0FQdUlfRmxPbzJzc1M1UDlqZ0RLOG5DQzJTS0VUUFNUN1V0OXFEQXZ0LXFPTHRnRDVlVTNQQkwtTjJ2OGJEV0drQ211T0xmT0kwNEljcVZjQnBJZ3YtWTJsZXUwSVdhTQ?oc=5"
         }
       ],
-      "query": "trombocytopenisk purpura"
+      "query": "POTS"
     },
     {
-      "id": "98633d8bcdd4",
-      "title": "(+) 10 metoder fikk ja og 4 metoder fikk nei til innføring - Dagens Medisin",
-      "published": "2026-12-07T09:00:08+00:00",
-      "summary": "(+) 10 metoder fikk ja og 4 metoder fikk nei til innføring&nbsp;&nbsp;Dagens Medisin",
+      "id": "046dae138670",
+      "title": "Sjuk etter koronavaksine: – Eg mista jo alt - NRK",
+      "published": "2026-12-08T13:57:44+00:00",
+      "summary": "Sjuk etter koronavaksine: – Eg mista jo alt&nbsp;&nbsp;NRK",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcjVpOFJDZXowOXFPdzdCRktiR2hIUU10UWFDeEh6cXJpcEw3S1l3bC1KTFIxa19nemd2cWh3UzMteHRQMGRlT1lYZndFYk1qRmVkTFcwdEgwUGJzZEd0SURvNHMwcGZWd1BwOG1vYUpRTG9HRXNVSEJLT3FER2NHWkRsY2NqbnZ3cEhpU29saDhBQ1N4Y3ZldGFyMGtIanNONEozQmNNaVVxUG9aaHQzdEVZRS1PNmpyWFZ6bF9kQ2E5SWd3N2tQQ0FoVWZEd2h4V3JWVDlrZ2s?oc=5"
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFFVUkY4LXgtaFI1bEtiLXNZb0YtdVFPT0VaamwxTGdpbFMxQWhUQmFzMlFhenkxcmFwRWZrX2V6ZFZqeDF0enpUMkgyZFFhUGpPOWloQjhYQl9FZDQ3eHhjR2x2NVdkZlNxaldTT2xJY1lHUXJ0cUh1Z19GNHpiX2tR?oc=5"
         }
       ],
-      "query": "trombocytopenisk purpura"
+      "query": "POTS"
     },
     {
-      "id": "b55e85f9cc1e",
-      "title": "Overraskende funn om kjent vaksine: Kobles til 51 prosent lavere risiko for demens - Dagens.no",
-      "published": "2026-12-04T14:58:20+00:00",
-      "summary": "Overraskende funn om kjent vaksine: Kobles til 51 prosent lavere risiko for demens&nbsp;&nbsp;Dagens.no",
+      "id": "f6efc454e148",
+      "title": "Grytekluter best i test 2026, trygg varmebeskyttelse og grep - testix.no",
+      "published": "2026-12-04T08:15:32+00:00",
+      "summary": "Grytekluter best i test 2026, trygg varmebeskyttelse og grep&nbsp;&nbsp;testix.no",
       "sources": [
         {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOG9YbEtSYkxXRWxWOEhxZ2cwS0JDbFpMdFhyS19aZlZacWd2bU9UdXJRN3dta0xHZjVFRGhtUEJ1Nlk1SmgteXBjV3JHZFhVOVFnV0lSMDZyWmM3OVBHLVpqeUxWWjBicm9xUFBNR2lUd2lsNzlvcGp1SXgwRGhkV1pwM1J5UmtDdlBFUDJXSzFPVFpoNjIxTXdxN0pKajlBaVRSSnNRdjBxNjFmak9sMA?oc=5"
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jRC1GWFA0NG5TczZiYmxWekQ4ZE5uUldtNndRV1ZBRnNTQm00SXozVXVHN0U3UEpoWlJwU1RmWi1NXzJic1R6dVln?oc=5"
         }
       ],
-      "query": "varicella"
+      "query": "POTS"
+    },
+    {
+      "id": "76ee3bc9ff2a",
+      "title": "En av tre arbeidsulykker i undervisningsektoren blir ikke godkjent som yrkesskade - Utdanningsnytt",
+      "published": "2026-12-05T15:43:33+00:00",
+      "summary": "En av tre arbeidsulykker i undervisningsektoren blir ikke godkjent som yrkesskade&nbsp;&nbsp;Utdanningsnytt",
+      "sources": [
+        {
+          "name": "Utdanningsnytt",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVnNkQlBRYlBJTWFFMHNiREk4bkVBNnZ6WnNxVVQ3MUgwNjYwR3ZpdVZzSGIyRjVlcEJLUUZFSkxCdVBSRWlZSUZfRF9IQXJmS2wtQkpRZ0FwSGplSHJXZmcwU3N5ZXN6bklFU0ZjT1p5OHF3M052WUo4VkZYeUU1T3dWYUN2eVN1YUNxeFIxOVpYU2lsTTQwTFBYbjhsTFdnYmpuNWh5cFA5LW4zbG41OXNycllmZ20wdWJjaWVleGZkc0RmazdZVjJGSVVqcXN0NWRyQk5HUHYxcDBw?oc=5"
+        }
+      ],
+      "query": "PTSD"
+    },
+    {
+      "id": "564c7407df2c",
+      "title": "(+) Trenger vi å fikse nervesystemet vårt? - klartale",
+      "published": "2026-12-05T05:00:00+00:00",
+      "summary": "(+) Trenger vi å fikse nervesystemet vårt?&nbsp;&nbsp;klartale",
+      "sources": [
+        {
+          "name": "klartale",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZmNLSm05U1VRSC1WTkhUY2NfYk90b3VZX1VjT3BLa2RqczJfcnQ2ODZDampxT0NsQl9FdDl0VEV3SmR4dDdTWm9qUHJOeUZwbkdOcUt6ZjN6YjJ5TnZtUzV0MW43TDJLV2hXQ1FFUnNEZ2h3NnFmTUxQUXZfSndBOGxB?oc=5"
+        }
+      ],
+      "query": "PTSD"
+    },
+    {
+      "id": "7dcd226a4c75",
+      "title": "Fra LSD til PTSD - Ny Tid",
+      "published": "2026-12-04T23:00:00+00:00",
+      "summary": "Fra LSD til PTSD&nbsp;&nbsp;Ny Tid",
+      "sources": [
+        {
+          "name": "Ny Tid",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kWlZqT1dRcE5Fa2F3ck1CRlU5WGM1ZFRGTWsxSDRwRFJTRi1xZzFXMWxfQ1F2Y21lWDFSbVJ3T0NEVWppTkFFcVZoNUdqeUk?oc=5"
+        }
+      ],
+      "query": "PTSD"
     }
   ]
 }

@@ -1,16 +1,98 @@
 ---
-layout: id_redirect
-permalink: /news/isocarboxazid/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheder om Isocarboxazid"
+parent: Sundhedsnyheder
 nav_exclude: true
+description: "Sundhedsnyheder om Isocarboxazid. 7 forudsagte indikationer."
+permalink: /news/isocarboxazid/
+last_modified_at: 2026-12-10
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/isocarboxazid/">
-<meta http-equiv="refresh" content="0; url=/drugs/isocarboxazid/">
-<script>location="/drugs/isocarboxazid/"</script>
-<a href="/drugs/isocarboxazid/">/drugs/isocarboxazid/</a>
-</html>
+
+# Nyheder om Isocarboxazid
+
+[← Tilbage til nyhedsoversigten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheder er der om Isocarboxazid?">
+<strong>Isocarboxazid</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 7 forudsagte indikationer.
+</p>
+
+<div class="key-takeaway">
+Denne side kombinerer de AI-forudsagte indikationer for Isocarboxazid med de seneste sundhedsnyheder. Indikationer markeret med orange har været omtalt i nyhederne for nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Lægemiddeloplysninger</strong>
+<ul>
+<li><strong>Evidensniveau</strong>: L5</li>
+<li><strong>Forudsagte indikationer (7)</strong>:<ul>
+<li>Benign paroksystisk torticollis hos spædbørn (benign paroxysmal torticollis of infancy)</li>
+<li>Agorafobi (agoraphobia)</li>
+<li>obsessiv-kompulsiv lidelse (obsessive-compulsive disorder)</li>
+<li>neurotic disorder</li>
+<li>phobic disorder</li>
+<li class="indication-matched">post-traumatic stress disorder<span class="indication-tag">📰 PTSD</span></li>
+<li>paranoid personality disorder</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/isocarboxazid/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
+</div>
+
+## Relaterede nyheder (1)
+
+### [Fra LSD til PTSD - Ny Tid](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kWlZqT1dRcE5Fa2F3ck1CRlU5WGM1ZFRGTWsxSDRwRFJTRi1xZzFXMWxfQ1F2Y21lWDFSbVJ3T0NEVWppTkFFcVZoNUdqeUk?oc=5)
+
+2026-12-04 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Sammenhæng: “PTSD” → forudsagt indikation “post-traumatic stress disorder” (L5)</span>
+
+Kilde: [Ny Tid](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kWlZqT1dRcE5Fa2F3ck1CRlU5WGM1ZFRGTWsxSDRwRFJTRi1xZzFXMWxfQ1F2Y21lWDFSbVJ3T0NEVWppTkFFcVZoNUdqeUk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhederne på denne side indsamles automatisk og er kun til forskningsbrug; de udgør ikke medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Nyheder om PTSD (post-traumatic stress disorder)"
+parent: Sundhedsnyheder
+nav_exclude: true
+description: "Sundhedsnyheder om PTSD (post-traumatic stress disorder). 1 artikler, 1 relaterede lægemidler."
+permalink: /news/post-traumatic-stress-disorder/
+last_modified_at: 2026-12-10
+---
+
+# Nyheder om PTSD (post-traumatic stress disorder)
+
+[← Tilbage til nyhedsoversigten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheder er der om PTSD (post-traumatic stress disorder)?">
+<strong>PTSD (post-traumatic stress disorder)</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 1 relaterede lægemidler.
+</p>
+
+<div class="key-takeaway">
+Denne side samler de seneste sundhedsnyheder om “PTSD” og viser særskilt de lægemidler i DkTxGNN-databasen, hvis forudsagte indikationer omfatter denne sygdom, og dem, hvis oprindelige indikation nævner den.
+</div>
+
+<div class="related-drugs-card">
+<strong>Lægemidler med en relateret forudsagt indikation</strong>
+<p>De AI-forudsagte indikationer for følgende lægemidler omfatter denne sygdom. Forudsigelserne er ikke klinisk valideret:</p>
+<ul>
+<li><a href="{{ '/drugs/isocarboxazid/' | relative_url }}">Isocarboxazid</a></li>
+</ul>
+</div>
+
+## Relaterede nyheder (1)
+
+### [Fra LSD til PTSD - Ny Tid](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kWlZqT1dRcE5Fa2F3ck1CRlU5WGM1ZFRGTWsxSDRwRFJTRi1xZzFXMWxfQ1F2Y21lWDFSbVJ3T0NEVWppTkFFcVZoNUdqeUk?oc=5)
+
+2026-12-04
+
+Kilde: [Ny Tid](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kWlZqT1dRcE5Fa2F3ck1CRlU5WGM1ZFRGTWsxSDRwRFJTRi1xZzFXMWxfQ1F2Y21lWDFSbVJ3T0NEVWppTkFFcVZoNUdqeUk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhederne på denne side indsamles automatisk og er kun til forskningsbrug; de udgør ikke medicinsk rådgivning.
+</div>

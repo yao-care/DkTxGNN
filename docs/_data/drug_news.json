@@ -167,6 +167,18 @@
       "count": 1
     }
   ],
+  "/drugs/isocarboxazid/": [
+    {
+      "url": "/news/isocarboxazid/",
+      "title": "Nyheder om Isocarboxazid",
+      "count": 1
+    },
+    {
+      "url": "/news/post-traumatic-stress-disorder/",
+      "title": "Nyheder om PTSD (post-traumatic stress disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/lipegfilgrastim/": [
     {
       "url": "/news/lipegfilgrastim/",
