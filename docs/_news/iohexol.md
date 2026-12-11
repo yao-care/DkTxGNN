@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Iohexol. 2 forudsagte indikationer."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Nyheder om Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Iohexol?">
-<strong>Iohexol</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 2 forudsagte indikationer.
+<strong>Iohexol</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 2 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Iohexol med de seneste s
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (1)
+## Relaterede nyheder (2)
+
+### [Schibsted Talks AI: AI-lykke eller AI-angst?](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85aWZyOTM4NnVPN0hlNTd3TmVlZXFoaERFekF6YWxKMXp6NHVvQ0dNNXNUbFUwN09XWmhiU1ExWHRwcFJTNTM0MWxzN05zbWNBUFBsbllGZ0xaZDhZdFVrTnhZbkY1dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Sammenhæng: “angst” → forudsagt indikation “angst (anxiety)” (L5)</span>
+
+Kilde: [Aftonbladet](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85aWZyOTM4NnVPN0hlNTd3TmVlZXFoaERFekF6YWxKMXp6NHVvQ0dNNXNUbFUwN09XWmhiU1ExWHRwcFJTNTM0MWxzN05zbWNBUFBsbllGZ0xaZDhZdFVrTnhZbkY1dw?oc=5)
+
+---
 
 ### [Doblet risiko for angst: Ny forskning kaster lys over stoff i hverdagsmaten](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzdvNkJCaGxhVXN3S3ByeDg4WWd0NW9tTHNrMFJGVFcycGp3RDhjVFNYN0NxVjEwdzdsQWxlTW9QRG54aUtFd0NwSVVGamtnWlI0Sm5kVExIRWtIajBlem0yWHBFbXE1NjR5YmdWZTdya0tHYzdsci1WNEhfM1o3dmE0R0xyZF9yeFRiejBwMXl5VzUzdk9zODAtclhqOHNmajdCdnlMR0g?oc=5)
 

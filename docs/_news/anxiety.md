@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om angst (anxiety)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om angst (anxiety). 1 artikler, 2 relaterede lægemidler."
+description: "Sundhedsnyheder om angst (anxiety). 2 artikler, 2 relaterede lægemidler."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Nyheder om angst (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om angst (anxiety)?">
-<strong>angst (anxiety)</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 2 relaterede lægemidler.
+<strong>angst (anxiety)</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 2 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Denne side samler de seneste sundhedsnyheder om “angst” og viser særskilt d
 </ul>
 </div>
 
-## Relaterede nyheder (1)
+## Relaterede nyheder (2)
+
+### [Schibsted Talks AI: AI-lykke eller AI-angst?](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85aWZyOTM4NnVPN0hlNTd3TmVlZXFoaERFekF6YWxKMXp6NHVvQ0dNNXNUbFUwN09XWmhiU1ExWHRwcFJTNTM0MWxzN05zbWNBUFBsbllGZ0xaZDhZdFVrTnhZbkY1dw?oc=5)
+
+2026-12-09
+
+Kilde: [Aftonbladet](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85aWZyOTM4NnVPN0hlNTd3TmVlZXFoaERFekF6YWxKMXp6NHVvQ0dNNXNUbFUwN09XWmhiU1ExWHRwcFJTNTM0MWxzN05zbWNBUFBsbllGZ0xaZDhZdFVrTnhZbkY1dw?oc=5)
+
+---
 
 ### [Doblet risiko for angst: Ny forskning kaster lys over stoff i hverdagsmaten](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzdvNkJCaGxhVXN3S3ByeDg4WWd0NW9tTHNrMFJGVFcycGp3RDhjVFNYN0NxVjEwdzdsQWxlTW9QRG54aUtFd0NwSVVGamtnWlI0Sm5kVExIRWtIajBlem0yWHBFbXE1NjR5YmdWZTdya0tHYzdsci1WNEhfM1o3dmE0R0xyZF9yeFRiejBwMXl5VzUzdk9zODAtclhqOHNmajdCdnlMR0g?oc=5)
 

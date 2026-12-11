@@ -1,265 +1,304 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T23:29:42.944528+00:00",
-  "count": 15,
+  "fetched_at": "2026-12-11T03:55:59.654863+00:00",
+  "count": 18,
   "queries": [
-    "FIRES",
-    "FNAIT",
-    "Familiær generaliseret lentiginose",
-    "Familiær horisontal blikparese med progressiv skoliose",
-    "Familiær visceral myopati",
-    "Faryngitis",
-    "Fedme",
-    "Follikulært lymfom",
-    "Forstyrrelse af tyrosinmetabolismen",
-    "GAPPS",
-    "Galdeblære-adenoskvamøst karcinom",
-    "Gastroparese",
-    "Gauchers sygdom",
-    "Gigt",
-    "Gingival fibromatose",
-    "Glanzmanns trombasteni",
-    "Glaukom",
-    "Godartet tumor i tungen",
-    "Griscellis syndrom",
-    "HBOC",
-    "HER2-positiv brystcancer",
-    "HER2-positiv brystkarcinom",
-    "HER2-positiv brystkræft",
-    "HIV-infektion",
-    "Heparin-cofaktor-2-mangel",
-    "Hepatisk porfyri",
-    "Hepatitis E-virusinfektion",
-    "Hjernestammeinfarkt",
-    "Hjertesygdom",
-    "Hjertetumor",
-    "Hodgkin lymfom",
-    "Hodgkins lymfom",
-    "Homozygot familiær hyperkolesterolæmi",
-    "Hovedpine",
-    "Humant herpesvirus 8-relateret tumor",
-    "Hurlers syndrom",
-    "Hvirvelanomalier med variabel endokrin og T-celledysfunktion",
-    "Hyperamylasæmi",
-    "Hyperfosfatæmi",
-    "Hypermobilitet af coccyx",
-    "Hyperthyroidisme",
-    "Hypertrikose",
-    "Hypervitaminose",
-    "Hypofysecancer",
-    "Hypotrichosis simplex i hovedbunden",
-    "IPMN",
-    "Ikke-seminomatøs læsion",
-    "Infektiøs otitis media",
-    "Interventrikulært septumaneurisme",
-    "Intrakraniel arteriosklerose",
-    "Irritabel tarm-syndrom",
-    "Iskæmisk sygdom",
-    "Isotretinoin-lignende syndrom",
-    "K-vitaminmangelblødning",
-    "Kaliummangelsygdom",
-    "Kallmanns syndrom",
-    "Kaposis sarkom",
-    "Kolesterolester-transferprotein-mangel",
-    "Kolobomatøs mikroftalmi-rhizomel dysplasi-syndrom",
-    "Kongenit ichthyosiform erytrodermi"
+    "alderdomsvorter",
+    "aldersbetinget grå stær",
+    "allergisk astma",
+    "allergisk chok",
+    "allergisk nældefeber",
+    "allergisk urticaria",
+    "allergisk øjenbetændelse",
+    "almindelig forkølelse",
+    "amyotrofisk lateral sklerose",
+    "amøbedysenteri",
+    "amøbedysenteri infektion",
+    "anafylaktisk chok",
+    "analatresi",
+    "analpolyp",
+    "aneurisme i hjernen",
+    "angiodysplasi",
+    "angiolipom",
+    "angioødem",
+    "angst",
+    "angstfobi",
+    "angsttilstand",
+    "ankyloserende spondylitis",
+    "ansigtsneuralgi",
+    "anstrengelsesudløst anafylaksi",
+    "antisyntetasesyndrom",
+    "anxiety disorder",
+    "apopleksi",
+    "aregenerativ anæmi",
+    "arthritis",
+    "artrose",
+    "arvelig bryst- og æggestokkræft",
+    "arvelig hårtab",
+    "arvelig tendens til blodpropper",
+    "arvelig trombofili",
+    "arveligt angioødem",
+    "arytmogen højre ventrikel kardiomyopati",
+    "arytmogen kardiomyopati",
+    "astrovirus",
+    "atlethjerte",
+    "atopisk konjunktivitis",
+    "atrofisk vaginitis",
+    "attakvis multipel sklerose",
+    "attakvis sklerose",
+    "autoimmun trombocytopeni",
+    "bakteriel artritis",
+    "bakteriel ledbetændelse",
+    "barbituratmisbrug",
+    "basilarismigræne",
+    "betændelse i hjertets inderhinde",
+    "bihulebetændelse",
+    "bindehindebetændelse",
+    "binyreadenom",
+    "biotinstofskiftesygdom",
+    "bipolar affektiv sindslidelse",
+    "bipolar lidelse",
+    "blandet gonadal dysgenesi",
+    "blindtarmsbetændelse",
+    "blodtypeuforlighed",
+    "blærebilharziose",
+    "blærecancer"
   ],
-  "failed": 4,
+  "failed": 1,
   "news": [
     {
-      "id": "71fb296c3d2a",
-      "title": "Fem oljetankere er rammet av eksplosjoner i Hormuzstredet - inyheter.no",
-      "published": "2026-12-07T16:35:26+00:00",
-      "summary": "Fem oljetankere er rammet av eksplosjoner i Hormuzstredet&nbsp;&nbsp;inyheter.no",
+      "id": "3baf574b54a8",
+      "title": "Snakker ut om sjukdommen: – Gikk ut uten noe håp - rbnett.no",
+      "published": "2026-12-09T19:58:51+00:00",
+      "summary": "Snakker ut om sjukdommen: – Gikk ut uten noe håp&nbsp;&nbsp;rbnett.no",
       "sources": [
         {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXYwRHl4Y09qWXFDTFNucDhUeGlkc19tdzdfb2dxeGpTNzNoOFM2bmtqSUNLVjQ2WXJNUWpDQXczNUNILVZTNDk5dEJVLTVTWm5lR0V4Q0ZBX21mN1lIUkVSWjkzeko1VDlZRm1FdXhpSS1ZRnVWdHVKdmhsNzh3SXVVY0czZUx6V3pPcG9XSHY1VDk4ZW11SjNkMjgzNFNoMXow?oc=5"
+          "name": "rbnett.no",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUklEMVVidExkVF9oWWFmeVlIWkZJRk1xRFNZRFc3Vnlxdk1FTHpqVG5tcmN2aXNZazR0azRmcTJNOUpTSWZsQnNneEdlZTFyU1d3bjJKaTZ4SEFzWFZyZzE0VDg3RU51ZFpSbzhVR0RtMWdacGlPcUNDY1RFUHROaUFZV01ENFJWNDlva05FcmdvcmczeURxZTdKUHFzUUlmamVmRWs3Z1ZydnZXTzRV?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "amyotrofisk lateral sklerose"
     },
     {
-      "id": "4cd619ebdb99",
-      "title": "Chicago Fire tropp 2020: MLS-spillere, draktnummer og statistikk | All Football - 懂球帝",
-      "published": "2026-12-05T17:17:54+00:00",
-      "summary": "Chicago Fire tropp 2020: MLS-spillere, draktnummer og statistikk | All Football&nbsp;&nbsp;懂球帝",
+      "id": "b53de93dd9f8",
+      "title": "Utsagnet «Hvis du reiser tilbake til Vietnam for Tet og skylder noen hundre tusen dong i skatt, vil du bli arrestert på flyplassen» er feil. - Vietnam.vn",
+      "published": "2026-12-10T17:54:47+00:00",
+      "summary": "Utsagnet «Hvis du reiser tilbake til Vietnam for Tet og skylder noen hundre tusen dong i skatt, vil du bli arrestert på flyplassen» er feil.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VVFlKYnBDeGdmRWh4TDBlS3NkVFJkZ2R3X0VPaHBpN194UW5LQmRRbzBHOHlPRmlLOTVzNXZPWExIblkweW5KSlZRTlRLMXA4dkZfX0tReVFmU0k?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkJYc2Z3LV9FVWlrcHA1SXZxYlJoUVNTaVV5aU90Sml1clp1WGpDNHVMdF9xZGlTdmdwVE1MbVFwUlFKTmlUQWVNZGpJQldPRnZDX1dMY1hfMDZoXzJoLV9ZQkRERXpIMHVkb3BXZFE3T2tJQkl4WUVmcmFOU09tQzBxZ2RtMTZwWlRNOXNnSmRqYnNEenVVRWhKdnkzMFNITm1HRXpzYw?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "angst"
     },
     {
-      "id": "1839bbc71516",
-      "title": "Ny «supermedisin» med oppsiktsvekkende effekt mot søvnapné - Klikk.no",
-      "published": "2026-12-10T18:23:52+00:00",
-      "summary": "Ny «supermedisin» med oppsiktsvekkende effekt mot søvnapné&nbsp;&nbsp;Klikk.no",
-      "sources": [
-        {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1NMV29mdlloYmptOGxlaVRJNmMxZS10S0t2VDQ0X1JWdzhibDVkSlR4X3hRM1BmcVhqQ2laUzZrRmM0ZDhEUWVCOW1RZ01nZXZzVmsxSU9xUzRmUHY2Sy14cTlsbWQyS3RJWktCQjNvbFR1UWhWNUJQY1I0Y2s1MHNodGJ2YURLWEhfS3Y4Qmk?oc=5"
-        }
-      ],
-      "query": "Fedme"
-    },
-    {
-      "id": "2a938899bcaf",
-      "title": "Datoen klar: Wegovy-pille til Norge - Nettavisen",
-      "published": "2026-12-10T17:56:04+00:00",
-      "summary": "Datoen klar: Wegovy-pille til Norge&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnpCdDM2WHRjdE5ac0dPUFJ2YmVQaFJkNU9JQ09GLXhkUUZYd2ZWY2R1c0QtQzZIWmJ6MWNpMEJwUlNQSFB5M0dhOHVyZkNoOGdEbmNscGtncGtMeENKYUo5RDU0Z2dFMkJXdkFZQldsTzdqWm9VVTROeVdER1duR1d1SGNNNTgycEhJ?oc=5"
-        }
-      ],
-      "query": "Fedme"
-    },
-    {
-      "id": "e88f86e21ed5",
-      "title": "Nå er datoen klar: Wegovy-pillen kommer til Norge - VG",
+      "id": "9017503c265b",
+      "title": "(+) Folk som spiser mye fisk, har mindre depresjon - Psykologisk.no",
       "published": "2026-12-10T17:00:00+00:00",
-      "summary": "Nå er datoen klar: Wegovy-pillen kommer til Norge&nbsp;&nbsp;VG",
+      "summary": "(+) Folk som spiser mye fisk, har mindre depresjon&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlZjVjhTM2JaMGpkNFBEZFNSNmt5WnVzSDFrQkpzTlZBYmdpcDU0ZTduQWtWSTFtT3pTY0twZ3hsSFNnSTJvOGlLR1otN2tLM3JCTTg4bEctems5bzF6RWZqTTNFbXRpUzJWVTJKVDl2cG5Db2dSWWZabHhMdHZvVlh5bWVJR091V2VxVFRodUU?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "5d43c27ac751",
+      "title": "Kim fra Arendal er med i NRK-serien «Tabu» - Agder Press",
+      "published": "2026-12-10T07:35:49+00:00",
+      "summary": "Kim fra Arendal er med i NRK-serien «Tabu»&nbsp;&nbsp;Agder Press",
+      "sources": [
+        {
+          "name": "Agder Press",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFX0I5eGJnOWlQWU5zczZ6ZHE5UmhNSWhoMWJ1U3dOZldmMmNYanZ5WWRVS0RDUWNVSDk0bFZ1dGVBUzI5cmptS05jTzZ4dEpBcWtVbks2b0R4dEFhdDR5dm0xWFBRak1WR2J0ZnhEbWpscjJK?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "8eda0a13d5e4",
+      "title": "Klar med ny sesong av «Tabu» - Kampanje",
+      "published": "2026-12-10T06:19:08+00:00",
+      "summary": "Klar med ny sesong av «Tabu»&nbsp;&nbsp;Kampanje",
+      "sources": [
+        {
+          "name": "Kampanje",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83NVZYd1hMMlRJbXc3Q29IdThibHBnTFkwa3RoZk9sZzM2b2d1eHpXRW5hZGh6WWxzN3hCTGZvQ0F5VTByMXJ0elI3cTluTVJFQ1MzSXFCeFNHT3Zic3hUdmdidEVHVHhlY3BKMXFnWW1Ydzdu?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "799f1c3e73cd",
+      "title": "Lars Berrum tilbake med ny «Tabu»-sesong - VG",
+      "published": "2026-12-10T06:03:19+00:00",
+      "summary": "Lars Berrum tilbake med ny «Tabu»-sesong&nbsp;&nbsp;VG",
       "sources": [
         {
           "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM09fSmlEak95SXZ3aVdjUm1FejJudGc2WVUtMFhnM3NDeTBia0t5ZldFUzYwX1BNVlJ6VmMtOW5EVTk5anFpdktxTjRxR1NTRnR6Qm1oZ1FfSnMwSmlSX3gwUXVmeGRqMlZmLTYyWG4xVTh2WHNYdzVLYTJUUXVoVm16V1UtcS1WcGpoOVduZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jQUg1WFFCREhESm5QMkhTdEs3ZFhwUHJEc0t6ZW1ueWdOZUczdkhIWEhOSXhiR2pFZ2RYVHdsVDlfQ3NGVWI0dEtiNHhNYl9GcW9pekR3dlp2ZGZOVmxMR2lxcjFFWDJESTd2cWczSXRYU2V5TUtwMEJhdkR1MkE?oc=5"
         }
       ],
-      "query": "Fedme"
+      "query": "angst"
     },
     {
-      "id": "ac7fbabfda8e",
-      "title": "Ny slankepille kommer til Norge: – Viktig å understreke - TV 2",
-      "published": "2026-12-10T16:59:53+00:00",
-      "summary": "Ny slankepille kommer til Norge: – Viktig å understreke&nbsp;&nbsp;TV 2",
+      "id": "091e83219b1f",
+      "title": "Klar med ny sesong av «Tabu» - NTB Kommunikasjon",
+      "published": "2026-12-10T06:00:00+00:00",
+      "summary": "Klar med ny sesong av «Tabu»&nbsp;&nbsp;NTB Kommunikasjon",
       "sources": [
         {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVdtcEtFeU1ram9falNNVGNGcDk0UXM2cmtFcGw0REdqVjFvbE05TEcxUE1idjRkUVNsVHhqb0lQZFpiaHBHTnhQWGlpUTVpR0RTeUhRMmhHVVlCa0FzQjlxbjFtTU1LVDd3SVVicGRTcWxVZXZmWHZhelFXeS1iOU9mNXlOOHl5S3B4R2pZVEJvMkU?oc=5"
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0dvTVdoamFTMHFPSF9lVDFtUG4weDU5UVJmeFRTNk1Qa1BVS2NjNEF4ODNHbmZNV2g0bGx3cnptRG1QbzFVR0JEaXExbG9IZThjeWNMOVV0STRldkF3OTBCdEktRU9BVHdNTWN0R0M0T2VEeG5FU0ZPVkRCRHZfRXFqSUQzYTUtajU3YWRtYlFsMklkVTVoM2lsczJTcWdtOFk2dFJ4UQ?oc=5"
         }
       ],
-      "query": "Fedme"
+      "query": "angst"
     },
     {
-      "id": "338df72ad23f",
-      "title": "Søvn: Helsetabben kan øke vekten og forkorte livet - Klikk.no",
-      "published": "2026-12-10T06:19:00+00:00",
-      "summary": "Søvn: Helsetabben kan øke vekten og forkorte livet&nbsp;&nbsp;Klikk.no",
+      "id": "d35b86741ffd",
+      "title": "Schibsted Talks AI: AI-lykke eller AI-angst? - Aftonbladet",
+      "published": "2026-12-09T00:49:36+00:00",
+      "summary": "Schibsted Talks AI: AI-lykke eller AI-angst?&nbsp;&nbsp;Aftonbladet",
+      "sources": [
+        {
+          "name": "Aftonbladet",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85aWZyOTM4NnVPN0hlNTd3TmVlZXFoaERFekF6YWxKMXp6NHVvQ0dNNXNUbFUwN09XWmhiU1ExWHRwcFJTNTM0MWxzN05zbWNBUFBsbllGZ0xaZDhZdFVrTnhZbkY1dw?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "70887847dab3",
+      "title": "Ut mot healer: - Grovt uetisk - DinSide",
+      "published": "2026-12-08T07:41:24+00:00",
+      "summary": "Ut mot healer: - Grovt uetisk&nbsp;&nbsp;DinSide",
+      "sources": [
+        {
+          "name": "DinSide",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lbmU1NGk1bzR4ejZ2TEY0c2FZOGU4NWRiSEp1SlJIb3V1b0U1YjNwSEJTQWU1YVBZNXhWQm9fWTk3SVdXQ251Q2lFWlBXdWN6azJSUVBsY2VoVUhFQUdpTG9LOWFjVThiV2prOV9lUjlsOTRlRUNfX2hUMA?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "cb3afcb17dda",
+      "title": "Grubler du igjen? Slik kan du stoppe det. - Aftenposten",
+      "published": "2026-12-08T05:30:00+00:00",
+      "summary": "Grubler du igjen? Slik kan du stoppe det.&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajhnaEhoSGhlR0hQTktvdjViMS1tLTBUTTF0S0dUSm00WTFlZngwdE16ZS1abGpoNHpxVTg5VGY5dU45ckZuamUtNElvbHhPaU9oVmxXRHVlOWE1aUJicFVaWDhuTmZfTjNYTjFJemxoejNKU0JETy1ReDNuOVMtMU5FYW9FSDgxdlpFSzBlRGxsdUwwUExQOWZuRHRpUkdXc0hVbQ?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "bd646bd22758",
+      "title": "Frykter kutt: – Jeg er livredd - itromso.no",
+      "published": "2026-12-08T05:11:06+00:00",
+      "summary": "Frykter kutt: – Jeg er livredd&nbsp;&nbsp;itromso.no",
+      "sources": [
+        {
+          "name": "itromso.no",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GWmlHRkRLOGJUbDEtNzB4R282RjBQOGVpMU8zamxqeUc4S0t0RDNubkhXNVo1SXNaUEdFUGNyTHFMOElJZ0tENjAyYkhLUWtjU1I4UXFmUGtMTUw0TVZONV9FeUluYmtGMHAxYlM3NElPaDI2aGc?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "7ac881464475",
+      "title": "Asymptomatiske funn ved MR av skulderen - NHI.no",
+      "published": "2026-12-07T10:05:38+00:00",
+      "summary": "Asymptomatiske funn ved MR av skulderen&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2podzdEWG56bjN3bUtQZWhjQ1FpMFppSDBDNG8yVXg1QlE5aU9zd1RGeDBQYkd5QmVwX0tfMmJiR2lyMGkwOG9WSVRPdDJyYWpPdmZDRy1HdUlSem1kNVIzWWg1OVE0alk1b08tSkhkZ1E0X29uVDl3SVlPcWFfOHdJYzlvLXVpeEtkYkdYS2k0bGJf?oc=5"
+        }
+      ],
+      "query": "artrose"
+    },
+    {
+      "id": "c46224de1025",
+      "title": "Smittevernekspert: – Dette er unødvendig - Klikk.no",
+      "published": "2026-12-09T13:50:00+00:00",
+      "summary": "Smittevernekspert: – Dette er unødvendig&nbsp;&nbsp;Klikk.no",
       "sources": [
         {
           "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXB1cDJ2SmlfbU5QWU5CY3ktZGpERm1hZDRWYkVnRlk3aFhpTmtZTFAzRFJiSkdjckM4WUpjR0VWczBvVUdJSW9GMnREMEdIYkN3QkJoaHkwYmtYcGVnOWtCbFB1UzdKdkR2dWNPU1dwbHBfeWdfZVY3SkFGRTlCZmVaYkxPbXVGaTZGcA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNck9IWTFCR0diSFBxLVp3S1FyUFVDeFcxUExCMlFGbVlmb1dWdFVnejZGVDRjZFROMVFvWVFEbnJ3bkRBQnpQMXNMdVluZzlBQ2xXYXMxdnNFM0JFZFNfWE5xYnBiNHBxSXBCM29EQ0dfdlN4ZVlEQTQ2WUJUWkU2d2wtZXJHQmlVa0g0a0szZHNGMFJKckNwQzRYS0MtZkdY?oc=5"
         }
       ],
-      "query": "Fedme"
+      "query": "bipolar lidelse"
     },
     {
-      "id": "97db5844f37d",
-      "title": "Novo venter godkjenning av Cagrisema i desember - Medwatch.no",
-      "published": "2026-12-09T13:40:02+00:00",
-      "summary": "Novo venter godkjenning av Cagrisema i desember&nbsp;&nbsp;Medwatch.no",
+      "id": "97cb37bf2fa4",
+      "title": "Boje har kjøpt populært sted: – Den skal bestå og få en «gamechanger» - innherred.no",
+      "published": "2026-12-08T18:00:00+00:00",
+      "summary": "Boje har kjøpt populært sted: – Den skal bestå og få en «gamechanger»&nbsp;&nbsp;innherred.no",
       "sources": [
         {
-          "name": "Medwatch.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FSExpN3BpMDhHSHc0ZXJQZ1lHMmNyQ3QzbEVCUUJhanB2UTgwbjljYlpWclVDeDA0TFFqcllEUHRYSkN1eV9FYVNObVUxTlhGZjd1aUxTQW9TRDluOHY0SEVyMkZHNHYyVWFsczhVM01tNVE?oc=5"
+          "name": "innherred.no",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbi1kMjZ6Wkhhbk5mSVpWM0N4ZXBiNmdVUTFheDhyeFpvc0lKMGg5NDlaUXVKQ1BLajdzZ0tUb0ZSU241aWhmOFRJYXNEb3dScFlyckZmdU85bUVHcU9YV2JhcktnOGdfMVd4aFJUMWN1U1JJVnREUE1pNzBzbTBZQjB2Rk4tRDJ5MFZoUTQzNWNlUGRUTk1aZXgwRVVxV1hXY0hQVjNtSnhIYUFB?oc=5"
         }
       ],
-      "query": "Fedme"
+      "query": "bipolar lidelse"
     },
     {
-      "id": "8c0c0fdae3e1",
-      "title": "(+) Studie: Ny slankemedisin slår etablert medisin - Dagens Medisin",
-      "published": "2026-12-08T11:41:27+00:00",
-      "summary": "(+) Studie: Ny slankemedisin slår etablert medisin&nbsp;&nbsp;Dagens Medisin",
+      "id": "0e835f0cd564",
+      "title": "(+) Psykisk utmattelse er ikke alltid synlig i kroppen - Psykologisk.no",
+      "published": "2026-12-08T17:00:00+00:00",
+      "summary": "(+) Psykisk utmattelse er ikke alltid synlig i kroppen&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFJFVnFBTGU3QnNxZEM3R2dZTUw3cF9VVkotWFJsVFEwY2JoQU9wbUxLZWtTRGFNVkQzN3hpb2U0YUFKM1R5djRXam9GUjhOTGNiUVpGd25UNWEzdWNsMDBlZVZadFVKcnk3U05rSE1WLVk4aFRvd3FfM0tJcHIwU1BaMG1aa3laTFdFV05HdWphMUdOMW5QM3F0QzNpcGY1VTF2RTd1d0NqbHp1RkxmQU9JdkpUamc?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR1psOU41ZDJMcUxZZU1OVXNqY2tfT19JMlR0NTZkN0d0aElOM2dNTVFJRkhfV1ZyVXFmRTlCaXI1YmFUbjBrTkdSSTFGdU9wRlRBVHNYeEJhdkhwMDl6WWdySHAtdUFlX1ZiMU84T3FFOFZjUHBmWW04ZDcySnVkQ3lwRG80VE5Va1JTMGZuMWZpektTNzJZ?oc=5"
         }
       ],
-      "query": "Fedme"
+      "query": "bipolar lidelse"
     },
     {
-      "id": "8abf97d6aab2",
-      "title": "(+) Studie på tidsbegrenset spising sammenligner vekttap med sent og tidlig spisevindu - Dagens Medisin",
-      "published": "2026-12-08T11:29:24+00:00",
-      "summary": "(+) Studie på tidsbegrenset spising sammenligner vekttap med sent og tidlig spisevindu&nbsp;&nbsp;Dagens Medisin",
+      "id": "0d7f55d9c29e",
+      "title": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders) - Oslo Universitetssykehus",
+      "published": "2026-12-08T13:09:40+00:00",
+      "summary": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders)&nbsp;&nbsp;Oslo Universitetssykehus",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPU3Z6YUtiOVZ2U0pyMHlsRjZKLXR4UFczRzdkb2lKUVA1T3NaLVNhOENHYUl6amJ3NmZ2dUhzQkg2WFVHOWVabU9ObU01TDZVR1huR1ZRTnNOejhYY3J5LXVkT01jcGZIcVhvdk5taHBsaDRmR2RfMXh1bFp5VVc5RGdMYkRBNWlDN1VKRTdIaHpQZ0V1VlZjRWtuQk5Wc0VjUVBCVTlHUlhtTzZlZWFRWnpKcEV3bjRzdzY3R3pOUk1SZVJiQ2pGc216WGVwOGFCMHIzVzU3U2dkYndXZ3ZFcUV0cmZYUXQzT3EwR0JkOGtRQXQ0a19wNUJBam51UGNTbDZDaVlKWQ?oc=5"
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmhVUkVVLUoyUHJmQnd1VzRTTzBRTDZza01ITEVpWXZmTUpOaTg0UFpZQ3c0SEgyd1Fib2E2UlJYSGgwaGhoZVNqR3ltRTBKU3JBWWpteXlOdDlUZGlpRGNRSXBzaGk3N25uVmVONVk1aVpBRUJXREdXdGtBc1VIby1wbHIwVnRVVDdnVGRJdnpuUkhoZVhleWhLM21sXzlQSXc2NkRNQTdrMElhTWJzcHU2dGg2d2hubEtV?oc=5"
         }
       ],
-      "query": "Fedme"
+      "query": "bipolar lidelse"
     },
     {
-      "id": "c1e4a62c6019",
-      "title": "Ny fedmemedisin fra Lilly slår Mounjaro i direkte sammenligning - HealthTalk",
-      "published": "2026-12-08T09:22:04+00:00",
-      "summary": "Ny fedmemedisin fra Lilly slår Mounjaro i direkte sammenligning&nbsp;&nbsp;HealthTalk",
+      "id": "b0716f47fe0b",
+      "title": "Heggedal, Løping | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk - Budstikka",
+      "published": "2026-12-07T06:17:51+00:00",
+      "summary": "Heggedal, Løping | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk&nbsp;&nbsp;Budstikka",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWHFXWm5PUGRNcHFObUE4Ul9SYUQ2MjBHWk84MWpwQURzVWtNc2ZKeUNZbUF4ZFFkT2hkX1ZhYUhuSUZDeU84UEhFdlJNSDBwaVR5VHp4UlBjS0tGUlg5Q0NOOVNxb2U4X0htTzF2cVlyWS1DOFdoaFd1NUlkRGwza0p0QWc2MUxZMnBkalVhdUJrSGdkRENXalBTeVI5UFdNLTcweURXeVhac0ZWd3JZNFotX1c?oc=5"
+          "name": "Budstikka",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV2NPWGl3N2d2VmFiVjJWT3VjQXFzX2Fpa1hSVGFtTWM3VGNUZlhzRmVVa2ZqVUt4a1A1b2xSd004QjVOZFBLZ0pUWUZ5UjZ1a05JWHl5NTFBRnlvbDRGWmNzNTVNRFZwX3I2UGRlWkJHRDl1eHBtLWlHYXBwellGZXhNVjdFcE52VGFJRWpVdVNWSzl2Mm5MWnc0OXA1cGdIdm9pWnBIWQ?oc=5"
         }
       ],
-      "query": "Fedme"
+      "query": "bipolar lidelse"
     },
     {
-      "id": "93a8c63e8270",
-      "title": "Novo: Wegovy gir «betydelig» vekttap hos kvinner rundt overgangsalderen - Medwatch.no",
-      "published": "2026-12-08T08:06:14+00:00",
-      "summary": "Novo: Wegovy gir «betydelig» vekttap hos kvinner rundt overgangsalderen&nbsp;&nbsp;Medwatch.no",
+      "id": "6eb5ca7b2c4d",
+      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har - Gemini.no",
+      "published": "2026-12-07T03:07:13+00:00",
+      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Gemini.no",
       "sources": [
         {
-          "name": "Medwatch.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zOE5KTEhYWHVrcmtOSHZCYWFxSDQtcTU4YVVMR1NTdE5xdVZ2VjNWcDl6REgwYkdGSjd4eGtjMXVMZU9FWDlkZU5NcTlFcFNKN3pxSjI4VzNZZnFYbTUyVDJ6TlpvQVJEU1JjRG81Q0l2ZFk?oc=5"
+          "name": "Gemini.no",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5"
         }
       ],
-      "query": "Fedme"
-    },
-    {
-      "id": "d70aa584823d",
-      "title": "Kan eldre med lymfom snart slippe cellegift? - HealthTalk",
-      "published": "2026-12-10T07:52:33+00:00",
-      "summary": "Kan eldre med lymfom snart slippe cellegift?&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVZBMmVOVjNhNDVTZFF1LXlTSjNKQTRUc1BlNVdOUmxRbjVaT2lHSDhwekZhdWtJQ1ktb0ZDRTB1SGdGekJLMXZzQ1AxRm50MC0yaWhSN2wzUGdsR3BPbmxDS3VvcUpNOFRlajB3QTVCQ3RHbEM2dUFBU3hMMm5lZkJERkhkQkRfWVVjSVBBS1RJbzVZSGZvQWhkS29QdXI4WW5TVWI0RQ?oc=5"
-        }
-      ],
-      "query": "Follikulært lymfom"
-    },
-    {
-      "id": "33ce9b6c6568",
-      "title": "Leger advarer om pickleball. - Vietnam.vn",
-      "published": "2026-12-10T00:38:11+00:00",
-      "summary": "Leger advarer om pickleball.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRenFUeGo3Y0tCaXNlaFVJLWZNRGlDZDRzMU5kY2V2NC0ybmhmdkwzelFJS0F2TkROX2FHZ0MtNHVTRFFBTHAyNU9RSkp5TUVBTGtRcEtHQVFmNUpwX1RyeFBDdmYtQUt2WUJ0YV8wRTBGaC1RekhXV3NB?oc=5"
-        }
-      ],
-      "query": "Glaukom"
-    },
-    {
-      "id": "d45dc27f9ef9",
-      "title": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år. - Vietnam.vn",
-      "published": "2026-12-06T22:10:14+00:00",
-      "summary": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVBJMG9SbzhrbjJRckVrZEt1R1dhU1lUMU9FLUJiMDZGVjVyUFpUOEhydkFRdWtzX0Z3dXhfSEo3alJGc2ZZODdWNVpJeVhJaE9QdGJlQlZzYTVqaEQ4S01vbkxtek1kSFNwMDAxZFJGYlVpeGlPeWhRNW9Dakl3cmdmaFplQThpbDQ3MkRodjhWRFZxeG80b3Jn?oc=5"
-        }
-      ],
-      "query": "Hodgkins lymfom"
+      "query": "bipolar lidelse"
     }
   ]
 }
