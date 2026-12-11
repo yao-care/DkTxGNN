@@ -1,304 +1,109 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-11T03:55:59.654863+00:00",
-  "count": 18,
+  "fetched_at": "2026-12-11T15:44:14.116365+00:00",
+  "count": 3,
   "queries": [
-    "alderdomsvorter",
-    "aldersbetinget grå stær",
-    "allergisk astma",
-    "allergisk chok",
-    "allergisk nældefeber",
-    "allergisk urticaria",
-    "allergisk øjenbetændelse",
-    "almindelig forkølelse",
-    "amyotrofisk lateral sklerose",
-    "amøbedysenteri",
-    "amøbedysenteri infektion",
-    "anafylaktisk chok",
-    "analatresi",
-    "analpolyp",
-    "aneurisme i hjernen",
-    "angiodysplasi",
-    "angiolipom",
-    "angioødem",
-    "angst",
-    "angstfobi",
-    "angsttilstand",
-    "ankyloserende spondylitis",
-    "ansigtsneuralgi",
-    "anstrengelsesudløst anafylaksi",
-    "antisyntetasesyndrom",
-    "anxiety disorder",
-    "apopleksi",
-    "aregenerativ anæmi",
-    "arthritis",
-    "artrose",
-    "arvelig bryst- og æggestokkræft",
-    "arvelig hårtab",
-    "arvelig tendens til blodpropper",
-    "arvelig trombofili",
-    "arveligt angioødem",
-    "arytmogen højre ventrikel kardiomyopati",
-    "arytmogen kardiomyopati",
-    "astrovirus",
-    "atlethjerte",
-    "atopisk konjunktivitis",
-    "atrofisk vaginitis",
-    "attakvis multipel sklerose",
-    "attakvis sklerose",
-    "autoimmun trombocytopeni",
-    "bakteriel artritis",
-    "bakteriel ledbetændelse",
-    "barbituratmisbrug",
-    "basilarismigræne",
-    "betændelse i hjertets inderhinde",
-    "bihulebetændelse",
-    "bindehindebetændelse",
-    "binyreadenom",
-    "biotinstofskiftesygdom",
-    "bipolar affektiv sindslidelse",
-    "bipolar lidelse",
-    "blandet gonadal dysgenesi",
-    "blindtarmsbetændelse",
-    "blodtypeuforlighed",
-    "blærebilharziose",
-    "blærecancer"
+    "Kronisk hepatitis C-virusinfektion",
+    "Kuldeurticaria",
+    "Kvindelig brystkræft",
+    "LAL-D",
+    "Langerhanscellehistiocytose",
+    "Laubry-Pezzi syndrom",
+    "Leddegigt",
+    "Lepra",
+    "Lesch-Nyhan syndrom",
+    "Lesch-Nyhans syndrom",
+    "Lewy body demens",
+    "Lewy-legeme demens",
+    "Lingual-facial-bukkal dyskinesi",
+    "Lokaliseret pagetoid retikulose",
+    "Lyme borreliose",
+    "Lymes sygdom",
+    "Lymfosarkom",
+    "Lysosomal lagringssygdom med skeletinvolvering",
+    "Lægemiddelinduceret osteoporose",
+    "MALS",
+    "MALT lymfom",
+    "MALT-lymfom",
+    "MEN1",
+    "MEN2",
+    "MGUS",
+    "MPS I",
+    "Malign hypertensiv nyresygdom",
+    "Malign pleural mesotheliom",
+    "Manisk bipolar lidelse",
+    "May-Thurner syndrom",
+    "May-Thurners syndrom",
+    "Medfødt koronararterieanomali",
+    "Medulloblastom med udtalt nodularitet",
+    "Megaloblastær anæmi",
+    "Melanom",
+    "Methæmoglobinæmi",
+    "Monosomi X",
+    "Mucinøst adenokarcinom i rectum",
+    "Multipel endokrin neoplasi",
+    "Multipel systematrofi",
+    "Myelodysplastisk syndrom",
+    "Myeloid leukæmi",
+    "Myofascielt smertesyndrom",
+    "Mönckeberg arteriosklerose",
+    "Mönckebergs sklerose",
+    "Nasofaryngealt teratom",
+    "Nefrogent syndrom med uhensigtsmæssig antidiurese",
+    "Neoplasme i epiglottis",
+    "Nervøs lidelse",
+    "Neuralgi",
+    "Neurotrofisk keratopati",
+    "Non-syndromisk esofagusmisdannelse",
+    "Obsolet grenblok",
+    "Obstruktiv lungesygdom",
+    "Ohdo-syndrom",
+    "Ohdo-syndrom og varianter",
+    "Omsk hæmoragisk feber",
+    "Opmærksomhedsforstyrrelse med hyperaktivitet",
+    "Opsismodysplasi",
+    "Overgangscellekarcinom"
   ],
   "failed": 1,
   "news": [
     {
-      "id": "3baf574b54a8",
-      "title": "Snakker ut om sjukdommen: – Gikk ut uten noe håp - rbnett.no",
-      "published": "2026-12-09T19:58:51+00:00",
-      "summary": "Snakker ut om sjukdommen: – Gikk ut uten noe håp&nbsp;&nbsp;rbnett.no",
-      "sources": [
-        {
-          "name": "rbnett.no",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUklEMVVidExkVF9oWWFmeVlIWkZJRk1xRFNZRFc3Vnlxdk1FTHpqVG5tcmN2aXNZazR0azRmcTJNOUpTSWZsQnNneEdlZTFyU1d3bjJKaTZ4SEFzWFZyZzE0VDg3RU51ZFpSbzhVR0RtMWdacGlPcUNDY1RFUHROaUFZV01ENFJWNDlva05FcmdvcmczeURxZTdKUHFzUUlmamVmRWs3Z1ZydnZXTzRV?oc=5"
-        }
-      ],
-      "query": "amyotrofisk lateral sklerose"
-    },
-    {
-      "id": "b53de93dd9f8",
-      "title": "Utsagnet «Hvis du reiser tilbake til Vietnam for Tet og skylder noen hundre tusen dong i skatt, vil du bli arrestert på flyplassen» er feil. - Vietnam.vn",
-      "published": "2026-12-10T17:54:47+00:00",
-      "summary": "Utsagnet «Hvis du reiser tilbake til Vietnam for Tet og skylder noen hundre tusen dong i skatt, vil du bli arrestert på flyplassen» er feil.&nbsp;&nbsp;Vietnam.vn",
+      "id": "160e9e3720c0",
+      "title": "Advarsel om risikoen ved en merkelig trend. - Vietnam.vn",
+      "published": "2026-12-10T05:42:53+00:00",
+      "summary": "Advarsel om risikoen ved en merkelig trend.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkJYc2Z3LV9FVWlrcHA1SXZxYlJoUVNTaVV5aU90Sml1clp1WGpDNHVMdF9xZGlTdmdwVE1MbVFwUlFKTmlUQWVNZGpJQldPRnZDX1dMY1hfMDZoXzJoLV9ZQkRERXpIMHVkb3BXZFE3T2tJQkl4WUVmcmFOU09tQzBxZ2RtMTZwWlRNOXNnSmRqYnNEenVVRWhKdnkzMFNITm1HRXpzYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10UnlfRFZiYmt3WG5yTkdraHlmSTJIZm5Nd1h4NUg5WVFkRWswVGxDMld4cmV0TWE5NFcxTXVzRWNqZlBHMVg0bHU4dXhndllzLVBZcnhQbGF5RHo0RDZVQXpNR3dubjg?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "Melanom"
     },
     {
-      "id": "9017503c265b",
-      "title": "(+) Folk som spiser mye fisk, har mindre depresjon - Psykologisk.no",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": "(+) Folk som spiser mye fisk, har mindre depresjon&nbsp;&nbsp;Psykologisk.no",
+      "id": "4d0ca146eea3",
+      "title": "Hudkreft oppdaget fra en smertefri, ikke-kløende lesjon på fingeren. - Vietnam.vn",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "Hudkreft oppdaget fra en smertefri, ikke-kløende lesjon på fingeren.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlZjVjhTM2JaMGpkNFBEZFNSNmt5WnVzSDFrQkpzTlZBYmdpcDU0ZTduQWtWSTFtT3pTY0twZ3hsSFNnSTJvOGlLR1otN2tLM3JCTTg4bEctems5bzF6RWZqTTNFbXRpUzJWVTJKVDl2cG5Db2dSWWZabHhMdHZvVlh5bWVJR091V2VxVFRodUU?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanE0UUViR01pbWJKX3pWa1d3enRnQ1JuWGRPWTQzY3k2aDc3bHpaVUZVclpINlBSbWdzLVlHdTJlN3k1UWtLZ1gzYnVtNjR0bHp6dC1xSFUydkZBNDlEWVNBV1BPdnlRVmFnTVlfVUJ2a3EwN2YxUFZxTklFaVZ0dVNlQkNWNmRfTktHZXhSRWtOZmVzejlV?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "Melanom"
     },
     {
-      "id": "5d43c27ac751",
-      "title": "Kim fra Arendal er med i NRK-serien «Tabu» - Agder Press",
-      "published": "2026-12-10T07:35:49+00:00",
-      "summary": "Kim fra Arendal er med i NRK-serien «Tabu»&nbsp;&nbsp;Agder Press",
+      "id": "112c4f78dafd",
+      "title": "Fra en lilla flekk ved roten av neglen hans oppdaget mannen at han hadde hudkreft. - Vietnam.vn",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "Fra en lilla flekk ved roten av neglen hans oppdaget mannen at han hadde hudkreft.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Agder Press",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFX0I5eGJnOWlQWU5zczZ6ZHE5UmhNSWhoMWJ1U3dOZldmMmNYanZ5WWRVS0RDUWNVSDk0bFZ1dGVBUzI5cmptS05jTzZ4dEpBcWtVbks2b0R4dEFhdDR5dm0xWFBRak1WR2J0ZnhEbWpscjJK?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVG0wY193TkFwdUo2QTROX3BQd1R6c2VscEM4WnVpbjR6U1lOcG16d0JoXzNvbE45X0lnMXlHSDA2alAxZ0xkY0NKdkRFajJSUy05X05tYmpHVG9aUmIyZGxTUXlzUGEwWnpXSURqX1NKNmZTUVp4ZFg1VUtoS1RJZW95M1hzajdjWkJJRHd5cw?oc=5"
         }
       ],
-      "query": "angst"
-    },
-    {
-      "id": "8eda0a13d5e4",
-      "title": "Klar med ny sesong av «Tabu» - Kampanje",
-      "published": "2026-12-10T06:19:08+00:00",
-      "summary": "Klar med ny sesong av «Tabu»&nbsp;&nbsp;Kampanje",
-      "sources": [
-        {
-          "name": "Kampanje",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83NVZYd1hMMlRJbXc3Q29IdThibHBnTFkwa3RoZk9sZzM2b2d1eHpXRW5hZGh6WWxzN3hCTGZvQ0F5VTByMXJ0elI3cTluTVJFQ1MzSXFCeFNHT3Zic3hUdmdidEVHVHhlY3BKMXFnWW1Ydzdu?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "799f1c3e73cd",
-      "title": "Lars Berrum tilbake med ny «Tabu»-sesong - VG",
-      "published": "2026-12-10T06:03:19+00:00",
-      "summary": "Lars Berrum tilbake med ny «Tabu»-sesong&nbsp;&nbsp;VG",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jQUg1WFFCREhESm5QMkhTdEs3ZFhwUHJEc0t6ZW1ueWdOZUczdkhIWEhOSXhiR2pFZ2RYVHdsVDlfQ3NGVWI0dEtiNHhNYl9GcW9pekR3dlp2ZGZOVmxMR2lxcjFFWDJESTd2cWczSXRYU2V5TUtwMEJhdkR1MkE?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "091e83219b1f",
-      "title": "Klar med ny sesong av «Tabu» - NTB Kommunikasjon",
-      "published": "2026-12-10T06:00:00+00:00",
-      "summary": "Klar med ny sesong av «Tabu»&nbsp;&nbsp;NTB Kommunikasjon",
-      "sources": [
-        {
-          "name": "NTB Kommunikasjon",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0dvTVdoamFTMHFPSF9lVDFtUG4weDU5UVJmeFRTNk1Qa1BVS2NjNEF4ODNHbmZNV2g0bGx3cnptRG1QbzFVR0JEaXExbG9IZThjeWNMOVV0STRldkF3OTBCdEktRU9BVHdNTWN0R0M0T2VEeG5FU0ZPVkRCRHZfRXFqSUQzYTUtajU3YWRtYlFsMklkVTVoM2lsczJTcWdtOFk2dFJ4UQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "d35b86741ffd",
-      "title": "Schibsted Talks AI: AI-lykke eller AI-angst? - Aftonbladet",
-      "published": "2026-12-09T00:49:36+00:00",
-      "summary": "Schibsted Talks AI: AI-lykke eller AI-angst?&nbsp;&nbsp;Aftonbladet",
-      "sources": [
-        {
-          "name": "Aftonbladet",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85aWZyOTM4NnVPN0hlNTd3TmVlZXFoaERFekF6YWxKMXp6NHVvQ0dNNXNUbFUwN09XWmhiU1ExWHRwcFJTNTM0MWxzN05zbWNBUFBsbllGZ0xaZDhZdFVrTnhZbkY1dw?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "70887847dab3",
-      "title": "Ut mot healer: - Grovt uetisk - DinSide",
-      "published": "2026-12-08T07:41:24+00:00",
-      "summary": "Ut mot healer: - Grovt uetisk&nbsp;&nbsp;DinSide",
-      "sources": [
-        {
-          "name": "DinSide",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lbmU1NGk1bzR4ejZ2TEY0c2FZOGU4NWRiSEp1SlJIb3V1b0U1YjNwSEJTQWU1YVBZNXhWQm9fWTk3SVdXQ251Q2lFWlBXdWN6azJSUVBsY2VoVUhFQUdpTG9LOWFjVThiV2prOV9lUjlsOTRlRUNfX2hUMA?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "cb3afcb17dda",
-      "title": "Grubler du igjen? Slik kan du stoppe det. - Aftenposten",
-      "published": "2026-12-08T05:30:00+00:00",
-      "summary": "Grubler du igjen? Slik kan du stoppe det.&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajhnaEhoSGhlR0hQTktvdjViMS1tLTBUTTF0S0dUSm00WTFlZngwdE16ZS1abGpoNHpxVTg5VGY5dU45ckZuamUtNElvbHhPaU9oVmxXRHVlOWE1aUJicFVaWDhuTmZfTjNYTjFJemxoejNKU0JETy1ReDNuOVMtMU5FYW9FSDgxdlpFSzBlRGxsdUwwUExQOWZuRHRpUkdXc0hVbQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "bd646bd22758",
-      "title": "Frykter kutt: – Jeg er livredd - itromso.no",
-      "published": "2026-12-08T05:11:06+00:00",
-      "summary": "Frykter kutt: – Jeg er livredd&nbsp;&nbsp;itromso.no",
-      "sources": [
-        {
-          "name": "itromso.no",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GWmlHRkRLOGJUbDEtNzB4R282RjBQOGVpMU8zamxqeUc4S0t0RDNubkhXNVo1SXNaUEdFUGNyTHFMOElJZ0tENjAyYkhLUWtjU1I4UXFmUGtMTUw0TVZONV9FeUluYmtGMHAxYlM3NElPaDI2aGc?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "7ac881464475",
-      "title": "Asymptomatiske funn ved MR av skulderen - NHI.no",
-      "published": "2026-12-07T10:05:38+00:00",
-      "summary": "Asymptomatiske funn ved MR av skulderen&nbsp;&nbsp;NHI.no",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2podzdEWG56bjN3bUtQZWhjQ1FpMFppSDBDNG8yVXg1QlE5aU9zd1RGeDBQYkd5QmVwX0tfMmJiR2lyMGkwOG9WSVRPdDJyYWpPdmZDRy1HdUlSem1kNVIzWWg1OVE0alk1b08tSkhkZ1E0X29uVDl3SVlPcWFfOHdJYzlvLXVpeEtkYkdYS2k0bGJf?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "c46224de1025",
-      "title": "Smittevernekspert: – Dette er unødvendig - Klikk.no",
-      "published": "2026-12-09T13:50:00+00:00",
-      "summary": "Smittevernekspert: – Dette er unødvendig&nbsp;&nbsp;Klikk.no",
-      "sources": [
-        {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNck9IWTFCR0diSFBxLVp3S1FyUFVDeFcxUExCMlFGbVlmb1dWdFVnejZGVDRjZFROMVFvWVFEbnJ3bkRBQnpQMXNMdVluZzlBQ2xXYXMxdnNFM0JFZFNfWE5xYnBiNHBxSXBCM29EQ0dfdlN4ZVlEQTQ2WUJUWkU2d2wtZXJHQmlVa0g0a0szZHNGMFJKckNwQzRYS0MtZkdY?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "97cb37bf2fa4",
-      "title": "Boje har kjøpt populært sted: – Den skal bestå og få en «gamechanger» - innherred.no",
-      "published": "2026-12-08T18:00:00+00:00",
-      "summary": "Boje har kjøpt populært sted: – Den skal bestå og få en «gamechanger»&nbsp;&nbsp;innherred.no",
-      "sources": [
-        {
-          "name": "innherred.no",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbi1kMjZ6Wkhhbk5mSVpWM0N4ZXBiNmdVUTFheDhyeFpvc0lKMGg5NDlaUXVKQ1BLajdzZ0tUb0ZSU241aWhmOFRJYXNEb3dScFlyckZmdU85bUVHcU9YV2JhcktnOGdfMVd4aFJUMWN1U1JJVnREUE1pNzBzbTBZQjB2Rk4tRDJ5MFZoUTQzNWNlUGRUTk1aZXgwRVVxV1hXY0hQVjNtSnhIYUFB?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "0e835f0cd564",
-      "title": "(+) Psykisk utmattelse er ikke alltid synlig i kroppen - Psykologisk.no",
-      "published": "2026-12-08T17:00:00+00:00",
-      "summary": "(+) Psykisk utmattelse er ikke alltid synlig i kroppen&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR1psOU41ZDJMcUxZZU1OVXNqY2tfT19JMlR0NTZkN0d0aElOM2dNTVFJRkhfV1ZyVXFmRTlCaXI1YmFUbjBrTkdSSTFGdU9wRlRBVHNYeEJhdkhwMDl6WWdySHAtdUFlX1ZiMU84T3FFOFZjUHBmWW04ZDcySnVkQ3lwRG80VE5Va1JTMGZuMWZpektTNzJZ?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "0d7f55d9c29e",
-      "title": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders) - Oslo Universitetssykehus",
-      "published": "2026-12-08T13:09:40+00:00",
-      "summary": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders)&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmhVUkVVLUoyUHJmQnd1VzRTTzBRTDZza01ITEVpWXZmTUpOaTg0UFpZQ3c0SEgyd1Fib2E2UlJYSGgwaGhoZVNqR3ltRTBKU3JBWWpteXlOdDlUZGlpRGNRSXBzaGk3N25uVmVONVk1aVpBRUJXREdXdGtBc1VIby1wbHIwVnRVVDdnVGRJdnpuUkhoZVhleWhLM21sXzlQSXc2NkRNQTdrMElhTWJzcHU2dGg2d2hubEtV?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "b0716f47fe0b",
-      "title": "Heggedal, Løping | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk - Budstikka",
-      "published": "2026-12-07T06:17:51+00:00",
-      "summary": "Heggedal, Løping | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk&nbsp;&nbsp;Budstikka",
-      "sources": [
-        {
-          "name": "Budstikka",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV2NPWGl3N2d2VmFiVjJWT3VjQXFzX2Fpa1hSVGFtTWM3VGNUZlhzRmVVa2ZqVUt4a1A1b2xSd004QjVOZFBLZ0pUWUZ5UjZ1a05JWHl5NTFBRnlvbDRGWmNzNTVNRFZwX3I2UGRlWkJHRDl1eHBtLWlHYXBwellGZXhNVjdFcE52VGFJRWpVdVNWSzl2Mm5MWnc0OXA1cGdIdm9pWnBIWQ?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "6eb5ca7b2c4d",
-      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har - Gemini.no",
-      "published": "2026-12-07T03:07:13+00:00",
-      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Gemini.no",
-      "sources": [
-        {
-          "name": "Gemini.no",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
+      "query": "Melanom"
     }
   ]
 }
