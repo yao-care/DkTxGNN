@@ -1,82 +1,69 @@
 {
-  "last_updated": "2026-12-12T08:26:24.559036+00:00",
-  "total_count": 27,
+  "last_updated": "2026-12-12T11:33:17.264878+00:00",
+  "total_count": 20,
   "matched_count": 15,
   "news": [
     {
-      "id": "272de5a0dc92",
-      "title": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.",
-      "published": "2026-12-12T07:14:05+00:00",
-      "summary": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0b2fb13cad9f",
+      "title": "Hvilke emner vil globale internettbrukere være mest interessert i i 2026?",
+      "published": "2026-12-11T22:57:42+00:00",
+      "summary": "Hvilke emner vil globale internettbrukere være mest interessert i i 2026?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnhfb1RxcXhXRWtqbVpCYThEYlBUZ2FXVG5mdmNyMkJMOGg0V3B6Zk1xOWdMZG9kYVVIanAzdjJ3eGJqQUpwWUtPVzVmb3RCZl8tVWJwUXJ3MFRhbDdELXhtQWp1Y2U5S1RKS0UzRkdyaWg1NllJUXZoRjY0d3I1cTZGeEdZMlBIb2hYeF9ZSQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMS00b0lib0FWRXZGRkU4UzFiUy1KSjlyakI3U2x2SnFYaVNEWlFRWC10N2l3SFhNVnJqc0lDa3hOd0FnSVVDNFVSZTMwZ0RpR2NEeXJidW14M1RBUkdVTjU4WmdlM0wxTmpqSE95LTNBaE5oQ19xU0pNOVBHT2M0cU9HYVJReXRDRjl1bFN3c0xUSGd3OGJFOFNB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e3aaf0f13923",
-      "title": "Evolution AB (publ) to continue share repurchases indefinitely",
-      "published": "2026-12-11T15:25:00+00:00",
-      "summary": "Evolution AB (publ) to continue share repurchases indefinitely&nbsp;&nbsp;Finansavisen",
+      "id": "372a1f34a9f8",
+      "title": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-11T15:35:59+00:00",
+      "summary": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOF9LeEdXVTVZOEtob3dFR0dPRUMtbDBpaUY3MXRleTByZkpIcHhRbUdIbFUyQU9lTkRnU2ZiWm9FVU1fMFVSY0lOdEwxTzJHVDYxNEFzSTJMdUQtZ2lwMWZSSUgtS0ZaT0hvdDFYN25BYkN3TlJ6aFdQT1pnY3NEaE5SbWd1SXhmM2lpeTY0enBtZ3N4OHRDTzlPN1NpMDFZUmRQQ2h0RDZVZEVSRUIzNGgxdThEVTBmbVdCeUJXYUNoZUp2bGQ3RnJQdzhOQV9qUThid1JrLXA2d2puaVdET2RmdUE?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dUeHNfY25adzFjUUR4SF9lQWg3X1VKbGlSZ1dIZk00XzFSM2pmbTB4ak9vQXQ1WVJGZFA2RmZvRXZ1cl9hOUhkRjRnUi0yV2labmh1Wm9vVVlUeEp2NWV1Nkg0ZmJpbjRWRW4wbXYtdjJoMlI1M0gwSGo2bmcwdkRKR2FyaFFmbHJjaXg3YTltZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b4c4c898f7b9",
-      "title": "SpareBank 1 SMN - Mandatory notification of trade",
-      "published": "2026-12-11T09:55:01+00:00",
-      "summary": "SpareBank 1 SMN - Mandatory notification of trade&nbsp;&nbsp;Finansavisen",
+      "id": "1293e5f1c6ef",
+      "title": "Dette er årets søketrender på Google",
+      "published": "2026-12-09T06:18:52+00:00",
+      "summary": "Dette er årets søketrender på Google&nbsp;&nbsp;Kampanje",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWlJSXFFekQ0ejJNdzhoelBaUWFkWXNITGpkX2dOODRXczlfSjVPZW4tVjFGdG4tMTdnTl9zWFpyTjRUU3llWXE0VHlNbFR1OHJueXBvY1prRDlMVHVlSnJsUzhTS2VncFVyX3VZODNsZWMza3UwZDFxZlJRZjhETzZVTldMUnFRU3FCZVdQdmhYWDhsZDBuZHljN3FEYmJmNXFEcnEyTjd1RU9wVW5NTFZqWXZzeXd6d2g2eklrYUhuY0Vyd1RMeFpKa0plX3B3bHVn?oc=5"
+          "name": "Kampanje",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa19sU1lOUXBoT1dPV0NzLXBxTktma3dzLWsxZW9pTWx0SEt0aW9FV0pzMHN2YUtZR1k1WHhHS1JtbGpGYmwyWTJ4SEl2Y2JjeVBGZ0hhNVphTzNZY0RfbTRhS0NkdC04OEltTEVNRDBCR1VWbG1BdkszT2tjN1Axa25n?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e3cf08a5613f",
-      "title": "Lars Berrum tilbake med ny sesong av \"Tabu\"",
-      "published": "2026-12-10T14:53:54+00:00",
-      "summary": "Lars Berrum tilbake med ny sesong av \"Tabu\"&nbsp;&nbsp;Filmweb.no",
+      "id": "292e2a6709e3",
+      "title": "Alt om Norges trekning til EM-kvalik: Lag drømmegruppe og scenarioer",
+      "published": "2026-12-06T15:03:12+00:00",
+      "summary": "Alt om Norges trekning til EM-kvalik: Lag drømmegruppe og scenarioer&nbsp;&nbsp;433.no",
       "sources": [
         {
-          "name": "Filmweb.no",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT0hFRTBpWnl0eV9ZQ01NbzYwSmg5NkFxUzNwLVRiRmszMUx5WXlNRENsWlhrdXdWZmpnZ1hlUDQ5ZDVTS2xjSTB3SWliM2k5dDFoekFpdnBuVXRvVzd1ekNwbkZ6aGJxOFNwMm9HeDFLQ09PTV9lM3R1bWxzNDhVS21JcjFTdS1pblE?oc=5"
+          "name": "433.no",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IQXdGWWZEUmVXODRKMFIxVnkwQXhlNXdldkdpMG81UnNfYVNIb1FIQTlERG5COEw4N005d1FVdmRxcHVSSUdhWkZ3b3ZOVjFKMUhFN2dNREJnNTYtUlE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "26db15f1ed81",
-      "title": "Ikke lov å le på julaften",
-      "published": "2026-12-09T22:59:18+00:00",
-      "summary": "Ikke lov å le på julaften&nbsp;&nbsp;VGTV",
+      "id": "c524e51b99a9",
+      "title": "UD Montijo overganger: signeringer og avganger per overgangsvindu | All Football",
+      "published": "2026-12-06T08:00:00+00:00",
+      "summary": "UD Montijo overganger: signeringer og avganger per overgangsvindu | All Football&nbsp;&nbsp;懂球帝",
       "sources": [
         {
-          "name": "VGTV",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40ajhMTEpGRjAwMk9iQmlJZW5QRDhiQVpCMmtuT2VOR1BmZ3lBanBRX1ZpS3k0WGNPOWcteENycDYteUNTY1JjcUhZRUlvVUQ1YkZYNkd6ZHBmM0ZLRzFmTTVDcS1FV1Y2VU9Z?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3baf574b54a8",
-      "title": "Snakker ut om sjukdommen: – Gikk ut uten noe håp",
-      "published": "2026-12-09T19:58:51+00:00",
-      "summary": "Snakker ut om sjukdommen: – Gikk ut uten noe håp&nbsp;&nbsp;rbnett.no",
-      "sources": [
-        {
-          "name": "rbnett.no",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUklEMVVidExkVF9oWWFmeVlIWkZJRk1xRFNZRFc3Vnlxdk1FTHpqVG5tcmN2aXNZazR0azRmcTJNOUpTSWZsQnNneEdlZTFyU1d3bjJKaTZ4SEFzWFZyZzE0VDg3RU51ZFpSbzhVR0RtMWdacGlPcUNDY1RFUHROaUFZV01ENFJWNDlva05FcmdvcmczeURxZTdKUHFzUUlmamVmRWs3Z1ZydnZXTzRV?oc=5"
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42cEZCSFZyTEpSc19QSzhCTEZ0SlVPSHZfcTFidmtqS2tNaUdvU0VlQTBRU1ZHUjFEVTRFWnpzY1NUZV84aGtmS0M4MkdRcnFsYmVMZmJFM1BXaHQyMFBN?oc=5"
         }
       ],
       "matched_keywords": []
@@ -101,71 +88,6 @@
       ]
     },
     {
-      "id": "8754ba73a584",
-      "title": "Special General Meeting",
-      "published": "2026-12-08T20:25:00+00:00",
-      "summary": "Special General Meeting&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUtzN2NVUjBGTS1va1p5dGk0LXNQZmJWb0wxTzZ0RC1zdkdWSEtWTjh0bzhYQldNYU9LLWl4Ty00QUg2a0w1Z21LU3lMQWNCOUxuT1l6TzAtSzZ2bnAyNDY2RVplV0tYN3hmYXFwOHAzc0t1NktNdi14RnptcnNFUTNLeXpneS1Wb3FJQk1TLW9JUkk4SFA5M1JoLTNwaWhLSnVBQlY1d2Q3M0g2VVpkTlpLdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d8696a774175",
-      "title": "«Odysseen» dominerer listen over nominasjoner til Golden Globe-prisen i 2027.",
-      "published": "2026-12-08T08:48:14+00:00",
-      "summary": "«Odysseen» dominerer listen over nominasjoner til Golden Globe-prisen i 2027.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeXByalFwSEUtRVVPdlJ1Ui0tSjdZRXVEYnZOaG4taUtQUnpzbXplVXYzVXViVzN2bDlwVWFWWlRoNUlfY3FlU3cyVHdCd2Q2TnRtZnQ0VkcwQW4yUXJBQlRhekd5NTFMSk0wRENHOG5veUs5RFpSc3FVQmM4UFFMNUEzMXU4eVpzbTU5WQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "610c61eb67e1",
-      "title": "Collaboration with politicians who have Nazi sympathies - EM24 Europmedia",
-      "published": "2026-12-08T08:00:00+00:00",
-      "summary": "Collaboration with politicians who have Nazi sympathies&nbsp;&nbsp;EM24 Europmedia",
-      "sources": [
-        {
-          "name": "EM24 Europmedia",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pYVc0ZkZVallPTXE5aHhpRFZrcEZxLU9BMFVDWGFaRDRfVTBVSGxZUFFfa0phRWF1QlJ0MURkT0VHZ01fbVcwS3VLQXd1SFNJeGRhc1J2cUJfLXlfckVGREM1aXNScTlreWpxbGROd0VFbUlBajBPNGJvYV8?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fd7927474790",
-      "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
-      "published": "2026-12-07T13:00:00+00:00",
-      "summary": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcDFHOW44RnNYZFZoRDhGS2ozNTNhVktXNFM5eW1nWmdJNjRWWmFxbG9vS2pONmhmS2l3TUR1SDZYLXVQV3lzUVROVDA3OFhFUzRyWG9zbzBKd3gyeDN1Z2pMSjlXMF9KZ1k1dGdVXzJTUmZCWkViQzJ6NE8tRS1UTlMzeHdFTXJXanBLUE04N2lnck84UzdhNTVJSFk3SmxKUDhBMm5GdWhfZWZhZTl2NWxjVEFjQmNIM3J4SGxiYmkwQ3Q2b1hpdmxfVW50Z2RKUEF2RlNpM3V0T0NMVU9JOHNsUkdVRjktZ3ExbUMwYm5za01md3JGQ0VOcll3dkxSeHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "07f2eed893e7",
-      "title": "Animal Farm (Original tale) - TV 2 Play",
-      "published": "2026-12-07T09:11:43+00:00",
-      "summary": "Animal Farm (Original tale)&nbsp;&nbsp;TV 2 Play",
-      "sources": [
-        {
-          "name": "TV 2 Play",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MY1A4RzlGN05kY0ljZ0kwcDRKY3JoVEdEWVgzUmFnX0pBYUpaVDZiZkloeG9POGFVOGdMWmNXcExhVDV1aWgzRXRPRDZ6ZXRyMlNieXFPX1Ata25RNks4UktkTkMyT0YwOTd3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "09cd9c650da8",
       "title": "DNB Bank ASA - status of share buy-back programme after week 49 2026",
       "published": "2026-12-07T07:30:17+00:00",
@@ -183,19 +105,6 @@
           "keyword": "after"
         }
       ]
-    },
-    {
-      "id": "4ec7311e90bc",
-      "title": "ABG: ABGSC appoints Solveig Walmann as CFO",
-      "published": "2026-12-07T07:00:10+00:00",
-      "summary": "ABG: ABGSC appoints Solveig Walmann as CFO&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFdod1B2T1ZMeGMwV29ncDE1MlR1VlJfbmpOMFh5dndiUGxNY2pKbnVWZ2JsRGYzeVFyQWhwcXB2QjgzT0lGX2NtZlVETU55dzNBeldIdTBtU1ZraV9WblhGUDVtT05uVGYwYUZGbkVZUVZNSHVwTHRsdDdwUklnSXlNX0dyRVZYNHBHM2NCM2dtVGplRE1hSnktWkItRktNMnFVb3ZGSkd3akpBZ3B1U05QRFZMTkpnQ0Jod2h0STNiUEpjZGRscXk1Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "d35b86741ffd",
