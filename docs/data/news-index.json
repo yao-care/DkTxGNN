@@ -1,7 +1,57 @@
 {
-  "generated": "2026-12-11T21:30:36.917833+00:00",
-  "count": 13,
+  "generated": "2026-12-12T08:26:24.726116+00:00",
+  "count": 15,
   "news": [
+    {
+      "id": "6ba071c83252",
+      "title": "SB1NO: Status of share buy-back programme after week 50",
+      "published": "2026-12-09T07:30:00+00:00",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaGlPRGk1dEZUakFSOVEwdTRlWThqQWNIZ0VLeEJIUE5fb0JXdF9uNFhTM204bnZYb0xGeFBIV2ZtVS1UelZ3ZmFoR1F6YVFoaTZNWnhlZzhjaXNZZTlqREIybGxGNF9aNXRod0hKeUp3X25JbkhOeEZsajVtbW0tcXVHWU0zeVRQUEk1bkF2QkZ3MThzcUc2YjFnSjNLYXVtaFM1enFwUlo5Wi1BUkg3cFViakFOUVhPbDgtXzdwdXZ4LXY0MFJVRHBRVWR5QmtVdDRzM25CM2N4Y0I5?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "canker sore",
+          "keyword": "after",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09cd9c650da8",
+      "title": "DNB Bank ASA - status of share buy-back programme after week 49 2026",
+      "published": "2026-12-07T07:30:17+00:00",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbUNyTmxvVWRlZ1RwLVg1d3NlZE92dXBFZ3lhTURPUm5PeTJkU1FtakZIc3VwdFVYVjA3aTlKN1dSQllZRmkxZGtRQ3dNampQa3Qyb3ozQjI0ODA1ZlBDb3NGcXN2aWk1ZXBXUVJfRE5WUDhqNnhjNDBWZ19LR1VNRlRsdUhsRnB6YlBKdFJ1X3RqZkN0bFFYMS1UcTRyeFdneUFlTGVrX25MTWY1dE5iOWpqZy1lVDN5dWxSY0VPa0g0Z2RZZENvQkNnMHd0bGVBeVZERWdfYWk2X1JsUFduRDdQaml4YVR6Z0NFXw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "canker sore",
+          "keyword": "after",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d35b86741ffd",
       "title": "Schibsted Talks AI: AI-lykke eller AI-angst?",

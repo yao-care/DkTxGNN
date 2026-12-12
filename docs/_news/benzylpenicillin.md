@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Benzylpenicillin. 7 forudsagte indikationer."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Nyheder om Benzylpenicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 7 forudsagte indikationer.
+<strong>Benzylpenicillin</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 7 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Denne side kombinerer de AI-forudsagte indikationer for Benzylpenicillin med de 
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (2)
+## Relaterede nyheder (4)
+
+### [SB1NO: Status of share buy-back programme after week 50](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaGlPRGk1dEZUakFSOVEwdTRlWThqQWNIZ0VLeEJIUE5fb0JXdF9uNFhTM204bnZYb0xGeFBIV2ZtVS1UelZ3ZmFoR1F6YVFoaTZNWnhlZzhjaXNZZTlqREIybGxGNF9aNXRod0hKeUp3X25JbkhOeEZsajVtbW0tcXVHWU0zeVRQUEk1bkF2QkZ3MThzcUc2YjFnSjNLYXVtaFM1enFwUlo5Wi1BUkg3cFViakFOUVhPbDgtXzdwdXZ4LXY0MFJVRHBRVWR5QmtVdDRzM25CM2N4Y0I5?oc=5)
+
+2026-12-09 <span class="news-indication-tag">after</span>
+
+<span class="news-basis">Sammenhæng: “after” → forudsagt indikation “Aftøs stomatitis (canker sore)” (L5)</span>
+
+Kilde: [Finansavisen](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaGlPRGk1dEZUakFSOVEwdTRlWThqQWNIZ0VLeEJIUE5fb0JXdF9uNFhTM204bnZYb0xGeFBIV2ZtVS1UelZ3ZmFoR1F6YVFoaTZNWnhlZzhjaXNZZTlqREIybGxGNF9aNXRod0hKeUp3X25JbkhOeEZsajVtbW0tcXVHWU0zeVRQUEk1bkF2QkZ3MThzcUc2YjFnSjNLYXVtaFM1enFwUlo5Wi1BUkg3cFViakFOUVhPbDgtXzdwdXZ4LXY0MFJVRHBRVWR5QmtVdDRzM25CM2N4Y0I5?oc=5)
+
+---
+
+### [DNB Bank ASA - status of share buy-back programme after week 49 2026](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbUNyTmxvVWRlZ1RwLVg1d3NlZE92dXBFZ3lhTURPUm5PeTJkU1FtakZIc3VwdFVYVjA3aTlKN1dSQllZRmkxZGtRQ3dNampQa3Qyb3ozQjI0ODA1ZlBDb3NGcXN2aWk1ZXBXUVJfRE5WUDhqNnhjNDBWZ19LR1VNRlRsdUhsRnB6YlBKdFJ1X3RqZkN0bFFYMS1UcTRyeFdneUFlTGVrX25MTWY1dE5iOWpqZy1lVDN5dWxSY0VPa0g0Z2RZZENvQkNnMHd0bGVBeVZERWdfYWk2X1JsUFduRDdQaml4YVR6Z0NFXw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">after</span>
+
+<span class="news-basis">Sammenhæng: “after” → forudsagt indikation “Aftøs stomatitis (canker sore)” (L5)</span>
+
+Kilde: [Finansavisen](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbUNyTmxvVWRlZ1RwLVg1d3NlZE92dXBFZ3lhTURPUm5PeTJkU1FtakZIc3VwdFVYVjA3aTlKN1dSQllZRmkxZGtRQ3dNampQa3Qyb3ozQjI0ODA1ZlBDb3NGcXN2aWk1ZXBXUVJfRE5WUDhqNnhjNDBWZ19LR1VNRlRsdUhsRnB6YlBKdFJ1X3RqZkN0bFFYMS1UcTRyeFdneUFlTGVrX25MTWY1dE5iOWpqZy1lVDN5dWxSY0VPa0g0Z2RZZENvQkNnMHd0bGVBeVZERWdfYWk2X1JsUFduRDdQaml4YVR6Z0NFXw?oc=5)
+
+---
 
 ### [SB1NO: Status of share buy-back programme after week 49](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeW9FVGp2OEE4TGlGeFpZYkJSVHhPVGhVTVU4bmx5bnpSZFVCVHVvSkh5VXdFalNIWGUxZ0VRcS1OWUVjNi1seVBMekFTOTdaUDhIRjVDOXJmbVhqTGEtS25sUm9NN0l2X3d0Vy03SmM4c1JuRktCbTFBS3VIYXVvRHNfTE9DZUR0QUQ3bTh3ZjU5UVY3aHJGelZfcnB4NHY0NHFXUGhXNU5fUzBkazZpM0djem5saHFHWWI3VlU4YVZxWXd5NVc5dUdXVl9wZTJ2TnB4c1VmN0FrS2NN?oc=5)
 

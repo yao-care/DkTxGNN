@@ -1,109 +1,252 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-11T21:29:47.391099+00:00",
-  "count": 3,
+  "fetched_at": "2026-12-12T08:25:36.215304+00:00",
+  "count": 14,
   "queries": [
-    "hepatitis B",
-    "hepatitis B-virusinfektion",
-    "hepatitis C",
-    "hepatitis E",
-    "hepatopulmonalt syndrom",
-    "herpes zoster ophthalmicus",
-    "hjerneaneurisme",
-    "hjerneinfarkt",
-    "hjernestammeblødning",
-    "hjerteinsufficiens",
-    "hjertekarsygdom",
-    "hjerteklapbetændelse",
-    "hjerteklapsygdom",
-    "hjertekrampe",
-    "hjertemuskelsygdom",
-    "hjertesvigt",
-    "hoved og halskræft",
-    "hoved-halskræft",
-    "hovedpinesygdom",
-    "hudlymfom",
-    "hul i hjerteskillevæggen",
-    "hul i hjertet",
-    "hundebændelorm",
-    "hvide fingre",
-    "hydatidecyste",
-    "hyperthyreose",
-    "hypertrofisk kardiomyopati",
-    "hypofysekræft",
-    "hypokaliæmi",
-    "hypokaliæmisk periodisk paralyse",
-    "hårcelleleukæmi",
-    "hårtab",
-    "hårtrækningssyge",
-    "hæmofili",
-    "hæmofili C",
-    "hæmoglobinopati",
-    "ikke-invasiv blærekræft",
-    "ileus",
-    "immunmedieret nekrotiserende myopati",
-    "indadskelen",
-    "infektiøs anæmi hos heste",
-    "inklusionslegeme myositis",
-    "inklusionslegememyositis",
-    "intracerebral blødning",
-    "invasiv candidiasis",
-    "invasiv svampeinfektion",
-    "invert papillom",
-    "irritabel tarm",
-    "irritabel tyktarm",
-    "iskias",
-    "iskiasnerveskade",
-    "iskæmisk apopleksi",
-    "iskæmisk hjertesygdom",
-    "joint inflammation",
-    "juvenil idiopatisk artritis",
-    "kaliummangel",
-    "kandidiasis",
-    "kardiomyopati",
-    "katekolaminerg polymorf ventrikulær takykardi",
-    "katte-aids"
+    "Skleroserende kolangitis",
+    "Slidgigt",
+    "Småcellet lungekarcinom",
+    "Solid pseudopapillært karcinom i bugspytkirtlen",
+    "Staphylococcus aureus-infektion",
+    "Svær non-proliferativ diabetisk retinopati",
+    "Sygdom i orbitalregionen",
+    "Symptomatisk hæmofili hos kvindelige bærere",
+    "TRAPS",
+    "Tay-Sachs",
+    "Tourette",
+    "Tourettes syndrom",
+    "Trigeminusnervetumor",
+    "Trikotillomani",
+    "Trombocytlagerpuljesygdom",
+    "Turners syndrom",
+    "Udøvelsesudløst malign hypertermi",
+    "Ureaplasma-urethritis",
+    "Ureter-tuberkulose",
+    "Urinblærekarcinom",
+    "Urinvejsinfektion",
+    "Uroligt bensyndrom",
+    "Urotelcarcinom i urethra prostatica",
+    "Variabelt proteasefølsom prionopati",
+    "Vulvær inverteret follikulær keratose",
+    "WHIM-syndrom",
+    "Wernicke-Korsakoffs syndrom",
+    "Wernickes encefalopati",
+    "Wildervancks syndrom",
+    "X-bundet ichthyosis uden steroidsulfatase-mangel",
+    "X-bundet iktyose",
+    "abdominal graviditet",
+    "abstinensdelirium",
+    "acne keloidalis",
+    "acne vulgaris",
+    "adenosarkom",
+    "adenosindeaminase-mangel",
+    "afhængig personlighedsforstyrrelse",
+    "afhængighed",
+    "after",
+    "aggressiv systemisk mastocytose",
+    "aklorhydri",
+    "akne",
+    "aksial spondylometafyseal dysplasi",
+    "akut cor pulmonale",
+    "akut monocytleukæmi",
+    "akut myeloid leukæmi",
+    "akut uratnefropati",
+    "alderdomsvorter",
+    "aldersbetinget grå stær",
+    "allergisk astma",
+    "allergisk chok",
+    "allergisk nældefeber",
+    "allergisk urticaria",
+    "allergisk øjenbetændelse",
+    "almindelig forkølelse",
+    "amyotrofisk lateral sklerose",
+    "amøbedysenteri",
+    "amøbedysenteri infektion",
+    "anafylaktisk chok"
   ],
-  "failed": 1,
+  "failed": 2,
   "news": [
     {
-      "id": "372a1f34a9f8",
-      "title": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt? - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-11T15:35:59+00:00",
-      "summary": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dUeHNfY25adzFjUUR4SF9lQWg3X1VKbGlSZ1dIZk00XzFSM2pmbTB4ak9vQXQ1WVJGZFA2RmZvRXZ1cl9hOUhkRjRnUi0yV2labmh1Wm9vVVlUeEp2NWV1Nkg0ZmJpbjRWRW4wbXYtdjJoMlI1M0gwSGo2bmcwdkRKR2FyaFFmbHJjaXg3YTltZw?oc=5"
-        }
-      ],
-      "query": "hepatitis B"
-    },
-    {
-      "id": "9c08e56bce56",
-      "title": "Mannen opplevde to store katastrofer samtidig mens han var hjemme. - Vietnam.vn",
-      "published": "2026-12-07T09:33:22+00:00",
-      "summary": "Mannen opplevde to store katastrofer samtidig mens han var hjemme.&nbsp;&nbsp;Vietnam.vn",
+      "id": "272de5a0dc92",
+      "title": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret. - Vietnam.vn",
+      "published": "2026-12-12T07:14:05+00:00",
+      "summary": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUdYdi1EY3FMNGZfUEx2alpXUTNDRERlU3NGWlFhVGNkUHNndEV2SUJienl3akkwNmo4Qnk3NEhncFhGbVBzelRYczhDRnlReVQzQWxWVEUtdUlOY3Y2MnZwdVZRaDM4dXBrWmU1ZUp2NWYwemluVkplaGl4SG9tZWtLbmcwdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnhfb1RxcXhXRWtqbVpCYThEYlBUZ2FXVG5mdmNyMkJMOGg0V3B6Zk1xOWdMZG9kYVVIanAzdjJ3eGJqQUpwWUtPVzVmb3RCZl8tVWJwUXJ3MFRhbDdELXhtQWp1Y2U5S1RKS0UzRkdyaWg1NllJUXZoRjY0d3I1cTZGeEdZMlBIb2hYeF9ZSQ?oc=5"
         }
       ],
-      "query": "hjerneinfarkt"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "4db917caaed8",
-      "title": "Er all ultraprosessert mat dårlig for tarmen? Tarmlegen advarer mot å se seg blind på én ting. - Bergens Tidende",
-      "published": "2026-12-11T05:30:06+00:00",
-      "summary": "Er all ultraprosessert mat dårlig for tarmen? Tarmlegen advarer mot å se seg blind på én ting.&nbsp;&nbsp;Bergens Tidende",
+      "id": "e3cf08a5613f",
+      "title": "Lars Berrum tilbake med ny sesong av \"Tabu\" - Filmweb.no",
+      "published": "2026-12-10T14:53:54+00:00",
+      "summary": "Lars Berrum tilbake med ny sesong av \"Tabu\"&nbsp;&nbsp;Filmweb.no",
       "sources": [
         {
-          "name": "Bergens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQblJPU1ZKN0dFY2lkNE9CM1F6bjhwMXlCNVNZSWtNbkVOSDNBS1pIeHpVMDFQeEgybHNNdjhKc1NiNXJ5R1pxRDM2QWVfYmFKNjNqTy1vemdWVnVvaEJYMGxzTF9GM0wzUkZ3UGhEQ3FveG5oUl82dDRhT2FEeGdMajZZTmxBR29hckV0clVPb2JKdnA4SWU1YWo2dFVSTTN6dXFtT3QxdHptQWw5TzB3?oc=5"
+          "name": "Filmweb.no",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT0hFRTBpWnl0eV9ZQ01NbzYwSmg5NkFxUzNwLVRiRmszMUx5WXlNRENsWlhrdXdWZmpnZ1hlUDQ5ZDVTS2xjSTB3SWliM2k5dDFoekFpdnBuVXRvVzd1ekNwbkZ6aGJxOFNwMm9HeDFLQ09PTV9lM3R1bWxzNDhVS21JcjFTdS1pblE?oc=5"
         }
       ],
-      "query": "irritabel tarm"
+      "query": "Tourettes syndrom"
+    },
+    {
+      "id": "26db15f1ed81",
+      "title": "Ikke lov å le på julaften - VGTV",
+      "published": "2026-12-09T22:59:18+00:00",
+      "summary": "Ikke lov å le på julaften&nbsp;&nbsp;VGTV",
+      "sources": [
+        {
+          "name": "VGTV",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40ajhMTEpGRjAwMk9iQmlJZW5QRDhiQVpCMmtuT2VOR1BmZ3lBanBRX1ZpS3k0WGNPOWcteENycDYteUNTY1JjcUhZRUlvVUQ1YkZYNkd6ZHBmM0ZLRzFmTTVDcS1FV1Y2VU9Z?oc=5"
+        }
+      ],
+      "query": "Tourettes syndrom"
+    },
+    {
+      "id": "e3aaf0f13923",
+      "title": "Evolution AB (publ) to continue share repurchases indefinitely - Finansavisen",
+      "published": "2026-12-11T15:25:00+00:00",
+      "summary": "Evolution AB (publ) to continue share repurchases indefinitely&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOF9LeEdXVTVZOEtob3dFR0dPRUMtbDBpaUY3MXRleTByZkpIcHhRbUdIbFUyQU9lTkRnU2ZiWm9FVU1fMFVSY0lOdEwxTzJHVDYxNEFzSTJMdUQtZ2lwMWZSSUgtS0ZaT0hvdDFYN25BYkN3TlJ6aFdQT1pnY3NEaE5SbWd1SXhmM2lpeTY0enBtZ3N4OHRDTzlPN1NpMDFZUmRQQ2h0RDZVZEVSRUIzNGgxdThEVTBmbVdCeUJXYUNoZUp2bGQ3RnJQdzhOQV9qUThid1JrLXA2d2puaVdET2RmdUE?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "b4c4c898f7b9",
+      "title": "SpareBank 1 SMN - Mandatory notification of trade - Finansavisen",
+      "published": "2026-12-11T09:55:01+00:00",
+      "summary": "SpareBank 1 SMN - Mandatory notification of trade&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWlJSXFFekQ0ejJNdzhoelBaUWFkWXNITGpkX2dOODRXczlfSjVPZW4tVjFGdG4tMTdnTl9zWFpyTjRUU3llWXE0VHlNbFR1OHJueXBvY1prRDlMVHVlSnJsUzhTS2VncFVyX3VZODNsZWMza3UwZDFxZlJRZjhETzZVTldMUnFRU3FCZVdQdmhYWDhsZDBuZHljN3FEYmJmNXFEcnEyTjd1RU9wVW5NTFZqWXZzeXd6d2g2eklrYUhuY0Vyd1RMeFpKa0plX3B3bHVn?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "6ba071c83252",
+      "title": "SB1NO: Status of share buy-back programme after week 50 - Finansavisen",
+      "published": "2026-12-09T07:30:00+00:00",
+      "summary": "SB1NO: Status of share buy-back programme after week 50&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaGlPRGk1dEZUakFSOVEwdTRlWThqQWNIZ0VLeEJIUE5fb0JXdF9uNFhTM204bnZYb0xGeFBIV2ZtVS1UelZ3ZmFoR1F6YVFoaTZNWnhlZzhjaXNZZTlqREIybGxGNF9aNXRod0hKeUp3X25JbkhOeEZsajVtbW0tcXVHWU0zeVRQUEk1bkF2QkZ3MThzcUc2YjFnSjNLYXVtaFM1enFwUlo5Wi1BUkg3cFViakFOUVhPbDgtXzdwdXZ4LXY0MFJVRHBRVWR5QmtVdDRzM25CM2N4Y0I5?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "8754ba73a584",
+      "title": "Special General Meeting - Finansavisen",
+      "published": "2026-12-08T20:25:00+00:00",
+      "summary": "Special General Meeting&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUtzN2NVUjBGTS1va1p5dGk0LXNQZmJWb0wxTzZ0RC1zdkdWSEtWTjh0bzhYQldNYU9LLWl4Ty00QUg2a0w1Z21LU3lMQWNCOUxuT1l6TzAtSzZ2bnAyNDY2RVplV0tYN3hmYXFwOHAzc0t1NktNdi14RnptcnNFUTNLeXpneS1Wb3FJQk1TLW9JUkk4SFA5M1JoLTNwaWhLSnVBQlY1d2Q3M0g2VVpkTlpLdw?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "d8696a774175",
+      "title": "«Odysseen» dominerer listen over nominasjoner til Golden Globe-prisen i 2027. - Vietnam.vn",
+      "published": "2026-12-08T08:48:14+00:00",
+      "summary": "«Odysseen» dominerer listen over nominasjoner til Golden Globe-prisen i 2027.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeXByalFwSEUtRVVPdlJ1Ui0tSjdZRXVEYnZOaG4taUtQUnpzbXplVXYzVXViVzN2bDlwVWFWWlRoNUlfY3FlU3cyVHdCd2Q2TnRtZnQ0VkcwQW4yUXJBQlRhekd5NTFMSk0wRENHOG5veUs5RFpSc3FVQmM4UFFMNUEzMXU4eVpzbTU5WQ?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "610c61eb67e1",
+      "title": "Collaboration with politicians who have Nazi sympathies - EM24 Europmedia",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "Collaboration with politicians who have Nazi sympathies&nbsp;&nbsp;EM24 Europmedia",
+      "sources": [
+        {
+          "name": "EM24 Europmedia",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pYVc0ZkZVallPTXE5aHhpRFZrcEZxLU9BMFVDWGFaRDRfVTBVSGxZUFFfa0phRWF1QlJ0MURkT0VHZ01fbVcwS3VLQXd1SFNJeGRhc1J2cUJfLXlfckVGREM1aXNScTlreWpxbGROd0VFbUlBajBPNGJvYV8?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "fd7927474790",
+      "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement - Finansavisen",
+      "published": "2026-12-07T13:00:00+00:00",
+      "summary": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcDFHOW44RnNYZFZoRDhGS2ozNTNhVktXNFM5eW1nWmdJNjRWWmFxbG9vS2pONmhmS2l3TUR1SDZYLXVQV3lzUVROVDA3OFhFUzRyWG9zbzBKd3gyeDN1Z2pMSjlXMF9KZ1k1dGdVXzJTUmZCWkViQzJ6NE8tRS1UTlMzeHdFTXJXanBLUE04N2lnck84UzdhNTVJSFk3SmxKUDhBMm5GdWhfZWZhZTl2NWxjVEFjQmNIM3J4SGxiYmkwQ3Q2b1hpdmxfVW50Z2RKUEF2RlNpM3V0T0NMVU9JOHNsUkdVRjktZ3ExbUMwYm5za01md3JGQ0VOcll3dkxSeHc?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "07f2eed893e7",
+      "title": "Animal Farm (Original tale) - TV 2 Play",
+      "published": "2026-12-07T09:11:43+00:00",
+      "summary": "Animal Farm (Original tale)&nbsp;&nbsp;TV 2 Play",
+      "sources": [
+        {
+          "name": "TV 2 Play",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MY1A4RzlGN05kY0ljZ0kwcDRKY3JoVEdEWVgzUmFnX0pBYUpaVDZiZkloeG9POGFVOGdMWmNXcExhVDV1aWgzRXRPRDZ6ZXRyMlNieXFPX1Ata25RNks4UktkTkMyT0YwOTd3?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "09cd9c650da8",
+      "title": "DNB Bank ASA - status of share buy-back programme after week 49 2026 - Finansavisen",
+      "published": "2026-12-07T07:30:17+00:00",
+      "summary": "DNB Bank ASA - status of share buy-back programme after week 49 2026&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbUNyTmxvVWRlZ1RwLVg1d3NlZE92dXBFZ3lhTURPUm5PeTJkU1FtakZIc3VwdFVYVjA3aTlKN1dSQllZRmkxZGtRQ3dNampQa3Qyb3ozQjI0ODA1ZlBDb3NGcXN2aWk1ZXBXUVJfRE5WUDhqNnhjNDBWZ19LR1VNRlRsdUhsRnB6YlBKdFJ1X3RqZkN0bFFYMS1UcTRyeFdneUFlTGVrX25MTWY1dE5iOWpqZy1lVDN5dWxSY0VPa0g0Z2RZZENvQkNnMHd0bGVBeVZERWdfYWk2X1JsUFduRDdQaml4YVR6Z0NFXw?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "4ec7311e90bc",
+      "title": "ABG: ABGSC appoints Solveig Walmann as CFO - Finansavisen",
+      "published": "2026-12-07T07:00:10+00:00",
+      "summary": "ABG: ABGSC appoints Solveig Walmann as CFO&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFdod1B2T1ZMeGMwV29ncDE1MlR1VlJfbmpOMFh5dndiUGxNY2pKbnVWZ2JsRGYzeVFyQWhwcXB2QjgzT0lGX2NtZlVETU55dzNBeldIdTBtU1ZraV9WblhGUDVtT05uVGYwYUZGbkVZUVZNSHVwTHRsdDdwUklnSXlNX0dyRVZYNHBHM2NCM2dtVGplRE1hSnktWkItRktNMnFVb3ZGSkd3akpBZ3B1U05QRFZMTkpnQ0Jod2h0STNiUEpjZGRscXk1Zw?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "3baf574b54a8",
+      "title": "Snakker ut om sjukdommen: – Gikk ut uten noe håp - rbnett.no",
+      "published": "2026-12-09T19:58:51+00:00",
+      "summary": "Snakker ut om sjukdommen: – Gikk ut uten noe håp&nbsp;&nbsp;rbnett.no",
+      "sources": [
+        {
+          "name": "rbnett.no",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUklEMVVidExkVF9oWWFmeVlIWkZJRk1xRFNZRFc3Vnlxdk1FTHpqVG5tcmN2aXNZazR0azRmcTJNOUpTSWZsQnNneEdlZTFyU1d3bjJKaTZ4SEFzWFZyZzE0VDg3RU51ZFpSbzhVR0RtMWdacGlPcUNDY1RFUHROaUFZV01ENFJWNDlva05FcmdvcmczeURxZTdKUHFzUUlmamVmRWs3Z1ZydnZXTzRV?oc=5"
+        }
+      ],
+      "query": "amyotrofisk lateral sklerose"
     }
   ]
 }
