@@ -1,7 +1,62 @@
 {
-  "generated": "2026-12-12T11:33:17.431827+00:00",
-  "count": 15,
+  "generated": "2026-12-13T00:31:33.455651+00:00",
+  "count": 17,
   "news": [
+    {
+      "id": "be49ccd1ea3a",
+      "title": "Mann oppdager blæresvulst etter å ha urinert blod uten smerte.",
+      "published": "2026-12-12T17:01:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkJiRnJ2WkIwODdySXh5NEIwUEJ6WnF2SWlva0c1SmR5R2hIeU5GTkQ3MUNWTVN4TFdpSVprY00zbnZ3eXRFY1owX3BQUEpsS3E3T1hqaUt0YjlNNWxfX250NlNwNjRmb2tDeGVlMy1pdHVvVklMN2FJSzJfUVFjMU9HZ0lpalFMemplbWszM2d0NDQxS0NN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder neoplasm",
+          "keyword": "blæresvulst",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            },
+            {
+              "slug": "flubendazole",
+              "name": "Flubendazole",
+              "url": "/drugs/flubendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c2daab48fca",
+      "title": "Fra sosial angst på Vea til internasjonale ungdomsprosjekter: – Jeg må klype meg selv i armen",
+      "published": "2026-12-11T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Karmøynytt",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWlXQ1FlNUdvSVQ2Z1hwVk43TzE3djdLYVlPRFNiZEUyZ1ctejhqUW5za2J0TFozb0JsRC1yY1pJcDA0bkpWb3JuY1JseHd3YWVSZWp2a0kzU2E1SkVheXFiRll5c205TDdWTjhXcDRYa3B6REttWXg5empaUkpGR1V4ckliVTBOTDVSNDRJc0I4U1BWcElRTWs3WEJPMkZxaEFnenZlcmE3WDlpOEJYNFJLME5fbWxxaHo0dFZLVUpIZENKdnIxRWF1TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "6ba071c83252",
       "title": "SB1NO: Status of share buy-back programme after week 50",

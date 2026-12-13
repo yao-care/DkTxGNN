@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Midazolam. 1 forudsagte indikationer."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Nyheder om Midazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Midazolam?">
-<strong>Midazolam</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 1 forudsagte indikationer.
+<strong>Midazolam</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 1 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Midazolam med de seneste
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (2)
+## Relaterede nyheder (3)
+
+### [Fra sosial angst på Vea til internasjonale ungdomsprosjekter: – Jeg må klype meg selv i armen](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWlXQ1FlNUdvSVQ2Z1hwVk43TzE3djdLYVlPRFNiZEUyZ1ctejhqUW5za2J0TFozb0JsRC1yY1pJcDA0bkpWb3JuY1JseHd3YWVSZWp2a0kzU2E1SkVheXFiRll5c205TDdWTjhXcDRYa3B6REttWXg5empaUkpGR1V4ckliVTBOTDVSNDRJc0I4U1BWcElRTWs3WEJPMkZxaEFnenZlcmE3WDlpOEJYNFJLME5fbWxxaHo0dFZLVUpIZENKdnIxRWF1TQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Sammenhæng: “angst” → oprindelig indikation</span>
+
+Kilde: [Karmøynytt](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWlXQ1FlNUdvSVQ2Z1hwVk43TzE3djdLYVlPRFNiZEUyZ1ctejhqUW5za2J0TFozb0JsRC1yY1pJcDA0bkpWb3JuY1JseHd3YWVSZWp2a0kzU2E1SkVheXFiRll5c205TDdWTjhXcDRYa3B6REttWXg5empaUkpGR1V4ckliVTBOTDVSNDRJc0I4U1BWcElRTWs3WEJPMkZxaEFnenZlcmE3WDlpOEJYNFJLME5fbWxxaHo0dFZLVUpIZENKdnIxRWF1TQ?oc=5)
+
+---
 
 ### [Schibsted Talks AI: AI-lykke eller AI-angst?](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85aWZyOTM4NnVPN0hlNTd3TmVlZXFoaERFekF6YWxKMXp6NHVvQ0dNNXNUbFUwN09XWmhiU1ExWHRwcFJTNTM0MWxzN05zbWNBUFBsbllGZ0xaZDhZdFVrTnhZbkY1dw?oc=5)
 

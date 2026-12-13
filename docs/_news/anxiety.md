@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om angst (anxiety)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om angst (anxiety). 2 artikler, 2 relaterede lægemidler."
+description: "Sundhedsnyheder om angst (anxiety). 3 artikler, 2 relaterede lægemidler."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Nyheder om angst (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om angst (anxiety)?">
-<strong>angst (anxiety)</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 2 relaterede lægemidler.
+<strong>angst (anxiety)</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 2 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Denne side samler de seneste sundhedsnyheder om “angst” og viser særskilt d
 </ul>
 </div>
 
-## Relaterede nyheder (2)
+## Relaterede nyheder (3)
+
+### [Fra sosial angst på Vea til internasjonale ungdomsprosjekter: – Jeg må klype meg selv i armen](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWlXQ1FlNUdvSVQ2Z1hwVk43TzE3djdLYVlPRFNiZEUyZ1ctejhqUW5za2J0TFozb0JsRC1yY1pJcDA0bkpWb3JuY1JseHd3YWVSZWp2a0kzU2E1SkVheXFiRll5c205TDdWTjhXcDRYa3B6REttWXg5empaUkpGR1V4ckliVTBOTDVSNDRJc0I4U1BWcElRTWs3WEJPMkZxaEFnenZlcmE3WDlpOEJYNFJLME5fbWxxaHo0dFZLVUpIZENKdnIxRWF1TQ?oc=5)
+
+2026-12-11
+
+Kilde: [Karmøynytt](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWlXQ1FlNUdvSVQ2Z1hwVk43TzE3djdLYVlPRFNiZEUyZ1ctejhqUW5za2J0TFozb0JsRC1yY1pJcDA0bkpWb3JuY1JseHd3YWVSZWp2a0kzU2E1SkVheXFiRll5c205TDdWTjhXcDRYa3B6REttWXg5empaUkpGR1V4ckliVTBOTDVSNDRJc0I4U1BWcElRTWs3WEJPMkZxaEFnenZlcmE3WDlpOEJYNFJLME5fbWxxaHo0dFZLVUpIZENKdnIxRWF1TQ?oc=5)
+
+---
 
 ### [Schibsted Talks AI: AI-lykke eller AI-angst?](https://news.google.com/rss/articles/CBMiZkFVX3lxTE85aWZyOTM4NnVPN0hlNTd3TmVlZXFoaERFekF6YWxKMXp6NHVvQ0dNNXNUbFUwN09XWmhiU1ExWHRwcFJTNTM0MWxzN05zbWNBUFBsbllGZ0xaZDhZdFVrTnhZbkY1dw?oc=5)
 

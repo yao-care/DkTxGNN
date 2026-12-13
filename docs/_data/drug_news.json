@@ -95,6 +95,30 @@
       "count": 1
     }
   ],
+  "/drugs/fenbendazole/": [
+    {
+      "url": "/news/fenbendazole/",
+      "title": "Nyheder om Fenbendazole",
+      "count": 1
+    },
+    {
+      "url": "/news/urinary-bladder-neoplasm/",
+      "title": "Nyheder om blæresvulst (urinary bladder neoplasm)",
+      "count": 1
+    }
+  ],
+  "/drugs/flubendazole/": [
+    {
+      "url": "/news/flubendazole/",
+      "title": "Nyheder om Flubendazole",
+      "count": 1
+    },
+    {
+      "url": "/news/urinary-bladder-neoplasm/",
+      "title": "Nyheder om blæresvulst (urinary bladder neoplasm)",
+      "count": 1
+    }
+  ],
   "/drugs/glucarpidase/": [
     {
       "url": "/news/glucarpidase/",
@@ -159,12 +183,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Nyheder om Iohexol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/isocarboxazid/": [
@@ -195,12 +219,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Nyheder om Midazolam",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/pegfilgrastim/": [
