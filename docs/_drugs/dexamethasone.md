@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 253
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "dexamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo", "prolapse of lacrimal gland"]
 description: "Dexamethasone: forudsagt ny indikation Alopecia mucinosa (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
@@ -48,7 +48,7 @@ Dexamethason er et syntetisk glukokortikoid med kraftig antiinflammatorisk og im
 | Forudsagt ny indikation | Alopecia mucinosa |
 | TxGNN-forudsigelsesscore | 0.9999 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 19) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 

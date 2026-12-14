@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "ciclesonide"
 predicted_indications: ["atopic eczema", "2-hydroxyethyl methacrylate sensitization", "dermatitis, atopic", "bronchitis", "contact dermatitis"]
-last_modified_at: 2026-11-24
-description: "Ciclesonide: forudsagt ny indikation Atopisk eksem (atopic eczema) (evidensniveau L5). I Danmark, markedsføringstilladelser: 12 (gyldige: 12)"
+last_modified_at: 2026-12-15
+description: "Ciclesonide: forudsagt ny indikation Atopisk eksem (atopic eczema) (evidensniveau L5). I Danmark, markedsføringstilladelser: 13 (gyldige: 13)"
 ---
 
 # Ciclesonide
@@ -48,8 +48,8 @@ Ciclesonide er et inhaleret kortikosteroid, der aktiveres til des-ciclesonide, o
 | Forudsagt ny indikation | Atopisk eksem (atopic eczema) |
 | TxGNN-forudsigelsesscore | 0,9996 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 12 af 12) |
-| Antal markedsføringstilladelser | 12 (gyldige: 12) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 13 af 13) |
+| Antal markedsføringstilladelser | 13 (gyldige: 13) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?
@@ -80,7 +80,7 @@ Der er i øjeblikket ingen relateret litteratur for den forudsagte hovedindikati
 | 28106438820 | Alvesco | inhalationsspray, opløsning | CICLESONID | Gyldig |
 | 28106932823 | Ciclesonide "Glenmark" | inhalationsspray, opløsning | CICLESONID | Gyldig |
 
-Tabellen viser 5 af 12 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 13 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 Dataene indeholder desuden 1 tilladelse til et veterinærlægemiddel (ATC-kode Q eller »Vet.« i navnet), som ikke er medtaget i tabellen eller i antallet ovenfor.
 

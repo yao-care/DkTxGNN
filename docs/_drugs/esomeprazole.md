@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 326
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "esomeprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Esomeprazole: forudsagt ny indikation Duodenal obstruction (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
@@ -52,7 +52,7 @@ Understøttelsen er svag: **0 kliniske forsøg** og **1 generel oversigtsartikel
 | Forudsagt ny indikation | Duodenal obstruction |
 | TxGNN-forudsigelsesscore | 0.9945 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 19) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 
@@ -92,7 +92,7 @@ Der er i øjeblikket ingen relaterede kliniske forsøg registreret for duodenoga
 | 28106523320 | Abigerd | enterotabletter | Esomeprazolmagnesiumdihydrat | Gyldig |
 | 28107425225 | Abigerd | enterotabletter | Esomeprazolmagnesiumdihydrat | Gyldig |
 | 28104468109 | Esomel | enterokapsler, hårde | Esomeprazolmagnesium | Gyldig |
-| 28104468209 | Esomel | enterokapsler, hårde | Esomeprazolmagnesium | Gyldig |
+| 28104297508 | Esomeprazol "1A Farma" | enterotabletter | Esomeprazolmagnesiumdihydrat | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 806
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Tenofovir Alafenamide: forudsagt ny indikation simian immundefektvirus-infektion (evidensniveau L4). Oprindelig indikation: HIV-infektion og AIDS"
 monitor_inn: "tenofovir alafenamide"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -52,8 +52,8 @@ Forudsigelsen støttes af **8 publikationer** (udelukkende prækliniske studier 
 | Forudsagt ny indikation | Simian immundefektvirus-infektion |
 | TxGNN-forudsigelsesscore | 0,9989 |
 | Evidensniveau | L4 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 15 af 15) |
-| Antal markedsføringstilladelser | 15 (gyldige: 15) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 16 af 16) |
+| Antal markedsføringstilladelser | 16 (gyldige: 16) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -103,7 +103,7 @@ Der er på nuværende tidspunkt ingen relaterede kliniske forsøg registreret.
 | 28105774815 | Descovy | filmovertrukne tabletter | EMTRICITABIN, tenofovir alafenamid | Gyldig |
 | 28107325925 | Emtricitabin/Tenofoviralafenamid "Lupin" | filmovertrukne tabletter | EMTRICITABIN, Tenofovir alafenamid succinat | Gyldig |
 
-Tabellen viser 5 af 15 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 16 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 720
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "rilpivirine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-description: "Rilpivirine: forudsagt ny indikation Feline acquired immunodeficiency syndrome (evidensniveau L5). I Danmark, markedsføringstilladelser: 6 (gyldige: 6)"
+description: "Rilpivirine: forudsagt ny indikation Feline acquired immunodeficiency syndrome (evidensniveau L5). I Danmark, markedsføringstilladelser: 7 (gyldige: 7)"
 ---
 
 # Rilpivirine
@@ -49,8 +49,8 @@ TxGNN-modellen forudsiger, at lægemidlet kan have effekt på **felint erhvervet
 | Forudsagt ny indikation | Feline acquired immunodeficiency syndrome |
 | TxGNN-forudsigelsesscore | 0.9997 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 6 af 6) |
-| Antal markedsføringstilladelser | 6 (gyldige: 6) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 7) |
+| Antal markedsføringstilladelser | 7 (gyldige: 7) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?
@@ -81,7 +81,7 @@ Der er på nuværende tidspunkt ingen relaterede kliniske forsøg registreret fo
 | 28104764010 | Eviplera | filmovertrukne tabletter | EMTRICITABIN, Rilpivirinhydrochlorid, TENOFOVIRDISOPROXILFUMARAT | Gyldig |
 | 28105963217 | Juluca | filmovertrukne tabletter | Dolutegravir, Rilpivirinhydrochlorid | Gyldig |
 
-Tabellen viser 5 af 6 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 7 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

@@ -5,7 +5,7 @@ layout: default
 title: Racecadotril
 parent: Kun kendte anvendelser (ingen nye forudsigelser)
 nav_order: 698
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Racecadotril: kendte anvendelser og markedsstatus i Danmark; aktuelt ingen ny kandidatindikation"
 monitor_inn: "Racecadotril"
 predicted_indications: []
@@ -43,8 +43,8 @@ Evidensniveau: **N/A** | Forudsagte indikationer: **0** stk.
 | Punkt | Indhold |
 |------|------|
 | Oprindelig indikation | Ikke registreret i de lokale data |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 4 af 4) |
-| Antal markedsføringstilladelser | 4 (gyldige: 4) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 4) |
+| Antal markedsføringstilladelser | 4 (gyldige: 3) |
 
 ---
 
@@ -57,7 +57,7 @@ Evidensniveau: **N/A** | Forudsagte indikationer: **0** stk.
 | 28104880911 | Hidrasec | granulat til oral suspension | Racecadotril | Gyldig |
 | 28104881011 | Hidrasec | granulat til oral suspension | Racecadotril | Gyldig |
 | 28104881111 | Hidrasec | kapsler, hårde | Racecadotril | Gyldig |
-| 28107187024 | Racecadotril "Rivopharm" | kapsler, hårde | Racecadotril | Gyldig |
+| 28107187024 | Racecadotril "Rivopharm" | kapsler, hårde | Racecadotril | Afregistreret |
 
 Tabellen viser alle 4 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

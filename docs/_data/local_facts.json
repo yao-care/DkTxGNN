@@ -17,8 +17,8 @@
   "drugs_none_current": 17,
   "drugs_without_data": 168,
   "drugs_partial": 0,
-  "items_total": 3620,
-  "items_current": 3574
+  "items_total": 3628,
+  "items_current": 3582
  },
  "reviews": {
   "records": 856,
@@ -80,6 +80,15 @@
    "i": "pleural adenomatoid tumor"
   },
   {
+   "t": "Teriflunomide",
+   "u": "/drugs/teriflunomide/",
+   "l": "N/A",
+   "lt": 19,
+   "lv": 19,
+   "r": 0,
+   "i": ""
+  },
+  {
    "t": "Azithromycin",
    "u": "/drugs/azithromycin/",
    "l": "L5",
@@ -96,15 +105,6 @@
    "lv": 18,
    "r": 0,
    "i": ""
-  },
-  {
-   "t": "Methylprednisolone",
-   "u": "/drugs/methylprednisolone/",
-   "l": "L5",
-   "lt": 18,
-   "lv": 18,
-   "r": 2,
-   "i": "Follikulær mucinose"
   }
  ],
  "no_current": [
