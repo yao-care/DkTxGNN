@@ -15,12 +15,12 @@
     {
       "url": "/news/benzylpenicillin/",
       "title": "Nyheder om Benzylpenicillin",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/canker-sore/",
       "title": "Nyheder om after (canker sore)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/brodalumab/": [
@@ -183,12 +183,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Nyheder om Iohexol",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/isocarboxazid/": [
@@ -219,12 +219,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Nyheder om Midazolam",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/pegfilgrastim/": [

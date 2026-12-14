@@ -1,32 +1,77 @@
 {
-  "generated": "2026-12-13T18:32:47.966610+00:00",
-  "count": 17,
+  "generated": "2026-12-14T05:19:33.495215+00:00",
+  "count": 20,
   "news": [
     {
-      "id": "be49ccd1ea3a",
-      "title": "Mann oppdager blæresvulst etter å ha urinert blod uten smerte.",
-      "published": "2026-12-12T17:01:17+00:00",
+      "id": "0be4d74452a5",
+      "title": "Å bruke idrett som «medisin for sjelen» hjelper elever med å redusere angst.",
+      "published": "2026-12-13T15:01:59+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkJiRnJ2WkIwODdySXh5NEIwUEJ6WnF2SWlva0c1SmR5R2hIeU5GTkQ3MUNWTVN4TFdpSVprY00zbnZ3eXRFY1owX3BQUEpsS3E3T1hqaUt0YjlNNWxfX250NlNwNjRmb2tDeGVlMy1pdHVvVklMN2FJSzJfUVFjMU9HZ0lpalFMemplbWszM2d0NDQxS0NN?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkpsQ2lTYjQtRHpGQUl3Z3VqaUdGQWJBb1RlRnhRSkZkazVsQUN3LXZXYk5sdHVtS2V6QTFHVnU2cE02UkVlOGlqOVk5THJjaGFwRDJnUTNFdTNOWDVOa3J5bzlXREN0SENRYTRMcHVicGM1WWVRZUFQWVBqTHpaZkxHSTBLMTJoZXRNZG9JWFNSMDZ2QlVuMU5n?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "urinary bladder neoplasm",
-          "keyword": "blæresvulst",
+          "name": "anxiety",
+          "keyword": "angst",
           "related_drugs": [
             {
-              "slug": "fenbendazole",
-              "name": "Fenbendazole",
-              "url": "/drugs/fenbendazole/"
-            },
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "977b3e0bfa38",
+      "title": "Kommer den berømte thailandske konditorkjeden After You til Ho Chi Minh-byen snart?",
+      "published": "2026-12-12T09:14:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUVZHeHA0aVEyLXJYM0VDQ0IxU2FhSF9FRmFIZDVDd3dfLVB4UHQ1b0xPNjB2QjZnZ1UwbFkyZFlscVZDaTlMVUdJaWhON0ZrUjhFbXJjdi1RTFktYnZKbWlIcndyX0hjclN4dWJZZFYwYlU4U3ZEX1huVkVSMzl6cUJRTkU5ZUx3eEZaVm9rc3VHVHZZNFpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "canker sore",
+          "keyword": "after",
+          "related_drugs": [
             {
-              "slug": "flubendazole",
-              "name": "Flubendazole",
-              "url": "/drugs/flubendazole/"
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da39046cef39",
+      "title": "DNB Bank ASA - status of share buy-back programme after week 50 2026",
+      "published": "2026-12-11T14:50:00+00:00",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2lpV3JuZTE5Ql9HblJOT0JJMHhQYVk0b0kxeEZnRW5rTnVXbWtxeTJ4bzRYNnRHN3dQUlJpcDR3NTJnRHJUZWwzZEtSZm9HQnNvUUgxT3RuazQwLWdZWXJLX09LTkI4S2I5VldYRHI4THp0bENyMl9GbWVSU0c0ZDR1aVR1dnhaX2JNZDNaSTRwaFZVRnpBYnZSN2Zra2ZnVkREaDZtbTUyRk1YN28wZmlBQlUxb3pqaS01bjljUVRpM2hXeXQ2dXNYSHhqclZyUWQ1VnJZSHJwMmpMd0hOc014aEtUbEJ2eE5vdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "canker sore",
+          "keyword": "after",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
             }
           ]
         }
@@ -52,6 +97,36 @@
               "slug": "iohexol",
               "name": "Iohexol",
               "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be49ccd1ea3a",
+      "title": "Mann oppdager blæresvulst etter å ha urinert blod uten smerte.",
+      "published": "2026-12-12T17:01:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkJiRnJ2WkIwODdySXh5NEIwUEJ6WnF2SWlva0c1SmR5R2hIeU5GTkQ3MUNWTVN4TFdpSVprY00zbnZ3eXRFY1owX3BQUEpsS3E3T1hqaUt0YjlNNWxfX250NlNwNjRmb2tDeGVlMy1pdHVvVklMN2FJSzJfUVFjMU9HZ0lpalFMemplbWszM2d0NDQxS0NN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary bladder neoplasm",
+          "keyword": "blæresvulst",
+          "related_drugs": [
+            {
+              "slug": "fenbendazole",
+              "name": "Fenbendazole",
+              "url": "/drugs/fenbendazole/"
+            },
+            {
+              "slug": "flubendazole",
+              "name": "Flubendazole",
+              "url": "/drugs/flubendazole/"
             }
           ]
         }

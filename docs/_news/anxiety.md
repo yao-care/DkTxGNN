@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om angst (anxiety)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om angst (anxiety). 3 artikler, 2 relaterede lægemidler."
+description: "Sundhedsnyheder om angst (anxiety). 4 artikler, 2 relaterede lægemidler."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Nyheder om angst (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om angst (anxiety)?">
-<strong>angst (anxiety)</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 2 relaterede lægemidler.
+<strong>angst (anxiety)</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 2 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Denne side samler de seneste sundhedsnyheder om “angst” og viser særskilt d
 </ul>
 </div>
 
-## Relaterede nyheder (3)
+## Relaterede nyheder (4)
+
+### [Å bruke idrett som «medisin for sjelen» hjelper elever med å redusere angst.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkpsQ2lTYjQtRHpGQUl3Z3VqaUdGQWJBb1RlRnhRSkZkazVsQUN3LXZXYk5sdHVtS2V6QTFHVnU2cE02UkVlOGlqOVk5THJjaGFwRDJnUTNFdTNOWDVOa3J5bzlXREN0SENRYTRMcHVicGM1WWVRZUFQWVBqTHpaZkxHSTBLMTJoZXRNZG9JWFNSMDZ2QlVuMU5n?oc=5)
+
+2026-12-13
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkpsQ2lTYjQtRHpGQUl3Z3VqaUdGQWJBb1RlRnhRSkZkazVsQUN3LXZXYk5sdHVtS2V6QTFHVnU2cE02UkVlOGlqOVk5THJjaGFwRDJnUTNFdTNOWDVOa3J5bzlXREN0SENRYTRMcHVicGM1WWVRZUFQWVBqTHpaZkxHSTBLMTJoZXRNZG9JWFNSMDZ2QlVuMU5n?oc=5)
+
+---
 
 ### [Fra sosial angst på Vea til internasjonale ungdomsprosjekter: – Jeg må klype meg selv i armen](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWlXQ1FlNUdvSVQ2Z1hwVk43TzE3djdLYVlPRFNiZEUyZ1ctejhqUW5za2J0TFozb0JsRC1yY1pJcDA0bkpWb3JuY1JseHd3YWVSZWp2a0kzU2E1SkVheXFiRll5c205TDdWTjhXcDRYa3B6REttWXg5empaUkpGR1V4ckliVTBOTDVSNDRJc0I4U1BWcElRTWs3WEJPMkZxaEFnenZlcmE3WDlpOEJYNFJLME5fbWxxaHo0dFZLVUpIZENKdnIxRWF1TQ?oc=5)
 
