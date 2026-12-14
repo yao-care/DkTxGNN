@@ -1,369 +1,148 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-14T05:18:44.956036+00:00",
-  "count": 23,
+  "fetched_at": "2026-12-14T08:19:34.616510+00:00",
+  "count": 6,
   "queries": [
-    "Ureter-tuberkulose",
-    "Urinblærekarcinom",
-    "Urinvejsinfektion",
-    "Uroligt bensyndrom",
-    "Urotelcarcinom i urethra prostatica",
-    "Variabelt proteasefølsom prionopati",
-    "Vulvær inverteret follikulær keratose",
-    "WHIM-syndrom",
-    "Wernicke-Korsakoffs syndrom",
-    "Wernickes encefalopati",
-    "Wildervancks syndrom",
-    "X-bundet ichthyosis uden steroidsulfatase-mangel",
-    "X-bundet iktyose",
-    "abdominal graviditet",
-    "abstinensdelirium",
-    "acne keloidalis",
-    "acne vulgaris",
-    "adenosarkom",
-    "adenosindeaminase-mangel",
-    "afhængig personlighedsforstyrrelse",
-    "afhængighed",
-    "after",
-    "aggressiv systemisk mastocytose",
-    "aklorhydri",
-    "akne",
-    "aksial spondylometafyseal dysplasi",
-    "akut cor pulmonale",
-    "akut monocytleukæmi",
-    "akut myeloid leukæmi",
-    "akut uratnefropati",
-    "alderdomsvorter",
-    "aldersbetinget grå stær",
-    "allergisk astma",
-    "allergisk chok",
-    "allergisk nældefeber",
-    "allergisk urticaria",
-    "allergisk øjenbetændelse",
-    "almindelig forkølelse",
-    "amyotrofisk lateral sklerose",
-    "amøbedysenteri",
-    "amøbedysenteri infektion",
-    "anafylaktisk chok",
-    "analatresi",
-    "analpolyp",
-    "aneurisme i hjernen",
-    "angiodysplasi",
-    "angiolipom",
-    "angioødem",
-    "angst",
-    "angstfobi",
-    "angsttilstand",
-    "ankyloserende spondylitis",
-    "ansigtsneuralgi",
-    "anstrengelsesudløst anafylaksi",
-    "antisyntetasesyndrom",
-    "anxiety disorder",
-    "apopleksi",
-    "aregenerativ anæmi",
-    "arthritis",
-    "artrose"
+    "for højt stofskifte",
+    "for tidlig overgangsalder",
+    "fordøjelsesbesvær",
+    "forhøjet blodtryk i lungerne",
+    "forhøjet plasmazink",
+    "forhøjet stofskifte",
+    "forkalkning af kranspulsårerne",
+    "forkølelse",
+    "forsnævrede kranspulsårer",
+    "forsnævring af kranspulsårerne",
+    "forsnævring af luftrøret",
+    "forstørret prostata",
+    "fortykket hjertemuskel",
+    "funktionelle bevægelsesforstyrrelser",
+    "galaktosæmi",
+    "galdegangskræft",
+    "galdereflux",
+    "galdevejskræft",
+    "glaslegemeafløsning",
+    "glaslegemeløsning",
+    "glossodyni",
+    "glykogenoplagringssygdom",
+    "glykogenose",
+    "godartet binyretumor",
+    "godartet prostataforstørrelse",
+    "graviditet uden for livmoderen",
+    "graviditetsassocieret osteoporose",
+    "grenblok",
+    "grøn stær",
+    "gule stafylokokker",
+    "haleben smerter",
+    "halsbetændelse",
+    "hantavirus",
+    "helvedesild i øjet",
+    "hepatisk infarkt",
+    "hepatitis A",
+    "hepatitis B",
+    "hepatitis B-virusinfektion",
+    "hepatitis C",
+    "hepatitis E",
+    "hepatopulmonalt syndrom",
+    "herpes zoster ophthalmicus",
+    "hjerneaneurisme",
+    "hjerneinfarkt",
+    "hjernestammeblødning",
+    "hjerteinsufficiens",
+    "hjertekarsygdom",
+    "hjerteklapbetændelse",
+    "hjerteklapsygdom",
+    "hjertekrampe",
+    "hjertemuskelsygdom",
+    "hjertesvigt",
+    "hoved og halskræft",
+    "hoved-halskræft",
+    "hovedpinesygdom",
+    "hudlymfom",
+    "hul i hjerteskillevæggen",
+    "hul i hjertet",
+    "hundebændelorm",
+    "hvide fingre"
   ],
-  "failed": 2,
+  "failed": 3,
   "news": [
     {
-      "id": "977b3e0bfa38",
-      "title": "Kommer den berømte thailandske konditorkjeden After You til Ho Chi Minh-byen snart? - Vietnam.vn",
-      "published": "2026-12-12T09:14:32+00:00",
-      "summary": "Kommer den berømte thailandske konditorkjeden After You til Ho Chi Minh-byen snart?&nbsp;&nbsp;Vietnam.vn",
+      "id": "26a2eaaef47e",
+      "title": "To likeverdige akuttsykehus krever to roboter - Helgelands Blad",
+      "published": "2026-12-14T08:09:57+00:00",
+      "summary": "To likeverdige akuttsykehus krever to roboter&nbsp;&nbsp;Helgelands Blad",
+      "sources": [
+        {
+          "name": "Helgelands Blad",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ3FULVI2cHhqdzJCcnVLX05Da19JVGNJMkZDQ21saElQUGkyWXc4SFlnUVY3SWllRFR0SHZFNTM0LUtJWFFtM2o3SE85akRSM2pCMHZPMmhrSjZEbWZVanZBbzFuSXplTzZ5VWthNG1qbWx6WTc5RnpCcGJaRFhxLVdIOXBrdFF5?oc=5"
+        }
+      ],
+      "query": "forstørret prostata"
+    },
+    {
+      "id": "cbb7bf4aee68",
+      "title": "«Det har vært tre tøffe år» - VG",
+      "published": "2026-12-13T19:26:50+00:00",
+      "summary": "«Det har vært tre tøffe år»&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRG9BMGZqTXNRSVhvOUlLQmNLWVFWWmc5N1RZSE1PZWMzQ2xyOTRFbEdUNGNSZFFiRGxEZUtlN0VUV2J3bU1ONXRLeEhreXFqUmEwT3Bzc0hKd0FPcFJ0MkRNcmgyVlBFMzBCOUVBRzZ1R2R6QzdISkwxQzkyd0ZhTlpJQVlGaDQ?oc=5"
+        }
+      ],
+      "query": "gule stafylokokker"
+    },
+    {
+      "id": "a14dd0942e4b",
+      "title": "På denne lista topper Patrick Berg både Jude Bellingham, Harry Kane og Antonio Nusa - Avisa Nordland",
+      "published": "2026-12-13T07:07:05+00:00",
+      "summary": "På denne lista topper Patrick Berg både Jude Bellingham, Harry Kane og Antonio Nusa&nbsp;&nbsp;Avisa Nordland",
+      "sources": [
+        {
+          "name": "Avisa Nordland",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVjBpVWM0MU1CSFd4RVAybVppLWtGTjlLRzlvZlRFdHNHSXZKc0g3bnlZQjE1Q1dmYWhDVlZzQ3duVmotUzhaZGJpVmozUmtmN2F5WnYybDU2a0ZDcEJmQktBZHkxWmxfelNkYnpVaGJwZEtBTGM4aXhkaGNweGdtQ0RTSEFYVElzZ0NmclROd2kxd2NVUlU1bEhyZ1ZXTzV6WXMtQm5pbm4wZzA1RDM2ZWIzTQ?oc=5"
+        }
+      ],
+      "query": "hantavirus"
+    },
+    {
+      "id": "0b2fb13cad9f",
+      "title": "Hvilke emner vil globale internettbrukere være mest interessert i i 2026? - Vietnam.vn",
+      "published": "2026-12-11T22:57:42+00:00",
+      "summary": "Hvilke emner vil globale internettbrukere være mest interessert i i 2026?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUVZHeHA0aVEyLXJYM0VDQ0IxU2FhSF9FRmFIZDVDd3dfLVB4UHQ1b0xPNjB2QjZnZ1UwbFkyZFlscVZDaTlMVUdJaWhON0ZrUjhFbXJjdi1RTFktYnZKbWlIcndyX0hjclN4dWJZZFYwYlU4U3ZEX1huVkVSMzl6cUJRTkU5ZUx3eEZaVm9rc3VHVHZZNFpn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMS00b0lib0FWRXZGRkU4UzFiUy1KSjlyakI3U2x2SnFYaVNEWlFRWC10N2l3SFhNVnJqc0lDa3hOd0FnSVVDNFVSZTMwZ0RpR2NEeXJidW14M1RBUkdVTjU4WmdlM0wxTmpqSE95LTNBaE5oQ19xU0pNOVBHT2M0cU9HYVJReXRDRjl1bFN3c0xUSGd3OGJFOFNB?oc=5"
         }
       ],
-      "query": "after"
+      "query": "hantavirus"
     },
     {
-      "id": "e3aaf0f13923",
-      "title": "Evolution AB (publ) to continue share repurchases indefinitely - Finansavisen",
-      "published": "2026-12-11T15:25:00+00:00",
-      "summary": "Evolution AB (publ) to continue share repurchases indefinitely&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOF9LeEdXVTVZOEtob3dFR0dPRUMtbDBpaUY3MXRleTByZkpIcHhRbUdIbFUyQU9lTkRnU2ZiWm9FVU1fMFVSY0lOdEwxTzJHVDYxNEFzSTJMdUQtZ2lwMWZSSUgtS0ZaT0hvdDFYN25BYkN3TlJ6aFdQT1pnY3NEaE5SbWd1SXhmM2lpeTY0enBtZ3N4OHRDTzlPN1NpMDFZUmRQQ2h0RDZVZEVSRUIzNGgxdThEVTBmbVdCeUJXYUNoZUp2bGQ3RnJQdzhOQV9qUThid1JrLXA2d2puaVdET2RmdUE?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "da39046cef39",
-      "title": "DNB Bank ASA - status of share buy-back programme after week 50 2026 - Finansavisen",
-      "published": "2026-12-11T14:50:00+00:00",
-      "summary": "DNB Bank ASA - status of share buy-back programme after week 50 2026&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2lpV3JuZTE5Ql9HblJOT0JJMHhQYVk0b0kxeEZnRW5rTnVXbWtxeTJ4bzRYNnRHN3dQUlJpcDR3NTJnRHJUZWwzZEtSZm9HQnNvUUgxT3RuazQwLWdZWXJLX09LTkI4S2I5VldYRHI4THp0bENyMl9GbWVSU0c0ZDR1aVR1dnhaX2JNZDNaSTRwaFZVRnpBYnZSN2Zra2ZnVkREaDZtbTUyRk1YN28wZmlBQlUxb3pqaS01bjljUVRpM2hXeXQ2dXNYSHhqclZyUWQ1VnJZSHJwMmpMd0hOc014aEtUbEJ2eE5vdw?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "b4c4c898f7b9",
-      "title": "SpareBank 1 SMN - Mandatory notification of trade - Finansavisen",
-      "published": "2026-12-11T09:55:01+00:00",
-      "summary": "SpareBank 1 SMN - Mandatory notification of trade&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWlJSXFFekQ0ejJNdzhoelBaUWFkWXNITGpkX2dOODRXczlfSjVPZW4tVjFGdG4tMTdnTl9zWFpyTjRUU3llWXE0VHlNbFR1OHJueXBvY1prRDlMVHVlSnJsUzhTS2VncFVyX3VZODNsZWMza3UwZDFxZlJRZjhETzZVTldMUnFRU3FCZVdQdmhYWDhsZDBuZHljN3FEYmJmNXFEcnEyTjd1RU9wVW5NTFZqWXZzeXd6d2g2eklrYUhuY0Vyd1RMeFpKa0plX3B3bHVn?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "9746673ceff5",
-      "title": "SpareBank 1 SMN: Mandatory notification of trade - Savings programme - Finansavisen",
-      "published": "2026-12-09T07:00:00+00:00",
-      "summary": "SpareBank 1 SMN: Mandatory notification of trade - Savings programme&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUks2cmVJS19ZbHd1WEg0dzFwZVNERUtFOVJsa0hXZFl5V3lPbzZ6STQwZlRZMXhRV0VHZmR1SGt2LU93elFRZnFjZTdLcDdmMzU2R184ZU1fMjhtTm9LYlNrLUc0R0RTdlE3dF8wY3NzSkhNaWRzd0JFNjh1U25uUUZXbVJZMUVVWV9objJnTzZrZ2dTbm8wV29ERHNrWDFjVVRJa0JSdkNybUc0dElXWUpzX0p1MzJWX05HVnp4N1FoWXduOFJmN1B3cGZtUkhUc0t6N0pQSURHQWt2TEFtU1R6TlhaWW5KNHdV?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "4955278e15ba",
-      "title": "Saab signs contract for continued live training support with U.S. Marine Corps - Finansavisen",
-      "published": "2026-12-08T18:30:00+00:00",
-      "summary": "Saab signs contract for continued live training support with U.S. Marine Corps&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWW1FUFF2Y0o5VkdhMGpyak5XWk43bC1kQWlTZTlzcl9hRDFpZ214V0ptUTlaaEZPT29tSDhGNXFNQnpTakMyWk1QN1llcktHZXNheGhIVFBhVXE1Y1REYjVBWmxhcFFOVjk4R1NOdGtqMndNOThQNk81b1ZaTEtoS3V6MlE4TWhicldTTkFESDIzRUVOX3F3dFF5MXpoQzVfTEdpeWFjTlZ5RU1Mbk03ZTJZaVFULXlNanlyVENvdVgyQWVaUGdHaTlDOGdZWmxGLUtMQXRHMVhZVXdSSjBJWmtsUEw0ei1hMnFjRnhPTWsyc0JpOHU0bXlsLWE0WkE?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "d8696a774175",
-      "title": "«Odysseen» dominerer listen over nominasjoner til Golden Globe-prisen i 2027. - Vietnam.vn",
-      "published": "2026-12-08T08:48:14+00:00",
-      "summary": "«Odysseen» dominerer listen over nominasjoner til Golden Globe-prisen i 2027.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeXByalFwSEUtRVVPdlJ1Ui0tSjdZRXVEYnZOaG4taUtQUnpzbXplVXYzVXViVzN2bDlwVWFWWlRoNUlfY3FlU3cyVHdCd2Q2TnRtZnQ0VkcwQW4yUXJBQlRhekd5NTFMSk0wRENHOG5veUs5RFpSc3FVQmM4UFFMNUEzMXU4eVpzbTU5WQ?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "610c61eb67e1",
-      "title": "Collaboration with politicians who have Nazi sympathies - EM24 Europmedia",
-      "published": "2026-12-08T08:00:00+00:00",
-      "summary": "Collaboration with politicians who have Nazi sympathies&nbsp;&nbsp;EM24 Europmedia",
-      "sources": [
-        {
-          "name": "EM24 Europmedia",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pYVc0ZkZVallPTXE5aHhpRFZrcEZxLU9BMFVDWGFaRDRfVTBVSGxZUFFfa0phRWF1QlJ0MURkT0VHZ01fbVcwS3VLQXd1SFNJeGRhc1J2cUJfLXlfckVGREM1aXNScTlreWpxbGROd0VFbUlBajBPNGJvYV8?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "07f2eed893e7",
-      "title": "Animal Farm (Original tale) - TV 2 Play",
-      "published": "2026-12-07T09:11:43+00:00",
-      "summary": "Animal Farm (Original tale)&nbsp;&nbsp;TV 2 Play",
-      "sources": [
-        {
-          "name": "TV 2 Play",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MY1A4RzlGN05kY0ljZ0kwcDRKY3JoVEdEWVgzUmFnX0pBYUpaVDZiZkloeG9POGFVOGdMWmNXcExhVDV1aWgzRXRPRDZ6ZXRyMlNieXFPX1Ata25RNks4UktkTkMyT0YwOTd3?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "4ec7311e90bc",
-      "title": "ABG: ABGSC appoints Solveig Walmann as CFO - Finansavisen",
-      "published": "2026-12-07T07:00:10+00:00",
-      "summary": "ABG: ABGSC appoints Solveig Walmann as CFO&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFdod1B2T1ZMeGMwV29ncDE1MlR1VlJfbmpOMFh5dndiUGxNY2pKbnVWZ2JsRGYzeVFyQWhwcXB2QjgzT0lGX2NtZlVETU55dzNBeldIdTBtU1ZraV9WblhGUDVtT05uVGYwYUZGbkVZUVZNSHVwTHRsdDdwUklnSXlNX0dyRVZYNHBHM2NCM2dtVGplRE1hSnktWkItRktNMnFVb3ZGSkd3akpBZ3B1U05QRFZMTkpnQ0Jod2h0STNiUEpjZGRscXk1Zw?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "4d8ed504f493",
-      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap - Nettavisen",
-      "published": "2026-12-11T04:39:46+00:00",
-      "summary": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZmZ2QyX2F0dmJpbE13OGplV1FFTHpvMEJxQ3VadG5mMlFlR21uZzU3LXFuVzVONExvbWRTbkVCcU1XSG43RHV3VGZuZXgzSzFBYlpMb0o5NFFFWVVmXzVqMmZYanIwNW9FZmFBRWhNbFFaZFRvU3paaDBLUklpZkdFZnYyaWVwVGFVQ0ZFQnVodWRXNXRNZjIzNUlfSndUNThZMFNEdTRkQk1xRy1Pb2xnaw?oc=5"
-        }
-      ],
-      "query": "akne"
-    },
-    {
-      "id": "3baf574b54a8",
-      "title": "Snakker ut om sjukdommen: – Gikk ut uten noe håp - rbnett.no",
-      "published": "2026-12-09T19:58:51+00:00",
-      "summary": "Snakker ut om sjukdommen: – Gikk ut uten noe håp&nbsp;&nbsp;rbnett.no",
-      "sources": [
-        {
-          "name": "rbnett.no",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUklEMVVidExkVF9oWWFmeVlIWkZJRk1xRFNZRFc3Vnlxdk1FTHpqVG5tcmN2aXNZazR0azRmcTJNOUpTSWZsQnNneEdlZTFyU1d3bjJKaTZ4SEFzWFZyZzE0VDg3RU51ZFpSbzhVR0RtMWdacGlPcUNDY1RFUHROaUFZV01ENFJWNDlva05FcmdvcmczeURxZTdKUHFzUUlmamVmRWs3Z1ZydnZXTzRV?oc=5"
-        }
-      ],
-      "query": "amyotrofisk lateral sklerose"
-    },
-    {
-      "id": "8d3e5e2c55d3",
-      "title": "Hvordan påvirker negativ informasjon din mentale helse? - Vietnam.vn",
-      "published": "2026-12-14T00:04:45+00:00",
-      "summary": "Hvordan påvirker negativ informasjon din mentale helse?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ3R6TjNURGJtTnFwNWhrVU4taDlRd2w3cVl3d2ZLRHVBaFEtbDJZLUFiSTByNDZyTDA4Z1NjZWdtZXVTd3VtWVRxM2R6WTRHRERuQXBPOFlXdnMxQ0s3TW8ydkRGUXJ0TGFPYURjUElfWnB2ZGpNSWRKbmtWV0lnVHlfTUNSQkdIZEpydUYzcHFRcUlKSFdiRA?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "b7b217a477ee",
-      "title": "Opptaksprøve til videregående skole for 10. trinn i skoleåret 2027–2028: Målet er å redusere presset og sikre omfattende utdanningskvalitet. - Vietnam.vn",
-      "published": "2026-12-13T23:52:47+00:00",
-      "summary": "Opptaksprøve til videregående skole for 10. trinn i skoleåret 2027–2028: Målet er å redusere presset og sikre omfattende utdanningskvalitet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjlhMEtjeDZQU1A1VkRjaDR6dUY3WFhIdUF6QTJyLUplbjBmN3k4UGFRZTh2UmpOSm0tSV9Vdnh6YWlIUDRyRDdnY1pSSzRGdXpmVi1LQzNybC1fZWVGSkNJWHhYOWgtSV9yUWdfNFB0RGdEaDNJZmFXU1VJcnBYaU1mR0V6cTBhRmZCTHd1TGl6cGZjV2JDdHVrS1dZUW52LVh0dHRLaG1MeWpDRDgweFdVWXVpSFNQdVRTeE9uLTBkOFMtZWhDT21kLVNtZw?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "0be4d74452a5",
-      "title": "Å bruke idrett som «medisin for sjelen» hjelper elever med å redusere angst. - Vietnam.vn",
-      "published": "2026-12-13T15:01:59+00:00",
-      "summary": "Å bruke idrett som «medisin for sjelen» hjelper elever med å redusere angst.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkpsQ2lTYjQtRHpGQUl3Z3VqaUdGQWJBb1RlRnhRSkZkazVsQUN3LXZXYk5sdHVtS2V6QTFHVnU2cE02UkVlOGlqOVk5THJjaGFwRDJnUTNFdTNOWDVOa3J5bzlXREN0SENRYTRMcHVicGM1WWVRZUFQWVBqTHpaZkxHSTBLMTJoZXRNZG9JWFNSMDZ2QlVuMU5n?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "1a7b6f504eed",
-      "title": "Tysk barnefamilie håper på en ny start i Mosjøen: – Vi ønsker å bli en del av lokalsamfunnet - Helgelendingen",
-      "published": "2026-12-13T04:00:00+00:00",
-      "summary": "Tysk barnefamilie håper på en ny start i Mosjøen: – Vi ønsker å bli en del av lokalsamfunnet&nbsp;&nbsp;Helgelendingen",
-      "sources": [
-        {
-          "name": "Helgelendingen",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONld2cnAyUjVBMElxQjdET2w0OXNKelRJa2JrWE95Mk03WTNIeW93V0VQZ2pKNWpzMkdRb2dSbnNpc0QtZ3JaQVpTeWJYcTJyckVkSTEzdEdtSDJGOXhHWEFGUFVabjR1WlpOUUhkZ0dNOWJyMFdTa0VWQXNRNzgtMVRhc0oycTlUMmQ4dl90cjE4XzctelluQXFRWUEzck54OEdscXFuVWMzSmVSUGVyWnNIZFR4MXZlWVliSzB2ZVY?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "127067a8c9fc",
-      "title": "Synne er TV-aktuell: – Oppdaget at jeg bar på mer skam enn jeg trodde - itromso.no",
-      "published": "2026-12-12T20:58:43+00:00",
-      "summary": "Synne er TV-aktuell: – Oppdaget at jeg bar på mer skam enn jeg trodde&nbsp;&nbsp;itromso.no",
-      "sources": [
-        {
-          "name": "itromso.no",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS3pvTS0xMEV0WU9Iemo2TjlUMFA1SzIwMHRfQ3NlZUlKaHFta0xyaDdBUjg4enBQQmwzUUplVkZ2OWJNZTFvWlVQb0kxY2tjbzE3ZFZhbWtteHZFcDNEcXl4YlV2c1NEb0J4ck5xblFSMGJNVEcyaTNUOE1SMURGSUItOG9JOFhCbVVPTzJLUGhDOTVvZHBySFduNGhLWGZrRFFuTWFMci11T2c?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "5ff2aed13f45",
-      "title": "Natasha (30) skal snakke om diagnosen - adressa.no",
-      "published": "2026-12-11T17:06:40+00:00",
-      "summary": "Natasha (30) skal snakke om diagnosen&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1U5OERNZ0ZYZTNLOElyYWItZDlSTjNya2pMb3hmc0xyOG05elhRUmdVd1RPQnhQd1hTVDFvQzIyTS1HM0ZTdDB0M3BMMXZaYTVQc1NFUzBlT2UwNGFZUnBWZ2F1Xy1pTm1QRDV2el9qOGpHLXB6RHRPY3JYTFZUNg?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "2c2daab48fca",
-      "title": "Fra sosial angst på Vea til internasjonale ungdomsprosjekter: – Jeg må klype meg selv i armen - Karmøynytt",
-      "published": "2026-12-11T07:00:00+00:00",
-      "summary": "Fra sosial angst på Vea til internasjonale ungdomsprosjekter: – Jeg må klype meg selv i armen&nbsp;&nbsp;Karmøynytt",
-      "sources": [
-        {
-          "name": "Karmøynytt",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYWlXQ1FlNUdvSVQ2Z1hwVk43TzE3djdLYVlPRFNiZEUyZ1ctejhqUW5za2J0TFozb0JsRC1yY1pJcDA0bkpWb3JuY1JseHd3YWVSZWp2a0kzU2E1SkVheXFiRll5c205TDdWTjhXcDRYa3B6REttWXg5empaUkpGR1V4ckliVTBOTDVSNDRJc0I4U1BWcElRTWs3WEJPMkZxaEFnenZlcmE3WDlpOEJYNFJLME5fbWxxaHo0dFZLVUpIZENKdnIxRWF1TQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "fc439dacc782",
-      "title": "Utsagnet «Hvis du drar tilbake til Vietnam for Tet og skylder noen hundre tusen dong i skatt, vil du bli arrestert på flyplassen» er feil. - Vietnam.vn",
-      "published": "2026-12-10T17:54:47+00:00",
-      "summary": "Utsagnet «Hvis du drar tilbake til Vietnam for Tet og skylder noen hundre tusen dong i skatt, vil du bli arrestert på flyplassen» er feil.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkJYc2Z3LV9FVWlrcHA1SXZxYlJoUVNTaVV5aU90Sml1clp1WGpDNHVMdF9xZGlTdmdwVE1MbVFwUlFKTmlUQWVNZGpJQldPRnZDX1dMY1hfMDZoXzJoLV9ZQkRERXpIMHVkb3BXZFE3T2tJQkl4WUVmcmFOU09tQzBxZ2RtMTZwWlRNOXNnSmRqYnNEenVVRWhKdnkzMFNITm1HRXpzYw?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "9017503c265b",
-      "title": "(+) Folk som spiser mye fisk, har mindre depresjon - Psykologisk.no",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": "(+) Folk som spiser mye fisk, har mindre depresjon&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlZjVjhTM2JaMGpkNFBEZFNSNmt5WnVzSDFrQkpzTlZBYmdpcDU0ZTduQWtWSTFtT3pTY0twZ3hsSFNnSTJvOGlLR1otN2tLM3JCTTg4bEctems5bzF6RWZqTTNFbXRpUzJWVTJKVDl2cG5Db2dSWWZabHhMdHZvVlh5bWVJR091V2VxVFRodUU?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "8eda0a13d5e4",
-      "title": "Klar med ny sesong av «Tabu» - Kampanje",
-      "published": "2026-12-10T06:19:08+00:00",
-      "summary": "Klar med ny sesong av «Tabu»&nbsp;&nbsp;Kampanje",
+      "id": "1293e5f1c6ef",
+      "title": "Dette er årets søketrender på Google - Kampanje",
+      "published": "2026-12-09T06:18:52+00:00",
+      "summary": "Dette er årets søketrender på Google&nbsp;&nbsp;Kampanje",
       "sources": [
         {
           "name": "Kampanje",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83NVZYd1hMMlRJbXc3Q29IdThibHBnTFkwa3RoZk9sZzM2b2d1eHpXRW5hZGh6WWxzN3hCTGZvQ0F5VTByMXJ0elI3cTluTVJFQ1MzSXFCeFNHT3Zic3hUdmdidEVHVHhlY3BKMXFnWW1Ydzdu?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa19sU1lOUXBoT1dPV0NzLXBxTktma3dzLWsxZW9pTWx0SEt0aW9FV0pzMHN2YUtZR1k1WHhHS1JtbGpGYmwyWTJ4SEl2Y2JjeVBGZ0hhNVphTzNZY0RfbTRhS0NkdC04OEltTEVNRDBCR1VWbG1BdkszT2tjN1Axa25n?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "hantavirus"
     },
     {
-      "id": "d4e8d3b0d775",
-      "title": "Asymptomatiske funn ved MR av skulderen - NHI.no",
-      "published": "2026-12-07T10:05:20+00:00",
-      "summary": "Asymptomatiske funn ved MR av skulderen&nbsp;&nbsp;NHI.no",
+      "id": "372a1f34a9f8",
+      "title": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-11T15:35:59+00:00",
+      "summary": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZnNabnZXR2RUTXlJZ2p5OGN2cmNrc2J1NjJsQWtmMDVNUE53LS1IdE9JRk9uZXZqMFNiLXRRN3IydU5JQVBkQWRfeksxdjZXYk9zMUJ3R1JJaG0za0RsdUFMUnpwemlnMTlUcW1pSmdWNzZHNkZBT2RXbW5lRmF1QzQ0WlFMZ1BpbkpjU1RVaS1peFk?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dUeHNfY25adzFjUUR4SF9lQWg3X1VKbGlSZ1dIZk00XzFSM2pmbTB4ak9vQXQ1WVJGZFA2RmZvRXZ1cl9hOUhkRjRnUi0yV2labmh1Wm9vVVlUeEp2NWV1Nkg0ZmJpbjRWRW4wbXYtdjJoMlI1M0gwSGo2bmcwdkRKR2FyaFFmbHJjaXg3YTltZw?oc=5"
         }
       ],
-      "query": "artrose"
+      "query": "hepatitis B"
     }
   ]
 }
