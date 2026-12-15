@@ -1,96 +1,109 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-15T02:36:45.398111+00:00",
-  "count": 9,
+  "fetched_at": "2026-12-15T05:43:57.749165+00:00",
+  "count": 5,
   "queries": [
-    "mononucleose",
-    "mononukleose",
-    "multifokal choroiditis",
-    "multipelt myelom",
-    "mundsvamp",
-    "mundsår",
-    "musefeber",
-    "muskelinvasiv blærekræft",
-    "mycetom",
-    "myelomatose",
-    "myofasciel smerte",
-    "myokardieiskæmi",
-    "mælk-alkali-syndrom",
-    "narcissisme",
-    "narcissistisk personlighedsforstyrrelse",
-    "nefrogen diabetes insipidus",
-    "nefrolitiasis",
-    "nefrotisk syndrom",
-    "neovaskulært glaukom",
-    "nephropathia epidemica",
-    "nervesmerter",
-    "neuroblastom",
-    "neurose",
-    "nikotinafhængig",
-    "nikotinafhængighed",
-    "nokardiose",
-    "nonseminom",
-    "normal brystlignende subtype af brystkarcinom",
-    "nukleær katarakt",
-    "nyreaplasi",
-    "nyrebækkenbetændelse",
-    "nyrebækkenkræft",
-    "nyrecancer",
-    "nyrecellecarcinom",
-    "nyresten",
-    "næsehulesygdom",
-    "næsekatar",
-    "obsessiv-kompulsiv lidelse",
-    "obstruktiv gulsot",
-    "okulær rosacea",
-    "opticusneuritis",
-    "orbitacellulitis",
-    "ortostatisk tremor",
-    "osteitis deformans",
-    "osteoartrose",
-    "osteoradionekrose",
-    "overfladisk blærekræft",
-    "panic disorder",
-    "pankreatitis",
-    "papillitis",
-    "papillær konjunktivitis",
-    "parameningeal embryonal rhabdomyosarkom",
-    "paranoid personlighedsforstyrrelse",
-    "paratyfus",
-    "paroksysmal natlig hæmoglobinuri",
-    "perforeret mavesår",
-    "perikoronitis",
-    "periodisk paralyse",
-    "pityriasis lichenoides et varioliformis acuta",
-    "pladecellekræft"
+    "svær præeklampsi",
+    "svømmeøre",
+    "syg sinus syndrom",
+    "synsnervebetændelse",
+    "sår i spiserøret",
+    "tandkødsbetændelse",
+    "tandkødsretraktion",
+    "tarmobstruktion",
+    "tarmslyng",
+    "telogent effluvium",
+    "testotoksikose",
+    "thyroideahormonresistens",
+    "tilbagetrukket tandkød",
+    "torveskræk",
+    "trakealstenose",
+    "transversel myelitis",
+    "traumatisk glaukom",
+    "trigeminale autonome hovedpiner",
+    "trigeminusneuralgi",
+    "trigeminusschwannom",
+    "triggerpunkter",
+    "trombocytopeni",
+    "trombocytopeni på grund af immundestruktion",
+    "trombocytopenisk purpura",
+    "trombofili",
+    "trombotisk sygdom",
+    "trombotisk trombocytopenisk purpura",
+    "tropisk malaria",
+    "tvangslidelse",
+    "tvangstanker",
+    "tyfoidfeber",
+    "tyfus",
+    "tyføs feber",
+    "tørre øjne",
+    "tørøjesyndrom",
+    "udeblevet menstruation",
+    "ulcerøs proktosigmoiditis",
+    "ulcus",
+    "ulmende myelomatose",
+    "underlivsbetændelse",
+    "ureaplasma",
+    "urinblærekræft",
+    "urinsyregigt",
+    "uro i benene",
+    "urogenital schistosomiasis",
+    "urogenital tuberkulose",
+    "urotelialt karcinom",
+    "urotelkræft",
+    "uterint ligament-adenokarcinom",
+    "vaginal atrofi",
+    "vaginal svampeinfektion",
+    "varicella",
+    "varicer",
+    "varulvesyndrom",
+    "vasospastisk angina",
+    "veno-okklusiv leversygdom",
+    "ventrikelseptumdefekt",
+    "venøs tromboemboli",
+    "vibrio",
+    "vibrioinfektion"
   ],
-  "failed": 3,
+  "failed": 0,
   "news": [
     {
-      "id": "92e52a783baa",
-      "title": "(+) Prisvinnende forskning: Målet er å finne ny behandling til høyrisikopasienter - Dagens Medisin",
-      "published": "2026-12-14T16:30:00+00:00",
-      "summary": "(+) Prisvinnende forskning: Målet er å finne ny behandling til høyrisikopasienter&nbsp;&nbsp;Dagens Medisin",
+      "id": "0b610b846e8f",
+      "title": "Durek ble hasteoperert: Intense smerter - VG",
+      "published": "2026-12-10T18:59:43+00:00",
+      "summary": "Durek ble hasteoperert: Intense smerter&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPajRPeHBLekpHeFpGTEZSdmxIa2tRaHZ4aDlRYmVxTGU3bzNmZ0xhbjBxS1l2Z04yVGN5b2VqdG80VksxZkpjc1Q5NzBLNFR4czhqMWw0NU4yTWxfek5JbXo5c21fWnFRZDl2T2hwNlJtS280cWtMdWx6OGt1VXVxWlZmdnpuRWtlWUFoNmdZWHJSSUhUeVlfd1RCMUlkNWR3aTMyTzBON2NHNU42dG04aVZjZGFXYVVHTG9sR0VIUlJ5bldvTjVfQ1MtTmpiakU4TUEwa0xR?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LR3diMEtyT21nRzJSZ3dsX2l2Wmp4RVBSa2tYYzRDQ0E4aTNaRi1FYmkyOXlXMi1wLXphVU44WVlhcnN2YVkyTFJ4R3V3M0Q0eDNvLVN2Q2VfQ1FjWmpTT3dUSEppUlR2SjZEcHFrZGZRakQ0WG1MY2JNTkhRcms?oc=5"
         }
       ],
-      "query": "myelomatose"
+      "query": "tarmslyng"
     },
     {
-      "id": "6cdd93be8abf",
-      "title": "Norsk studie: Fra to sprøyter til én – langt færre fikk nerveplager - HealthTalk",
-      "published": "2026-12-14T12:38:10+00:00",
-      "summary": "Norsk studie: Fra to sprøyter til én – langt færre fikk nerveplager&nbsp;&nbsp;HealthTalk",
+      "id": "5e81e3ee7e0a",
+      "title": "Hjemsøkende pickleball-skader over hele verden. - Vietnam.vn",
+      "published": "2026-12-11T01:52:52+00:00",
+      "summary": "Hjemsøkende pickleball-skader over hele verden.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2hETlNROGd1d2JOb1B2azJ2eUxnRGFGcWFpa0gzb0lOQURGX19VSUJucERaTkp4YVV3R1A5dEI0T0hLQ1BOWHNxcXBibUw4bzI5Q3I4ekpmNzlvcmZlOWdrVE82TG14VzhoV0hZaHN2N2U2OS1ZY0k3NkdvOHpsWDBnZzVDZWJ4SW5BcVA0ZjBDbEJDMG8wV05ZdGFQRnJlbHpFSnV2V2NLTkE1azc4?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGhiMnBDWWZaSGd0bGdHLVlzb0pOZmZZSXBteHdkQmtOWTN4aTJnSXo0S0JsS05GY2RBLTdiTDZDakFiM2pNRExqeVgzNXFGbzJaclF6TnVTUE92QjJjZTZHZnBfbW5ZSjRZYk9weEpJWHE3U3daTEJxem5NT1VwS25pSmdFMmw1UGpfUzdTd0FiV1oxZkE?oc=5"
         }
       ],
-      "query": "myelomatose"
+      "query": "traumatisk glaukom"
+    },
+    {
+      "id": "5cb4b0934dd7",
+      "title": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem. - Aftenposten",
+      "published": "2026-12-12T07:00:00+00:00",
+      "summary": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUVhYkNqVUxkbU9XMzl4Q0NVdlFVaGtsc3BXb1p0ZW4taGVPWmgtOUlyelM1SkJGY1dBcnlLZURHbWR1aWNDNlNPTWNYal94ZlNXWVdXbkhSZFRlUENGM0pEUURLa3N4dVoyaTVUclhxZWxVeW40NGJBaUVyc0xXTHNQTENrRVlPNlE5YTlhLVNuSmg5Q1N2c3F4SHdqOVJPYXBhUjF4bFFwd0lCSDRCTElickhJX0xlVndNMmRzZ0V0VnhnY3dXNWczOWo3endh?oc=5"
+        }
+      ],
+      "query": "tvangstanker"
     },
     {
       "id": "d5314867a9b7",
@@ -103,59 +116,7 @@
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEpDNzBVRWhEUUk1MFZOUmJra2hES2N0b0F0UFdRU21SMHVnU0NtZHJZZ3pZXzhlWkdqcEZZQXJYbUc0OG1DYkM3Ry1PU2tya0JETjVlbjlsbUFUc0h5XzZoMUpoVWhEN1BXazYwaFZQUkFjOG50SGpZRHQ0clZ4VzRpSkFyclVvOFNoazBLVnAyTEptdGI2MGNzWkF2NlVwR1BCWWMwQ2tJMnROaUxF?oc=5"
         }
       ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "f4169ed89db0",
-      "title": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose? - HealthTalk",
-      "published": "2026-12-14T06:40:41+00:00",
-      "summary": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose?&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGNsalB2NEtQcUZZcTlSTFRla3o4Mi15eHhhcnlKQ1BzcVplemt0eUxTV3VMUnZvQjY3aHhVNUJwbE1yU2FELWNIUF83UGY0NVM5LW83d2ZYQ1RiMlZjWk9HSzNfOTJjYVl1MVFBYVZUblotLU8tZWVETDF3M1lCX2l5Zk8zbVo0ZGdNX2dualhxLVJHZUhHZUhTSGVlVnRxbHdQcUdfYUtKYXJD?oc=5"
-        }
-      ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "69f9e0e9dfa9",
-      "title": "(+) Nordisk studie på ASH: – Dette kommer til å få store konsekvenser - Dagens Medisin",
-      "published": "2026-12-13T18:30:00+00:00",
-      "summary": "(+) Nordisk studie på ASH: – Dette kommer til å få store konsekvenser&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQejdDeXZvcW5lVXhRRTRpT2VweFc2dVZOTkJFOXpQQTZiNC05Nk1VaWNfcVVUWEZfYW91MEVPUFB4d3NiQnIwaDJvZDlXUFdGNTF6SEFadUF5UEVTbUpvbV9SN0Vkd05xaExXVXdYZnhFWTVqcS1nVGc0SzNSY3lKRy1Bd0IzRTRjaFdPQjgzYXdjdkp4bUZGVFd4Rk94UGFtNTVIczJHbWlYRjJBVHU3UkVCdFctRmlGUFp4bU1aemlYem1qbW9ZZl9leTRzeVRZU2xz?oc=5"
-        }
-      ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "986e204701d1",
-      "title": "(+) Forskere undersøker om tarmfloraen kan forutsi god behandlingseffekt hos kreftpasienter - Dagens Medisin",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "(+) Forskere undersøker om tarmfloraen kan forutsi god behandlingseffekt hos kreftpasienter&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNc2tobzhkRDQ3N2llUzVNbkhMYWtjQk9GZVhVV0xjNGhoTUZ0dTdGWGV2NUxtc19KVkFoSWJ2S2UteERMU1MzUERiam15T1FFLWpjcFB1SGpuVU5hcGxZZzhaalpQMV94SGd3Y1R3b1I4Rm9ZYkc2bWhQYlZfa3ZadUlZV09sM3hNNXlSVnV4TDd5UFZTaUM1TXh4aFBYZWpiR3ZaeXpPcUtaQmFtX0FvVUVLeHpOX0VrMENrbHI5R3QtY3dWSkhfU3Qwb2ZBXzFYa0NUSWNiX0duX1RKMmVtS3p2WXVNVk5QQWlZWl80VkgzVkxHY1E?oc=5"
-        }
-      ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "d70aa584823d",
-      "title": "Kan eldre med lymfom snart slippe cellegift? - HealthTalk",
-      "published": "2026-12-10T07:52:33+00:00",
-      "summary": "Kan eldre med lymfom snart slippe cellegift?&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVZBMmVOVjNhNDVTZFF1LXlTSjNKQTRUc1BlNVdOUmxRbjVaT2lHSDhwekZhdWtJQ1ktb0ZDRTB1SGdGekJLMXZzQ1AxRm50MC0yaWhSN2wzUGdsR3BPbmxDS3VvcUpNOFRlajB3QTVCQ3RHbEM2dUFBU3hMMm5lZkJERkhkQkRfWVVjSVBBS1RJbzVZSGZvQWhkS29QdXI4WW5TVWI0RQ?oc=5"
-        }
-      ],
-      "query": "myelomatose"
+      "query": "ulmende myelomatose"
     },
     {
       "id": "f89762c081a2",
@@ -168,20 +129,7 @@
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0IyQTJjYUdrQVlibUtDNVkwRWJLaFduekZRMTJDWXoxWVVsVHhnVnhuZncyaWhHQjhmOXB4clpTcnB2YkZNYk9kNnkzMDZ0cTFQYzBhV0kzWkVncXg1Sk5yUzVrVU5sTE1PZVZqUlZvOEE3SkRjeFJoRDBqSU9OWXVLakdJSnI1bEkwRTNQMlJmZndzNzN4enpWN0VwYlZsa1RkLUNrZk1USW14OWdrTA?oc=5"
         }
       ],
-      "query": "nervesmerter"
-    },
-    {
-      "id": "23104c0ef60f",
-      "title": "Sola-profilen frykter at hele EM kan ryke: – Ingen garanti - Stavanger Aftenblad",
-      "published": "2026-12-11T17:29:42+00:00",
-      "summary": "Sola-profilen frykter at hele EM kan ryke: – Ingen garanti&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGFjNENveFMtTExDRmhFNEFWNlhQMUJ0al9ReDdzUkY4bGVwdzNDT1ZSOUUzS0xJa2U4TFVWcmZ3bzFuNWFuVGowRXZIVmJFNkVOZG44QWxWSUtyTjBLcllTa3ltSGdoVHVlLVFyS2pjSjY2bEliUUViUm1xZ1FMSzJscW1QSHpQUmRxX2VNd3lZSmpaRDlBRjFKN3JLQQ?oc=5"
-        }
-      ],
-      "query": "nervesmerter"
+      "query": "varicella"
     }
   ]
 }

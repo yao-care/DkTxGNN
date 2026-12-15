@@ -1,34 +1,8 @@
 {
-  "last_updated": "2026-12-15T02:37:33.314859+00:00",
-  "total_count": 29,
+  "last_updated": "2026-12-15T05:44:50.586307+00:00",
+  "total_count": 26,
   "matched_count": 21,
   "news": [
-    {
-      "id": "92e52a783baa",
-      "title": "(+) Prisvinnende forskning: Målet er å finne ny behandling til høyrisikopasienter - Dagens Medisin",
-      "published": "2026-12-14T16:30:00+00:00",
-      "summary": "(+) Prisvinnende forskning: Målet er å finne ny behandling til høyrisikopasienter&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPajRPeHBLekpHeFpGTEZSdmxIa2tRaHZ4aDlRYmVxTGU3bzNmZ0xhbjBxS1l2Z04yVGN5b2VqdG80VksxZkpjc1Q5NzBLNFR4czhqMWw0NU4yTWxfek5JbXo5c21fWnFRZDl2T2hwNlJtS280cWtMdWx6OGt1VXVxWlZmdnpuRWtlWUFoNmdZWHJSSUhUeVlfd1RCMUlkNWR3aTMyTzBON2NHNU42dG04aVZjZGFXYVVHTG9sR0VIUlJ5bldvTjVfQ1MtTmpiakU4TUEwa0xR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6cdd93be8abf",
-      "title": "Norsk studie: Fra to sprøyter til én – langt færre fikk nerveplager",
-      "published": "2026-12-14T12:38:10+00:00",
-      "summary": "Norsk studie: Fra to sprøyter til én – langt færre fikk nerveplager&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2hETlNROGd1d2JOb1B2azJ2eUxnRGFGcWFpa0gzb0lOQURGX19VSUJucERaTkp4YVV3R1A5dEI0T0hLQ1BOWHNxcXBibUw4bzI5Q3I4ekpmNzlvcmZlOWdrVE82TG14VzhoV0hZaHN2N2U2OS1ZY0k3NkdvOHpsWDBnZzVDZWJ4SW5BcVA0ZjBDbEJDMG8wV05ZdGFQRnJlbHpFSnV2V2NLTkE1azc4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
     {
       "id": "f89762c081a2",
       "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger",
@@ -56,6 +30,45 @@
       "matched_keywords": []
     },
     {
+      "id": "5cb4b0934dd7",
+      "title": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.",
+      "published": "2026-12-12T07:00:00+00:00",
+      "summary": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUVhYkNqVUxkbU9XMzl4Q0NVdlFVaGtsc3BXb1p0ZW4taGVPWmgtOUlyelM1SkJGY1dBcnlLZURHbWR1aWNDNlNPTWNYal94ZlNXWVdXbkhSZFRlUENGM0pEUURLa3N4dVoyaTVUclhxZWxVeW40NGJBaUVyc0xXTHNQTENrRVlPNlE5YTlhLVNuSmg5Q1N2c3F4SHdqOVJPYXBhUjF4bFFwd0lCSDRCTElickhJX0xlVndNMmRzZ0V0VnhnY3dXNWczOWo3endh?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5e81e3ee7e0a",
+      "title": "Hjemsøkende pickleball-skader over hele verden.",
+      "published": "2026-12-11T01:52:52+00:00",
+      "summary": "Hjemsøkende pickleball-skader over hele verden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGhiMnBDWWZaSGd0bGdHLVlzb0pOZmZZSXBteHdkQmtOWTN4aTJnSXo0S0JsS05GY2RBLTdiTDZDakFiM2pNRExqeVgzNXFGbzJaclF6TnVTUE92QjJjZTZHZnBfbW5ZSjRZYk9weEpJWHE3U3daTEJxem5NT1VwS25pSmdFMmw1UGpfUzdTd0FiV1oxZkE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0b610b846e8f",
+      "title": "Durek ble hasteoperert: Intense smerter",
+      "published": "2026-12-10T18:59:43+00:00",
+      "summary": "Durek ble hasteoperert: Intense smerter&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LR3diMEtyT21nRzJSZ3dsX2l2Wmp4RVBSa2tYYzRDQ0E4aTNaRi1FYmkyOXlXMi1wLXphVU44WVlhcnN2YVkyTFJ4R3V3M0Q0eDNvLVN2Q2VfQ1FjWmpTT3dUSEppUlR2SjZEcHFrZGZRakQ0WG1MY2JNTkhRcms?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "f4169ed89db0",
       "title": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose?",
       "published": "2026-12-14T06:40:41+00:00",
@@ -73,58 +86,6 @@
           "keyword": "myelomatose"
         }
       ]
-    },
-    {
-      "id": "69f9e0e9dfa9",
-      "title": "(+) Nordisk studie på ASH: – Dette kommer til å få store konsekvenser - Dagens Medisin",
-      "published": "2026-12-13T18:30:00+00:00",
-      "summary": "(+) Nordisk studie på ASH: – Dette kommer til å få store konsekvenser&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQejdDeXZvcW5lVXhRRTRpT2VweFc2dVZOTkJFOXpQQTZiNC05Nk1VaWNfcVVUWEZfYW91MEVPUFB4d3NiQnIwaDJvZDlXUFdGNTF6SEFadUF5UEVTbUpvbV9SN0Vkd05xaExXVXdYZnhFWTVqcS1nVGc0SzNSY3lKRy1Bd0IzRTRjaFdPQjgzYXdjdkp4bUZGVFd4Rk94UGFtNTVIczJHbWlYRjJBVHU3UkVCdFctRmlGUFp4bU1aemlYem1qbW9ZZl9leTRzeVRZU2xz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "986e204701d1",
-      "title": "(+) Forskere undersøker om tarmfloraen kan forutsi god behandlingseffekt hos kreftpasienter - Dagens Medisin",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "(+) Forskere undersøker om tarmfloraen kan forutsi god behandlingseffekt hos kreftpasienter&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNc2tobzhkRDQ3N2llUzVNbkhMYWtjQk9GZVhVV0xjNGhoTUZ0dTdGWGV2NUxtc19KVkFoSWJ2S2UteERMU1MzUERiam15T1FFLWpjcFB1SGpuVU5hcGxZZzhaalpQMV94SGd3Y1R3b1I4Rm9ZYkc2bWhQYlZfa3ZadUlZV09sM3hNNXlSVnV4TDd5UFZTaUM1TXh4aFBYZWpiR3ZaeXpPcUtaQmFtX0FvVUVLeHpOX0VrMENrbHI5R3QtY3dWSkhfU3Qwb2ZBXzFYa0NUSWNiX0duX1RKMmVtS3p2WXVNVk5QQWlZWl80VkgzVkxHY1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "23104c0ef60f",
-      "title": "Sola-profilen frykter at hele EM kan ryke: – Ingen garanti - Stavanger Aftenblad",
-      "published": "2026-12-11T17:29:42+00:00",
-      "summary": "Sola-profilen frykter at hele EM kan ryke: – Ingen garanti&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGFjNENveFMtTExDRmhFNEFWNlhQMUJ0al9ReDdzUkY4bGVwdzNDT1ZSOUUzS0xJa2U4TFVWcmZ3bzFuNWFuVGowRXZIVmJFNkVOZG44QWxWSUtyTjBLcllTa3ltSGdoVHVlLVFyS2pjSjY2bEliUUViUm1xZ1FMSzJscW1QSHpQUmRxX2VNd3lZSmpaRDlBRjFKN3JLQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d70aa584823d",
-      "title": "Kan eldre med lymfom snart slippe cellegift?",
-      "published": "2026-12-10T07:52:33+00:00",
-      "summary": "Kan eldre med lymfom snart slippe cellegift?&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVZBMmVOVjNhNDVTZFF1LXlTSjNKQTRUc1BlNVdOUmxRbjVaT2lHSDhwekZhdWtJQ1ktb0ZDRTB1SGdGekJLMXZzQ1AxRm50MC0yaWhSN2wzUGdsR3BPbmxDS3VvcUpNOFRlajB3QTVCQ3RHbEM2dUFBU3hMMm5lZkJERkhkQkRfWVVjSVBBS1RJbzVZSGZvQWhkS29QdXI4WW5TVWI0RQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "0be4d74452a5",
