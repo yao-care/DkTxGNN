@@ -11,6 +11,18 @@
       "count": 2
     }
   ],
+  "/drugs/amsacrine/": [
+    {
+      "url": "/news/amsacrine/",
+      "title": "Nyheder om Amsacrine",
+      "count": 1
+    },
+    {
+      "url": "/news/plasma-cell-myeloma/",
+      "title": "Nyheder om myelomatose (plasma cell myeloma)",
+      "count": 1
+    }
+  ],
   "/drugs/benzylpenicillin/": [
     {
       "url": "/news/benzylpenicillin/",

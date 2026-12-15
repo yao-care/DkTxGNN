@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-14T08:20:23.106920+00:00",
-  "count": 20,
+  "generated": "2026-12-15T02:37:33.459886+00:00",
+  "count": 21,
   "news": [
+    {
+      "id": "f4169ed89db0",
+      "title": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose?",
+      "published": "2026-12-14T06:40:41+00:00",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGNsalB2NEtQcUZZcTlSTFRla3o4Mi15eHhhcnlKQ1BzcVplemt0eUxTV3VMUnZvQjY3aHhVNUJwbE1yU2FELWNIUF83UGY0NVM5LW83d2ZYQ1RiMlZjWk9HSzNfOTJjYVl1MVFBYVZUblotLU8tZWVETDF3M1lCX2l5Zk8zbVo0ZGdNX2dualhxLVJHZUhHZUhTSGVlVnRxbHdQcUdfYUtKYXJD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myelomatose",
+          "related_drugs": [
+            {
+              "slug": "amsacrine",
+              "name": "Amsacrine",
+              "url": "/drugs/amsacrine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "0be4d74452a5",
       "title": "Å bruke idrett som «medisin for sjelen» hjelper elever med å redusere angst.",

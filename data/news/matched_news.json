@@ -1,82 +1,127 @@
 {
-  "last_updated": "2026-12-14T08:20:22.940026+00:00",
-  "total_count": 26,
-  "matched_count": 20,
+  "last_updated": "2026-12-15T02:37:33.314859+00:00",
+  "total_count": 29,
+  "matched_count": 21,
   "news": [
     {
-      "id": "26a2eaaef47e",
-      "title": "To likeverdige akuttsykehus krever to roboter - Helgelands Blad",
-      "published": "2026-12-14T08:09:57+00:00",
-      "summary": "To likeverdige akuttsykehus krever to roboter&nbsp;&nbsp;Helgelands Blad",
+      "id": "92e52a783baa",
+      "title": "(+) Prisvinnende forskning: Målet er å finne ny behandling til høyrisikopasienter - Dagens Medisin",
+      "published": "2026-12-14T16:30:00+00:00",
+      "summary": "(+) Prisvinnende forskning: Målet er å finne ny behandling til høyrisikopasienter&nbsp;&nbsp;Dagens Medisin",
       "sources": [
         {
-          "name": "Helgelands Blad",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ3FULVI2cHhqdzJCcnVLX05Da19JVGNJMkZDQ21saElQUGkyWXc4SFlnUVY3SWllRFR0SHZFNTM0LUtJWFFtM2o3SE85akRSM2pCMHZPMmhrSjZEbWZVanZBbzFuSXplTzZ5VWthNG1qbWx6WTc5RnpCcGJaRFhxLVdIOXBrdFF5?oc=5"
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPajRPeHBLekpHeFpGTEZSdmxIa2tRaHZ4aDlRYmVxTGU3bzNmZ0xhbjBxS1l2Z04yVGN5b2VqdG80VksxZkpjc1Q5NzBLNFR4czhqMWw0NU4yTWxfek5JbXo5c21fWnFRZDl2T2hwNlJtS280cWtMdWx6OGt1VXVxWlZmdnpuRWtlWUFoNmdZWHJSSUhUeVlfd1RCMUlkNWR3aTMyTzBON2NHNU42dG04aVZjZGFXYVVHTG9sR0VIUlJ5bldvTjVfQ1MtTmpiakU4TUEwa0xR?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "cbb7bf4aee68",
-      "title": "«Det har vært tre tøffe år»",
-      "published": "2026-12-13T19:26:50+00:00",
-      "summary": "«Det har vært tre tøffe år»&nbsp;&nbsp;VG",
+      "id": "6cdd93be8abf",
+      "title": "Norsk studie: Fra to sprøyter til én – langt færre fikk nerveplager",
+      "published": "2026-12-14T12:38:10+00:00",
+      "summary": "Norsk studie: Fra to sprøyter til én – langt færre fikk nerveplager&nbsp;&nbsp;HealthTalk",
       "sources": [
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRG9BMGZqTXNRSVhvOUlLQmNLWVFWWmc5N1RZSE1PZWMzQ2xyOTRFbEdUNGNSZFFiRGxEZUtlN0VUV2J3bU1ONXRLeEhreXFqUmEwT3Bzc0hKd0FPcFJ0MkRNcmgyVlBFMzBCOUVBRzZ1R2R6QzdISkwxQzkyd0ZhTlpJQVlGaDQ?oc=5"
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2hETlNROGd1d2JOb1B2azJ2eUxnRGFGcWFpa0gzb0lOQURGX19VSUJucERaTkp4YVV3R1A5dEI0T0hLQ1BOWHNxcXBibUw4bzI5Q3I4ekpmNzlvcmZlOWdrVE82TG14VzhoV0hZaHN2N2U2OS1ZY0k3NkdvOHpsWDBnZzVDZWJ4SW5BcVA0ZjBDbEJDMG8wV05ZdGFQRnJlbHpFSnV2V2NLTkE1azc4?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a14dd0942e4b",
-      "title": "På denne lista topper Patrick Berg både Jude Bellingham, Harry Kane og Antonio Nusa - Avisa Nordland",
-      "published": "2026-12-13T07:07:05+00:00",
-      "summary": "På denne lista topper Patrick Berg både Jude Bellingham, Harry Kane og Antonio Nusa&nbsp;&nbsp;Avisa Nordland",
+      "id": "f89762c081a2",
+      "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger",
+      "published": "2026-12-14T09:54:32+00:00",
+      "summary": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger&nbsp;&nbsp;NHI.no",
       "sources": [
         {
-          "name": "Avisa Nordland",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVjBpVWM0MU1CSFd4RVAybVppLWtGTjlLRzlvZlRFdHNHSXZKc0g3bnlZQjE1Q1dmYWhDVlZzQ3duVmotUzhaZGJpVmozUmtmN2F5WnYybDU2a0ZDcEJmQktBZHkxWmxfelNkYnpVaGJwZEtBTGM4aXhkaGNweGdtQ0RTSEFYVElzZ0NmclROd2kxd2NVUlU1bEhyZ1ZXTzV6WXMtQm5pbm4wZzA1RDM2ZWIzTQ?oc=5"
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0IyQTJjYUdrQVlibUtDNVkwRWJLaFduekZRMTJDWXoxWVVsVHhnVnhuZncyaWhHQjhmOXB4clpTcnB2YkZNYk9kNnkzMDZ0cTFQYzBhV0kzWkVncXg1Sk5yUzVrVU5sTE1PZVZqUlZvOEE3SkRjeFJoRDBqSU9OWXVLakdJSnI1bEkwRTNQMlJmZndzNzN4enpWN0VwYlZsa1RkLUNrZk1USW14OWdrTA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "0b2fb13cad9f",
-      "title": "Hvilke emner vil globale internettbrukere være mest interessert i i 2026?",
-      "published": "2026-12-11T22:57:42+00:00",
-      "summary": "Hvilke emner vil globale internettbrukere være mest interessert i i 2026?&nbsp;&nbsp;Vietnam.vn",
+      "id": "d5314867a9b7",
+      "title": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år",
+      "published": "2026-12-14T06:53:47+00:00",
+      "summary": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år&nbsp;&nbsp;HealthTalk",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMS00b0lib0FWRXZGRkU4UzFiUy1KSjlyakI3U2x2SnFYaVNEWlFRWC10N2l3SFhNVnJqc0lDa3hOd0FnSVVDNFVSZTMwZ0RpR2NEeXJidW14M1RBUkdVTjU4WmdlM0wxTmpqSE95LTNBaE5oQ19xU0pNOVBHT2M0cU9HYVJReXRDRjl1bFN3c0xUSGd3OGJFOFNB?oc=5"
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEpDNzBVRWhEUUk1MFZOUmJra2hES2N0b0F0UFdRU21SMHVnU0NtZHJZZ3pZXzhlWkdqcEZZQXJYbUc0OG1DYkM3Ry1PU2tya0JETjVlbjlsbUFUc0h5XzZoMUpoVWhEN1BXazYwaFZQUkFjOG50SGpZRHQ0clZ4VzRpSkFyclVvOFNoazBLVnAyTEptdGI2MGNzWkF2NlVwR1BCWWMwQ2tJMnROaUxF?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "372a1f34a9f8",
-      "title": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt? - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-11T15:35:59+00:00",
-      "summary": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "f4169ed89db0",
+      "title": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose?",
+      "published": "2026-12-14T06:40:41+00:00",
+      "summary": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose?&nbsp;&nbsp;HealthTalk",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dUeHNfY25adzFjUUR4SF9lQWg3X1VKbGlSZ1dIZk00XzFSM2pmbTB4ak9vQXQ1WVJGZFA2RmZvRXZ1cl9hOUhkRjRnUi0yV2labmh1Wm9vVVlUeEp2NWV1Nkg0ZmJpbjRWRW4wbXYtdjJoMlI1M0gwSGo2bmcwdkRKR2FyaFFmbHJjaXg3YTltZw?oc=5"
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGNsalB2NEtQcUZZcTlSTFRla3o4Mi15eHhhcnlKQ1BzcVplemt0eUxTV3VMUnZvQjY3aHhVNUJwbE1yU2FELWNIUF83UGY0NVM5LW83d2ZYQ1RiMlZjWk9HSzNfOTJjYVl1MVFBYVZUblotLU8tZWVETDF3M1lCX2l5Zk8zbVo0ZGdNX2dualhxLVJHZUhHZUhTSGVlVnRxbHdQcUdfYUtKYXJD?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myelomatose"
+        }
+      ]
+    },
+    {
+      "id": "69f9e0e9dfa9",
+      "title": "(+) Nordisk studie på ASH: – Dette kommer til å få store konsekvenser - Dagens Medisin",
+      "published": "2026-12-13T18:30:00+00:00",
+      "summary": "(+) Nordisk studie på ASH: – Dette kommer til å få store konsekvenser&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQejdDeXZvcW5lVXhRRTRpT2VweFc2dVZOTkJFOXpQQTZiNC05Nk1VaWNfcVVUWEZfYW91MEVPUFB4d3NiQnIwaDJvZDlXUFdGNTF6SEFadUF5UEVTbUpvbV9SN0Vkd05xaExXVXdYZnhFWTVqcS1nVGc0SzNSY3lKRy1Bd0IzRTRjaFdPQjgzYXdjdkp4bUZGVFd4Rk94UGFtNTVIczJHbWlYRjJBVHU3UkVCdFctRmlGUFp4bU1aemlYem1qbW9ZZl9leTRzeVRZU2xz?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "1293e5f1c6ef",
-      "title": "Dette er årets søketrender på Google",
-      "published": "2026-12-09T06:18:52+00:00",
-      "summary": "Dette er årets søketrender på Google&nbsp;&nbsp;Kampanje",
+      "id": "986e204701d1",
+      "title": "(+) Forskere undersøker om tarmfloraen kan forutsi god behandlingseffekt hos kreftpasienter - Dagens Medisin",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "(+) Forskere undersøker om tarmfloraen kan forutsi god behandlingseffekt hos kreftpasienter&nbsp;&nbsp;Dagens Medisin",
       "sources": [
         {
-          "name": "Kampanje",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa19sU1lOUXBoT1dPV0NzLXBxTktma3dzLWsxZW9pTWx0SEt0aW9FV0pzMHN2YUtZR1k1WHhHS1JtbGpGYmwyWTJ4SEl2Y2JjeVBGZ0hhNVphTzNZY0RfbTRhS0NkdC04OEltTEVNRDBCR1VWbG1BdkszT2tjN1Axa25n?oc=5"
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNc2tobzhkRDQ3N2llUzVNbkhMYWtjQk9GZVhVV0xjNGhoTUZ0dTdGWGV2NUxtc19KVkFoSWJ2S2UteERMU1MzUERiam15T1FFLWpjcFB1SGpuVU5hcGxZZzhaalpQMV94SGd3Y1R3b1I4Rm9ZYkc2bWhQYlZfa3ZadUlZV09sM3hNNXlSVnV4TDd5UFZTaUM1TXh4aFBYZWpiR3ZaeXpPcUtaQmFtX0FvVUVLeHpOX0VrMENrbHI5R3QtY3dWSkhfU3Qwb2ZBXzFYa0NUSWNiX0duX1RKMmVtS3p2WXVNVk5QQWlZWl80VkgzVkxHY1E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "23104c0ef60f",
+      "title": "Sola-profilen frykter at hele EM kan ryke: – Ingen garanti - Stavanger Aftenblad",
+      "published": "2026-12-11T17:29:42+00:00",
+      "summary": "Sola-profilen frykter at hele EM kan ryke: – Ingen garanti&nbsp;&nbsp;Stavanger Aftenblad",
+      "sources": [
+        {
+          "name": "Stavanger Aftenblad",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGFjNENveFMtTExDRmhFNEFWNlhQMUJ0al9ReDdzUkY4bGVwdzNDT1ZSOUUzS0xJa2U4TFVWcmZ3bzFuNWFuVGowRXZIVmJFNkVOZG44QWxWSUtyTjBLcllTa3ltSGdoVHVlLVFyS2pjSjY2bEliUUViUm1xZ1FMSzJscW1QSHpQUmRxX2VNd3lZSmpaRDlBRjFKN3JLQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d70aa584823d",
+      "title": "Kan eldre med lymfom snart slippe cellegift?",
+      "published": "2026-12-10T07:52:33+00:00",
+      "summary": "Kan eldre med lymfom snart slippe cellegift?&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVZBMmVOVjNhNDVTZFF1LXlTSjNKQTRUc1BlNVdOUmxRbjVaT2lHSDhwekZhdWtJQ1ktb0ZDRTB1SGdGekJLMXZzQ1AxRm50MC0yaWhSN2wzUGdsR3BPbmxDS3VvcUpNOFRlajB3QTVCQ3RHbEM2dUFBU3hMMm5lZkJERkhkQkRfWVVjSVBBS1RJbzVZSGZvQWhkS29QdXI4WW5TVWI0RQ?oc=5"
         }
       ],
       "matched_keywords": []
