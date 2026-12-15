@@ -1,135 +1,252 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-15T05:43:57.749165+00:00",
-  "count": 5,
+  "fetched_at": "2026-12-15T22:06:55.274730+00:00",
+  "count": 14,
   "queries": [
-    "svær præeklampsi",
-    "svømmeøre",
-    "syg sinus syndrom",
-    "synsnervebetændelse",
-    "sår i spiserøret",
-    "tandkødsbetændelse",
-    "tandkødsretraktion",
-    "tarmobstruktion",
-    "tarmslyng",
-    "telogent effluvium",
-    "testotoksikose",
-    "thyroideahormonresistens",
-    "tilbagetrukket tandkød",
-    "torveskræk",
-    "trakealstenose",
-    "transversel myelitis",
-    "traumatisk glaukom",
-    "trigeminale autonome hovedpiner",
-    "trigeminusneuralgi",
-    "trigeminusschwannom",
-    "triggerpunkter",
-    "trombocytopeni",
-    "trombocytopeni på grund af immundestruktion",
-    "trombocytopenisk purpura",
-    "trombofili",
-    "trombotisk sygdom",
-    "trombotisk trombocytopenisk purpura",
-    "tropisk malaria",
-    "tvangslidelse",
-    "tvangstanker",
-    "tyfoidfeber",
-    "tyfus",
-    "tyføs feber",
-    "tørre øjne",
-    "tørøjesyndrom",
-    "udeblevet menstruation",
-    "ulcerøs proktosigmoiditis",
-    "ulcus",
-    "ulmende myelomatose",
-    "underlivsbetændelse",
-    "ureaplasma",
-    "urinblærekræft",
-    "urinsyregigt",
-    "uro i benene",
-    "urogenital schistosomiasis",
-    "urogenital tuberkulose",
-    "urotelialt karcinom",
-    "urotelkræft",
-    "uterint ligament-adenokarcinom",
-    "vaginal atrofi",
-    "vaginal svampeinfektion",
-    "varicella",
-    "varicer",
-    "varulvesyndrom",
-    "vasospastisk angina",
-    "veno-okklusiv leversygdom",
-    "ventrikelseptumdefekt",
-    "venøs tromboemboli",
-    "vibrio",
-    "vibrioinfektion"
+    "Cøcal villøst adenom",
+    "Diabetisk katarakt",
+    "Diffus kutan leishmaniasis",
+    "Diffus sklerodermi",
+    "Duodenalsår",
+    "Duodenogastrisk refluks",
+    "Dyspepsi",
+    "Dysthymi",
+    "Eksponeringskeratitis",
+    "Ektotrix-infektionssygdom",
+    "Ewing-sarkom",
+    "Ewings sarkom",
+    "FIRES",
+    "FNAIT",
+    "Familiær generaliseret lentiginose",
+    "Familiær horisontal blikparese med progressiv skoliose",
+    "Familiær visceral myopati",
+    "Faryngitis",
+    "Fedme",
+    "Follikulært lymfom",
+    "Forstyrrelse af tyrosinmetabolismen",
+    "GAPPS",
+    "Galdeblære-adenoskvamøst karcinom",
+    "Gastroparese",
+    "Gauchers sygdom",
+    "Gigt",
+    "Gingival fibromatose",
+    "Glanzmanns trombasteni",
+    "Glaukom",
+    "Godartet tumor i tungen",
+    "Griscellis syndrom",
+    "HBOC",
+    "HER2-positiv brystcancer",
+    "HER2-positiv brystkarcinom",
+    "HER2-positiv brystkræft",
+    "HIV-infektion",
+    "Heparin-cofaktor-2-mangel",
+    "Hepatisk porfyri",
+    "Hepatitis E-virusinfektion",
+    "Hjernestammeinfarkt",
+    "Hjertesygdom",
+    "Hjertetumor",
+    "Hodgkin lymfom",
+    "Hodgkins lymfom",
+    "Homozygot familiær hyperkolesterolæmi",
+    "Hovedpine",
+    "Humant herpesvirus 8-relateret tumor",
+    "Hurlers syndrom",
+    "Hvirvelanomalier med variabel endokrin og T-celledysfunktion",
+    "Hyperamylasæmi",
+    "Hyperfosfatæmi",
+    "Hypermobilitet af coccyx",
+    "Hyperthyroidisme",
+    "Hypertrikose",
+    "Hypervitaminose",
+    "Hypofysecancer",
+    "Hypotrichosis simplex i hovedbunden",
+    "IPMN",
+    "Ikke-seminomatøs læsion",
+    "Infektiøs otitis media"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "0b610b846e8f",
-      "title": "Durek ble hasteoperert: Intense smerter - VG",
-      "published": "2026-12-10T18:59:43+00:00",
-      "summary": "Durek ble hasteoperert: Intense smerter&nbsp;&nbsp;VG",
+      "id": "b949a1fa5406",
+      "title": "Avslørte splitter nytt FromSoftware-spill - Gamer.no",
+      "published": "2026-12-12T09:03:59+00:00",
+      "summary": "Avslørte splitter nytt FromSoftware-spill&nbsp;&nbsp;Gamer.no",
       "sources": [
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LR3diMEtyT21nRzJSZ3dsX2l2Wmp4RVBSa2tYYzRDQ0E4aTNaRi1FYmkyOXlXMi1wLXphVU44WVlhcnN2YVkyTFJ4R3V3M0Q0eDNvLVN2Q2VfQ1FjWmpTT3dUSEppUlR2SjZEcHFrZGZRakQ0WG1MY2JNTkhRcms?oc=5"
+          "name": "Gamer.no",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWRvYmM2cnFmWm40WGpHaUZ6LTJmcmNFVzRxQkRPVTNjSXJKNzBGRUU2VWJTTVNNeWRVZFdKS1htdGh5X1l0UmJlaGtLeHpwTTR6STNsczBkdzl3M0Z5NnI3VGhCTENfU3Bpa0hTN0ZOdHpaYnlPbHZodXlGX2lORTBLQUQ?oc=5"
         }
       ],
-      "query": "tarmslyng"
+      "query": "FIRES"
     },
     {
-      "id": "5e81e3ee7e0a",
-      "title": "Hjemsøkende pickleball-skader over hele verden. - Vietnam.vn",
-      "published": "2026-12-11T01:52:52+00:00",
-      "summary": "Hjemsøkende pickleball-skader over hele verden.&nbsp;&nbsp;Vietnam.vn",
+      "id": "93280358e618",
+      "title": "Her er FromSoftwares neste spill - PressFire.no",
+      "published": "2026-12-11T03:27:00+00:00",
+      "summary": "Her er FromSoftwares neste spill&nbsp;&nbsp;PressFire.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGhiMnBDWWZaSGd0bGdHLVlzb0pOZmZZSXBteHdkQmtOWTN4aTJnSXo0S0JsS05GY2RBLTdiTDZDakFiM2pNRExqeVgzNXFGbzJaclF6TnVTUE92QjJjZTZHZnBfbW5ZSjRZYk9weEpJWHE3U3daTEJxem5NT1VwS25pSmdFMmw1UGpfUzdTd0FiV1oxZkE?oc=5"
+          "name": "PressFire.no",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lUWVUX1NLaWJZTU1xYTNicnM1M0xhWm5tY0dDcXZoLWFsY25NMWhkZGVQaWNHcUdJUllrdEZFS1doeE83ZDZnbmxIYkt2aDZ2ZGlKb1R2Q0lKUXRhTHItbEh1VUhZWFJacXhrVlFMWHRoQ0cz?oc=5"
         }
       ],
-      "query": "traumatisk glaukom"
+      "query": "FIRES"
     },
     {
-      "id": "5cb4b0934dd7",
-      "title": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem. - Aftenposten",
-      "published": "2026-12-12T07:00:00+00:00",
-      "summary": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.&nbsp;&nbsp;Aftenposten",
+      "id": "1303d6ffb876",
+      "title": "Gigantoppkjøp: Satser milliarder på fedmemedisiner - Finansavisen",
+      "published": "2026-12-15T16:54:17+00:00",
+      "summary": "Gigantoppkjøp: Satser milliarder på fedmemedisiner&nbsp;&nbsp;Finansavisen",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUVhYkNqVUxkbU9XMzl4Q0NVdlFVaGtsc3BXb1p0ZW4taGVPWmgtOUlyelM1SkJGY1dBcnlLZURHbWR1aWNDNlNPTWNYal94ZlNXWVdXbkhSZFRlUENGM0pEUURLa3N4dVoyaTVUclhxZWxVeW40NGJBaUVyc0xXTHNQTENrRVlPNlE5YTlhLVNuSmg5Q1N2c3F4SHdqOVJPYXBhUjF4bFFwd0lCSDRCTElickhJX0xlVndNMmRzZ0V0VnhnY3dXNWczOWo3endh?oc=5"
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUkhYdFlwcl9kelJjblVCeTg5OEFxWmd6dUJZLWNndjYxSTBsSG9yU2V4TUxpR01oelNaNjFRSmFUWDIzWm9CVXlXRWptVXlVZWozN25pV29vT01KM05KcFE4c2VBS0hOUm12MnZSV2xCbzR2cHpucVFIMUgyNmMxQnBISnFvZUNIbW9xMlp1N2l3NlBnZXU5d05mSWZkeXBncnJUWA?oc=5"
         }
       ],
-      "query": "tvangstanker"
+      "query": "Fedme"
     },
     {
-      "id": "d5314867a9b7",
-      "title": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år - HealthTalk",
-      "published": "2026-12-14T06:53:47+00:00",
-      "summary": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år&nbsp;&nbsp;HealthTalk",
+      "id": "2e0cf2aee29c",
+      "title": "AstraZeneca gjør milliardkjøp – Norge sa nei til fedmemedisinen - HealthTalk",
+      "published": "2026-12-15T10:06:42+00:00",
+      "summary": "AstraZeneca gjør milliardkjøp – Norge sa nei til fedmemedisinen&nbsp;&nbsp;HealthTalk",
       "sources": [
         {
           "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEpDNzBVRWhEUUk1MFZOUmJra2hES2N0b0F0UFdRU21SMHVnU0NtZHJZZ3pZXzhlWkdqcEZZQXJYbUc0OG1DYkM3Ry1PU2tya0JETjVlbjlsbUFUc0h5XzZoMUpoVWhEN1BXazYwaFZQUkFjOG50SGpZRHQ0clZ4VzRpSkFyclVvOFNoazBLVnAyTEptdGI2MGNzWkF2NlVwR1BCWWMwQ2tJMnROaUxF?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDJRU1YxWjZWOC1DbllDTm1lSFBnQVBlcVdtWjFycGMyQ2NGOXBRVThBMDhva2NiYkp0T1pheHk4cVllZFV5aGZDcXpWaXViUV9adk1KMXhGVVBDYXMzN1J4VGxodDNlUG84VG5QWjl5Vlc5eE5sZ2EzVjd5bU5mRDRGTnVlVm1fSVN2cDZxc1hjVzR3V3g3cUtaMUNqM3FTeTdJWW01TFE5V2RaVFdoeGhR?oc=5"
         }
       ],
-      "query": "ulmende myelomatose"
+      "query": "Fedme"
     },
     {
-      "id": "f89762c081a2",
-      "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger - NHI.no",
-      "published": "2026-12-14T09:54:32+00:00",
-      "summary": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger&nbsp;&nbsp;NHI.no",
+      "id": "28f3b76b358d",
+      "title": "Astra Zeneca kjøper Rhythm for over 100 milliarder kroner - MEDWATCH.no",
+      "published": "2026-12-15T07:33:12+00:00",
+      "summary": "Astra Zeneca kjøper Rhythm for over 100 milliarder kroner&nbsp;&nbsp;MEDWATCH.no",
       "sources": [
         {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0IyQTJjYUdrQVlibUtDNVkwRWJLaFduekZRMTJDWXoxWVVsVHhnVnhuZncyaWhHQjhmOXB4clpTcnB2YkZNYk9kNnkzMDZ0cTFQYzBhV0kzWkVncXg1Sk5yUzVrVU5sTE1PZVZqUlZvOEE3SkRjeFJoRDBqSU9OWXVLakdJSnI1bEkwRTNQMlJmZndzNzN4enpWN0VwYlZsa1RkLUNrZk1USW14OWdrTA?oc=5"
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CRzZteGpQQWZsaXFrX24wejlCWDhBWDBtSWJoc2dNendwTGpnT2ZRV2RqdTdyR1pQbmdRSmF1NnNfZjR5WGhaTjdRa3R5YnBZa1REYkJRcTVReWZqekxhNTltakNJREVnVTl6X3o2aUREQ0E?oc=5"
         }
       ],
-      "query": "varicella"
+      "query": "Fedme"
+    },
+    {
+      "id": "4ca8eb28fac2",
+      "title": "Eksperimentelt legemiddel begrenser vektøkning til tross for usunt kosthold - inyheter.no",
+      "published": "2026-12-14T19:59:13+00:00",
+      "summary": "Eksperimentelt legemiddel begrenser vektøkning til tross for usunt kosthold&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOclJCbUVReEZ0YUFSY2J4UWdScmVCMG0zZEJWN2R5dmZkcHdQb1dFZ2Nnb2VBbldsVE5fS3lEczg1ZWtPcS1IOGpxRlhrNWlTYnhKZmdNX25oaGVnYmZHdE1mSk5pV1QwNTV0QUpaVElsYXFyS19DSGdfMndWcFliMFRNTXpQcHlWZ3hpNmU2bnA0bTRtRmRrRk05OEliRHZkaG5LTnFhZXdiazg?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "b9e877ac24bd",
+      "title": "AstraZeneca nær gigantoppkjøp - Finansavisen",
+      "published": "2026-12-13T09:18:11+00:00",
+      "summary": "AstraZeneca nær gigantoppkjøp&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGI4R1pndjAzUWEyV1E1cWh6aTI5c1BfMFhPcDQ5YkpiZDZOdW52OERhZWFkNjJvRVdJcTBFVUZldjdSYncyNFZoS3BEaTVzMzVPc3c1aDZJZm1IZ3E1ZHVrRUZ3TmRadzNfRFFHa2xfdFBwbzBmNDd5QXFzYnZrUXNQLUl5NmFyaVlv?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "308ba5bbbb0c",
+      "title": "Novo vil ha Finansdepartementet på banen i Wegovy-saken - HealthTalk",
+      "published": "2026-12-11T13:49:52+00:00",
+      "summary": "Novo vil ha Finansdepartementet på banen i Wegovy-saken&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmlQS0cwQ3RQNFpKVTkyTEd0QnduV1NGQ1NMUlgzSDNjUFRJbFpkbnVEX3A2S2ludjhnTmgzNEV6N1JkUXEwUHdHWXJ4cnNKM3B4YUIzdld6X0VMcnhLSUhlbnJYRGNuOE1vNVhwZDljdkFGS1VVVl9jdTEzNXc4ZmxmYng4aDJ5bjFWMW5kaTVxRHpqSkxvV0s5TE80c1o5VmVtVGtVbkhGR1N3d2Z0Qjg3Sm5scVN2UVd6LWVuSXJwT3N2a2VfLXRYbF9jUDBwd3JqUg?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "32afa61eb77c",
+      "title": "(+) Nå er datoen klar: Wegovy-pillen kommer til Norge - VG",
+      "published": "2026-12-11T07:06:51+00:00",
+      "summary": "(+) Nå er datoen klar: Wegovy-pillen kommer til Norge&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM09fSmlEak95SXZ3aVdjUm1FejJudGc2WVUtMFhnM3NDeTBia0t5ZldFUzYwX1BNVlJ6VmMtOW5EVTk5anFpdktxTjRxR1NTRnR6Qm1oZ1FfSnMwSmlSX3gwUXVmeGRqMlZmLTYyWG4xVTh2WHNYdzVLYTJUUXVoVm16V1UtcS1WcGpoOVduZw?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "f52daef60e20",
+      "title": "Lanserer Wegovy-tablett i Norge - MEDWATCH.no",
+      "published": "2026-12-11T06:32:35+00:00",
+      "summary": "Lanserer Wegovy-tablett i Norge&nbsp;&nbsp;MEDWATCH.no",
+      "sources": [
+        {
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwdU40OWJ4SzhGcmlsNG5pRUVlLXpqUjZ6RlZVVlhoQ1VtbTQxb1NjT252Z0tvSUF2SzRIXy1md2s4R2g4MHFhMUtuZmIzeXU2MEw3ZmlzQkJEd01TYXE3QTVFbEhmbW1NV3ktT0gxX1NPTVk?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "2a938899bcaf",
+      "title": "Datoen klar: Wegovy-pille til Norge - Nettavisen",
+      "published": "2026-12-10T17:56:04+00:00",
+      "summary": "Datoen klar: Wegovy-pille til Norge&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnpCdDM2WHRjdE5ac0dPUFJ2YmVQaFJkNU9JQ09GLXhkUUZYd2ZWY2R1c0QtQzZIWmJ6MWNpMEJwUlNQSFB5M0dhOHVyZkNoOGdEbmNscGtncGtMeENKYUo5RDU0Z2dFMkJXdkFZQldsTzdqWm9VVTROeVdER1duR1d1SGNNNTgycEhJ?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "ac7fbabfda8e",
+      "title": "Ny slankepille kommer til Norge: – Viktig å understreke - TV 2",
+      "published": "2026-12-10T16:59:53+00:00",
+      "summary": "Ny slankepille kommer til Norge: – Viktig å understreke&nbsp;&nbsp;TV 2",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVdtcEtFeU1ram9falNNVGNGcDk0UXM2cmtFcGw0REdqVjFvbE05TEcxUE1idjRkUVNsVHhqb0lQZFpiaHBHTnhQWGlpUTVpR0RTeUhRMmhHVVlCa0FzQjlxbjFtTU1LVDd3SVVicGRTcWxVZXZmWHZhelFXeS1iOU9mNXlOOHl5S3B4R2pZVEJvMkU?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "d70aa584823d",
+      "title": "Kan eldre med lymfom snart slippe cellegift? - HealthTalk",
+      "published": "2026-12-10T07:52:33+00:00",
+      "summary": "Kan eldre med lymfom snart slippe cellegift?&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVZBMmVOVjNhNDVTZFF1LXlTSjNKQTRUc1BlNVdOUmxRbjVaT2lHSDhwekZhdWtJQ1ktb0ZDRTB1SGdGekJLMXZzQ1AxRm50MC0yaWhSN2wzUGdsR3BPbmxDS3VvcUpNOFRlajB3QTVCQ3RHbEM2dUFBU3hMMm5lZkJERkhkQkRfWVVjSVBBS1RJbzVZSGZvQWhkS29QdXI4WW5TVWI0RQ?oc=5"
+        }
+      ],
+      "query": "Follikulært lymfom"
+    },
+    {
+      "id": "b1c5500ea60f",
+      "title": "Vil gjøre cellegiftfri behandling til «en ny global standard» - HealthTalk",
+      "published": "2026-12-14T08:40:15+00:00",
+      "summary": "Vil gjøre cellegiftfri behandling til «en ny global standard»&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZZZGpmaXEwc3FxX0Y0WWppUnR5aHVnYlptZGExaWhTU2tlZVZqQjlhcmM3NDR0a0JtS3BUM3EzNlh2bGx5SmtJQ2xCZmlUQWw0VDBidWdhOVlYZDdyZW9ub1VpUV9sV3NqWTZNZXg5QlJ3YmxvQl9uTXE3dnQ0blRBZUJ3dFVJSC00UmJvd3VZNXRrNko3YU9ibVljUQ?oc=5"
+        }
+      ],
+      "query": "Hodgkins lymfom"
     }
   ]
 }
