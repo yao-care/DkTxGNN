@@ -1,122 +1,187 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-16T01:36:44.895380+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-16T09:57:54.098572+00:00",
+  "count": 9,
   "queries": [
-    "Rasmussen subakut encefalitis",
-    "Rasmussens encefalitis",
-    "Raynauds fænomen",
-    "Raynauds sygdom",
-    "Raynauds syndrom",
-    "Reaktiv trombocytose",
-    "Recalcitrant atopisk dermatitis",
-    "Refraktær cytopeni hos børn",
-    "Renal hypouricæmi",
-    "Renal tubulær acidose",
-    "Reumatoid nodulose",
-    "Rhabdomyosarkom",
-    "Richter-transformation",
-    "Richters syndrom",
-    "Rosacea-konjunktivitis",
-    "SA-blok",
-    "SCAD",
-    "Sanfilippo syndrom",
-    "Sanfilippos syndrom",
-    "Scheie syndrom",
-    "Seboroisk keratose",
-    "Senebetændelse",
-    "Serpinopati med toksisk serpinpolymerisering",
-    "Skizoid personlighedsforstyrrelse",
-    "Skleroserende kolangitis",
-    "Slidgigt",
-    "Småcellet lungekarcinom",
-    "Solid pseudopapillært karcinom i bugspytkirtlen",
-    "Staphylococcus aureus-infektion",
-    "Svær non-proliferativ diabetisk retinopati",
-    "Sygdom i orbitalregionen",
-    "Symptomatisk hæmofili hos kvindelige bærere",
-    "TRAPS",
-    "Tay-Sachs",
-    "Tourette",
-    "Tourettes syndrom",
-    "Trigeminusnervetumor",
-    "Trikotillomani",
-    "Trombocytlagerpuljesygdom",
-    "Turners syndrom",
-    "Udøvelsesudløst malign hypertermi",
-    "Ureaplasma-urethritis",
-    "Ureter-tuberkulose",
-    "Urinblærekarcinom",
-    "Urinvejsinfektion",
-    "Uroligt bensyndrom",
-    "Urotelcarcinom i urethra prostatica",
-    "Variabelt proteasefølsom prionopati",
-    "Vulvær inverteret follikulær keratose",
-    "WHIM-syndrom",
-    "Wernicke-Korsakoffs syndrom",
-    "Wernickes encefalopati",
-    "Wildervancks syndrom",
-    "X-bundet ichthyosis uden steroidsulfatase-mangel",
-    "X-bundet iktyose",
-    "abdominal graviditet",
-    "abstinensdelirium",
-    "acne keloidalis",
-    "acne vulgaris",
-    "adenosarkom"
+    "polyklonalt hyperviskositetssyndrom",
+    "polyp i livmoderen",
+    "postcovid",
+    "postmenopausal osteoporose",
+    "posttraumatisk belastningsreaktion",
+    "posttraumatisk stresslidelse",
+    "priapisme",
+    "primær arvelig glaukom",
+    "primær frigivelsesforstyrrelse i blodplader",
+    "primær hyperoxaluri",
+    "primær ovarieinsufficiens",
+    "primær skleroserende kolangitis",
+    "primært kutant B-celle-lymfom",
+    "progesteronreceptor-negativ brystkræft",
+    "progesteronreceptor-positiv brystkræft",
+    "proktitis",
+    "prostataforstørrelse",
+    "protesestomatitis",
+    "protrombinmangel",
+    "præeklampsi",
+    "pseudoachondroplasi",
+    "pseudoallergi",
+    "pseudocroup",
+    "psoriasisgigt",
+    "pulsåreudvidelse i hjernen",
+    "pyruvatkinasemangel",
+    "rastløse ben",
+    "regnbuehindebetændelse",
+    "renal hypodysplasi",
+    "renal osteodystrofi",
+    "respirationsinsufficiens",
+    "respirationssvigt",
+    "restless legs",
+    "reumatoid artritis",
+    "reumatoid vaskulitis",
+    "rhesus-immunisering",
+    "rhesusuforlighed",
+    "ringorm",
+    "rygmarvsbetændelse",
+    "rygmarvskræft",
+    "salmonella",
+    "salmonellainfektion",
+    "salmonellose",
+    "schwannom",
+    "seboroisk dermatitis",
+    "seborrhoisk dermatitis",
+    "seborrhoisk eksem",
+    "seborrhoisk keratose",
+    "seglcelleanæmi",
+    "seglcellesygdom",
+    "sekretorisk otitis media",
+    "senfølger efter covid-19",
+    "septikæmisk pest",
+    "septisk artritis",
+    "septumdefekt",
+    "sick sinus syndrom",
+    "simian immundefektvirusinfektion",
+    "simpel grøn stær",
+    "sinoatrialt blok",
+    "sinuitis"
   ],
-  "failed": 4,
+  "failed": 0,
   "news": [
     {
-      "id": "8093b5992961",
-      "title": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år - vikebladet.no",
-      "published": "2026-12-15T15:00:00+00:00",
-      "summary": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år&nbsp;&nbsp;vikebladet.no",
+      "id": "47ec5580601b",
+      "title": "Norsk depresjonsstudie: –⁠ Jeg ble veldig overrasket - VG",
+      "published": "2026-12-11T11:43:23+00:00",
+      "summary": "Norsk depresjonsstudie: –⁠ Jeg ble veldig overrasket&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "vikebladet.no",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2RSRzQwV2ZhcU42ajJBemRyR0ppd05XQjJqYUloRFhldUptWGRCcU4wZ3VyNjdneE9CRWI1YVZCa2xPZFc1VkdlanFBNjVBUElZRGVqbmQ5ZHBaeG9JM1BZZzFoa3F3am1abU9rRV81MWx4elhhT2lLckNITHBSSjliVF9xWUdOZWU1a0NRVk5aaFp1S1NJZ21jeVlmalpSVnFnZVZwN2l3a1JLcFBET2F3UEE?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZHdMdGs5Rm5QcUZXTDFvaDZ5T2ZoYXlFbTlIZUR2MUhjSi1nQTBRVmxlTUQ2V0Vnd08xV29JUkozV2xIcGRYLWkzYUxRQzJBUmdWNnFmOS04ZU01X1ZlUDNIbjNXcW4zUnpidEFoZnpTd3N3eHMyM0VSVjN1YnRXb0VGeF8wRHJIUWZ0ekZWSnhXRllwSUE?oc=5"
         }
       ],
-      "query": "Tourettes syndrom"
+      "query": "posttraumatisk stresslidelse"
     },
     {
-      "id": "272de5a0dc92",
-      "title": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret. - Vietnam.vn",
-      "published": "2026-12-12T07:14:05+00:00",
-      "summary": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0cf32e669eda",
+      "title": "Mann i 30-årene får utsatt fengselsstraff etter dramatisk brann - Østlendingen",
+      "published": "2026-12-11T09:10:29+00:00",
+      "summary": "Mann i 30-årene får utsatt fengselsstraff etter dramatisk brann&nbsp;&nbsp;Østlendingen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnhfb1RxcXhXRWtqbVpCYThEYlBUZ2FXVG5mdmNyMkJMOGg0V3B6Zk1xOWdMZG9kYVVIanAzdjJ3eGJqQUpwWUtPVzVmb3RCZl8tVWJwUXJ3MFRhbDdELXhtQWp1Y2U5S1RKS0UzRkdyaWg1NllJUXZoRjY0d3I1cTZGeEdZMlBIb2hYeF9ZSQ?oc=5"
+          "name": "Østlendingen",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3JwT0Y1cWhiaUdvWFFmNEEybm1pMWI5QnBEbnlFbExybUdQVmJlTm40ZGhnSWdMMnJ0VE50aURGbmJGNmg0b2Y5cnBxMFJlcS1Xc0poT3BGckNWd28xS3laV1FiU1BJWVhMdlpZQjIzN19UajZKU19vaS1QOUx4REw2V2lZTUFjdVp0Z3JqRGNlVXhvdXN3bEl6MDY4WXFvVG5ac2xwWl9kT3NkLXl6b3pUNDVFSWhhbklCUQ?oc=5"
         }
       ],
-      "query": "Tourettes syndrom"
+      "query": "posttraumatisk stresslidelse"
     },
     {
-      "id": "e3cf08a5613f",
-      "title": "Lars Berrum tilbake med ny sesong av \"Tabu\" - Filmweb.no",
-      "published": "2026-12-10T14:53:54+00:00",
-      "summary": "Lars Berrum tilbake med ny sesong av \"Tabu\"&nbsp;&nbsp;Filmweb.no",
+      "id": "f702c09c03b3",
+      "title": "– Om vi ikke gjorde som de sa, kunne vi miste jobben - Stavanger Aftenblad",
+      "published": "2026-12-10T17:54:57+00:00",
+      "summary": "– Om vi ikke gjorde som de sa, kunne vi miste jobben&nbsp;&nbsp;Stavanger Aftenblad",
       "sources": [
         {
-          "name": "Filmweb.no",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT0hFRTBpWnl0eV9ZQ01NbzYwSmg5NkFxUzNwLVRiRmszMUx5WXlNRENsWlhrdXdWZmpnZ1hlUDQ5ZDVTS2xjSTB3SWliM2k5dDFoekFpdnBuVXRvVzd1ekNwbkZ6aGJxOFNwMm9HeDFLQ09PTV9lM3R1bWxzNDhVS21JcjFTdS1pblE?oc=5"
+          "name": "Stavanger Aftenblad",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFRQRzEzbjM4WjZDOW9yeW1STFNTeTh3UHlnLWtRMzZPbEdfQTBKNzZKblowby15eUZqbU1tQ0JNMHdmNGIxMGFPMUdxODdxdTBoaFJWNVZnbHFFUVdma0RQQkp2SEtQN2tORnZ0NDdPcnJJVmhnaTU2Y1BvclByUExSR3M2Q0h0NEZzQVdTVWd5Z0FKMmRV?oc=5"
         }
       ],
-      "query": "Tourettes syndrom"
+      "query": "posttraumatisk stresslidelse"
     },
     {
-      "id": "26db15f1ed81",
-      "title": "Ikke lov å le på julaften - VGTV",
-      "published": "2026-12-09T22:59:18+00:00",
-      "summary": "Ikke lov å le på julaften&nbsp;&nbsp;VGTV",
+      "id": "752eddc1a4db",
+      "title": "Masseslagsmål i fengsel: – De har aldri gått på oss før - Frifagbevegelse",
+      "published": "2026-12-10T05:00:00+00:00",
+      "summary": "Masseslagsmål i fengsel: – De har aldri gått på oss før&nbsp;&nbsp;Frifagbevegelse",
       "sources": [
         {
-          "name": "VGTV",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40ajhMTEpGRjAwMk9iQmlJZW5QRDhiQVpCMmtuT2VOR1BmZ3lBanBRX1ZpS3k0WGNPOWcteENycDYteUNTY1JjcUhZRUlvVUQ1YkZYNkd6ZHBmM0ZLRzFmTTVDcS1FV1Y2VU9Z?oc=5"
+          "name": "Frifagbevegelse",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmlZXzkyWldTR3d3N0VjY0h2UUVEak1Oa0FhZTc2RWk5SWpBa3pDZy1WM3pBenRTbHV6eV94VWZrVFFfQnZFLW1OYWVjQUk4Q0dDbmQtcWVnS0NUYnhzdzFJblVNNGJhTkdSN1JWT1FKNVdfRTBlQnRiSnRzT2xnZWhCTHZ0ckdzMFdqQi1ZUXJwNDFxMThKYk5zTFRCaVgwTWMwN0FQNk8?oc=5"
         }
       ],
-      "query": "Tourettes syndrom"
+      "query": "posttraumatisk stresslidelse"
+    },
+    {
+      "id": "61e203e9a57d",
+      "title": "ICEBERG 2.0 forbedrer rangeringen av molekylstrukturer ut fra massespektre - Unite.AI",
+      "published": "2026-12-09T10:18:01+00:00",
+      "summary": "ICEBERG 2.0 forbedrer rangeringen av molekylstrukturer ut fra massespektre&nbsp;&nbsp;Unite.AI",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVTZqR3VvRE0zX0ZSRDlZZEFNNnZ3bXpqQjEwRTZRZEtfSDJVVldKYVVYc2xOOFhKNmhocEVlNUlFMVpzdVBhX1N6Mk9VT0sydWlIU25FSkM4cFE2bTlqNHFKVHVuOUZPdlcyZHBlUlBMckFhanJWaG9CVDk0N3JNUkxlcTFhTFB1dEtTdlFob3FkbjdXekE?oc=5"
+        }
+      ],
+      "query": "posttraumatisk stresslidelse"
+    },
+    {
+      "id": "bd191ae16c8a",
+      "title": "Salmonella fortsatt en utfordring i EU - Matvarewatch.no",
+      "published": "2026-12-15T11:45:23+00:00",
+      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;Matvarewatch.no",
+      "sources": [
+        {
+          "name": "Matvarewatch.no",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "324d2c73976d",
+      "title": "Spiser du egg i utlandet? Dette bør du være oppmerksom på - Sosialnytt.com",
+      "published": "2026-12-14T21:25:00+00:00",
+      "summary": "Spiser du egg i utlandet? Dette bør du være oppmerksom på&nbsp;&nbsp;Sosialnytt.com",
+      "sources": [
+        {
+          "name": "Sosialnytt.com",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xTDRhakx2VmRaWmczRVkxVnlnc3MtZzVPQzd4SWdfS1FhSjM5QzRoUDdyelFzTEJxVzJMcXd1MkcyWThVQVhsZWNheWltQ1JvTW5sV29BbktnZXRheHJEYmtuRFpqV2c4MU04?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "5b93532f8aa1",
+      "title": "Salmonella fortsatt en utfordring i EU - NTB Kommunikasjon",
+      "published": "2026-12-14T06:00:00+00:00",
+      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;NTB Kommunikasjon",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9RczJkYVNKenVxeTZ2eW1ZNG92QTZQVTRPUG5lcmQzOXBBNVRaUC00dEFwcUdYX0RscmdfbW1JWEhYeGM4Vk1DaE1QQXFkOUlkcEY0NHlWY2Y1VEtoY2thSjdZVF9Mcmd6TnJxU1ZVcFlLekhROWU0aW8xeURNWkYtZ3dvSGszVkcwNzZzR09zMmVoRlhYTWhTaWxyUXVYNlV1MGZNWU92Y1RVTzZ4ZXZDc2JpWm44OXRv?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "30119157b1ac",
+      "title": "Salmonella, Egg | Egg største årsak til matsmitte i EU - Nationen",
+      "published": "2026-12-11T11:13:57+00:00",
+      "summary": "Salmonella, Egg | Egg største årsak til matsmitte i EU&nbsp;&nbsp;Nationen",
+      "sources": [
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWhKLTJkT0RGRk1VMEpwUFF0S0VWdVUySTBVSnRNMk9RQWNfNUlWb01pTGdRZ19oTmMxU0xSWmlGb0dNS214S2Zfdzlvbmw3WUt6eUN4aEw2eHFnU19mWE9ibFlKa1ZzUnhFa1FWYkxaSEtMNEx6dXNKZWNmX3ZVVQ?oc=5"
+        }
+      ],
+      "query": "salmonella"
     }
   ]
 }
