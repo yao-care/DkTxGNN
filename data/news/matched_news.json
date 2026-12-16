@@ -1,186 +1,56 @@
 {
-  "last_updated": "2026-12-15T22:07:43.377876+00:00",
-  "total_count": 35,
+  "last_updated": "2026-12-16T01:37:36.047575+00:00",
+  "total_count": 25,
   "matched_count": 21,
   "news": [
     {
-      "id": "1303d6ffb876",
-      "title": "Gigantoppkjøp: Satser milliarder på fedmemedisiner",
-      "published": "2026-12-15T16:54:17+00:00",
-      "summary": "Gigantoppkjøp: Satser milliarder på fedmemedisiner&nbsp;&nbsp;Finansavisen",
+      "id": "8093b5992961",
+      "title": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år",
+      "published": "2026-12-15T15:00:00+00:00",
+      "summary": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år&nbsp;&nbsp;vikebladet.no",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUkhYdFlwcl9kelJjblVCeTg5OEFxWmd6dUJZLWNndjYxSTBsSG9yU2V4TUxpR01oelNaNjFRSmFUWDIzWm9CVXlXRWptVXlVZWozN25pV29vT01KM05KcFE4c2VBS0hOUm12MnZSV2xCbzR2cHpucVFIMUgyNmMxQnBISnFvZUNIbW9xMlp1N2l3NlBnZXU5d05mSWZkeXBncnJUWA?oc=5"
+          "name": "vikebladet.no",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2RSRzQwV2ZhcU42ajJBemRyR0ppd05XQjJqYUloRFhldUptWGRCcU4wZ3VyNjdneE9CRWI1YVZCa2xPZFc1VkdlanFBNjVBUElZRGVqbmQ5ZHBaeG9JM1BZZzFoa3F3am1abU9rRV81MWx4elhhT2lLckNITHBSSjliVF9xWUdOZWU1a0NRVk5aaFp1S1NJZ21jeVlmalpSVnFnZVZwN2l3a1JLcFBET2F3UEE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "2e0cf2aee29c",
-      "title": "AstraZeneca gjør milliardkjøp – Norge sa nei til fedmemedisinen",
-      "published": "2026-12-15T10:06:42+00:00",
-      "summary": "AstraZeneca gjør milliardkjøp – Norge sa nei til fedmemedisinen&nbsp;&nbsp;HealthTalk",
+      "id": "272de5a0dc92",
+      "title": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.",
+      "published": "2026-12-12T07:14:05+00:00",
+      "summary": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDJRU1YxWjZWOC1DbllDTm1lSFBnQVBlcVdtWjFycGMyQ2NGOXBRVThBMDhva2NiYkp0T1pheHk4cVllZFV5aGZDcXpWaXViUV9adk1KMXhGVVBDYXMzN1J4VGxodDNlUG84VG5QWjl5Vlc5eE5sZ2EzVjd5bU5mRDRGTnVlVm1fSVN2cDZxc1hjVzR3V3g3cUtaMUNqM3FTeTdJWW01TFE5V2RaVFdoeGhR?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnhfb1RxcXhXRWtqbVpCYThEYlBUZ2FXVG5mdmNyMkJMOGg0V3B6Zk1xOWdMZG9kYVVIanAzdjJ3eGJqQUpwWUtPVzVmb3RCZl8tVWJwUXJ3MFRhbDdELXhtQWp1Y2U5S1RKS0UzRkdyaWg1NllJUXZoRjY0d3I1cTZGeEdZMlBIb2hYeF9ZSQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "28f3b76b358d",
-      "title": "Astra Zeneca kjøper Rhythm for over 100 milliarder kroner",
-      "published": "2026-12-15T07:33:12+00:00",
-      "summary": "Astra Zeneca kjøper Rhythm for over 100 milliarder kroner&nbsp;&nbsp;MEDWATCH.no",
+      "id": "e3cf08a5613f",
+      "title": "Lars Berrum tilbake med ny sesong av \"Tabu\"",
+      "published": "2026-12-10T14:53:54+00:00",
+      "summary": "Lars Berrum tilbake med ny sesong av \"Tabu\"&nbsp;&nbsp;Filmweb.no",
       "sources": [
         {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CRzZteGpQQWZsaXFrX24wejlCWDhBWDBtSWJoc2dNendwTGpnT2ZRV2RqdTdyR1pQbmdRSmF1NnNfZjR5WGhaTjdRa3R5YnBZa1REYkJRcTVReWZqekxhNTltakNJREVnVTl6X3o2aUREQ0E?oc=5"
+          "name": "Filmweb.no",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT0hFRTBpWnl0eV9ZQ01NbzYwSmg5NkFxUzNwLVRiRmszMUx5WXlNRENsWlhrdXdWZmpnZ1hlUDQ5ZDVTS2xjSTB3SWliM2k5dDFoekFpdnBuVXRvVzd1ekNwbkZ6aGJxOFNwMm9HeDFLQ09PTV9lM3R1bWxzNDhVS21JcjFTdS1pblE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4ca8eb28fac2",
-      "title": "Eksperimentelt legemiddel begrenser vektøkning til tross for usunt kosthold",
-      "published": "2026-12-14T19:59:13+00:00",
-      "summary": "Eksperimentelt legemiddel begrenser vektøkning til tross for usunt kosthold&nbsp;&nbsp;inyheter.no",
+      "id": "26db15f1ed81",
+      "title": "Ikke lov å le på julaften",
+      "published": "2026-12-09T22:59:18+00:00",
+      "summary": "Ikke lov å le på julaften&nbsp;&nbsp;VGTV",
       "sources": [
         {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOclJCbUVReEZ0YUFSY2J4UWdScmVCMG0zZEJWN2R5dmZkcHdQb1dFZ2Nnb2VBbldsVE5fS3lEczg1ZWtPcS1IOGpxRlhrNWlTYnhKZmdNX25oaGVnYmZHdE1mSk5pV1QwNTV0QUpaVElsYXFyS19DSGdfMndWcFliMFRNTXpQcHlWZ3hpNmU2bnA0bTRtRmRrRk05OEliRHZkaG5LTnFhZXdiazg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b1c5500ea60f",
-      "title": "Vil gjøre cellegiftfri behandling til «en ny global standard»",
-      "published": "2026-12-14T08:40:15+00:00",
-      "summary": "Vil gjøre cellegiftfri behandling til «en ny global standard»&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZZZGpmaXEwc3FxX0Y0WWppUnR5aHVnYlptZGExaWhTU2tlZVZqQjlhcmM3NDR0a0JtS3BUM3EzNlh2bGx5SmtJQ2xCZmlUQWw0VDBidWdhOVlYZDdyZW9ub1VpUV9sV3NqWTZNZXg5QlJ3YmxvQl9uTXE3dnQ0blRBZUJ3dFVJSC00UmJvd3VZNXRrNko3YU9ibVljUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b9e877ac24bd",
-      "title": "AstraZeneca nær gigantoppkjøp",
-      "published": "2026-12-13T09:18:11+00:00",
-      "summary": "AstraZeneca nær gigantoppkjøp&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGI4R1pndjAzUWEyV1E1cWh6aTI5c1BfMFhPcDQ5YkpiZDZOdW52OERhZWFkNjJvRVdJcTBFVUZldjdSYncyNFZoS3BEaTVzMzVPc3c1aDZJZm1IZ3E1ZHVrRUZ3TmRadzNfRFFHa2xfdFBwbzBmNDd5QXFzYnZrUXNQLUl5NmFyaVlv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b949a1fa5406",
-      "title": "Avslørte splitter nytt FromSoftware-spill",
-      "published": "2026-12-12T09:03:59+00:00",
-      "summary": "Avslørte splitter nytt FromSoftware-spill&nbsp;&nbsp;Gamer.no",
-      "sources": [
-        {
-          "name": "Gamer.no",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWRvYmM2cnFmWm40WGpHaUZ6LTJmcmNFVzRxQkRPVTNjSXJKNzBGRUU2VWJTTVNNeWRVZFdKS1htdGh5X1l0UmJlaGtLeHpwTTR6STNsczBkdzl3M0Z5NnI3VGhCTENfU3Bpa0hTN0ZOdHpaYnlPbHZodXlGX2lORTBLQUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "308ba5bbbb0c",
-      "title": "Novo vil ha Finansdepartementet på banen i Wegovy-saken",
-      "published": "2026-12-11T13:49:52+00:00",
-      "summary": "Novo vil ha Finansdepartementet på banen i Wegovy-saken&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmlQS0cwQ3RQNFpKVTkyTEd0QnduV1NGQ1NMUlgzSDNjUFRJbFpkbnVEX3A2S2ludjhnTmgzNEV6N1JkUXEwUHdHWXJ4cnNKM3B4YUIzdld6X0VMcnhLSUhlbnJYRGNuOE1vNVhwZDljdkFGS1VVVl9jdTEzNXc4ZmxmYng4aDJ5bjFWMW5kaTVxRHpqSkxvV0s5TE80c1o5VmVtVGtVbkhGR1N3d2Z0Qjg3Sm5scVN2UVd6LWVuSXJwT3N2a2VfLXRYbF9jUDBwd3JqUg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "32afa61eb77c",
-      "title": "(+) Nå er datoen klar: Wegovy-pillen kommer til Norge",
-      "published": "2026-12-11T07:06:51+00:00",
-      "summary": "(+) Nå er datoen klar: Wegovy-pillen kommer til Norge&nbsp;&nbsp;VG",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM09fSmlEak95SXZ3aVdjUm1FejJudGc2WVUtMFhnM3NDeTBia0t5ZldFUzYwX1BNVlJ6VmMtOW5EVTk5anFpdktxTjRxR1NTRnR6Qm1oZ1FfSnMwSmlSX3gwUXVmeGRqMlZmLTYyWG4xVTh2WHNYdzVLYTJUUXVoVm16V1UtcS1WcGpoOVduZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f52daef60e20",
-      "title": "Lanserer Wegovy-tablett i Norge",
-      "published": "2026-12-11T06:32:35+00:00",
-      "summary": "Lanserer Wegovy-tablett i Norge&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwdU40OWJ4SzhGcmlsNG5pRUVlLXpqUjZ6RlZVVlhoQ1VtbTQxb1NjT252Z0tvSUF2SzRIXy1md2s4R2g4MHFhMUtuZmIzeXU2MEw3ZmlzQkJEd01TYXE3QTVFbEhmbW1NV3ktT0gxX1NPTVk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "93280358e618",
-      "title": "Her er FromSoftwares neste spill",
-      "published": "2026-12-11T03:27:00+00:00",
-      "summary": "Her er FromSoftwares neste spill&nbsp;&nbsp;PressFire.no",
-      "sources": [
-        {
-          "name": "PressFire.no",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lUWVUX1NLaWJZTU1xYTNicnM1M0xhWm5tY0dDcXZoLWFsY25NMWhkZGVQaWNHcUdJUllrdEZFS1doeE83ZDZnbmxIYkt2aDZ2ZGlKb1R2Q0lKUXRhTHItbEh1VUhZWFJacXhrVlFMWHRoQ0cz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2a938899bcaf",
-      "title": "Datoen klar: Wegovy-pille til Norge",
-      "published": "2026-12-10T17:56:04+00:00",
-      "summary": "Datoen klar: Wegovy-pille til Norge&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnpCdDM2WHRjdE5ac0dPUFJ2YmVQaFJkNU9JQ09GLXhkUUZYd2ZWY2R1c0QtQzZIWmJ6MWNpMEJwUlNQSFB5M0dhOHVyZkNoOGdEbmNscGtncGtMeENKYUo5RDU0Z2dFMkJXdkFZQldsTzdqWm9VVTROeVdER1duR1d1SGNNNTgycEhJ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ac7fbabfda8e",
-      "title": "Ny slankepille kommer til Norge: – Viktig å understreke - TV 2",
-      "published": "2026-12-10T16:59:53+00:00",
-      "summary": "Ny slankepille kommer til Norge: – Viktig å understreke&nbsp;&nbsp;TV 2",
-      "sources": [
-        {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVdtcEtFeU1ram9falNNVGNGcDk0UXM2cmtFcGw0REdqVjFvbE05TEcxUE1idjRkUVNsVHhqb0lQZFpiaHBHTnhQWGlpUTVpR0RTeUhRMmhHVVlCa0FzQjlxbjFtTU1LVDd3SVVicGRTcWxVZXZmWHZhelFXeS1iOU9mNXlOOHl5S3B4R2pZVEJvMkU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d70aa584823d",
-      "title": "Kan eldre med lymfom snart slippe cellegift?",
-      "published": "2026-12-10T07:52:33+00:00",
-      "summary": "Kan eldre med lymfom snart slippe cellegift?&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVZBMmVOVjNhNDVTZFF1LXlTSjNKQTRUc1BlNVdOUmxRbjVaT2lHSDhwekZhdWtJQ1ktb0ZDRTB1SGdGekJLMXZzQ1AxRm50MC0yaWhSN2wzUGdsR3BPbmxDS3VvcUpNOFRlajB3QTVCQ3RHbEM2dUFBU3hMMm5lZkJERkhkQkRfWVVjSVBBS1RJbzVZSGZvQWhkS29QdXI4WW5TVWI0RQ?oc=5"
+          "name": "VGTV",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40ajhMTEpGRjAwMk9iQmlJZW5QRDhiQVpCMmtuT2VOR1BmZ3lBanBRX1ZpS3k0WGNPOWcteENycDYteUNTY1JjcUhZRUlvVUQ1YkZYNkd6ZHBmM0ZLRzFmTTVDcS1FV1Y2VU9Z?oc=5"
         }
       ],
       "matched_keywords": []
