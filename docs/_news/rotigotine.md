@@ -1,16 +1,131 @@
 ---
-layout: id_redirect
-permalink: /news/rotigotine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheder om Rotigotine"
+parent: Sundhedsnyheder
 nav_exclude: true
+description: "Sundhedsnyheder om Rotigotine. 10 forudsagte indikationer."
+permalink: /news/rotigotine/
+last_modified_at: 2026-12-16
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/rotigotine/">
-<meta http-equiv="refresh" content="0; url=/drugs/rotigotine/">
-<script>location="/drugs/rotigotine/"</script>
-<a href="/drugs/rotigotine/">/drugs/rotigotine/</a>
-</html>
+
+# Nyheder om Rotigotine
+
+[← Tilbage til nyhedsoversigten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheder er der om Rotigotine?">
+<strong>Rotigotine</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 10 forudsagte indikationer.
+</p>
+
+<div class="key-takeaway">
+Denne side kombinerer de AI-forudsagte indikationer for Rotigotine med de seneste sundhedsnyheder. Indikationer markeret med orange har været omtalt i nyhederne for nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Lægemiddeloplysninger</strong>
+<ul>
+<li><strong>Evidensniveau</strong>: L5</li>
+<li><strong>Forudsagte indikationer (10)</strong>:<ul>
+<li>opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)</li>
+<li>schizophrenia</li>
+<li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
+<li>faciodigitogenitalt syndrom (faciodigitogenital syndrome)</li>
+<li>congenital disorder of glycosylation with defective fucosylation</li>
+<li>retinal dystrophy with or without extraocular anomalies</li>
+<li>myopia X-linked</li>
+<li>atypical glycine encephalopathy</li>
+<li>Charcot-Marie-Tooth disease, demyelinating, type 1G</li>
+<li>myopia 26, X-linked, female-limited</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
+</div>
+
+## Relaterede nyheder (4)
+
+### [Jannes ADHD-jul: Fem grep mot kaoset](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [VG](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5)
+
+---
+
+### [Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [NTB Kommunikasjon](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5)
+
+---
+
+### [Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5)
+
+---
+
+### [Medisinering for ADHD](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ya1otMjNxU04zZVVGampqeExRcGJjdmtHaEFfYXUzV05wRXdTaU5ZVzN1NjRVeGFvUFk0bFJ6dGN6ZUtjejgzZlByXzlSV2NaUHhCNWl0QW41Nl9XRUI0N0lBcDRTRjFTUkhKb2p4UGdwTlU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [altaposten.no](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ya1otMjNxU04zZVVGampqeExRcGJjdmtHaEFfYXUzV05wRXdTaU5ZVzN1NjRVeGFvUFk0bFJ6dGN6ZUtjejgzZlByXzlSV2NaUHhCNWl0QW41Nl9XRUI0N0lBcDRTRjFTUkhKb2p4UGdwTlU?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhederne på denne side indsamles automatisk og er kun til forskningsbrug; de udgør ikke medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

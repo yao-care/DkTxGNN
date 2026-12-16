@@ -23,6 +23,18 @@
       "count": 1
     }
   ],
+  "/drugs/baclofen/": [
+    {
+      "url": "/news/baclofen/",
+      "title": "Nyheder om Baclofen",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
   "/drugs/benzylpenicillin/": [
     {
       "url": "/news/benzylpenicillin/",
@@ -35,6 +47,18 @@
       "count": 6
     }
   ],
+  "/drugs/biperiden/": [
+    {
+      "url": "/news/biperiden/",
+      "title": "Nyheder om Biperiden",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
   "/drugs/brodalumab/": [
     {
       "url": "/news/brodalumab/",
@@ -45,6 +69,18 @@
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Nyheder om vitaminmangel (vitamin deficiency disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/bupropion/": [
+    {
+      "url": "/news/bupropion/",
+      "title": "Nyheder om Bupropion",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
     }
   ],
   "/drugs/catumaxomab/": [
@@ -71,11 +107,28 @@
       "count": 5
     }
   ],
+  "/drugs/clomipramine/": [
+    {
+      "url": "/news/clomipramine/",
+      "title": "Nyheder om Clomipramine",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
       "title": "Nyheder om Clozapine",
-      "count": 1
+      "count": 5
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -93,6 +146,30 @@
       "url": "/news/diabetic-retinopathy/",
       "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
       "count": 1
+    }
+  ],
+  "/drugs/diazepam/": [
+    {
+      "url": "/news/diazepam/",
+      "title": "Nyheder om Diazepam",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
+  "/drugs/droperidol/": [
+    {
+      "url": "/news/droperidol/",
+      "title": "Nyheder om Droperidol",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
     }
   ],
   "/drugs/felypressin/": [
@@ -191,6 +268,18 @@
       "count": 5
     }
   ],
+  "/drugs/imipramine/": [
+    {
+      "url": "/news/imipramine/",
+      "title": "Nyheder om Imipramine",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
   "/drugs/iohexol/": [
     {
       "url": "/news/iohexol/",
@@ -239,6 +328,30 @@
       "count": 4
     }
   ],
+  "/drugs/midodrine/": [
+    {
+      "url": "/news/midodrine/",
+      "title": "Nyheder om Midodrine",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
+  "/drugs/nortriptyline/": [
+    {
+      "url": "/news/nortriptyline/",
+      "title": "Nyheder om Nortriptyline",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
   "/drugs/pegfilgrastim/": [
     {
       "url": "/news/pegfilgrastim/",
@@ -263,6 +376,18 @@
       "count": 1
     }
   ],
+  "/drugs/pimozide/": [
+    {
+      "url": "/news/pimozide/",
+      "title": "Nyheder om Pimozide",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
   "/drugs/pioglitazone/": [
     {
       "url": "/news/pioglitazone/",
@@ -273,6 +398,78 @@
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheder om diabetes (diabetes mellitus)",
       "count": 2
+    }
+  ],
+  "/drugs/pitolisant/": [
+    {
+      "url": "/news/pitolisant/",
+      "title": "Nyheder om Pitolisant",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
+  "/drugs/pramipexole/": [
+    {
+      "url": "/news/pramipexole/",
+      "title": "Nyheder om Pramipexole",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
+  "/drugs/procyclidine/": [
+    {
+      "url": "/news/procyclidine/",
+      "title": "Nyheder om Procyclidine",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
+  "/drugs/ropinirole/": [
+    {
+      "url": "/news/ropinirole/",
+      "title": "Nyheder om Ropinirole",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
+  "/drugs/rotigotine/": [
+    {
+      "url": "/news/rotigotine/",
+      "title": "Nyheder om Rotigotine",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
+    }
+  ],
+  "/drugs/solriamfetol/": [
+    {
+      "url": "/news/solriamfetol/",
+      "title": "Nyheder om Solriamfetol",
+      "count": 4
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 4
     }
   ],
   "/drugs/sotatercept/": [

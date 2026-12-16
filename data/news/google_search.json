@@ -1,187 +1,239 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-16T09:57:54.098572+00:00",
-  "count": 9,
+  "fetched_at": "2026-12-16T12:54:24.438259+00:00",
+  "count": 13,
   "queries": [
-    "polyklonalt hyperviskositetssyndrom",
-    "polyp i livmoderen",
-    "postcovid",
-    "postmenopausal osteoporose",
-    "posttraumatisk belastningsreaktion",
-    "posttraumatisk stresslidelse",
-    "priapisme",
-    "primær arvelig glaukom",
-    "primær frigivelsesforstyrrelse i blodplader",
-    "primær hyperoxaluri",
-    "primær ovarieinsufficiens",
-    "primær skleroserende kolangitis",
-    "primært kutant B-celle-lymfom",
-    "progesteronreceptor-negativ brystkræft",
-    "progesteronreceptor-positiv brystkræft",
-    "proktitis",
-    "prostataforstørrelse",
-    "protesestomatitis",
-    "protrombinmangel",
-    "præeklampsi",
-    "pseudoachondroplasi",
-    "pseudoallergi",
-    "pseudocroup",
-    "psoriasisgigt",
-    "pulsåreudvidelse i hjernen",
-    "pyruvatkinasemangel",
-    "rastløse ben",
-    "regnbuehindebetændelse",
-    "renal hypodysplasi",
-    "renal osteodystrofi",
-    "respirationsinsufficiens",
-    "respirationssvigt",
-    "restless legs",
-    "reumatoid artritis",
-    "reumatoid vaskulitis",
-    "rhesus-immunisering",
-    "rhesusuforlighed",
-    "ringorm",
-    "rygmarvsbetændelse",
-    "rygmarvskræft",
-    "salmonella",
-    "salmonellainfektion",
-    "salmonellose",
-    "schwannom",
-    "seboroisk dermatitis",
-    "seborrhoisk dermatitis",
-    "seborrhoisk eksem",
-    "seborrhoisk keratose",
-    "seglcelleanæmi",
-    "seglcellesygdom",
-    "sekretorisk otitis media",
-    "senfølger efter covid-19",
-    "septikæmisk pest",
-    "septisk artritis",
-    "septumdefekt",
-    "sick sinus syndrom",
-    "simian immundefektvirusinfektion",
-    "simpel grøn stær",
-    "sinoatrialt blok",
-    "sinuitis"
+    "æggeledergraviditet",
+    "øjenbetændelse",
+    "øjenkatar",
+    "øregangsbetændelse",
+    "øsofageal candidiasis",
+    "øsofageal kandidiasis",
+    "16p11.2-mikrodeletionssyndrom",
+    "ADA-mangel",
+    "ADHD",
+    "ALCAPA",
+    "APBD",
+    "ARVC",
+    "Aarskog-Scott syndrom",
+    "Aarskogs syndrom",
+    "Aftøs stomatitis",
+    "Agorafobi",
+    "Akrodermatitis chronica atrophicans",
+    "Akromesomel dysplasi af Hunter-Thompson-typen",
+    "Akut kvindelig bækkenperitonitis",
+    "Akut pulmonal hjertesygdom",
+    "Akut smitsom konjunktivitis",
+    "Almindelige vorter",
+    "Alopeci",
+    "Ambras-type hypertrichosis universalis congenita",
+    "Amenoré",
+    "Anafylaksi",
+    "Angstlidelse",
+    "Aortamisdannelse",
+    "Autoimmun oophoritis",
+    "Autosomal ichthyosis-syndrom med fatalt sygdomsforløb",
+    "Autosomal trombocytopeni med normale blodplader",
+    "B-celleneoplasi",
+    "BPES",
+    "Bechterew",
+    "Bechterews sygdom",
+    "Benign paroksystisk torticollis hos spædbørn",
+    "Benign prostatahyperplasi",
+    "Beta-ketothiolase-mangel",
+    "Bilateral parasagittal parieto-occipital polymikrogyri",
+    "Bilateral parasagittal parieto-okcipital polymikrogyri",
+    "Blau syndrom",
+    "Botryoid embryonal rhabdomyosarkom i vagina",
+    "Brachydactyly-syndactyly-syndrom",
+    "Brachydaktyli-syndaktyli-syndrom",
+    "Bronkitis",
+    "C1-hæmmermangel",
+    "CETP-mangel",
+    "CPVT",
+    "CRION",
+    "Carney kompleks",
+    "Cauda equina-neoplasme",
+    "Choroideremi",
+    "Crohns sygdom i tyndtarmen",
+    "Cyklisk hæmatopoese",
+    "Cøcal villøst adenom",
+    "Diabetisk katarakt",
+    "Diffus kutan leishmaniasis",
+    "Diffus sklerodermi",
+    "Duodenalsår",
+    "Duodenogastrisk refluks"
   ],
-  "failed": 0,
+  "failed": 6,
   "news": [
     {
-      "id": "47ec5580601b",
-      "title": "Norsk depresjonsstudie: –⁠ Jeg ble veldig overrasket - VG",
-      "published": "2026-12-11T11:43:23+00:00",
-      "summary": "Norsk depresjonsstudie: –⁠ Jeg ble veldig overrasket&nbsp;&nbsp;VG",
+      "id": "fcf9665e0f59",
+      "title": "Jannes ADHD-jul: Fem grep mot kaoset - VG",
+      "published": "2026-12-16T09:10:51+00:00",
+      "summary": "Jannes ADHD-jul: Fem grep mot kaoset&nbsp;&nbsp;VG",
       "sources": [
         {
           "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZHdMdGs5Rm5QcUZXTDFvaDZ5T2ZoYXlFbTlIZUR2MUhjSi1nQTBRVmxlTUQ2V0Vnd08xV29JUkozV2xIcGRYLWkzYUxRQzJBUmdWNnFmOS04ZU01X1ZlUDNIbjNXcW4zUnpidEFoZnpTd3N3eHMyM0VSVjN1YnRXb0VGeF8wRHJIUWZ0ekZWSnhXRllwSUE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5"
         }
       ],
-      "query": "posttraumatisk stresslidelse"
+      "query": "ADHD"
     },
     {
-      "id": "0cf32e669eda",
-      "title": "Mann i 30-årene får utsatt fengselsstraff etter dramatisk brann - Østlendingen",
-      "published": "2026-12-11T09:10:29+00:00",
-      "summary": "Mann i 30-årene får utsatt fengselsstraff etter dramatisk brann&nbsp;&nbsp;Østlendingen",
+      "id": "6b8641fbe865",
+      "title": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3 - Psykologisk.no",
+      "published": "2026-12-15T13:18:06+00:00",
+      "summary": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "Østlendingen",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3JwT0Y1cWhiaUdvWFFmNEEybm1pMWI5QnBEbnlFbExybUdQVmJlTm40ZGhnSWdMMnJ0VE50aURGbmJGNmg0b2Y5cnBxMFJlcS1Xc0poT3BGckNWd28xS3laV1FiU1BJWVhMdlpZQjIzN19UajZKU19vaS1QOUx4REw2V2lZTUFjdVp0Z3JqRGNlVXhvdXN3bEl6MDY4WXFvVG5ac2xwWl9kT3NkLXl6b3pUNDVFSWhhbklCUQ?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXBwU1pDVW91QTBISzJ6bGZRZlczSkVWamYtYmExeEMxRmhmRE03MGpmWTcyWERDT0tyblJiZXdaT01VMG9BcnU0UkRxZ0RtRHZpbjJuSXlnZVZFWTAyUGNaaXJXMUhfOHAxaWFCM3ZyaDMxMWo2NWktSkgxdVpCMGZ6NEdWTTA4ZW5KNmFvcjlLa09fWWdVNTBiMWpfbFlOTnc?oc=5"
         }
       ],
-      "query": "posttraumatisk stresslidelse"
+      "query": "ADHD"
     },
     {
-      "id": "f702c09c03b3",
-      "title": "– Om vi ikke gjorde som de sa, kunne vi miste jobben - Stavanger Aftenblad",
-      "published": "2026-12-10T17:54:57+00:00",
-      "summary": "– Om vi ikke gjorde som de sa, kunne vi miste jobben&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFRQRzEzbjM4WjZDOW9yeW1STFNTeTh3UHlnLWtRMzZPbEdfQTBKNzZKblowby15eUZqbU1tQ0JNMHdmNGIxMGFPMUdxODdxdTBoaFJWNVZnbHFFUVdma0RQQkp2SEtQN2tORnZ0NDdPcnJJVmhnaTU2Y1BvclByUExSR3M2Q0h0NEZzQVdTVWd5Z0FKMmRV?oc=5"
-        }
-      ],
-      "query": "posttraumatisk stresslidelse"
-    },
-    {
-      "id": "752eddc1a4db",
-      "title": "Masseslagsmål i fengsel: – De har aldri gått på oss før - Frifagbevegelse",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "Masseslagsmål i fengsel: – De har aldri gått på oss før&nbsp;&nbsp;Frifagbevegelse",
-      "sources": [
-        {
-          "name": "Frifagbevegelse",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmlZXzkyWldTR3d3N0VjY0h2UUVEak1Oa0FhZTc2RWk5SWpBa3pDZy1WM3pBenRTbHV6eV94VWZrVFFfQnZFLW1OYWVjQUk4Q0dDbmQtcWVnS0NUYnhzdzFJblVNNGJhTkdSN1JWT1FKNVdfRTBlQnRiSnRzT2xnZWhCTHZ0ckdzMFdqQi1ZUXJwNDFxMThKYk5zTFRCaVgwTWMwN0FQNk8?oc=5"
-        }
-      ],
-      "query": "posttraumatisk stresslidelse"
-    },
-    {
-      "id": "61e203e9a57d",
-      "title": "ICEBERG 2.0 forbedrer rangeringen av molekylstrukturer ut fra massespektre - Unite.AI",
-      "published": "2026-12-09T10:18:01+00:00",
-      "summary": "ICEBERG 2.0 forbedrer rangeringen av molekylstrukturer ut fra massespektre&nbsp;&nbsp;Unite.AI",
-      "sources": [
-        {
-          "name": "Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVTZqR3VvRE0zX0ZSRDlZZEFNNnZ3bXpqQjEwRTZRZEtfSDJVVldKYVVYc2xOOFhKNmhocEVlNUlFMVpzdVBhX1N6Mk9VT0sydWlIU25FSkM4cFE2bTlqNHFKVHVuOUZPdlcyZHBlUlBMckFhanJWaG9CVDk0N3JNUkxlcTFhTFB1dEtTdlFob3FkbjdXekE?oc=5"
-        }
-      ],
-      "query": "posttraumatisk stresslidelse"
-    },
-    {
-      "id": "bd191ae16c8a",
-      "title": "Salmonella fortsatt en utfordring i EU - Matvarewatch.no",
-      "published": "2026-12-15T11:45:23+00:00",
-      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;Matvarewatch.no",
-      "sources": [
-        {
-          "name": "Matvarewatch.no",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "324d2c73976d",
-      "title": "Spiser du egg i utlandet? Dette bør du være oppmerksom på - Sosialnytt.com",
-      "published": "2026-12-14T21:25:00+00:00",
-      "summary": "Spiser du egg i utlandet? Dette bør du være oppmerksom på&nbsp;&nbsp;Sosialnytt.com",
-      "sources": [
-        {
-          "name": "Sosialnytt.com",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xTDRhakx2VmRaWmczRVkxVnlnc3MtZzVPQzd4SWdfS1FhSjM5QzRoUDdyelFzTEJxVzJMcXd1MkcyWThVQVhsZWNheWltQ1JvTW5sV29BbktnZXRheHJEYmtuRFpqV2c4MU04?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "5b93532f8aa1",
-      "title": "Salmonella fortsatt en utfordring i EU - NTB Kommunikasjon",
-      "published": "2026-12-14T06:00:00+00:00",
-      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;NTB Kommunikasjon",
+      "id": "fa9e280f454b",
+      "title": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon",
+      "published": "2026-12-15T09:29:34+00:00",
+      "summary": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet&nbsp;&nbsp;NTB Kommunikasjon",
       "sources": [
         {
           "name": "NTB Kommunikasjon",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9RczJkYVNKenVxeTZ2eW1ZNG92QTZQVTRPUG5lcmQzOXBBNVRaUC00dEFwcUdYX0RscmdfbW1JWEhYeGM4Vk1DaE1QQXFkOUlkcEY0NHlWY2Y1VEtoY2thSjdZVF9Mcmd6TnJxU1ZVcFlLekhROWU0aW8xeURNWkYtZ3dvSGszVkcwNzZzR09zMmVoRlhYTWhTaWxyUXVYNlV1MGZNWU92Y1RVTzZ4ZXZDc2JpWm44OXRv?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "ADHD"
     },
     {
-      "id": "30119157b1ac",
-      "title": "Salmonella, Egg | Egg største årsak til matsmitte i EU - Nationen",
-      "published": "2026-12-11T11:13:57+00:00",
-      "summary": "Salmonella, Egg | Egg største årsak til matsmitte i EU&nbsp;&nbsp;Nationen",
+      "id": "61f591ad8536",
+      "title": "Her fikk julegleden plass til alle - ytringen",
+      "published": "2026-12-15T04:00:00+00:00",
+      "summary": "Her fikk julegleden plass til alle&nbsp;&nbsp;ytringen",
       "sources": [
         {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWhKLTJkT0RGRk1VMEpwUFF0S0VWdVUySTBVSnRNMk9RQWNfNUlWb01pTGdRZ19oTmMxU0xSWmlGb0dNS214S2Zfdzlvbmw3WUt6eUN4aEw2eHFnU19mWE9ibFlKa1ZzUnhFa1FWYkxaSEtMNEx6dXNKZWNmX3ZVVQ?oc=5"
+          "name": "ytringen",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZmVjMkhUUUZrY3RYbkYxYTVmbWl0UzhfeTY3ZXcweFVNMmx4UEM0clloMDJDYWZrTENJajRjNDZrWThvZlBqd2I3ekN5anpkTDJqZ2FQU1U0STRSV21ySEthMmpXMVR3dUp6NDJlTjU5alFSNXJzUl80b0VMVms3RzhuT3E4N2VHNUVNUWJJNA?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "ADHD"
+    },
+    {
+      "id": "b7551a99d964",
+      "title": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner? - Aftenposten",
+      "published": "2026-12-14T15:00:00+00:00",
+      "summary": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "4062b37777be",
+      "title": "Når psykisk uhelse blir inngangsbilletten til hjelp - Psykologisk.no",
+      "published": "2026-12-14T14:23:58+00:00",
+      "summary": "Når psykisk uhelse blir inngangsbilletten til hjelp&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1dYT21ma1IwRFlBWXhBWXNhY0RCRXZmU3RXZzBsZmlPZUJkeVR2RWZxSEpxYURpMHZrdkFuSm1SV0pyZnJlZWJLMEV0WTMzV2lUYnFJMWZzNTd0enk3c3hxN1dkUlJBeU5qSm1FNWk4NTJXZ21WWEdxbWoxZ0R5LW4zN1JMQWdwUHFIa2xOSXRLQm93S0lLbURkM1ljYWd4YmEtMl95WHRITlgwSnpzYmNhbWJBYnZudnBJTA?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "efb4a3c64e86",
+      "title": "Snakker ut om diagnosen - Nettavisen",
+      "published": "2026-12-13T12:03:17+00:00",
+      "summary": "Snakker ut om diagnosen&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkhoVXpQeVRQbVZxSWIxQTB2ZmktaUZXNHJfYzhZZ3gtejUwcHBlOXdlVnQ0TFVZR0dYZXU4QjVNMUdJS21ROUlYSVpnWkwybF9yM252aGFCcWJ1LVE2Tl9WZHFJNmtoWFB0RHZSNnQ2SzlKdVJLcWs5LTZHRVZTblpnNElTZF9MblIzSExTbVlOSk5LVFE?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "98626d443079",
+      "title": "Medisinering for ADHD - altaposten.no",
+      "published": "2026-12-13T05:00:00+00:00",
+      "summary": "Medisinering for ADHD&nbsp;&nbsp;altaposten.no",
+      "sources": [
+        {
+          "name": "altaposten.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ya1otMjNxU04zZVVGampqeExRcGJjdmtHaEFfYXUzV05wRXdTaU5ZVzN1NjRVeGFvUFk0bFJ6dGN6ZUtjejgzZlByXzlSV2NaUHhCNWl0QW41Nl9XRUI0N0lBcDRTRjFTUkhKb2p4UGdwTlU?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "319310e25f72",
+      "title": "Håvard Lilleheie åpner opp om diagnosen - Nettavisen",
+      "published": "2026-12-12T08:52:47+00:00",
+      "summary": "Håvard Lilleheie åpner opp om diagnosen&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTJGeVBrZjBRZnhWVlBEMVZpNGpKQUdXWnZPQmFoTjFnQnp5TXRKVzNaNDcxeWI4TjM3cnk0VWhYQ0d5QWJaMEgyd0ozMExtZU9RY3ctUGpDeHlpQ0JNQzJiN29fZWJlS2xlbWtnS1BVWFBUSWFoSXUxZ0pDamhBRGViR1dvVENpZFlkOWUxNGJVNklXeHlhTg?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "2d4931bdb19b",
+      "title": "Truls Svendsen om podkasten og Charlottes diagnose: – På en måte litt parterapi - Klikk.no",
+      "published": "2026-12-11T18:45:00+00:00",
+      "summary": "Truls Svendsen om podkasten og Charlottes diagnose: – På en måte litt parterapi&nbsp;&nbsp;Klikk.no",
+      "sources": [
+        {
+          "name": "Klikk.no",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFRxRE0xVGlJamJBVXJiV2pCY0xkVEpZX3FWYjIwOE1yaEpxUGg5YzQ2ZDhqRlk4SktzQnZ4Y1ZKTW9uenZEQzQ5TGhUVGxzNmhOM3ltSWZVNzVSdjY1ZWktS0M4VnJvTVc2RFBBdndHSmgxTDh4OGlQaXNBTlpZWUJRcTZWVGNqdEJkUjNaTU9kdHJkbmFORmdTUHV3bEdwcjJOLQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "e4da40189e41",
+      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann. - Vietnam.vn",
+      "published": "2026-12-16T08:48:36+00:00",
+      "summary": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
+        }
+      ],
+      "query": "Anafylaksi"
+    },
+    {
+      "id": "ca75ea699d78",
+      "title": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie. - Vietnam.vn",
+      "published": "2026-12-15T13:31:09+00:00",
+      "summary": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5"
+        }
+      ],
+      "query": "Anafylaksi"
+    },
+    {
+      "id": "3ba2205cfde2",
+      "title": "Timeplanen for robotkirurgi ved Binh Dan sykehus er nesten full. - Vietnam.vn",
+      "published": "2026-12-15T06:39:24+00:00",
+      "summary": "Timeplanen for robotkirurgi ved Binh Dan sykehus er nesten full.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MbFNtTHpWbXU0Q1A0Y1hXeUk2X1JiaTUyOFliZDI1andsaGt0dHVidHVrODRUeGZkZjJpNTdqSE9YVVRBaWt3dDZRQXpwUVBRSjRIZ3RoREZiVDRiSGp3LXVyZ2g5cDRTZ3VIRlhLaFJlWWgzeUZPOXlWbU5YX1E?oc=5"
+        }
+      ],
+      "query": "Benign prostatahyperplasi"
     }
   ]
 }
