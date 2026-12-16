@@ -1,108 +1,69 @@
 {
-  "last_updated": "2026-12-16T20:03:00.148731+00:00",
-  "total_count": 36,
+  "last_updated": "2026-12-16T21:58:02.257662+00:00",
+  "total_count": 33,
   "matched_count": 28,
   "news": [
     {
-      "id": "c81ca10e5fe1",
-      "title": "Denguefeber og hånd-, fot- og munnsyke er i økning, og helsesektoren reagerer proaktivt.",
-      "published": "2026-12-14T14:10:29+00:00",
-      "summary": "Denguefeber og hånd-, fot- og munnsyke er i økning, og helsesektoren reagerer proaktivt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "75d856d91d55",
+      "title": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene",
+      "published": "2026-12-15T12:49:51+00:00",
+      "summary": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzRFckJ1bkNZaG1QVDZzLW8tZnFseW1HUUNPWWZ1cjhNNDNpUzYtWGNFdmhVMVlXT0d5Z2gzMkVkTkFDTzdwSVh5Ujd2YWVKOU8xLU9ZWVRXZVJ6N1BtYjh0TXZsbUFURi1Yc0xyV3VMblpFVjRZYnIxRzE5amRkdk4wZDF1anQ4ZTc4UFFvcnZxUQ?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2Jsd3FJaDA0WERJMlFuYVE5SXdHS2hrNzZtcEFObFhZVHVHcWRza3NKQXF4b25FOUFxSHZraFpQMXJkTkh0Z3daTndfbi1vSjBWVHhxZk1rZ3pJVjBjNWdMWS1yY0lsNVJ4cFpxRDBjVk15ek4tOFAzVkFVdFBodWhjMkJXWWZPeGdKUjdWbU91UmNMV2xCUHhobGdzQW5oVHpvZQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "cbb7bf4aee68",
-      "title": "«Det har vært tre tøffe år»",
-      "published": "2026-12-14T07:06:42+00:00",
-      "summary": "«Det har vært tre tøffe år»&nbsp;&nbsp;VG",
+      "id": "4f6751d9abd1",
+      "title": "Lyngør | Fikk alvorlig beskjed: – Slik det ser ut nå, har jeg ikke lenge igjen",
+      "published": "2026-12-14T11:09:55+00:00",
+      "summary": "Lyngør | Fikk alvorlig beskjed: – Slik det ser ut nå, har jeg ikke lenge igjen&nbsp;&nbsp;Tvedestrandsposten",
       "sources": [
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRG9BMGZqTXNRSVhvOUlLQmNLWVFWWmc5N1RZSE1PZWMzQ2xyOTRFbEdUNGNSZFFiRGxEZUtlN0VUV2J3bU1ONXRLeEhreXFqUmEwT3Bzc0hKd0FPcFJ0MkRNcmgyVlBFMzBCOUVBRzZ1R2R6QzdISkwxQzkyd0ZhTlpJQVlGaDQ?oc=5"
+          "name": "Tvedestrandsposten",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSVF0NmFJV05HekF1cEtiRnd4cDNyRXZpeDRZTkZReTZFSDRhMExhWnFSeXMxUGUxdkxiNVFaUXB0OHZkcTlaX1pjZGNIVWNWZExUSzdYTTNWLVl0RUZnc1VTejdUdGNNR0VCNVNaOFYyVlhXWG5BNWYyMFdBNVdCalUzSTJ2Qk5ieU85T25XZHgxNXF3cTVuQ0dwQWF6c042RmJFbktNTEhTbzJWVFFFbjZ1WQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a14dd0942e4b",
-      "title": "På denne lista topper Patrick Berg både Jude Bellingham, Harry Kane og Antonio Nusa - Avisa Nordland",
-      "published": "2026-12-13T07:07:05+00:00",
-      "summary": "På denne lista topper Patrick Berg både Jude Bellingham, Harry Kane og Antonio Nusa&nbsp;&nbsp;Avisa Nordland",
+      "id": "b2725ba82ce1",
+      "title": "Hun begynte å glemme mer og miste tråden oftere. Forskere mener tre teknikker kan hjelpe mot hjernetåke.",
+      "published": "2026-12-13T16:03:08+00:00",
+      "summary": "Hun begynte å glemme mer og miste tråden oftere. Forskere mener tre teknikker kan hjelpe mot hjernetåke.&nbsp;&nbsp;Aftenposten",
       "sources": [
         {
-          "name": "Avisa Nordland",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVjBpVWM0MU1CSFd4RVAybVppLWtGTjlLRzlvZlRFdHNHSXZKc0g3bnlZQjE1Q1dmYWhDVlZzQ3duVmotUzhaZGJpVmozUmtmN2F5WnYybDU2a0ZDcEJmQktBZHkxWmxfelNkYnpVaGJwZEtBTGM4aXhkaGNweGdtQ0RTSEFYVElzZ0NmclROd2kxd2NVUlU1bEhyZ1ZXTzV6WXMtQm5pbm4wZzA1RDM2ZWIzTQ?oc=5"
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2RkWHQtSVRwTmVaWmJCNE1nYWNPMGR3WDFDR0FmTUhPWWZFa0xZRG1vNkJtRVVfbWdibXh5RkV2MWFmTXlhUnc1bmNmd2ZuVWVhT01UUFltSlhxdFllV2dfVUMyYXE0eTFfZVIzb1RtYk1McnR1cWJpUllwcDVCMDMyenpTQmFhZE00NHhhOHlPekMwdGR5dklOaUJsYzdUWXhNb0RHblNTc2toMUdSQm16WGVrTXBMZGhMRGpJVmUzenJyNE5QZXlIRi1vcE1oX081ZG9wU1IwWWhiUXoxZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b1ef40c38984",
-      "title": "Over 500 helsepersonell deltok på den internasjonale vitenskapelige konferansen «Oppdateringer om gastroenterologi og hepatologi i 2026» i Gia Lai.",
-      "published": "2026-12-13T03:49:25+00:00",
-      "summary": "Over 500 helsepersonell deltok på den internasjonale vitenskapelige konferansen «Oppdateringer om gastroenterologi og hepatologi i 2026» i Gia Lai.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f7763cff2f1f",
+      "title": "Smittevernprofessor: – Setter folkehelsa på spill",
+      "published": "2026-12-12T07:22:19+00:00",
+      "summary": "Smittevernprofessor: – Setter folkehelsa på spill&nbsp;&nbsp;NRK",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXFWR1ZNT25NRUExNTNnN0xoZzlVNnhydmJmTkd4Y3NqN1pjd256SldKcHRqemk4Y3l4SVdZNWdzM2VjN0EwUUg1TV80Nmh1bkJZRVF1OXQ4Sjl4ZXJzZ2RGSzY3by00ZGtBYThCVWVSYU5WQWNNTzVOZGlMRWdodXlrMTgzaUFoWVJHTmpKTkNuYmg0anpmc1RwWWxrOGlqUTlzdEJOYjNmT0tPUnpDdUZlTVFCenB0WkpaQTYxdGhIeldRaGdQOA?oc=5"
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdDd5bElyVUFyVnZSekpKbllBblI5RVFFT3BrRjU4WTMtZ3dtS2FIYW13NERKR2FpQzFUNlVPZUtpNXhvQ1ZaQVA1YWRaazZabk4zUlBGaEU4VGVnamk5ZjRpYVNYSU5DUHM1MGlLMnIyMzBGZXdhSHh4VmQ0YVBCVzZtUE1jTktENHc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d026ce9026eb",
-      "title": "Internasjonal vitenskapelig konferanse \"Oppdateringer om fordøyelses- og lever- og galdeveissykdommer i 2026\"",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Internasjonal vitenskapelig konferanse \"Oppdateringer om fordøyelses- og lever- og galdeveissykdommer i 2026\"&nbsp;&nbsp;Vietnam.vn",
+      "id": "791e885a55af",
+      "title": "Vaksine, Covid | Nordmøring saksøker staten for sykdom etter koronavaksine - Tidens Krav",
+      "published": "2026-12-10T18:42:39+00:00",
+      "summary": "Vaksine, Covid | Nordmøring saksøker staten for sykdom etter koronavaksine&nbsp;&nbsp;Tidens Krav",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUl9NcnA4d2d1OXllVzhQQUNnOXVGTkZzVmhXYjNDYk15bTlXSTllUWpmYWdyLU9wSmIzU0x1QWdZVU5fSTBvQUg5REhxaHZWb0pySHp4dV9PS1NqcXNZN2VHdEJvdTlLQmE0T284cEpCd2J0b2U0T1V6bnRHQ1F5WnJqdTA5RmVWLU1DSElMdmNwZXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "37ac3bd5a5e4",
-      "title": "IBS-studie viser: Én ingrediens øker plagene",
-      "published": "2026-12-12T07:30:00+00:00",
-      "summary": "IBS-studie viser: Én ingrediens øker plagene&nbsp;&nbsp;kk.no",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU00zUXFYRURncnhIdmxDTUlJQUxmNDMzVzk0SVFxbFZwZTNiU0JBYlU0MGFrcHYwdDNNT21ZTkV4Vnc1azVWa213M3lvNjlVYjY2bHBHRXNtRUNySldVS3B3M1dQb3U1WXkwUGdSRm9lR0t4VnJTUHV5dUloUC1yVDhuWV8?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "372a1f34a9f8",
-      "title": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt? - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-11T15:35:59+00:00",
-      "summary": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dUeHNfY25adzFjUUR4SF9lQWg3X1VKbGlSZ1dIZk00XzFSM2pmbTB4ak9vQXQ1WVJGZFA2RmZvRXZ1cl9hOUhkRjRnUi0yV2labmh1Wm9vVVlUeEp2NWV1Nkg0ZmJpbjRWRW4wbXYtdjJoMlI1M0gwSGo2bmcwdkRKR2FyaFFmbHJjaXg3YTltZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4db917caaed8",
-      "title": "Er all ultraprosessert mat dårlig for tarmen? Tarmlegen advarer mot å se seg blind på én ting. - Bergens Tidende",
-      "published": "2026-12-11T05:30:06+00:00",
-      "summary": "Er all ultraprosessert mat dårlig for tarmen? Tarmlegen advarer mot å se seg blind på én ting.&nbsp;&nbsp;Bergens Tidende",
-      "sources": [
-        {
-          "name": "Bergens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQblJPU1ZKN0dFY2lkNE9CM1F6bjhwMXlCNVNZSWtNbkVOSDNBS1pIeHpVMDFQeEgybHNNdjhKc1NiNXJ5R1pxRDM2QWVfYmFKNjNqTy1vemdWVnVvaEJYMGxzTF9GM0wzUkZ3UGhEQ3FveG5oUl82dDRhT2FEeGdMajZZTmxBR29hckV0clVPb2JKdnA4SWU1YWo2dFVSTTN6dXFtT3QxdHptQWw5TzB3?oc=5"
+          "name": "Tidens Krav",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOXzJzM1U3NnNmOUJGTnFGLWt2Q3lUSmI4b01VUEhQZDN1OXpPTHdRb3RZZzFUdWdZVnJUbmJ1LXc4R28yVTFLMm9CcHlyVFg3UWFCdUo4bG1iaXpTWnZZT21lX3dhZXBpZU1PQUp4elkzMVJuQ0hTWnNmcEJibGVkaGNHWXhSMTgtXzV3QXRQMW5wejg?oc=5"
         }
       ],
       "matched_keywords": []
