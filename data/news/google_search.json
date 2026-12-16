@@ -1,239 +1,174 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-16T12:54:24.438259+00:00",
-  "count": 13,
+  "fetched_at": "2026-12-16T20:02:10.615872+00:00",
+  "count": 8,
   "queries": [
-    "æggeledergraviditet",
-    "øjenbetændelse",
-    "øjenkatar",
-    "øregangsbetændelse",
-    "øsofageal candidiasis",
-    "øsofageal kandidiasis",
-    "16p11.2-mikrodeletionssyndrom",
-    "ADA-mangel",
-    "ADHD",
-    "ALCAPA",
-    "APBD",
-    "ARVC",
-    "Aarskog-Scott syndrom",
-    "Aarskogs syndrom",
-    "Aftøs stomatitis",
-    "Agorafobi",
-    "Akrodermatitis chronica atrophicans",
-    "Akromesomel dysplasi af Hunter-Thompson-typen",
-    "Akut kvindelig bækkenperitonitis",
-    "Akut pulmonal hjertesygdom",
-    "Akut smitsom konjunktivitis",
-    "Almindelige vorter",
-    "Alopeci",
-    "Ambras-type hypertrichosis universalis congenita",
-    "Amenoré",
-    "Anafylaksi",
-    "Angstlidelse",
-    "Aortamisdannelse",
-    "Autoimmun oophoritis",
-    "Autosomal ichthyosis-syndrom med fatalt sygdomsforløb",
-    "Autosomal trombocytopeni med normale blodplader",
-    "B-celleneoplasi",
-    "BPES",
-    "Bechterew",
-    "Bechterews sygdom",
-    "Benign paroksystisk torticollis hos spædbørn",
-    "Benign prostatahyperplasi",
-    "Beta-ketothiolase-mangel",
-    "Bilateral parasagittal parieto-occipital polymikrogyri",
-    "Bilateral parasagittal parieto-okcipital polymikrogyri",
-    "Blau syndrom",
-    "Botryoid embryonal rhabdomyosarkom i vagina",
-    "Brachydactyly-syndactyly-syndrom",
-    "Brachydaktyli-syndaktyli-syndrom",
-    "Bronkitis",
-    "C1-hæmmermangel",
-    "CETP-mangel",
-    "CPVT",
-    "CRION",
-    "Carney kompleks",
-    "Cauda equina-neoplasme",
-    "Choroideremi",
-    "Crohns sygdom i tyndtarmen",
-    "Cyklisk hæmatopoese",
-    "Cøcal villøst adenom",
-    "Diabetisk katarakt",
-    "Diffus kutan leishmaniasis",
-    "Diffus sklerodermi",
-    "Duodenalsår",
-    "Duodenogastrisk refluks"
+    "godartet prostataforstørrelse",
+    "graviditet uden for livmoderen",
+    "graviditetsassocieret osteoporose",
+    "grenblok",
+    "grøn stær",
+    "gule stafylokokker",
+    "haleben smerter",
+    "halsbetændelse",
+    "hantavirus",
+    "helvedesild i øjet",
+    "hepatisk infarkt",
+    "hepatitis A",
+    "hepatitis B",
+    "hepatitis B-virusinfektion",
+    "hepatitis C",
+    "hepatitis E",
+    "hepatopulmonalt syndrom",
+    "herpes zoster ophthalmicus",
+    "hjerneaneurisme",
+    "hjerneinfarkt",
+    "hjernestammeblødning",
+    "hjerteinsufficiens",
+    "hjertekarsygdom",
+    "hjerteklapbetændelse",
+    "hjerteklapsygdom",
+    "hjertekrampe",
+    "hjertemuskelsygdom",
+    "hjertesvigt",
+    "hoved og halskræft",
+    "hoved-halskræft",
+    "hovedpinesygdom",
+    "hudlymfom",
+    "hul i hjerteskillevæggen",
+    "hul i hjertet",
+    "hundebændelorm",
+    "hvide fingre",
+    "hydatidecyste",
+    "hyperthyreose",
+    "hypertrofisk kardiomyopati",
+    "hypofysekræft",
+    "hypokaliæmi",
+    "hypokaliæmisk periodisk paralyse",
+    "hårcelleleukæmi",
+    "hårtab",
+    "hårtrækningssyge",
+    "hæmofili",
+    "hæmofili C",
+    "hæmoglobinopati",
+    "ikke-invasiv blærekræft",
+    "ileus",
+    "immunmedieret nekrotiserende myopati",
+    "indadskelen",
+    "infektiøs anæmi hos heste",
+    "inklusionslegeme myositis",
+    "inklusionslegememyositis",
+    "intracerebral blødning",
+    "invasiv candidiasis",
+    "invasiv svampeinfektion",
+    "invert papillom",
+    "irritabel tarm"
   ],
-  "failed": 6,
+  "failed": 0,
   "news": [
     {
-      "id": "fcf9665e0f59",
-      "title": "Jannes ADHD-jul: Fem grep mot kaoset - VG",
-      "published": "2026-12-16T09:10:51+00:00",
-      "summary": "Jannes ADHD-jul: Fem grep mot kaoset&nbsp;&nbsp;VG",
+      "id": "cbb7bf4aee68",
+      "title": "«Det har vært tre tøffe år» - VG",
+      "published": "2026-12-14T07:06:42+00:00",
+      "summary": "«Det har vært tre tøffe år»&nbsp;&nbsp;VG",
       "sources": [
         {
           "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRG9BMGZqTXNRSVhvOUlLQmNLWVFWWmc5N1RZSE1PZWMzQ2xyOTRFbEdUNGNSZFFiRGxEZUtlN0VUV2J3bU1ONXRLeEhreXFqUmEwT3Bzc0hKd0FPcFJ0MkRNcmgyVlBFMzBCOUVBRzZ1R2R6QzdISkwxQzkyd0ZhTlpJQVlGaDQ?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "gule stafylokokker"
     },
     {
-      "id": "6b8641fbe865",
-      "title": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3 - Psykologisk.no",
-      "published": "2026-12-15T13:18:06+00:00",
-      "summary": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXBwU1pDVW91QTBISzJ6bGZRZlczSkVWamYtYmExeEMxRmhmRE03MGpmWTcyWERDT0tyblJiZXdaT01VMG9BcnU0UkRxZ0RtRHZpbjJuSXlnZVZFWTAyUGNaaXJXMUhfOHAxaWFCM3ZyaDMxMWo2NWktSkgxdVpCMGZ6NEdWTTA4ZW5KNmFvcjlLa09fWWdVNTBiMWpfbFlOTnc?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "fa9e280f454b",
-      "title": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon",
-      "published": "2026-12-15T09:29:34+00:00",
-      "summary": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet&nbsp;&nbsp;NTB Kommunikasjon",
-      "sources": [
-        {
-          "name": "NTB Kommunikasjon",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "61f591ad8536",
-      "title": "Her fikk julegleden plass til alle - ytringen",
-      "published": "2026-12-15T04:00:00+00:00",
-      "summary": "Her fikk julegleden plass til alle&nbsp;&nbsp;ytringen",
-      "sources": [
-        {
-          "name": "ytringen",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZmVjMkhUUUZrY3RYbkYxYTVmbWl0UzhfeTY3ZXcweFVNMmx4UEM0clloMDJDYWZrTENJajRjNDZrWThvZlBqd2I3ekN5anpkTDJqZ2FQU1U0STRSV21ySEthMmpXMVR3dUp6NDJlTjU5alFSNXJzUl80b0VMVms3RzhuT3E4N2VHNUVNUWJJNA?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "b7551a99d964",
-      "title": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner? - Aftenposten",
-      "published": "2026-12-14T15:00:00+00:00",
-      "summary": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "4062b37777be",
-      "title": "Når psykisk uhelse blir inngangsbilletten til hjelp - Psykologisk.no",
-      "published": "2026-12-14T14:23:58+00:00",
-      "summary": "Når psykisk uhelse blir inngangsbilletten til hjelp&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1dYT21ma1IwRFlBWXhBWXNhY0RCRXZmU3RXZzBsZmlPZUJkeVR2RWZxSEpxYURpMHZrdkFuSm1SV0pyZnJlZWJLMEV0WTMzV2lUYnFJMWZzNTd0enk3c3hxN1dkUlJBeU5qSm1FNWk4NTJXZ21WWEdxbWoxZ0R5LW4zN1JMQWdwUHFIa2xOSXRLQm93S0lLbURkM1ljYWd4YmEtMl95WHRITlgwSnpzYmNhbWJBYnZudnBJTA?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "efb4a3c64e86",
-      "title": "Snakker ut om diagnosen - Nettavisen",
-      "published": "2026-12-13T12:03:17+00:00",
-      "summary": "Snakker ut om diagnosen&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkhoVXpQeVRQbVZxSWIxQTB2ZmktaUZXNHJfYzhZZ3gtejUwcHBlOXdlVnQ0TFVZR0dYZXU4QjVNMUdJS21ROUlYSVpnWkwybF9yM252aGFCcWJ1LVE2Tl9WZHFJNmtoWFB0RHZSNnQ2SzlKdVJLcWs5LTZHRVZTblpnNElTZF9MblIzSExTbVlOSk5LVFE?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "98626d443079",
-      "title": "Medisinering for ADHD - altaposten.no",
-      "published": "2026-12-13T05:00:00+00:00",
-      "summary": "Medisinering for ADHD&nbsp;&nbsp;altaposten.no",
-      "sources": [
-        {
-          "name": "altaposten.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ya1otMjNxU04zZVVGampqeExRcGJjdmtHaEFfYXUzV05wRXdTaU5ZVzN1NjRVeGFvUFk0bFJ6dGN6ZUtjejgzZlByXzlSV2NaUHhCNWl0QW41Nl9XRUI0N0lBcDRTRjFTUkhKb2p4UGdwTlU?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "319310e25f72",
-      "title": "Håvard Lilleheie åpner opp om diagnosen - Nettavisen",
-      "published": "2026-12-12T08:52:47+00:00",
-      "summary": "Håvard Lilleheie åpner opp om diagnosen&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTJGeVBrZjBRZnhWVlBEMVZpNGpKQUdXWnZPQmFoTjFnQnp5TXRKVzNaNDcxeWI4TjM3cnk0VWhYQ0d5QWJaMEgyd0ozMExtZU9RY3ctUGpDeHlpQ0JNQzJiN29fZWJlS2xlbWtnS1BVWFBUSWFoSXUxZ0pDamhBRGViR1dvVENpZFlkOWUxNGJVNklXeHlhTg?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "2d4931bdb19b",
-      "title": "Truls Svendsen om podkasten og Charlottes diagnose: – På en måte litt parterapi - Klikk.no",
-      "published": "2026-12-11T18:45:00+00:00",
-      "summary": "Truls Svendsen om podkasten og Charlottes diagnose: – På en måte litt parterapi&nbsp;&nbsp;Klikk.no",
-      "sources": [
-        {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFRxRE0xVGlJamJBVXJiV2pCY0xkVEpZX3FWYjIwOE1yaEpxUGg5YzQ2ZDhqRlk4SktzQnZ4Y1ZKTW9uenZEQzQ5TGhUVGxzNmhOM3ltSWZVNzVSdjY1ZWktS0M4VnJvTVc2RFBBdndHSmgxTDh4OGlQaXNBTlpZWUJRcTZWVGNqdEJkUjNaTU9kdHJkbmFORmdTUHV3bEdwcjJOLQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "e4da40189e41",
-      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann. - Vietnam.vn",
-      "published": "2026-12-16T08:48:36+00:00",
-      "summary": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c81ca10e5fe1",
+      "title": "Denguefeber og hånd-, fot- og munnsyke er i økning, og helsesektoren reagerer proaktivt. - Vietnam.vn",
+      "published": "2026-12-14T14:10:29+00:00",
+      "summary": "Denguefeber og hånd-, fot- og munnsyke er i økning, og helsesektoren reagerer proaktivt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzRFckJ1bkNZaG1QVDZzLW8tZnFseW1HUUNPWWZ1cjhNNDNpUzYtWGNFdmhVMVlXT0d5Z2gzMkVkTkFDTzdwSVh5Ujd2YWVKOU8xLU9ZWVRXZVJ6N1BtYjh0TXZsbUFURi1Yc0xyV3VMblpFVjRZYnIxRzE5amRkdk4wZDF1anQ4ZTc4UFFvcnZxUQ?oc=5"
         }
       ],
-      "query": "Anafylaksi"
+      "query": "hantavirus"
     },
     {
-      "id": "ca75ea699d78",
-      "title": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie. - Vietnam.vn",
-      "published": "2026-12-15T13:31:09+00:00",
-      "summary": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a14dd0942e4b",
+      "title": "På denne lista topper Patrick Berg både Jude Bellingham, Harry Kane og Antonio Nusa - Avisa Nordland",
+      "published": "2026-12-13T07:07:05+00:00",
+      "summary": "På denne lista topper Patrick Berg både Jude Bellingham, Harry Kane og Antonio Nusa&nbsp;&nbsp;Avisa Nordland",
+      "sources": [
+        {
+          "name": "Avisa Nordland",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVjBpVWM0MU1CSFd4RVAybVppLWtGTjlLRzlvZlRFdHNHSXZKc0g3bnlZQjE1Q1dmYWhDVlZzQ3duVmotUzhaZGJpVmozUmtmN2F5WnYybDU2a0ZDcEJmQktBZHkxWmxfelNkYnpVaGJwZEtBTGM4aXhkaGNweGdtQ0RTSEFYVElzZ0NmclROd2kxd2NVUlU1bEhyZ1ZXTzV6WXMtQm5pbm4wZzA1RDM2ZWIzTQ?oc=5"
+        }
+      ],
+      "query": "hantavirus"
+    },
+    {
+      "id": "372a1f34a9f8",
+      "title": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-11T15:35:59+00:00",
+      "summary": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dUeHNfY25adzFjUUR4SF9lQWg3X1VKbGlSZ1dIZk00XzFSM2pmbTB4ak9vQXQ1WVJGZFA2RmZvRXZ1cl9hOUhkRjRnUi0yV2labmh1Wm9vVVlUeEp2NWV1Nkg0ZmJpbjRWRW4wbXYtdjJoMlI1M0gwSGo2bmcwdkRKR2FyaFFmbHJjaXg3YTltZw?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "b1ef40c38984",
+      "title": "Over 500 helsepersonell deltok på den internasjonale vitenskapelige konferansen «Oppdateringer om gastroenterologi og hepatologi i 2026» i Gia Lai. - Vietnam.vn",
+      "published": "2026-12-13T03:49:25+00:00",
+      "summary": "Over 500 helsepersonell deltok på den internasjonale vitenskapelige konferansen «Oppdateringer om gastroenterologi og hepatologi i 2026» i Gia Lai.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXFWR1ZNT25NRUExNTNnN0xoZzlVNnhydmJmTkd4Y3NqN1pjd256SldKcHRqemk4Y3l4SVdZNWdzM2VjN0EwUUg1TV80Nmh1bkJZRVF1OXQ4Sjl4ZXJzZ2RGSzY3by00ZGtBYThCVWVSYU5WQWNNTzVOZGlMRWdodXlrMTgzaUFoWVJHTmpKTkNuYmg0anpmc1RwWWxrOGlqUTlzdEJOYjNmT0tPUnpDdUZlTVFCenB0WkpaQTYxdGhIeldRaGdQOA?oc=5"
         }
       ],
-      "query": "Anafylaksi"
+      "query": "irritabel tarm"
     },
     {
-      "id": "3ba2205cfde2",
-      "title": "Timeplanen for robotkirurgi ved Binh Dan sykehus er nesten full. - Vietnam.vn",
-      "published": "2026-12-15T06:39:24+00:00",
-      "summary": "Timeplanen for robotkirurgi ved Binh Dan sykehus er nesten full.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d026ce9026eb",
+      "title": "Internasjonal vitenskapelig konferanse \"Oppdateringer om fordøyelses- og lever- og galdeveissykdommer i 2026\" - Vietnam.vn",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Internasjonal vitenskapelig konferanse \"Oppdateringer om fordøyelses- og lever- og galdeveissykdommer i 2026\"&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MbFNtTHpWbXU0Q1A0Y1hXeUk2X1JiaTUyOFliZDI1andsaGt0dHVidHVrODRUeGZkZjJpNTdqSE9YVVRBaWt3dDZRQXpwUVBRSjRIZ3RoREZiVDRiSGp3LXVyZ2g5cDRTZ3VIRlhLaFJlWWgzeUZPOXlWbU5YX1E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUl9NcnA4d2d1OXllVzhQQUNnOXVGTkZzVmhXYjNDYk15bTlXSTllUWpmYWdyLU9wSmIzU0x1QWdZVU5fSTBvQUg5REhxaHZWb0pySHp4dV9PS1NqcXNZN2VHdEJvdTlLQmE0T284cEpCd2J0b2U0T1V6bnRHQ1F5WnJqdTA5RmVWLU1DSElMdmNwZXc?oc=5"
         }
       ],
-      "query": "Benign prostatahyperplasi"
+      "query": "irritabel tarm"
+    },
+    {
+      "id": "37ac3bd5a5e4",
+      "title": "IBS-studie viser: Én ingrediens øker plagene - kk.no",
+      "published": "2026-12-12T07:30:00+00:00",
+      "summary": "IBS-studie viser: Én ingrediens øker plagene&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU00zUXFYRURncnhIdmxDTUlJQUxmNDMzVzk0SVFxbFZwZTNiU0JBYlU0MGFrcHYwdDNNT21ZTkV4Vnc1azVWa213M3lvNjlVYjY2bHBHRXNtRUNySldVS3B3M1dQb3U1WXkwUGdSRm9lR0t4VnJTUHV5dUloUC1yVDhuWV8?oc=5"
+        }
+      ],
+      "query": "irritabel tarm"
+    },
+    {
+      "id": "4db917caaed8",
+      "title": "Er all ultraprosessert mat dårlig for tarmen? Tarmlegen advarer mot å se seg blind på én ting. - Bergens Tidende",
+      "published": "2026-12-11T05:30:06+00:00",
+      "summary": "Er all ultraprosessert mat dårlig for tarmen? Tarmlegen advarer mot å se seg blind på én ting.&nbsp;&nbsp;Bergens Tidende",
+      "sources": [
+        {
+          "name": "Bergens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQblJPU1ZKN0dFY2lkNE9CM1F6bjhwMXlCNVNZSWtNbkVOSDNBS1pIeHpVMDFQeEgybHNNdjhKc1NiNXJ5R1pxRDM2QWVfYmFKNjNqTy1vemdWVnVvaEJYMGxzTF9GM0wzUkZ3UGhEQ3FveG5oUl82dDRhT2FEeGdMajZZTmxBR29hckV0clVPb2JKdnA4SWU1YWo2dFVSTTN6dXFtT3QxdHptQWw5TzB3?oc=5"
+        }
+      ],
+      "query": "irritabel tarm"
     }
   ]
 }
