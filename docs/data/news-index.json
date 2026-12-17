@@ -1,7 +1,82 @@
 {
-  "generated": "2026-12-17T02:52:34.515945+00:00",
-  "count": 28,
+  "generated": "2026-12-17T08:58:15.959977+00:00",
+  "count": 31,
   "news": [
+    {
+      "id": "03f0bd191288",
+      "title": "– Skriv, skriv, skriv. Ta konflikter. Og ikke minst: Lær deg å leve med angst.",
+      "published": "2026-12-17T07:00:22+00:00",
+      "sources": [
+        {
+          "name": "Ballade.no",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVJxVXhnaE0tUVZuSmFrV2JRRkZmSnB6NjFwc1paSXM2eVR0dTV3VW4xQURTRGRscmQ0UFJxcFZWUjdKYnE1WWVzM2ZKejNrTEFkb0ZDWHNFeTdORlBEQVVwQjF5MW9WUm5TbTJLMUF0V0Fxd2k4T1BrdTllSXdCX1U5alRhRV9EUU14cDlvb1FVTWg1VnhtS3NiNGFsWXRBd3oxTTdJWDl5RWo5Nm03UGlaLUo5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "982581ec510d",
+      "title": "(+) Barn som spiser mye ultraprosessert, har mer angst og atferdsproblemer",
+      "published": "2026-12-17T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGY5bzExbDllc0xqV056T0pCQWlrdm9MZkF0dWl1TXF3eDRaSFY5cEZNVzY3OWNNQ0ZQYUZhaVY3Wm52SVA3a1pERTg1MzJwcmlUcUNONk5KaFJSWGxLWlpkdXBqQzI3VllONHBLbnA1Uld1QXpsd19mZ2Vlc0RTbWFtWDk4MXpXRlRBbGpuLXhyTnRHREtiekV2VE9RSjAtUUZXR2w4LVVtNHoweE9vZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99ef16ab7264",
+      "title": "Bipolar lidelse - Røyken og Hurums Avis",
+      "published": "2026-12-16T00:37:08+00:00",
+      "sources": [
+        {
+          "name": "Røyken og Hurums Avis",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10algtSC1MYkxyYVZSNnRPMDd5Z0lTZlN6LU9zQmNpb2lqaFVhdHExTzd1ejNGNnhWMXlzcVhrcjF1SzhtRWN6cVpzdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar lidelse",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "fcf9665e0f59",
       "title": "Jannes ADHD-jul: Fem grep mot kaoset",

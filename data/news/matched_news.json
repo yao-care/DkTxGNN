@@ -1,69 +1,230 @@
 {
-  "last_updated": "2026-12-17T02:52:34.259109+00:00",
-  "total_count": 33,
-  "matched_count": 28,
+  "last_updated": "2026-12-17T08:58:15.787675+00:00",
+  "total_count": 44,
+  "matched_count": 31,
   "news": [
     {
-      "id": "7892e5e5098e",
-      "title": "Menn overser ofte risikoen for HPV-infeksjon på grunn av en vanlig misforståelse.",
-      "published": "2026-12-14T11:09:42+00:00",
-      "summary": "Menn overser ofte risikoen for HPV-infeksjon på grunn av en vanlig misforståelse.&nbsp;&nbsp;Vietnam.vn",
+      "id": "03f0bd191288",
+      "title": "– Skriv, skriv, skriv. Ta konflikter. Og ikke minst: Lær deg å leve med angst.",
+      "published": "2026-12-17T07:00:22+00:00",
+      "summary": "– Skriv, skriv, skriv. Ta konflikter. Og ikke minst: Lær deg å leve med angst.&nbsp;&nbsp;Ballade.no",
+      "sources": [
+        {
+          "name": "Ballade.no",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVJxVXhnaE0tUVZuSmFrV2JRRkZmSnB6NjFwc1paSXM2eVR0dTV3VW4xQURTRGRscmQ0UFJxcFZWUjdKYnE1WWVzM2ZKejNrTEFkb0ZDWHNFeTdORlBEQVVwQjF5MW9WUm5TbTJLMUF0V0Fxd2k4T1BrdTllSXdCX1U5alRhRV9EUU14cDlvb1FVTWg1VnhtS3NiNGFsWXRBd3oxTTdJWDl5RWo5Nm03UGlaLUo5Zw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "angst"
+        }
+      ]
+    },
+    {
+      "id": "c1e86e043ecb",
+      "title": "Nepal ber om gransking etter at Israel drepte fire FN-soldater i Syria",
+      "published": "2026-12-17T05:31:19+00:00",
+      "summary": "Nepal ber om gransking etter at Israel drepte fire FN-soldater i Syria&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREJvNGp2RC16b1NPZUdHM0VCejhYRUY0QjNIQ2FRd0NqdVp6ZHF3S215cmZ5RWZ0dmt3dHZPbVN5MnBJMHpZTFpqQThkTks2RHJocnFCSmlaS2xDVUpiWlhTZzI5MDd0SG1WSVIzNVcwajJyZEY2MFBVUXlHbVNPSFBPdVg0TTBBX0hIQVF0VUgyZnVldW5Jci1zVHdFX1JQbHFhX1lHdnpWSmdsdzQ3ckhUNXVka2wtM1Fj?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "982581ec510d",
+      "title": "(+) Barn som spiser mye ultraprosessert, har mer angst og atferdsproblemer",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "(+) Barn som spiser mye ultraprosessert, har mer angst og atferdsproblemer&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGY5bzExbDllc0xqV056T0pCQWlrdm9MZkF0dWl1TXF3eDRaSFY5cEZNVzY3OWNNQ0ZQYUZhaVY3Wm52SVA3a1pERTg1MzJwcmlUcUNONk5KaFJSWGxLWlpkdXBqQzI3VllONHBLbnA1Uld1QXpsd19mZ2Vlc0RTbWFtWDk4MXpXRlRBbGpuLXhyTnRHREtiekV2VE9RSjAtUUZXR2w4LVVtNHoweE9vZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "angst"
+        }
+      ]
+    },
+    {
+      "id": "7ddfbd34fca6",
+      "title": "Samtidig artroskopi av begge knærne for en pasient med hjertet plassert på høyre side.",
+      "published": "2026-12-17T01:41:24+00:00",
+      "summary": "Samtidig artroskopi av begge knærne for en pasient med hjertet plassert på høyre side.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3hQeEg0VmdPazhWLWxMRnluRUlkdk1UMGZiZ1dKd2x0Yk5hZ2hQXzA2c2FRdUlZSEpOMWNYNllEcTdiVUlfeXFzS3d1RE9fS3RCRDJCLVZKY0dxZzBvdkFCR3U2ZlJQcF9VVEJSWWZSaDRaeG9LbTlfTXNPQU1DNHJOaDY1V0VOZlZNZVBHdW5jQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGxRQy1DRllST0owcjNMRUk4Zl9FbTdfN2VqOVpYX0dTNXgxc0hhVEhaLW50bGUzTnNLY0pSYXVMbjZHNXRhaURDcUU3MXg4b1l6NGRyY25NMVg1aUVneVlYRGx5enpUOHl5dVFTS2JvMlo4XzE3c1l0cDhEM2FuZjNvcU81Zzl4WjJqdTktWnRIQkVRczVLSDVCOXpBanpmNmdV?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "73e9a7bef760",
-      "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger",
-      "published": "2026-12-14T09:54:51+00:00",
-      "summary": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger&nbsp;&nbsp;NHI.no",
+      "id": "1192a8a715cd",
+      "title": "Eriksen åpner opp om karrierepunktum: – Visste det da jeg reiste meg",
+      "published": "2026-12-16T20:45:22+00:00",
+      "summary": "Eriksen åpner opp om karrierepunktum: – Visste det da jeg reiste meg&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2N4bWpIV244MEVwLW9qMzVPTjZhZHZCNlR2d2dvVkpOVXA1X28xSWFQOFExZG5jMHl0cWRabzh2RldPT0p2Z1JBU2NLVXVqZ2c4QlNzczNzM1lPM2ROaHRVYUxBelpWdU9TNkFkSEZ2WUVHci1UOHVCd0NzTG5NR1BUZ00xTHZnaU94dWxnUUtqTjBSQm41SmFXb2RGZ2VsY0FnWWxDeDdxTmZiUkQ5RHFn?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNck1TUmxGdlVNNWFkRjBtYjhzT1RFYm5fSG1KZ3I5S1V0M3drYlhtX01adFhIeGlBTmNxS1JoRUlfS0I3SUhiTG1UalhkYnFSbzUzVUNQbV9scGtaQXVUZVBDUHhYQmp1SUMyWVIxTkw5dlBoaVlHVG0wUjZwS1pvT3h4UE1fd1NzblpKd1Z4U1c4WW5HRVRiRTBXMGg3ZmJwLXN0cF9nbXhLZ18zMVpobjRB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d5314867a9b7",
-      "title": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år",
-      "published": "2026-12-14T06:53:47+00:00",
-      "summary": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år&nbsp;&nbsp;HealthTalk",
+      "id": "c2e09a769511",
+      "title": "Myndighetene i New York har startet etterforskning av Nvidia",
+      "published": "2026-12-16T17:35:08+00:00",
+      "summary": "Myndighetene i New York har startet etterforskning av Nvidia&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEpDNzBVRWhEUUk1MFZOUmJra2hES2N0b0F0UFdRU21SMHVnU0NtZHJZZ3pZXzhlWkdqcEZZQXJYbUc0OG1DYkM3Ry1PU2tya0JETjVlbjlsbUFUc0h5XzZoMUpoVWhEN1BXazYwaFZQUkFjOG50SGpZRHQ0clZ4VzRpSkFyclVvOFNoazBLVnAyTEptdGI2MGNzWkF2NlVwR1BCWWMwQ2tJMnROaUxF?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb2VEdlIzZEJlUFRvWi1VcFFUa2hoQkRoTURPdWpCcm5iYjljMlQ4OUFzSGZ6V2hlU0xUOEtTcEJOYVVicEIxcTh2a1VWY3ppSUF1aHJLX1NicV9ZWmJ3WlUzVHZvdmUxNlJNNG9WbGpDTnlINW9jT243Zllmc3lsdFpmX1c4MS02ZkdrWXJINGlOdXpKVC12QnlVUWtRTmNCcjlOMUFZODY2aGwzLUE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "5cb4b0934dd7",
-      "title": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.",
-      "published": "2026-12-12T07:00:00+00:00",
-      "summary": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.&nbsp;&nbsp;Aftenposten",
+      "id": "f69f79cdc873",
+      "title": "SISTE: Politikerne trosser alle protestene – legger ned skole - Tønsbergs Blad",
+      "published": "2026-12-16T09:36:51+00:00",
+      "summary": "SISTE: Politikerne trosser alle protestene – legger ned skole&nbsp;&nbsp;Tønsbergs Blad",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUVhYkNqVUxkbU9XMzl4Q0NVdlFVaGtsc3BXb1p0ZW4taGVPWmgtOUlyelM1SkJGY1dBcnlLZURHbWR1aWNDNlNPTWNYal94ZlNXWVdXbkhSZFRlUENGM0pEUURLa3N4dVoyaTVUclhxZWxVeW40NGJBaUVyc0xXTHNQTENrRVlPNlE5YTlhLVNuSmg5Q1N2c3F4SHdqOVJPYXBhUjF4bFFwd0lCSDRCTElickhJX0xlVndNMmRzZ0V0VnhnY3dXNWczOWo3endh?oc=5"
+          "name": "Tønsbergs Blad",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSko2OTRWa3UxR3NVdXcxUnpDUlgtUGlHaUlnMXJ6ZXBRLTAxVlFaX0xSQnNZWF9taGtIbmFWdGROV094WlNacjhaOWZkME50dDZ2NU1wREo4b3RkeDJ1bEhFS0J6alJzNlVsMnd0TXhlMzVoN1VHNWphTUYydVdkYVhOeFk2S2FIQ0FjQ3J1Q2E4NC1TWUE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b21da1f2786a",
-      "title": "Mangel på D-vitaminer kan gjøre oss syke. Er kosttilskudd løsningen?",
-      "published": "2026-12-10T18:12:05+00:00",
-      "summary": "Mangel på D-vitaminer kan gjøre oss syke. Er kosttilskudd løsningen?&nbsp;&nbsp;Aftenposten",
+      "id": "22fbe24253aa",
+      "title": "Søvngjengeri hos voksne: Vær oppmerksom på bevisstløse fottrinn midt på natten.",
+      "published": "2026-12-16T04:27:47+00:00",
+      "summary": "Søvngjengeri hos voksne: Vær oppmerksom på bevisstløse fottrinn midt på natten.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTc0SVBMWVVFUnBsSTVsbk1ZOTN3VTJpU2NQNFNCREF2V2JfZzduVmNTcExDZkFqd0FTMHRqMEFSaVVsYkJLbHh6NlYteWFKSzktYUUtWHUtUzFQcnAxTHJHcFJUTDRMd29LMVVfT0pmZ25mUHZKWURRaXViZnc3ZVU5dTVaaG5yZjlTYkhINWJJc2FVX3JtYmpBVzR0dw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTEhHdUIyVUlpbmJSTjQyOURsbkVQaG5LbTdIemJUT3hXRkpmcmVuWE1OdGtXVXByOXkyUEVoSHpQQUpBcE5WenNLZDVaM09oc0ppZm9uVnp5WFMxTkZlV016enFuVFEtQ3dQaThwRXdjeUlJd1J6ZUs2cjhMZldablNXTUl4OXlnZHV2WDFkcWpka29IdHo4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "99ef16ab7264",
+      "title": "Bipolar lidelse - Røyken og Hurums Avis",
+      "published": "2026-12-16T00:37:08+00:00",
+      "summary": "Bipolar lidelse&nbsp;&nbsp;Røyken og Hurums Avis",
+      "sources": [
+        {
+          "name": "Røyken og Hurums Avis",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10algtSC1MYkxyYVZSNnRPMDd5Z0lTZlN6LU9zQmNpb2lqaFVhdHExTzd1ejNGNnhWMXlzcVhrcjF1SzhtRWN6cVpzdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar lidelse"
+        }
+      ]
+    },
+    {
+      "id": "05f1abf9738b",
+      "title": "Ny artroseforskning - ikke gjør dette!",
+      "published": "2026-12-15T23:48:52+00:00",
+      "summary": "Ny artroseforskning - ikke gjør dette!&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYU0zREliTXBLNVV2SDhjWWNDVzJkLXBLMTE4S2lsdzBpaU41cnU0M21zZVFtcXN2ZzNlTVF2U3R0RVA1R0RCRXFfaU1HVXNZWnN0N1B5aERCdzVVRHI3dXcyYnNGNzhkbmI2LXF1cWRxMVk1ZWdsN2FNNEwtMlU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ca12633afcea",
+      "title": "For å redusere stress, prøv å berøre gresset i 5 minutter.",
+      "published": "2026-12-15T16:27:32+00:00",
+      "summary": "For å redusere stress, prøv å berøre gresset i 5 minutter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU0lxOWpWQmlyOGw2bks1cXBCbFpUSXBPYS0yN0s3dVcxaHdnZVkwSGdPRGd2ajgtOEI0b1BJX2xkbFhkWkE3V3lkay1fM3EtQy1aMG5ESjlObHFoN3NqUVZYLU1XUDZHQ1pBU1BkWjRnZXNWSU12UmZhc0tFX3l3cHljaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f0336696fe0a",
+      "title": "Pasienter med alvorlig tannbehandlingsangst er en sammensatt gruppe - Universitetet i Oslo",
+      "published": "2026-12-15T15:36:53+00:00",
+      "summary": "Pasienter med alvorlig tannbehandlingsangst er en sammensatt gruppe&nbsp;&nbsp;Universitetet i Oslo",
+      "sources": [
+        {
+          "name": "Universitetet i Oslo",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3NTZ0xkRzB5VFoyR0RvRWpoa3E3MDl6ZGtGSEZzcXV3UjhZWlAyaVk1RHFYamk2aTBZbGZFRXNpb280azVKTWxudkEtYm1NeWxmU3BQc3ItWnZERkwydVpFd3drNUNvTl83Q1dkSmRoSXhHM0I5Z2pRNVNHY2Rnbnd3VTJZUGFjMGdoQ25TUHZGaFFZczRSMzlxcXNJX05WVDU1NTd3U1BNME13Zjl0dTJPYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d112d8ee6ec",
+      "title": "En totrinnsformel for å oppdra et selvsikkert barn.",
+      "published": "2026-12-15T14:36:04+00:00",
+      "summary": "En totrinnsformel for å oppdra et selvsikkert barn.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBta0wzLVBZUTlEVTI3cnBqVEhBRTFocnZia3JFcEFhdEx6bVBqdmZtdWtoZUxHWmktaGNSZnhtTVF5eDJ1c0lxc1ZpR3VuQ3pWczJDR2d0OEpyQzRjRHZCNXJJV0RWU2hxQ1ZVZk1xbnlSZEVTaHpr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "875a18605016",
+      "title": "- Takknemligheten er ubeskrivelig",
+      "published": "2026-12-15T11:21:46+00:00",
+      "summary": "- Takknemligheten er ubeskrivelig&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zQ2lyMldZV1VjZlhFeERIcDNhN0pSR3FMUDdaYkN0a3hUNnlPMFBURF9UMnhfZVVleGx4c0daM0tsNG1IajlEVFR6WUlCaEF2eG02YUFHNENwQU10cERaZk1WZFA2cUhvSVFsMm0tajJYcmptNG9weDRVQTZuUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1360f78d4444",
+      "title": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders) - Oslo universitetssykehus",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders)&nbsp;&nbsp;Oslo universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmhVUkVVLUoyUHJmQnd1VzRTTzBRTDZza01ITEVpWXZmTUpOaTg0UFpZQ3c0SEgyd1Fib2E2UlJYSGgwaGhoZVNqR3ltRTBKU3JBWWpteXlOdDlUZGlpRGNRSXBzaGk3N25uVmVONVk1aVpBRUJXREdXdGtBc1VIby1wbHIwVnRVVDdnVGRJdnpuUkhoZVhleWhLM21sXzlQSXc2NkRNQTdrMElhTWJzcHU2dGg2d2hubEtV?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1017fde60c84",
+      "title": "(+) Toini (18): – Jeg ble ofte truet på livet",
+      "published": "2026-12-14T07:06:41+00:00",
+      "summary": "(+) Toini (18): – Jeg ble ofte truet på livet&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXYXFGWUhRZ2hRRzZxZVhlNVZrM19JM05TSUtKcmQ3VTJlRXhwZ0tFQUE3cEdMdmRmQ1E0bkZQMFhuWTczRGYtSk1PRjBpb00zbkktN0NDY2cxWmw4Si1WSUY3a2c5MkU2UGs2Mi1HWGdpSEpOcHkwR05zTFo?oc=5"
         }
       ],
       "matched_keywords": []

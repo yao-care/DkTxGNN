@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om bipolar lidelse (bipolar disorder)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om bipolar lidelse (bipolar disorder). 1 artikler, 1 relaterede lægemidler."
+description: "Sundhedsnyheder om bipolar lidelse (bipolar disorder). 2 artikler, 1 relaterede lægemidler."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-17
 ---
 
 # Nyheder om bipolar lidelse (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om bipolar lidelse (bipolar disorder)?">
-<strong>bipolar lidelse (bipolar disorder)</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 1 relaterede lægemidler.
+<strong>bipolar lidelse (bipolar disorder)</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 1 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne side samler de seneste sundhedsnyheder om “bipolar lidelse” og viser s
 </ul>
 </div>
 
-## Relaterede nyheder (1)
+## Relaterede nyheder (2)
+
+### [Bipolar lidelse - Røyken og Hurums Avis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10algtSC1MYkxyYVZSNnRPMDd5Z0lTZlN6LU9zQmNpb2lqaFVhdHExTzd1ejNGNnhWMXlzcVhrcjF1SzhtRWN6cVpzdw?oc=5)
+
+2026-12-16
+
+Kilde: [Røyken og Hurums Avis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10algtSC1MYkxyYVZSNnRPMDd5Z0lTZlN6LU9zQmNpb2lqaFVhdHExTzd1ejNGNnhWMXlzcVhrcjF1SzhtRWN6cVpzdw?oc=5)
+
+---
 
 ### [Seafood People-partneren snudde bipolar lidelse til en styrke. Nå vil hun ha mer takhøyde i havbruk.](https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWcyUzh6c0JRSDE5U1BzX3N2VHZrTENOVUxTdm9KMTY1eVNIQzBGZGRJZnNvRm9VWmR1VnMwYkxZYUVCcXY2Q214RnVlUGFfV1ZGc19kUHJGaHVuMmV1Sks2MFZfeld5WnJZd1VJdVNrZC1vTUJub1RnS2F2NkpFZkNSSTdUQmJ3TUxyZEUtdERITVktMFhJQlU3cWEtaUd3NG90Vk53RW5CQ3BXakdYSnVrYm5oS3M?oc=5)
 

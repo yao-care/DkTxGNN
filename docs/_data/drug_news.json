@@ -123,7 +123,7 @@
     {
       "url": "/news/clozapine/",
       "title": "Nyheder om Clozapine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -133,7 +133,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "Nyheder om bipolar lidelse (bipolar disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/denosumab/": [
@@ -284,12 +284,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Nyheder om Iohexol",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/isocarboxazid/": [
@@ -320,12 +320,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Nyheder om Midazolam",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/midodrine/": [
