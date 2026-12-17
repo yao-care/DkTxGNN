@@ -1,278 +1,96 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-17T08:57:12.529570+00:00",
-  "count": 16,
+  "fetched_at": "2026-12-17T16:05:38.179422+00:00",
+  "count": 2,
   "queries": [
-    "alderdomsvorter",
-    "aldersbetinget grå stær",
-    "allergisk astma",
-    "allergisk chok",
-    "allergisk nældefeber",
-    "allergisk urticaria",
-    "allergisk øjenbetændelse",
-    "almindelig forkølelse",
-    "amyotrofisk lateral sklerose",
-    "amøbedysenteri",
-    "amøbedysenteri infektion",
-    "anafylaktisk chok",
-    "analatresi",
-    "analpolyp",
-    "aneurisme i hjernen",
-    "angiodysplasi",
-    "angiolipom",
-    "angioødem",
-    "angst",
-    "angstfobi",
-    "angsttilstand",
-    "ankyloserende spondylitis",
-    "ansigtsneuralgi",
-    "anstrengelsesudløst anafylaksi",
-    "antisyntetasesyndrom",
-    "anxiety disorder",
-    "apopleksi",
-    "aregenerativ anæmi",
-    "arthritis",
-    "artrose",
-    "arvelig bryst- og æggestokkræft",
-    "arvelig hårtab",
-    "arvelig tendens til blodpropper",
-    "arvelig trombofili",
-    "arveligt angioødem",
-    "arytmogen højre ventrikel kardiomyopati",
-    "arytmogen kardiomyopati",
-    "astrovirus",
-    "atlethjerte",
-    "atopisk konjunktivitis",
-    "atrofisk vaginitis",
-    "attakvis multipel sklerose",
-    "attakvis sklerose",
-    "autoimmun trombocytopeni",
-    "bakteriel artritis",
-    "bakteriel ledbetændelse",
-    "barbituratmisbrug",
-    "basilarismigræne",
-    "betændelse i hjertets inderhinde",
-    "bihulebetændelse",
-    "bindehindebetændelse",
-    "binyreadenom",
-    "biotinstofskiftesygdom",
-    "bipolar affektiv sindslidelse",
-    "bipolar lidelse",
-    "blandet gonadal dysgenesi",
-    "blindtarmsbetændelse",
-    "blodtypeuforlighed",
-    "blærebilharziose",
-    "blærecancer"
+    "smertefuld neuropati",
+    "smitsom blodmangel hos heste",
+    "smitsom leverbetændelse",
+    "smitsom øjenbetændelse",
+    "småcellet lungecancer",
+    "småcellet lungekræft",
+    "snue",
+    "snævervinkelglaukom",
+    "snævervinklet glaukom",
+    "snævervinklet grøn stær",
+    "spastisk tetraplegi",
+    "specifik udviklingsforstyrrelse",
+    "spedalskhed",
+    "spinalstenose i lænden",
+    "spinocerebellar ataksi",
+    "spontan koronar arteriedissektion",
+    "sportshjerte",
+    "spredning af kræft",
+    "spytkirtelkræft",
+    "stafylokok-skoldet-hud-syndrom",
+    "stafylokokinfektion",
+    "stankelbenvorter",
+    "stemmebåndspolyp",
+    "stiff person syndrom",
+    "stiff person syndrome",
+    "stofmisbrug",
+    "stofskiftehormonresistens",
+    "strubekatar",
+    "strubelågsbetændelse",
+    "svamp",
+    "svamp i skeden",
+    "svampeinfektion i spiserøret",
+    "svangerskabsforgiftning",
+    "svær affektiv lidelse",
+    "svær medfødt neutropeni",
+    "svær overvægt",
+    "svær præeklampsi",
+    "svømmeøre",
+    "syg sinus syndrom",
+    "synsnervebetændelse",
+    "sår i spiserøret",
+    "tandkødsbetændelse",
+    "tandkødsretraktion",
+    "tarmobstruktion",
+    "tarmslyng",
+    "telogent effluvium",
+    "testotoksikose",
+    "thyroideahormonresistens",
+    "tilbagetrukket tandkød",
+    "torveskræk",
+    "trakealstenose",
+    "transversel myelitis",
+    "traumatisk glaukom",
+    "trigeminale autonome hovedpiner",
+    "trigeminusneuralgi",
+    "trigeminusschwannom",
+    "triggerpunkter",
+    "trombocytopeni",
+    "trombocytopeni på grund af immundestruktion",
+    "trombocytopenisk purpura"
   ],
-  "failed": 0,
+  "failed": 8,
   "news": [
     {
-      "id": "03f0bd191288",
-      "title": "– Skriv, skriv, skriv. Ta konflikter. Og ikke minst: Lær deg å leve med angst. - Ballade.no",
-      "published": "2026-12-17T07:00:22+00:00",
-      "summary": "– Skriv, skriv, skriv. Ta konflikter. Og ikke minst: Lær deg å leve med angst.&nbsp;&nbsp;Ballade.no",
+      "id": "541d13ea15c6",
+      "title": "Svampebob Firkant - TV 2 Play",
+      "published": "2026-12-14T03:35:44+00:00",
+      "summary": "Svampebob Firkant&nbsp;&nbsp;TV 2 Play",
       "sources": [
         {
-          "name": "Ballade.no",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVJxVXhnaE0tUVZuSmFrV2JRRkZmSnB6NjFwc1paSXM2eVR0dTV3VW4xQURTRGRscmQ0UFJxcFZWUjdKYnE1WWVzM2ZKejNrTEFkb0ZDWHNFeTdORlBEQVVwQjF5MW9WUm5TbTJLMUF0V0Fxd2k4T1BrdTllSXdCX1U5alRhRV9EUU14cDlvb1FVTWg1VnhtS3NiNGFsWXRBd3oxTTdJWDl5RWo5Nm03UGlaLUo5Zw?oc=5"
+          "name": "TV 2 Play",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10N2xfRHlhZ0pYYXNzcTNlZVo5SDRsNUNQT25VaDRzbExjRl91Q09SaDAtWnZDNmVBV0NSeWw5Rk1OZkpUbGtSb2MwUjd3TjlyWHg2TW5Fckx1bktsZzQ4ZWh5Zw?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "svamp"
     },
     {
-      "id": "c1e86e043ecb",
-      "title": "Nepal ber om gransking etter at Israel drepte fire FN-soldater i Syria - Nettavisen",
-      "published": "2026-12-17T05:31:19+00:00",
-      "summary": "Nepal ber om gransking etter at Israel drepte fire FN-soldater i Syria&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREJvNGp2RC16b1NPZUdHM0VCejhYRUY0QjNIQ2FRd0NqdVp6ZHF3S215cmZ5RWZ0dmt3dHZPbVN5MnBJMHpZTFpqQThkTks2RHJocnFCSmlaS2xDVUpiWlhTZzI5MDd0SG1WSVIzNVcwajJyZEY2MFBVUXlHbVNPSFBPdVg0TTBBX0hIQVF0VUgyZnVldW5Jci1zVHdFX1JQbHFhX1lHdnpWSmdsdzQ3ckhUNXVka2wtM1Fj?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "982581ec510d",
-      "title": "(+) Barn som spiser mye ultraprosessert, har mer angst og atferdsproblemer - Psykologisk.no",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "(+) Barn som spiser mye ultraprosessert, har mer angst og atferdsproblemer&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGY5bzExbDllc0xqV056T0pCQWlrdm9MZkF0dWl1TXF3eDRaSFY5cEZNVzY3OWNNQ0ZQYUZhaVY3Wm52SVA3a1pERTg1MzJwcmlUcUNONk5KaFJSWGxLWlpkdXBqQzI3VllONHBLbnA1Uld1QXpsd19mZ2Vlc0RTbWFtWDk4MXpXRlRBbGpuLXhyTnRHREtiekV2VE9RSjAtUUZXR2w4LVVtNHoweE9vZw?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "1192a8a715cd",
-      "title": "Eriksen åpner opp om karrierepunktum: – Visste det da jeg reiste meg - Nettavisen",
-      "published": "2026-12-16T20:45:22+00:00",
-      "summary": "Eriksen åpner opp om karrierepunktum: – Visste det da jeg reiste meg&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNck1TUmxGdlVNNWFkRjBtYjhzT1RFYm5fSG1KZ3I5S1V0M3drYlhtX01adFhIeGlBTmNxS1JoRUlfS0I3SUhiTG1UalhkYnFSbzUzVUNQbV9scGtaQXVUZVBDUHhYQmp1SUMyWVIxTkw5dlBoaVlHVG0wUjZwS1pvT3h4UE1fd1NzblpKd1Z4U1c4WW5HRVRiRTBXMGg3ZmJwLXN0cF9nbXhLZ18zMVpobjRB?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "c2e09a769511",
-      "title": "Myndighetene i New York har startet etterforskning av Nvidia - Nettavisen",
-      "published": "2026-12-16T17:35:08+00:00",
-      "summary": "Myndighetene i New York har startet etterforskning av Nvidia&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb2VEdlIzZEJlUFRvWi1VcFFUa2hoQkRoTURPdWpCcm5iYjljMlQ4OUFzSGZ6V2hlU0xUOEtTcEJOYVVicEIxcTh2a1VWY3ppSUF1aHJLX1NicV9ZWmJ3WlUzVHZvdmUxNlJNNG9WbGpDTnlINW9jT243Zllmc3lsdFpmX1c4MS02ZkdrWXJINGlOdXpKVC12QnlVUWtRTmNCcjlOMUFZODY2aGwzLUE?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "22fbe24253aa",
-      "title": "Søvngjengeri hos voksne: Vær oppmerksom på bevisstløse fottrinn midt på natten. - Vietnam.vn",
-      "published": "2026-12-16T04:27:47+00:00",
-      "summary": "Søvngjengeri hos voksne: Vær oppmerksom på bevisstløse fottrinn midt på natten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTEhHdUIyVUlpbmJSTjQyOURsbkVQaG5LbTdIemJUT3hXRkpmcmVuWE1OdGtXVXByOXkyUEVoSHpQQUpBcE5WenNLZDVaM09oc0ppZm9uVnp5WFMxTkZlV016enFuVFEtQ3dQaThwRXdjeUlJd1J6ZUs2cjhMZldablNXTUl4OXlnZHV2WDFkcWpka29IdHo4?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "ca12633afcea",
-      "title": "For å redusere stress, prøv å berøre gresset i 5 minutter. - Vietnam.vn",
-      "published": "2026-12-15T16:27:32+00:00",
-      "summary": "For å redusere stress, prøv å berøre gresset i 5 minutter.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU0lxOWpWQmlyOGw2bks1cXBCbFpUSXBPYS0yN0s3dVcxaHdnZVkwSGdPRGd2ajgtOEI0b1BJX2xkbFhkWkE3V3lkay1fM3EtQy1aMG5ESjlObHFoN3NqUVZYLU1XUDZHQ1pBU1BkWjRnZXNWSU12UmZhc0tFX3l3cHljaw?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "f0336696fe0a",
-      "title": "Pasienter med alvorlig tannbehandlingsangst er en sammensatt gruppe - Universitetet i Oslo",
-      "published": "2026-12-15T15:36:53+00:00",
-      "summary": "Pasienter med alvorlig tannbehandlingsangst er en sammensatt gruppe&nbsp;&nbsp;Universitetet i Oslo",
-      "sources": [
-        {
-          "name": "Universitetet i Oslo",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3NTZ0xkRzB5VFoyR0RvRWpoa3E3MDl6ZGtGSEZzcXV3UjhZWlAyaVk1RHFYamk2aTBZbGZFRXNpb280azVKTWxudkEtYm1NeWxmU3BQc3ItWnZERkwydVpFd3drNUNvTl83Q1dkSmRoSXhHM0I5Z2pRNVNHY2Rnbnd3VTJZUGFjMGdoQ25TUHZGaFFZczRSMzlxcXNJX05WVDU1NTd3U1BNME13Zjl0dTJPYw?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "4d112d8ee6ec",
-      "title": "En totrinnsformel for å oppdra et selvsikkert barn. - Vietnam.vn",
-      "published": "2026-12-15T14:36:04+00:00",
-      "summary": "En totrinnsformel for å oppdra et selvsikkert barn.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBta0wzLVBZUTlEVTI3cnBqVEhBRTFocnZia3JFcEFhdEx6bVBqdmZtdWtoZUxHWmktaGNSZnhtTVF5eDJ1c0lxc1ZpR3VuQ3pWczJDR2d0OEpyQzRjRHZCNXJJV0RWU2hxQ1ZVZk1xbnlSZEVTaHpr?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "875a18605016",
-      "title": "- Takknemligheten er ubeskrivelig - Dagbladet",
-      "published": "2026-12-15T11:21:46+00:00",
-      "summary": "- Takknemligheten er ubeskrivelig&nbsp;&nbsp;Dagbladet",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zQ2lyMldZV1VjZlhFeERIcDNhN0pSR3FMUDdaYkN0a3hUNnlPMFBURF9UMnhfZVVleGx4c0daM0tsNG1IajlEVFR6WUlCaEF2eG02YUFHNENwQU10cERaZk1WZFA2cUhvSVFsMm0tajJYcmptNG9weDRVQTZuUQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "7ddfbd34fca6",
-      "title": "Samtidig artroskopi av begge knærne for en pasient med hjertet plassert på høyre side. - Vietnam.vn",
-      "published": "2026-12-17T01:41:24+00:00",
-      "summary": "Samtidig artroskopi av begge knærne for en pasient med hjertet plassert på høyre side.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGxRQy1DRllST0owcjNMRUk4Zl9FbTdfN2VqOVpYX0dTNXgxc0hhVEhaLW50bGUzTnNLY0pSYXVMbjZHNXRhaURDcUU3MXg4b1l6NGRyY25NMVg1aUVneVlYRGx5enpUOHl5dVFTS2JvMlo4XzE3c1l0cDhEM2FuZjNvcU81Zzl4WjJqdTktWnRIQkVRczVLSDVCOXpBanpmNmdV?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "05f1abf9738b",
-      "title": "Ny artroseforskning - ikke gjør dette! - Dagbladet",
-      "published": "2026-12-15T23:48:52+00:00",
-      "summary": "Ny artroseforskning - ikke gjør dette!&nbsp;&nbsp;Dagbladet",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYU0zREliTXBLNVV2SDhjWWNDVzJkLXBLMTE4S2lsdzBpaU41cnU0M21zZVFtcXN2ZzNlTVF2U3R0RVA1R0RCRXFfaU1HVXNZWnN0N1B5aERCdzVVRHI3dXcyYnNGNzhkbmI2LXF1cWRxMVk1ZWdsN2FNNEwtMlU?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "f69f79cdc873",
-      "title": "SISTE: Politikerne trosser alle protestene – legger ned skole - Tønsbergs Blad",
-      "published": "2026-12-16T09:36:51+00:00",
-      "summary": "SISTE: Politikerne trosser alle protestene – legger ned skole&nbsp;&nbsp;Tønsbergs Blad",
-      "sources": [
-        {
-          "name": "Tønsbergs Blad",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSko2OTRWa3UxR3NVdXcxUnpDUlgtUGlHaUlnMXJ6ZXBRLTAxVlFaX0xSQnNZWF9taGtIbmFWdGROV094WlNacjhaOWZkME50dDZ2NU1wREo4b3RkeDJ1bEhFS0J6alJzNlVsMnd0TXhlMzVoN1VHNWphTUYydVdkYVhOeFk2S2FIQ0FjQ3J1Q2E4NC1TWUE?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "99ef16ab7264",
-      "title": "Bipolar lidelse - Røyken og Hurums Avis",
-      "published": "2026-12-16T00:37:08+00:00",
-      "summary": "Bipolar lidelse&nbsp;&nbsp;Røyken og Hurums Avis",
-      "sources": [
-        {
-          "name": "Røyken og Hurums Avis",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10algtSC1MYkxyYVZSNnRPMDd5Z0lTZlN6LU9zQmNpb2lqaFVhdHExTzd1ejNGNnhWMXlzcVhrcjF1SzhtRWN6cVpzdw?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "1360f78d4444",
-      "title": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders) - Oslo universitetssykehus",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders)&nbsp;&nbsp;Oslo universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmhVUkVVLUoyUHJmQnd1VzRTTzBRTDZza01ITEVpWXZmTUpOaTg0UFpZQ3c0SEgyd1Fib2E2UlJYSGgwaGhoZVNqR3ltRTBKU3JBWWpteXlOdDlUZGlpRGNRSXBzaGk3N25uVmVONVk1aVpBRUJXREdXdGtBc1VIby1wbHIwVnRVVDdnVGRJdnpuUkhoZVhleWhLM21sXzlQSXc2NkRNQTdrMElhTWJzcHU2dGg2d2hubEtV?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "1017fde60c84",
-      "title": "(+) Toini (18): – Jeg ble ofte truet på livet - VG",
-      "published": "2026-12-14T07:06:41+00:00",
-      "summary": "(+) Toini (18): – Jeg ble ofte truet på livet&nbsp;&nbsp;VG",
+      "id": "0b610b846e8f",
+      "title": "Durek ble hasteoperert: Intense smerter - VG",
+      "published": "2026-12-10T18:59:43+00:00",
+      "summary": "Durek ble hasteoperert: Intense smerter&nbsp;&nbsp;VG",
       "sources": [
         {
           "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXYXFGWUhRZ2hRRzZxZVhlNVZrM19JM05TSUtKcmQ3VTJlRXhwZ0tFQUE3cEdMdmRmQ1E0bkZQMFhuWTczRGYtSk1PRjBpb00zbkktN0NDY2cxWmw4Si1WSUY3a2c5MkU2UGs2Mi1HWGdpSEpOcHkwR05zTFo?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LR3diMEtyT21nRzJSZ3dsX2l2Wmp4RVBSa2tYYzRDQ0E4aTNaRi1FYmkyOXlXMi1wLXphVU44WVlhcnN2YVkyTFJ4R3V3M0Q0eDNvLVN2Q2VfQ1FjWmpTT3dUSEppUlR2SjZEcHFrZGZRakQ0WG1MY2JNTkhRcms?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "tarmslyng"
     }
   ]
 }
