@@ -1,69 +1,69 @@
 {
-  "last_updated": "2026-12-16T21:58:02.257662+00:00",
+  "last_updated": "2026-12-17T02:52:34.259109+00:00",
   "total_count": 33,
   "matched_count": 28,
   "news": [
     {
-      "id": "75d856d91d55",
-      "title": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene",
-      "published": "2026-12-15T12:49:51+00:00",
-      "summary": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene&nbsp;&nbsp;Nettavisen",
+      "id": "7892e5e5098e",
+      "title": "Menn overser ofte risikoen for HPV-infeksjon på grunn av en vanlig misforståelse.",
+      "published": "2026-12-14T11:09:42+00:00",
+      "summary": "Menn overser ofte risikoen for HPV-infeksjon på grunn av en vanlig misforståelse.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2Jsd3FJaDA0WERJMlFuYVE5SXdHS2hrNzZtcEFObFhZVHVHcWRza3NKQXF4b25FOUFxSHZraFpQMXJkTkh0Z3daTndfbi1vSjBWVHhxZk1rZ3pJVjBjNWdMWS1yY0lsNVJ4cFpxRDBjVk15ek4tOFAzVkFVdFBodWhjMkJXWWZPeGdKUjdWbU91UmNMV2xCUHhobGdzQW5oVHpvZQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3hQeEg0VmdPazhWLWxMRnluRUlkdk1UMGZiZ1dKd2x0Yk5hZ2hQXzA2c2FRdUlZSEpOMWNYNllEcTdiVUlfeXFzS3d1RE9fS3RCRDJCLVZKY0dxZzBvdkFCR3U2ZlJQcF9VVEJSWWZSaDRaeG9LbTlfTXNPQU1DNHJOaDY1V0VOZlZNZVBHdW5jQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4f6751d9abd1",
-      "title": "Lyngør | Fikk alvorlig beskjed: – Slik det ser ut nå, har jeg ikke lenge igjen",
-      "published": "2026-12-14T11:09:55+00:00",
-      "summary": "Lyngør | Fikk alvorlig beskjed: – Slik det ser ut nå, har jeg ikke lenge igjen&nbsp;&nbsp;Tvedestrandsposten",
+      "id": "73e9a7bef760",
+      "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger",
+      "published": "2026-12-14T09:54:51+00:00",
+      "summary": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger&nbsp;&nbsp;NHI.no",
       "sources": [
         {
-          "name": "Tvedestrandsposten",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSVF0NmFJV05HekF1cEtiRnd4cDNyRXZpeDRZTkZReTZFSDRhMExhWnFSeXMxUGUxdkxiNVFaUXB0OHZkcTlaX1pjZGNIVWNWZExUSzdYTTNWLVl0RUZnc1VTejdUdGNNR0VCNVNaOFYyVlhXWG5BNWYyMFdBNVdCalUzSTJ2Qk5ieU85T25XZHgxNXF3cTVuQ0dwQWF6c042RmJFbktNTEhTbzJWVFFFbjZ1WQ?oc=5"
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2N4bWpIV244MEVwLW9qMzVPTjZhZHZCNlR2d2dvVkpOVXA1X28xSWFQOFExZG5jMHl0cWRabzh2RldPT0p2Z1JBU2NLVXVqZ2c4QlNzczNzM1lPM2ROaHRVYUxBelpWdU9TNkFkSEZ2WUVHci1UOHVCd0NzTG5NR1BUZ00xTHZnaU94dWxnUUtqTjBSQm41SmFXb2RGZ2VsY0FnWWxDeDdxTmZiUkQ5RHFn?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b2725ba82ce1",
-      "title": "Hun begynte å glemme mer og miste tråden oftere. Forskere mener tre teknikker kan hjelpe mot hjernetåke.",
-      "published": "2026-12-13T16:03:08+00:00",
-      "summary": "Hun begynte å glemme mer og miste tråden oftere. Forskere mener tre teknikker kan hjelpe mot hjernetåke.&nbsp;&nbsp;Aftenposten",
+      "id": "d5314867a9b7",
+      "title": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år",
+      "published": "2026-12-14T06:53:47+00:00",
+      "summary": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEpDNzBVRWhEUUk1MFZOUmJra2hES2N0b0F0UFdRU21SMHVnU0NtZHJZZ3pZXzhlWkdqcEZZQXJYbUc0OG1DYkM3Ry1PU2tya0JETjVlbjlsbUFUc0h5XzZoMUpoVWhEN1BXazYwaFZQUkFjOG50SGpZRHQ0clZ4VzRpSkFyclVvOFNoazBLVnAyTEptdGI2MGNzWkF2NlVwR1BCWWMwQ2tJMnROaUxF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5cb4b0934dd7",
+      "title": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.",
+      "published": "2026-12-12T07:00:00+00:00",
+      "summary": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.&nbsp;&nbsp;Aftenposten",
       "sources": [
         {
           "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2RkWHQtSVRwTmVaWmJCNE1nYWNPMGR3WDFDR0FmTUhPWWZFa0xZRG1vNkJtRVVfbWdibXh5RkV2MWFmTXlhUnc1bmNmd2ZuVWVhT01UUFltSlhxdFllV2dfVUMyYXE0eTFfZVIzb1RtYk1McnR1cWJpUllwcDVCMDMyenpTQmFhZE00NHhhOHlPekMwdGR5dklOaUJsYzdUWXhNb0RHblNTc2toMUdSQm16WGVrTXBMZGhMRGpJVmUzenJyNE5QZXlIRi1vcE1oX081ZG9wU1IwWWhiUXoxZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUVhYkNqVUxkbU9XMzl4Q0NVdlFVaGtsc3BXb1p0ZW4taGVPWmgtOUlyelM1SkJGY1dBcnlLZURHbWR1aWNDNlNPTWNYal94ZlNXWVdXbkhSZFRlUENGM0pEUURLa3N4dVoyaTVUclhxZWxVeW40NGJBaUVyc0xXTHNQTENrRVlPNlE5YTlhLVNuSmg5Q1N2c3F4SHdqOVJPYXBhUjF4bFFwd0lCSDRCTElickhJX0xlVndNMmRzZ0V0VnhnY3dXNWczOWo3endh?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f7763cff2f1f",
-      "title": "Smittevernprofessor: – Setter folkehelsa på spill",
-      "published": "2026-12-12T07:22:19+00:00",
-      "summary": "Smittevernprofessor: – Setter folkehelsa på spill&nbsp;&nbsp;NRK",
+      "id": "b21da1f2786a",
+      "title": "Mangel på D-vitaminer kan gjøre oss syke. Er kosttilskudd løsningen?",
+      "published": "2026-12-10T18:12:05+00:00",
+      "summary": "Mangel på D-vitaminer kan gjøre oss syke. Er kosttilskudd løsningen?&nbsp;&nbsp;Aftenposten",
       "sources": [
         {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdDd5bElyVUFyVnZSekpKbllBblI5RVFFT3BrRjU4WTMtZ3dtS2FIYW13NERKR2FpQzFUNlVPZUtpNXhvQ1ZaQVA1YWRaazZabk4zUlBGaEU4VGVnamk5ZjRpYVNYSU5DUHM1MGlLMnIyMzBGZXdhSHh4VmQ0YVBCVzZtUE1jTktENHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "791e885a55af",
-      "title": "Vaksine, Covid | Nordmøring saksøker staten for sykdom etter koronavaksine - Tidens Krav",
-      "published": "2026-12-10T18:42:39+00:00",
-      "summary": "Vaksine, Covid | Nordmøring saksøker staten for sykdom etter koronavaksine&nbsp;&nbsp;Tidens Krav",
-      "sources": [
-        {
-          "name": "Tidens Krav",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOXzJzM1U3NnNmOUJGTnFGLWt2Q3lUSmI4b01VUEhQZDN1OXpPTHdRb3RZZzFUdWdZVnJUbmJ1LXc4R28yVTFLMm9CcHlyVFg3UWFCdUo4bG1iaXpTWnZZT21lX3dhZXBpZU1PQUp4elkzMVJuQ0hTWnNmcEJibGVkaGNHWXhSMTgtXzV3QXRQMW5wejg?oc=5"
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTc0SVBMWVVFUnBsSTVsbk1ZOTN3VTJpU2NQNFNCREF2V2JfZzduVmNTcExDZkFqd0FTMHRqMEFSaVVsYkJLbHh6NlYteWFKSzktYUUtWHUtUzFQcnAxTHJHcFJUTDRMd29LMVVfT0pmZ25mUHZKWURRaXViZnc3ZVU5dTVaaG5yZjlTYkhINWJJc2FVX3JtYmpBVzR0dw?oc=5"
         }
       ],
       "matched_keywords": []
