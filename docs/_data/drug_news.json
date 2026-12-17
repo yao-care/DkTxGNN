@@ -83,6 +83,13 @@
       "count": 4
     }
   ],
+  "/drugs/carfilzomib/": [
+    {
+      "url": "/news/melanoma/",
+      "title": "Nyheder om Melanom (melanoma)",
+      "count": 1
+    }
+  ],
   "/drugs/catumaxomab/": [
     {
       "url": "/news/catumaxomab/",
@@ -134,6 +141,18 @@
       "url": "/news/bipolar-disorder/",
       "title": "Nyheder om bipolar lidelse (bipolar disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/dacarbazine/": [
+    {
+      "url": "/news/dacarbazine/",
+      "title": "Nyheder om Dacarbazine",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nyheder om Melanom (melanoma)",
+      "count": 1
     }
   ],
   "/drugs/denosumab/": [
@@ -373,6 +392,13 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/pembrolizumab/": [
+    {
+      "url": "/news/pembrolizumab/",
+      "title": "Nyheder om Pembrolizumab",
       "count": 1
     }
   ],

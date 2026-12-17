@@ -1,96 +1,187 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-17T16:05:38.179422+00:00",
-  "count": 2,
+  "fetched_at": "2026-12-17T20:50:02.073661+00:00",
+  "count": 9,
   "queries": [
-    "smertefuld neuropati",
-    "smitsom blodmangel hos heste",
-    "smitsom leverbetændelse",
-    "smitsom øjenbetændelse",
-    "småcellet lungecancer",
-    "småcellet lungekræft",
-    "snue",
-    "snævervinkelglaukom",
-    "snævervinklet glaukom",
-    "snævervinklet grøn stær",
-    "spastisk tetraplegi",
-    "specifik udviklingsforstyrrelse",
-    "spedalskhed",
-    "spinalstenose i lænden",
-    "spinocerebellar ataksi",
-    "spontan koronar arteriedissektion",
-    "sportshjerte",
-    "spredning af kræft",
-    "spytkirtelkræft",
-    "stafylokok-skoldet-hud-syndrom",
-    "stafylokokinfektion",
-    "stankelbenvorter",
-    "stemmebåndspolyp",
-    "stiff person syndrom",
-    "stiff person syndrome",
-    "stofmisbrug",
-    "stofskiftehormonresistens",
-    "strubekatar",
-    "strubelågsbetændelse",
-    "svamp",
-    "svamp i skeden",
-    "svampeinfektion i spiserøret",
-    "svangerskabsforgiftning",
-    "svær affektiv lidelse",
-    "svær medfødt neutropeni",
-    "svær overvægt",
-    "svær præeklampsi",
-    "svømmeøre",
-    "syg sinus syndrom",
-    "synsnervebetændelse",
-    "sår i spiserøret",
-    "tandkødsbetændelse",
-    "tandkødsretraktion",
-    "tarmobstruktion",
-    "tarmslyng",
-    "telogent effluvium",
-    "testotoksikose",
-    "thyroideahormonresistens",
-    "tilbagetrukket tandkød",
-    "torveskræk",
-    "trakealstenose",
-    "transversel myelitis",
-    "traumatisk glaukom",
-    "trigeminale autonome hovedpiner",
-    "trigeminusneuralgi",
-    "trigeminusschwannom",
-    "triggerpunkter",
-    "trombocytopeni",
-    "trombocytopeni på grund af immundestruktion",
-    "trombocytopenisk purpura"
+    "Kronisk hepatitis C-virusinfektion",
+    "Kuldeurticaria",
+    "Kvindelig brystkræft",
+    "LAL-D",
+    "Langerhanscellehistiocytose",
+    "Laubry-Pezzi syndrom",
+    "Leddegigt",
+    "Lepra",
+    "Lesch-Nyhan syndrom",
+    "Lesch-Nyhans syndrom",
+    "Lewy body demens",
+    "Lewy-legeme demens",
+    "Lingual-facial-bukkal dyskinesi",
+    "Lokaliseret pagetoid retikulose",
+    "Lyme borreliose",
+    "Lymes sygdom",
+    "Lymfosarkom",
+    "Lysosomal lagringssygdom med skeletinvolvering",
+    "Lægemiddelinduceret osteoporose",
+    "MALS",
+    "MALT lymfom",
+    "MALT-lymfom",
+    "MEN1",
+    "MEN2",
+    "MGUS",
+    "MPS I",
+    "Malign hypertensiv nyresygdom",
+    "Malign pleural mesotheliom",
+    "Manisk bipolar lidelse",
+    "May-Thurner syndrom",
+    "May-Thurners syndrom",
+    "Medfødt koronararterieanomali",
+    "Medulloblastom med udtalt nodularitet",
+    "Megaloblastær anæmi",
+    "Melanom",
+    "Methæmoglobinæmi",
+    "Monosomi X",
+    "Mucinøst adenokarcinom i rectum",
+    "Multipel endokrin neoplasi",
+    "Multipel systematrofi",
+    "Myelodysplastisk syndrom",
+    "Myeloid leukæmi",
+    "Myofascielt smertesyndrom",
+    "Mönckeberg arteriosklerose",
+    "Mönckebergs sklerose",
+    "Nasofaryngealt teratom",
+    "Nefrogent syndrom med uhensigtsmæssig antidiurese",
+    "Neoplasme i epiglottis",
+    "Nervøs lidelse",
+    "Neuralgi",
+    "Neurotrofisk keratopati",
+    "Non-syndromisk esofagusmisdannelse",
+    "Obsolet grenblok",
+    "Obstruktiv lungesygdom",
+    "Ohdo-syndrom",
+    "Ohdo-syndrom og varianter",
+    "Omsk hæmoragisk feber",
+    "Opmærksomhedsforstyrrelse med hyperaktivitet",
+    "Opsismodysplasi",
+    "Overgangscellekarcinom"
   ],
-  "failed": 8,
+  "failed": 0,
   "news": [
     {
-      "id": "541d13ea15c6",
-      "title": "Svampebob Firkant - TV 2 Play",
-      "published": "2026-12-14T03:35:44+00:00",
-      "summary": "Svampebob Firkant&nbsp;&nbsp;TV 2 Play",
+      "id": "3d38d38f8b5d",
+      "title": "(+) Anders Hegseth får kulturprisen og Vrakpant mottar kulturstipendet - Fjell-Ljom",
+      "published": "2026-12-14T08:09:00+00:00",
+      "summary": "(+) Anders Hegseth får kulturprisen og Vrakpant mottar kulturstipendet&nbsp;&nbsp;Fjell-Ljom",
       "sources": [
         {
-          "name": "TV 2 Play",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10N2xfRHlhZ0pYYXNzcTNlZVo5SDRsNUNQT25VaDRzbExjRl91Q09SaDAtWnZDNmVBV0NSeWw5Rk1OZkpUbGtSb2MwUjd3TjlyWHg2TW5Fckx1bktsZzQ4ZWh5Zw?oc=5"
+          "name": "Fjell-Ljom",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1RtakZoUUstWHVId2pXcWdHUmxyQU5lOUVKWTVTTTNTV2Vja2pnalp1Zi1lcW1DQUtlLTk1YWxJd3F4bkIxTlJQZ1dVVVMyU3A4anpDNWlyMTZmYkpDaE5LUGx0X0JEQ01RNTlXdUtWTUdGRE1EcW5JWFVpc09tblhkSGo5YXVTY3BvWjZJNUNJc29uVGxhTnpldXpIbmJWRnVvaFliQkVMNExYZTBleS1yX0pudS11LS1UVi1kLTdDdTQ3V1dHX3ltZEthRXFZTFIyNWNR?oc=5"
         }
       ],
-      "query": "svamp"
+      "query": "Lewy body demens"
     },
     {
-      "id": "0b610b846e8f",
-      "title": "Durek ble hasteoperert: Intense smerter - VG",
-      "published": "2026-12-10T18:59:43+00:00",
-      "summary": "Durek ble hasteoperert: Intense smerter&nbsp;&nbsp;VG",
+      "id": "52c781a15460",
+      "title": "Holtålen, Kultur | Fem tiår med dugnad i Hessdalen og Ålen: Anders fikk gjev pris - Arbeidets Rett",
+      "published": "2026-12-13T19:16:00+00:00",
+      "summary": "Holtålen, Kultur | Fem tiår med dugnad i Hessdalen og Ålen: Anders fikk gjev pris&nbsp;&nbsp;Arbeidets Rett",
       "sources": [
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LR3diMEtyT21nRzJSZ3dsX2l2Wmp4RVBSa2tYYzRDQ0E4aTNaRi1FYmkyOXlXMi1wLXphVU44WVlhcnN2YVkyTFJ4R3V3M0Q0eDNvLVN2Q2VfQ1FjWmpTT3dUSEppUlR2SjZEcHFrZGZRakQ0WG1MY2JNTkhRcms?oc=5"
+          "name": "Arbeidets Rett",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFI2QXhSNV91Q0cwaWQ5OFc3OWNtSnZTc3BOTHg1M2hPNkwwUnUtNDllVWF2VzJMdTRsVkxmallBeHlOQ013WE1ob0t3MmNUUGxqc25ubklIcDhPbVpzWl9FOGFNdFVGUXl4N3drMnhaWU1wb0RpeURrcDQ5ZlJhN3FBeG9VSTN4b0ZTR0xRWkw3VEF4cXpCQ092ZS1VUQ?oc=5"
         }
       ],
-      "query": "tarmslyng"
+      "query": "Lewy body demens"
+    },
+    {
+      "id": "ce4bf67b1243",
+      "title": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag? - Invezz",
+      "published": "2026-12-17T13:15:11+00:00",
+      "summary": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?&nbsp;&nbsp;Invezz",
+      "sources": [
+        {
+          "name": "Invezz",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd1hwT29Fb3NudUstcVd6V19KWVprREpOcHpfdFFqYUpZWnBTQjVlcHhZMkx3d1FXMEJWUEJ4WkdJRnpfTS1keEY5WUliRmhKQ2JzMnB2WklRanNybnJHck9GSFRMdk1iV0w0RW9aQmRiYlEzbURNUV9pYWtydzhwb1QtbXdPbUE0MUFHMHRXMXF1UHROeERBbm41cUJBSnY1eHlRRmhsM0Y?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "ad61f6558140",
+      "title": "BIOTEK: LOVENDE INTERIMRESULTATER FRA MERCK OG MODERNAS KREFTSTUDIE - Finansavisen",
+      "published": "2026-12-17T12:16:22+00:00",
+      "summary": "BIOTEK: LOVENDE INTERIMRESULTATER FRA MERCK OG MODERNAS KREFTSTUDIE&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjk4YkRWc2NBMUJMSVZIek91V2traFk5V0pJeGtuUVg5ZC14aU5ZVGJWVEF2d2J3TUNFVHlxREM1WTB3U3ZOckRFMUR4bFF1UHpyN3UycnQtVWk1YUV1S2I5OU1FNmRDaTVlSW4yLTg4d19xSDF1aVZlZGljLV8yOGwzekdDUm5KcVhfSWg2aVBxWjNrNTFCclBoTVVaazY4MUttM1J3WGp3dWtyQmdFUzQ1Z3dzTDR4Y0E?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "51f6f5aacf35",
+      "title": "Solarier er for huden som tobakksrøyk for lungene - Tidsskrift for Den norske legeforening",
+      "published": "2026-12-17T07:47:53+00:00",
+      "summary": "Solarier er for huden som tobakksrøyk for lungene&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
+      "sources": [
+        {
+          "name": "Tidsskrift for Den norske legeforening",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDZSTE1vTDhWZWJTTVYzV2x4aFlFX3hzY0tQN3d1V3AzallpWlhCaFItbmhPZHdqTlZlc3BwQ0xheGU5NWtWX1NnX2RDM0tEY2JNTW1pVUwza3lfNklUWGc4ZEVoUzg3OTdyRnlxX0tNUXJFNjBZc0RDZ1lvZU5uVkV3QzVYNUlx?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "567da5af48e6",
+      "title": "Norsk kreftmedisin leverte: Nå jakter de storebror - Finansavisen",
+      "published": "2026-12-15T15:49:58+00:00",
+      "summary": "Norsk kreftmedisin leverte: Nå jakter de storebror&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHM0dmJvdWY0M0Jmc3YxZ0ZqRkJHODc2dDEzcWdyZnRBallPV2tHWjhpcVVXQ0VMWmpZaDF3NDViSC0ybjFHUXhxQ2hRejhQUzQtRThEd3Nram5fU0dOWlRPaDhpN0ZLVGp2NmpvNS1oeGR2T01UTzRTYVpFVVRNS0p6SlJnZHl4dGlyb2xaTWFmWjBsUXpQZEtYdlluX1RyZ3RMRA?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "6cc1a15e16af",
+      "title": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom - Finansavisen",
+      "published": "2026-12-14T11:18:39+00:00",
+      "summary": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPYXg5U3BpQUpMLU1xTllkcVNtWUtQQW54eDhMS19hTTJsc3gxMFBMd0VKVmpJZ05rYk9FNlItOXU0dHRqSEcyWlhFZk1ZV1d4cXk1X29RX1kwU3dIekhZNjVpQ0hlUFYxdEJUWFl1TGxkVlpLM3BkTGhfT0RZR2NoakVOOEo4QnNUb3p1V1hEQ1haLUhjVjg0enhtTktWWXB1VWJCeFBCYk9mWm9KTklmQjVXZWhnNmdkWV9hclZIWU9JQ3JCM3dxejgzc1RrRmNhMll0dDBpd1pmQkVlakpuUnVxTEpmRnpfTmRxODhlUlB3WkxBOTBTcHZNYUVTTklmZGozU2V2X3RON3ZzUEw3NmFmTWc3R0lLNXQwdUJuelI1UDIxOWR5MWZMaU9yTVJxSG4zeldn?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "409a27dfe6bb",
+      "title": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft - MEDWATCH.no",
+      "published": "2026-12-14T06:38:50+00:00",
+      "summary": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft&nbsp;&nbsp;MEDWATCH.no",
+      "sources": [
+        {
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lWWU4Z2RYM3lUUTZSVEp4MVpEc1R5VjhqUUVLdUZxRXNMZmpEQjBFd0EyOVlaUzdVWTdqWWxyWi1DdUY0cmZhWjI4ZDZwU2dKZGhoSFM1bllPdHNUMm9qblRuSnhQV1JiT0tUOWJsMjVRWDg?oc=5"
+        }
+      ],
+      "query": "Melanom"
+    },
+    {
+      "id": "0844e8dde07e",
+      "title": "En 24 år gammel mann døde tragisk ved å ignorere en «merkelig» føflekk på et lite synlig sted. - Vietnam.vn",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "En 24 år gammel mann døde tragisk ved å ignorere en «merkelig» føflekk på et lite synlig sted.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTVpVk5KVXk3Yk15X0VObm1LS0xvM211MmY3ZTFyUUVDMG9xWC1kWUhJclhNYU9fNFNOb2FsdHVxOWtoZjdKdXVhdXZqdW1CMjY0WDdRNXdMSGlZUGdERnAyWWd1MXpnZ1QtdjlSUHhvX01NTHUycEMzVjB3b3k0UTJpdlZ6eW5mekI0SjExbVJ5WU42TkZmTjdMY3ZRa1Rwemo1Yw?oc=5"
+        }
+      ],
+      "query": "Melanom"
     }
   ]
 }
