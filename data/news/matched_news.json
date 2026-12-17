@@ -1,137 +1,26 @@
 {
-  "last_updated": "2026-12-17T20:50:57.282598+00:00",
-  "total_count": 40,
-  "matched_count": 32,
+  "last_updated": "2026-12-17T23:57:42.204891+00:00",
+  "total_count": 52,
+  "matched_count": 34,
   "news": [
     {
-      "id": "ce4bf67b1243",
-      "title": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?",
-      "published": "2026-12-17T13:15:11+00:00",
-      "summary": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?&nbsp;&nbsp;Invezz",
+      "id": "fbbfb648067e",
+      "title": "Angst, hjertebank – hva kan dette være?",
+      "published": "2026-12-17T08:37:07+00:00",
+      "summary": "Angst, hjertebank – hva kan dette være?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Invezz",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd1hwT29Fb3NudUstcVd6V19KWVprREpOcHpfdFFqYUpZWnBTQjVlcHhZMkx3d1FXMEJWUEJ4WkdJRnpfTS1keEY5WUliRmhKQ2JzMnB2WklRanNybnJHck9GSFRMdk1iV0w0RW9aQmRiYlEzbURNUV9pYWtydzhwb1QtbXdPbUE0MUFHMHRXMXF1UHROeERBbm41cUJBSnY1eHlRRmhsM0Y?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ad61f6558140",
-      "title": "BIOTEK: LOVENDE INTERIMRESULTATER FRA MERCK OG MODERNAS KREFTSTUDIE",
-      "published": "2026-12-17T12:16:22+00:00",
-      "summary": "BIOTEK: LOVENDE INTERIMRESULTATER FRA MERCK OG MODERNAS KREFTSTUDIE&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjk4YkRWc2NBMUJMSVZIek91V2traFk5V0pJeGtuUVg5ZC14aU5ZVGJWVEF2d2J3TUNFVHlxREM1WTB3U3ZOckRFMUR4bFF1UHpyN3UycnQtVWk1YUV1S2I5OU1FNmRDaTVlSW4yLTg4d19xSDF1aVZlZGljLV8yOGwzekdDUm5KcVhfSWg2aVBxWjNrNTFCclBoTVVaazY4MUttM1J3WGp3dWtyQmdFUzQ1Z3dzTDR4Y0E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "51f6f5aacf35",
-      "title": "Solarier er for huden som tobakksrøyk for lungene - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-17T07:47:53+00:00",
-      "summary": "Solarier er for huden som tobakksrøyk for lungene&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
-      "sources": [
-        {
-          "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDZSTE1vTDhWZWJTTVYzV2x4aFlFX3hzY0tQN3d1V3AzallpWlhCaFItbmhPZHdqTlZlc3BwQ0xheGU5NWtWX1NnX2RDM0tEY2JNTW1pVUwza3lfNklUWGc4ZEVoUzg3OTdyRnlxX0tNUXJFNjBZc0RDZ1lvZU5uVkV3QzVYNUlx?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "567da5af48e6",
-      "title": "Norsk kreftmedisin leverte: Nå jakter de storebror",
-      "published": "2026-12-15T15:49:58+00:00",
-      "summary": "Norsk kreftmedisin leverte: Nå jakter de storebror&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHM0dmJvdWY0M0Jmc3YxZ0ZqRkJHODc2dDEzcWdyZnRBallPV2tHWjhpcVVXQ0VMWmpZaDF3NDViSC0ybjFHUXhxQ2hRejhQUzQtRThEd3Nram5fU0dOWlRPaDhpN0ZLVGp2NmpvNS1oeGR2T01UTzRTYVpFVVRNS0p6SlJnZHl4dGlyb2xaTWFmWjBsUXpQZEtYdlluX1RyZ3RMRA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6cc1a15e16af",
-      "title": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom",
-      "published": "2026-12-14T11:18:39+00:00",
-      "summary": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPYXg5U3BpQUpMLU1xTllkcVNtWUtQQW54eDhMS19hTTJsc3gxMFBMd0VKVmpJZ05rYk9FNlItOXU0dHRqSEcyWlhFZk1ZV1d4cXk1X29RX1kwU3dIekhZNjVpQ0hlUFYxdEJUWFl1TGxkVlpLM3BkTGhfT0RZR2NoakVOOEo4QnNUb3p1V1hEQ1haLUhjVjg0enhtTktWWXB1VWJCeFBCYk9mWm9KTklmQjVXZWhnNmdkWV9hclZIWU9JQ3JCM3dxejgzc1RrRmNhMll0dDBpd1pmQkVlakpuUnVxTEpmRnpfTmRxODhlUlB3WkxBOTBTcHZNYUVTTklmZGozU2V2X3RON3ZzUEw3NmFmTWc3R0lLNXQwdUJuelI1UDIxOWR5MWZMaU9yTVJxSG4zeldn?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WV0QybVhzd2ViTGltYjNxbTNDZWZUcWcxVElxY19IaE5WaW1pNXU0SUEwakRjSGFnN2prWFV1LXVOdVptWG9uTHYwckZLdjNRaHpCNjhMVlNHUHoybURCUlRhbHZSNF9y?oc=5"
         }
       ],
       "matched_keywords": [
         {
-          "type": "drug",
-          "slug": "pembrolizumab",
-          "keyword": "pembrolizumab",
-          "name": "Pembrolizumab",
-          "url": "/drugs/pembrolizumab/"
-        },
-        {
           "type": "indication",
-          "name": "melanoma",
-          "keyword": "Melanom"
+          "name": "anxiety",
+          "keyword": "angst"
         }
       ]
-    },
-    {
-      "id": "3d38d38f8b5d",
-      "title": "(+) Anders Hegseth får kulturprisen og Vrakpant mottar kulturstipendet",
-      "published": "2026-12-14T08:09:00+00:00",
-      "summary": "(+) Anders Hegseth får kulturprisen og Vrakpant mottar kulturstipendet&nbsp;&nbsp;Fjell-Ljom",
-      "sources": [
-        {
-          "name": "Fjell-Ljom",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1RtakZoUUstWHVId2pXcWdHUmxyQU5lOUVKWTVTTTNTV2Vja2pnalp1Zi1lcW1DQUtlLTk1YWxJd3F4bkIxTlJQZ1dVVVMyU3A4anpDNWlyMTZmYkpDaE5LUGx0X0JEQ01RNTlXdUtWTUdGRE1EcW5JWFVpc09tblhkSGo5YXVTY3BvWjZJNUNJc29uVGxhTnpldXpIbmJWRnVvaFliQkVMNExYZTBleS1yX0pudS11LS1UVi1kLTdDdTQ3V1dHX3ltZEthRXFZTFIyNWNR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "409a27dfe6bb",
-      "title": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft",
-      "published": "2026-12-14T06:38:50+00:00",
-      "summary": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lWWU4Z2RYM3lUUTZSVEp4MVpEc1R5VjhqUUVLdUZxRXNMZmpEQjBFd0EyOVlaUzdVWTdqWWxyWi1DdUY0cmZhWjI4ZDZwU2dKZGhoSFM1bllPdHNUMm9qblRuSnhQV1JiT0tUOWJsMjVRWDg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "52c781a15460",
-      "title": "Holtålen, Kultur | Fem tiår med dugnad i Hessdalen og Ålen: Anders fikk gjev pris - Arbeidets Rett",
-      "published": "2026-12-13T19:16:00+00:00",
-      "summary": "Holtålen, Kultur | Fem tiår med dugnad i Hessdalen og Ålen: Anders fikk gjev pris&nbsp;&nbsp;Arbeidets Rett",
-      "sources": [
-        {
-          "name": "Arbeidets Rett",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFI2QXhSNV91Q0cwaWQ5OFc3OWNtSnZTc3BOTHg1M2hPNkwwUnUtNDllVWF2VzJMdTRsVkxmallBeHlOQ013WE1ob0t3MmNUUGxqc25ubklIcDhPbVpzWl9FOGFNdFVGUXl4N3drMnhaWU1wb0RpeURrcDQ5ZlJhN3FBeG9VSTN4b0ZTR0xRWkw3VEF4cXpCQ092ZS1VUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0844e8dde07e",
-      "title": "En 24 år gammel mann døde tragisk ved å ignorere en «merkelig» føflekk på et lite synlig sted.",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "En 24 år gammel mann døde tragisk ved å ignorere en «merkelig» føflekk på et lite synlig sted.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTVpVk5KVXk3Yk15X0VObm1LS0xvM211MmY3ZTFyUUVDMG9xWC1kWUhJclhNYU9fNFNOb2FsdHVxOWtoZjdKdXVhdXZqdW1CMjY0WDdRNXdMSGlZUGdERnAyWWd1MXpnZ1QtdjlSUHhvX01NTHUycEMzVjB3b3k0UTJpdlZ6eW5mekI0SjExbVJ5WU42TkZmTjdMY3ZRa1Rwemo1Yw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "03f0bd191288",
@@ -172,6 +61,58 @@
       ]
     },
     {
+      "id": "7ddfbd34fca6",
+      "title": "Samtidig artroskopi av begge knærne for en pasient med hjertet plassert på høyre side.",
+      "published": "2026-12-17T01:41:24+00:00",
+      "summary": "Samtidig artroskopi av begge knærne for en pasient med hjertet plassert på høyre side.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGxRQy1DRllST0owcjNMRUk4Zl9FbTdfN2VqOVpYX0dTNXgxc0hhVEhaLW50bGUzTnNLY0pSYXVMbjZHNXRhaURDcUU3MXg4b1l6NGRyY25NMVg1aUVneVlYRGx5enpUOHl5dVFTS2JvMlo4XzE3c1l0cDhEM2FuZjNvcU81Zzl4WjJqdTktWnRIQkVRczVLSDVCOXpBanpmNmdV?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "41bf8b66931a",
+      "title": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS",
+      "published": "2026-12-16T17:33:24+00:00",
+      "summary": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWmhIVHFSZzZ1bjVqeVR2MlJpSTJiSDNrZ2lObi1XLThRVWw2alZHUk5fQllVMmgwMlJJNzY0V3JEYVlfSFRSRFBMU3NJamd1WUZvWEtudUhfZDlLWVZ1T2RzS2RYM29rOG9OeHJSOTFMQ1ZYcHM4TEl5dkZHRmd3anpEUy1mX0laTnk5al90OFJUMVRVcVhlQXVrenlURmM0dGt5TzMtY3pSMVVJTy1iak9mZE1GTmc2R2ZFUTJDaXJVN2hGcW1faXpISlpySDIwXzU0cFZObw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f69f79cdc873",
+      "title": "SISTE: Politikerne trosser alle protestene – legger ned skole - Tønsbergs Blad",
+      "published": "2026-12-16T09:36:51+00:00",
+      "summary": "SISTE: Politikerne trosser alle protestene – legger ned skole&nbsp;&nbsp;Tønsbergs Blad",
+      "sources": [
+        {
+          "name": "Tønsbergs Blad",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSko2OTRWa3UxR3NVdXcxUnpDUlgtUGlHaUlnMXJ6ZXBRLTAxVlFaX0xSQnNZWF9taGtIbmFWdGROV094WlNacjhaOWZkME50dDZ2NU1wREo4b3RkeDJ1bEhFS0J6alJzNlVsMnd0TXhlMzVoN1VHNWphTUYydVdkYVhOeFk2S2FIQ0FjQ3J1Q2E4NC1TWUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "22fbe24253aa",
+      "title": "Søvngjengeri hos voksne: Vær oppmerksom på bevisstløse fottrinn midt på natten.",
+      "published": "2026-12-16T04:27:47+00:00",
+      "summary": "Søvngjengeri hos voksne: Vær oppmerksom på bevisstløse fottrinn midt på natten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTEhHdUIyVUlpbmJSTjQyOURsbkVQaG5LbTdIemJUT3hXRkpmcmVuWE1OdGtXVXByOXkyUEVoSHpQQUpBcE5WenNLZDVaM09oc0ppZm9uVnp5WFMxTkZlV016enFuVFEtQ3dQaThwRXdjeUlJd1J6ZUs2cjhMZldablNXTUl4OXlnZHV2WDFkcWpka29IdHo4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "99ef16ab7264",
       "title": "Bipolar lidelse - Røyken og Hurums Avis",
       "published": "2026-12-16T00:37:08+00:00",
@@ -187,6 +128,233 @@
           "type": "indication",
           "name": "bipolar disorder",
           "keyword": "bipolar lidelse"
+        }
+      ]
+    },
+    {
+      "id": "05f1abf9738b",
+      "title": "Ny artroseforskning - ikke gjør dette!",
+      "published": "2026-12-15T23:48:52+00:00",
+      "summary": "Ny artroseforskning - ikke gjør dette!&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYU0zREliTXBLNVV2SDhjWWNDVzJkLXBLMTE4S2lsdzBpaU41cnU0M21zZVFtcXN2ZzNlTVF2U3R0RVA1R0RCRXFfaU1HVXNZWnN0N1B5aERCdzVVRHI3dXcyYnNGNzhkbmI2LXF1cWRxMVk1ZWdsN2FNNEwtMlU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ca12633afcea",
+      "title": "For å redusere stress, prøv å berøre gresset i 5 minutter.",
+      "published": "2026-12-15T16:27:32+00:00",
+      "summary": "For å redusere stress, prøv å berøre gresset i 5 minutter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU0lxOWpWQmlyOGw2bks1cXBCbFpUSXBPYS0yN0s3dVcxaHdnZVkwSGdPRGd2ajgtOEI0b1BJX2xkbFhkWkE3V3lkay1fM3EtQy1aMG5ESjlObHFoN3NqUVZYLU1XUDZHQ1pBU1BkWjRnZXNWSU12UmZhc0tFX3l3cHljaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f0336696fe0a",
+      "title": "Pasienter med alvorlig tannbehandlingsangst er en sammensatt gruppe - Universitetet i Oslo",
+      "published": "2026-12-15T15:36:53+00:00",
+      "summary": "Pasienter med alvorlig tannbehandlingsangst er en sammensatt gruppe&nbsp;&nbsp;Universitetet i Oslo",
+      "sources": [
+        {
+          "name": "Universitetet i Oslo",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3NTZ0xkRzB5VFoyR0RvRWpoa3E3MDl6ZGtGSEZzcXV3UjhZWlAyaVk1RHFYamk2aTBZbGZFRXNpb280azVKTWxudkEtYm1NeWxmU3BQc3ItWnZERkwydVpFd3drNUNvTl83Q1dkSmRoSXhHM0I5Z2pRNVNHY2Rnbnd3VTJZUGFjMGdoQ25TUHZGaFFZczRSMzlxcXNJX05WVDU1NTd3U1BNME13Zjl0dTJPYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "45d707bbf8c2",
+      "title": "– Alle i enerom, så de ikke spiser hverandre",
+      "published": "2026-12-15T14:51:20+00:00",
+      "summary": "– Alle i enerom, så de ikke spiser hverandre&nbsp;&nbsp;Klikk.no",
+      "sources": [
+        {
+          "name": "Klikk.no",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlRzUzB2dVFJZzJDN0F2bEhNNHN4Yy1OenI5UDdFMC1iUFFoSlZINFJueGJNdFhLRmM4Y055N2U5bDRXa0xCQkM5dXBzMW5CejhkNkZRTG1XV2FHV0txOUxqcU5PRFVLZzJXWGk4Vy1MUHE1TWlYNU5xRWVqaXQzbVhTZW93YWVTS2tPaklMUWg3ZGNqeXVaZmJfZms?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d112d8ee6ec",
+      "title": "En totrinnsformel for å oppdra et selvsikkert barn.",
+      "published": "2026-12-15T14:36:04+00:00",
+      "summary": "En totrinnsformel for å oppdra et selvsikkert barn.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBta0wzLVBZUTlEVTI3cnBqVEhBRTFocnZia3JFcEFhdEx6bVBqdmZtdWtoZUxHWmktaGNSZnhtTVF5eDJ1c0lxc1ZpR3VuQ3pWczJDR2d0OEpyQzRjRHZCNXJJV0RWU2hxQ1ZVZk1xbnlSZEVTaHpr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "875a18605016",
+      "title": "- Takknemligheten er ubeskrivelig",
+      "published": "2026-12-15T11:21:46+00:00",
+      "summary": "- Takknemligheten er ubeskrivelig&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zQ2lyMldZV1VjZlhFeERIcDNhN0pSR3FMUDdaYkN0a3hUNnlPMFBURF9UMnhfZVVleGx4c0daM0tsNG1IajlEVFR6WUlCaEF2eG02YUFHNENwQU10cERaZk1WZFA2cUhvSVFsMm0tajJYcmptNG9weDRVQTZuUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "34fb1ed3e371",
+      "title": "Søvnløshet og langvarig stress kan utløse episoder med søvngjengeri.",
+      "published": "2026-12-14T12:54:18+00:00",
+      "summary": "Søvnløshet og langvarig stress kan utløse episoder med søvngjengeri.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSTJ4YWVIWnBCODZFMWNldm1TZ2hoTUVod3ZwUGVJaF9uSXlYNGtyYzhSaWhrUkhyNkU3R2lOUFJJTkMtUlhENW5LbDJYejB5M1hMNGhvVDJYbmxhdDZXQmpSZG9lUXE1MER1bHdMYS11TG5vbUtzbGNob2NvUkswV19kUk9YTWZBZi1qeGdn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1cf928ccfebb",
+      "title": "Advarsel om søvngjengeri-episoder forårsaket av stress, som kan være selvskadende.",
+      "published": "2026-12-14T12:48:09+00:00",
+      "summary": "Advarsel om søvngjengeri-episoder forårsaket av stress, som kan være selvskadende.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUzl2WUFzZXRQY29IYnVQZWVNWU9mNDlrYnE5Nkt4VWEtbElPdy1wcFdDem1welUxLWJYOU5rYjF5N0VhbXVKbTJzdlB6RUo3UTQ1Rm9LdWFObVlEZlY2MTBDT2F4b29EdS13dGlRQ0J4cEVORXBaUG5hcGZHN2hCeGdOeThIM2tyNW1KVG5WTGttZmlnUU5GSXY4aTRNbVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0940e821a443",
+      "title": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS&nbsp;&nbsp;Oslo universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar lidelse"
+        }
+      ]
+    },
+    {
+      "id": "1360f78d4444",
+      "title": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders) - Oslo universitetssykehus",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders)&nbsp;&nbsp;Oslo universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmhVUkVVLUoyUHJmQnd1VzRTTzBRTDZza01ITEVpWXZmTUpOaTg0UFpZQ3c0SEgyd1Fib2E2UlJYSGgwaGhoZVNqR3ltRTBKU3JBWWpteXlOdDlUZGlpRGNRSXBzaGk3N25uVmVONVk1aVpBRUJXREdXdGtBc1VIby1wbHIwVnRVVDdnVGRJdnpuUkhoZVhleWhLM21sXzlQSXc2NkRNQTdrMElhTWJzcHU2dGg2d2hubEtV?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1017fde60c84",
+      "title": "(+) Toini (18): – Jeg ble ofte truet på livet",
+      "published": "2026-12-14T07:06:41+00:00",
+      "summary": "(+) Toini (18): – Jeg ble ofte truet på livet&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXYXFGWUhRZ2hRRzZxZVhlNVZrM19JM05TSUtKcmQ3VTJlRXhwZ0tFQUE3cEdMdmRmQ1E0bkZQMFhuWTczRGYtSk1PRjBpb00zbkktN0NDY2cxWmw4Si1WSUY3a2c5MkU2UGs2Mi1HWGdpSEpOcHkwR05zTFo?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b126f508b47c",
+      "title": "Proaktiv helsehjelp i møte med presset fra den aldrende befolkningen.",
+      "published": "2026-12-12T17:32:47+00:00",
+      "summary": "Proaktiv helsehjelp i møte med presset fra den aldrende befolkningen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNnJZd1dHNk85WTBVOV9aZnFiV19OdW9jM1J0QklqWkctYnNKWGdwdWJhMklxUnFLRVB0T01tbjVSMUN2dkpOcGVoMllwY2hVVkxSNzJUOTBlek5BRC1nR2ZabXBOanEtZkFFOG53aWhJajgtTlNFOTd2T3ZaS2xfU3cwMHJCbG8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "77f2dbf69ee1",
+      "title": "Helse og omsorg, Heggedal | Mattias (37) kunne bruke 100 000 kroner på impulskjøp: – Pengene bare løp løpsk - Røyken og Hurums Avis",
+      "published": "2026-12-12T17:28:00+00:00",
+      "summary": "Helse og omsorg, Heggedal | Mattias (37) kunne bruke 100 000 kroner på impulskjøp: – Pengene bare løp løpsk&nbsp;&nbsp;Røyken og Hurums Avis",
+      "sources": [
+        {
+          "name": "Røyken og Hurums Avis",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTVl4U3lQQjRvUXJ0RW9RcTZreTBpRUNxcTlYbDJmQTFjODdHTmJHM3FqRDZBMjBod1p3TzBHbWVfZThwT24zV0pjTVN5ZFhueDBDV3RpMTVfV2NYY0FmWFU5dE9XNFp0VGdjdTNUZU5TM3Q5OG9mNlg1RGFjeTdyd25ubFE4SkJWbVBQN0dwSlI4N1R5b09wXzkzYzVaaHQ4Y0tIWGFKa2YyNnM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a7c90c2019a8",
+      "title": "Tove og Johannes kjærlighetshistorie: En kjole, ett bryllup og 12 barnedåper",
+      "published": "2026-12-12T16:55:00+00:00",
+      "summary": "Tove og Johannes kjærlighetshistorie: En kjole, ett bryllup og 12 barnedåper&nbsp;&nbsp;Klikk.no",
+      "sources": [
+        {
+          "name": "Klikk.no",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY1k4Y1ZZSjlpM2Y3a1pzYk81U1pTd0JpNEJPWGFJSkpIQUxZMnFvYUx1RF9va3dJYlBmdjZpRkxpWHRrQ1QydGEwZnNVc3licWFxZ3hEamFwXzlURExGalBKSTR6QUhLeG1TQnlXZVBOR0Ywbk11ZENWNmZUbnhXdEVjM3l0ZGhSVS1uU2R6Nmczb25lN3FtMWQ0dEEzZ2VEU3pFanRZQ01wUmZLWjFKcTY1WFhXdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6a9cee05646b",
+      "title": "Tilfeller av matforgiftning har økt med 45 %, noe som vekker bekymring for risikoer fra felleskjøkken og gatemat.",
+      "published": "2026-12-11T11:38:01+00:00",
+      "summary": "Tilfeller av matforgiftning har økt med 45 %, noe som vekker bekymring for risikoer fra felleskjøkken og gatemat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2RIdUYyTzZWZjFzSmxCY2RUQ2ZWUWpCdlhjclJSeXQxaGk3RWNXREota0xDTWtqNWs0cXpSNHFUWU11RFZLUGRTbUhONG4zUWlxdUUxVHkyZTFrU1g3aUwwR3gzVi1QUjc4WFBlcXktVVBRN1dWVjhaazJMUXJGcFVseGJQM3ZKQTlDbi1rMEt5RkVETm92WWNFS2hhVm5ILWJmX3ZfMS1VMDNNWGNyM0ZuNA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6cc1a15e16af",
+      "title": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom",
+      "published": "2026-12-14T11:18:39+00:00",
+      "summary": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPYXg5U3BpQUpMLU1xTllkcVNtWUtQQW54eDhMS19hTTJsc3gxMFBMd0VKVmpJZ05rYk9FNlItOXU0dHRqSEcyWlhFZk1ZV1d4cXk1X29RX1kwU3dIekhZNjVpQ0hlUFYxdEJUWFl1TGxkVlpLM3BkTGhfT0RZR2NoakVOOEo4QnNUb3p1V1hEQ1haLUhjVjg0enhtTktWWXB1VWJCeFBCYk9mWm9KTklmQjVXZWhnNmdkWV9hclZIWU9JQ3JCM3dxejgzc1RrRmNhMll0dDBpd1pmQkVlakpuUnVxTEpmRnpfTmRxODhlUlB3WkxBOTBTcHZNYUVTTklmZGozU2V2X3RON3ZzUEw3NmFmTWc3R0lLNXQwdUJuelI1UDIxOWR5MWZMaU9yTVJxSG4zeldn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "drug",
+          "slug": "pembrolizumab",
+          "keyword": "pembrolizumab",
+          "name": "Pembrolizumab",
+          "url": "/drugs/pembrolizumab/"
+        },
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom"
         }
       ]
     },

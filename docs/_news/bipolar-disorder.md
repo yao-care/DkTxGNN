@@ -3,7 +3,7 @@ layout: default
 title: "Nyheder om bipolar lidelse (bipolar disorder)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om bipolar lidelse (bipolar disorder). 2 artikler, 1 relaterede lægemidler."
+description: "Sundhedsnyheder om bipolar lidelse (bipolar disorder). 3 artikler, 1 relaterede lægemidler."
 permalink: /news/bipolar-disorder/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om bipolar lidelse (bipolar disorder)?">
-<strong>bipolar lidelse (bipolar disorder)</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 1 relaterede lægemidler.
+<strong>bipolar lidelse (bipolar disorder)</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 1 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Denne side samler de seneste sundhedsnyheder om “bipolar lidelse” og viser s
 </ul>
 </div>
 
-## Relaterede nyheder (2)
+## Relaterede nyheder (3)
 
 ### [Bipolar lidelse - Røyken og Hurums Avis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10algtSC1MYkxyYVZSNnRPMDd5Z0lTZlN6LU9zQmNpb2lqaFVhdHExTzd1ejNGNnhWMXlzcVhrcjF1SzhtRWN6cVpzdw?oc=5)
 
 2026-12-16
 
 Kilde: [Røyken og Hurums Avis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE10algtSC1MYkxyYVZSNnRPMDd5Z0lTZlN6LU9zQmNpb2lqaFVhdHExTzd1ejNGNnhWMXlzcVhrcjF1SzhtRWN6cVpzdw?oc=5)
+
+---
+
+### [Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5)
+
+2026-12-14
+
+Kilde: [Oslo universitetssykehus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5)
 
 ---
 

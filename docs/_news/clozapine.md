@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Clozapine?">
-<strong>Clozapine</strong> har i øjeblikket <strong>6 nyhedsartikler</strong> og 9 forudsagte indikationer.
+<strong>Clozapine</strong> har i øjeblikket <strong>7 nyhedsartikler</strong> og 9 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Denne side kombinerer de AI-forudsagte indikationer for Clozapine med de seneste
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (6)
+## Relaterede nyheder (7)
 
 ### [Jannes ADHD-jul: Fem grep mot kaoset](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5)
 
@@ -80,6 +80,16 @@ Kilde: [NTB Kommunikasjon](https://news.google.com/rss/articles/CBMiuAFBVV95cUxP
 <span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “Opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5)
+
+---
+
+### [Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">bipolar lidelse</span>
+
+<span class="news-basis">Sammenhæng: “bipolar lidelse” → forudsagt indikation “bipolar disorder” (L5)</span>
+
+Kilde: [Oslo universitetssykehus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5)
 
 ---
 

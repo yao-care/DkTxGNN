@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Midazolam?">
-<strong>Midazolam</strong> har i øjeblikket <strong>6 nyhedsartikler</strong> og 1 forudsagte indikationer.
+<strong>Midazolam</strong> har i øjeblikket <strong>7 nyhedsartikler</strong> og 1 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Midazolam med de seneste
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (6)
+## Relaterede nyheder (7)
+
+### [Angst, hjertebank – hva kan dette være?](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WV0QybVhzd2ViTGltYjNxbTNDZWZUcWcxVElxY19IaE5WaW1pNXU0SUEwakRjSGFnN2prWFV1LXVOdVptWG9uTHYwckZLdjNRaHpCNjhMVlNHUHoybURCUlRhbHZSNF9y?oc=5)
+
+2026-12-17 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Sammenhæng: “angst” → oprindelig indikation</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WV0QybVhzd2ViTGltYjNxbTNDZWZUcWcxVElxY19IaE5WaW1pNXU0SUEwakRjSGFnN2prWFV1LXVOdVptWG9uTHYwckZLdjNRaHpCNjhMVlNHUHoybURCUlRhbHZSNF9y?oc=5)
+
+---
 
 ### [– Skriv, skriv, skriv. Ta konflikter. Og ikke minst: Lær deg å leve med angst.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVJxVXhnaE0tUVZuSmFrV2JRRkZmSnB6NjFwc1paSXM2eVR0dTV3VW4xQURTRGRscmQ0UFJxcFZWUjdKYnE1WWVzM2ZKejNrTEFkb0ZDWHNFeTdORlBEQVVwQjF5MW9WUm5TbTJLMUF0V0Fxd2k4T1BrdTllSXdCX1U5alRhRV9EUU14cDlvb1FVTWg1VnhtS3NiNGFsWXRBd3oxTTdJWDl5RWo5Nm03UGlaLUo5Zw?oc=5)
 
