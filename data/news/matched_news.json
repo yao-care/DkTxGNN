@@ -1,82 +1,296 @@
 {
-  "last_updated": "2026-12-18T13:27:06.481648+00:00",
-  "total_count": 49,
-  "matched_count": 37,
+  "last_updated": "2026-12-18T18:26:58.814709+00:00",
+  "total_count": 59,
+  "matched_count": 38,
   "news": [
     {
-      "id": "4df161cb85b3",
-      "title": "Snorre spiser ultraprosessert",
-      "published": "2026-12-18T12:16:42+00:00",
-      "summary": "Snorre spiser ultraprosessert&nbsp;&nbsp;VGTV",
+      "id": "76ff8b6c20a4",
+      "title": "Dune: Part Three: fysikken bak sandormene, og seismologen som telte dem - Martin Cid Magazine",
+      "published": "2026-12-18T18:14:56+00:00",
+      "summary": "Dune: Part Three: fysikken bak sandormene, og seismologen som telte dem&nbsp;&nbsp;Martin Cid Magazine",
       "sources": [
         {
-          "name": "VGTV",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zb1ExWFpWT0FrNkJyamZKd2pSQ2JRQm5MZEI3Q3pXeGdBSjRzVkUxeVQ3YU9CY0tGWExFX1lnMHJmRktKcnlPSG5kTzBBc2RHQnY2ZmVGdmdaSFF0NGt1VkhrRHl4Zw?oc=5"
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNkFLcFJWcGR0b2VVcEJsRXpwbnRmdXBDZ1NLdVVhTDJFUldybXVna3N5a3BqSGlmSy1VQjhzaW5FdTVSR01pVFRvUjJhN2hkV2NDLUNZbWRaZ0Nfc09pQVZLUFNHc0c2a19aZUFVUWY0T3lXbGtCXzBRU3B6alg3U2xhaFBvUHpHY3BrMFRYUkJqZzBlLTBGbTdlRXhMSXk0VVpicGZEajU?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "586f0b8d8eab",
-      "title": "Annonsørinnhold: Åtte britiske krimserier du bør se i høst | BritBox",
-      "published": "2026-12-18T10:25:12+00:00",
-      "summary": "Annonsørinnhold: Åtte britiske krimserier du bør se i høst | BritBox&nbsp;&nbsp;Aftenposten",
+      "id": "6b8fbc7fc117",
+      "title": "Long covid: – Legene trenger veiledning nå",
+      "published": "2026-12-18T11:09:46+00:00",
+      "summary": "Long covid: – Legene trenger veiledning nå&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeklZVnpqb0JndHozOXlUTl9JSVZLYnJRYTlVejFLbV9DZ2w0bTFXYjdHOXJfS0hBNnVfblZZNFRaV2ROTGFpeXJ1bmN0cGlPVUNyUTFBNUdSc2NrMzYySzhmdkpoZkdxdWs3THBkSC1YVHpVYlMzMEZTOWR1LXZ4OTQyNElMRGtxRF9Id2tMYS1XUQ?oc=5"
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mV3lYZWZEak9zSlFfRTM2d2Y3RGdjd2MyaWhQQWd0Q3NGNWxFazRkT05pYlozZ3pjQmhxNW5kV2RDU0xmbDN3Zy1kZ3I1NVp5THdrT2VHTFRmaTdnX09fWXVEVzdXcHF6UTYxTWJsRDBFb05PN2RZWmxUTQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid"
+        }
+      ]
+    },
+    {
+      "id": "cec8b6634869",
+      "title": "Se 98-åringen ta 25 armhevinger – satte Guinness-rekord",
+      "published": "2026-12-18T06:39:54+00:00",
+      "summary": "Se 98-åringen ta 25 armhevinger – satte Guinness-rekord&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYzREbU1HUVRjMzFHcDU3WWptenZ2RHFlWlZ6U2QzSHFnSGFsbmt4OFFTalMtNlRSbmtyUGxLUkwtWWh4dzVsRDhURjZ3SHRqcnN4NkhsdFhGV1BHX2hMSjkzREJ4Mm5sYkFOcW5Ma09JNGI0Ykc3RkZuLUZMX2pGRE9BV1VSZ05mbkprVzhR?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4d39027e7188",
-      "title": "Adrian (37) lever av å snakke om hvordan han har det: – Ubehagelig hver gang jeg er på butikken - Bladet Vesterålen",
-      "published": "2026-12-18T06:55:22+00:00",
-      "summary": "Adrian (37) lever av å snakke om hvordan han har det: – Ubehagelig hver gang jeg er på butikken&nbsp;&nbsp;Bladet Vesterålen",
+      "id": "bce3cdf7a2e7",
+      "title": "EU åpner døren ytterligere for Ukraina",
+      "published": "2026-12-18T04:35:39+00:00",
+      "summary": "EU åpner døren ytterligere for Ukraina&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
-          "name": "Bladet Vesterålen",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGdaQkVCRzF3XzN0cWdGamJvdWFKa3lKVEpuVWRfTmk0blI5UEk2TWt1MkxOZGtuajNvNEJTQkR6cmNNQnp6Z1h6NmdVaWlxaHBlOVpNY0xDRmdNRW1JdHVCdE80cU5NSUtYaEVjLXJPZnZNMDVyUmVoTV9VaXJJcHR1cXlJUTFZOGVCaXc1VVYxaTU4NXFVLUxsVHA3N2E1VzgwOUdjNFIyRkJaY3RZLU5ITkVuMHdXX3g3YlVuOA?oc=5"
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nZXlPbG9fdG90SUZfQmplck1WR3FPSjhiQ1BCY212V3NCdHAxQ3FwSnpaM1VFWTF5Ym11Q3poU1ZHQjZwdU4xUThwQmZXcXBMLU1kdWRXOGRwR0FjN0NsRzBmOENMVXZkZG04Njl3djN6M2Etbk9oR3VR?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f1895c4d0208",
-      "title": "Representantenes hus har overprøvd Trump",
-      "published": "2026-12-17T16:21:37+00:00",
-      "summary": "Representantenes hus har overprøvd Trump&nbsp;&nbsp;Document.no",
+      "id": "8533d2a0a7e6",
+      "title": "Klar beskjed: – Lei av å bli pisset på - Bergens Tidende",
+      "published": "2026-12-18T04:19:21+00:00",
+      "summary": "Klar beskjed: – Lei av å bli pisset på&nbsp;&nbsp;Bergens Tidende",
+      "sources": [
+        {
+          "name": "Bergens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlc3Y3dnb0wwVEh0eVd4Q0RwY09xWW5YNW1KZGtxWl8wa0JhUmVWS0d6VHVzY01VZXFIcHpBdk53TkF0cnB0R1NSbEZXWjVQR1A4UXRrNThhTVdLY0VwdmhLcjZqM2JScE5XQjlkdVNHMmdIdGdyUG5rQ045OVlQVER4akpldVVhTm9xVkJ2alRZTG9NN3d3VjdaeHVjSDRmcmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cf0afbec29d0",
+      "title": "Straffebom og VAR-nedtur for Brann – til omspill i conferenceligaen",
+      "published": "2026-12-17T22:00:00+00:00",
+      "summary": "Straffebom og VAR-nedtur for Brann – til omspill i conferenceligaen&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1B2b0xmbjE0SG5keE8yd2hOdjRINjZMRnVObGpETm5DcV9FN1RGV3hpMVhXaFJhOWFzUUMxVVRNVEZlRGgyTHQ1UGJpcmJlUEExRl80SUs2Y0RFUGpzUW5OWUhObXg4UzRjSTVUODlWNlFyNjhlYnZwS3FjYTVQUmdXVHhSeVpJc3hoTnNEQjFDUDNDeXMzLWp1Umd1ZHNQS3RMRTNjWnNWY1MyTnFta1Z3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "df4981823298",
+      "title": "Her er laget som starter mot Gent / Brann",
+      "published": "2026-12-17T18:51:36+00:00",
+      "summary": "Her er laget som starter mot Gent / Brann&nbsp;&nbsp;Brann",
+      "sources": [
+        {
+          "name": "Brann",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcW5YV1pVdTR3c1ZwNzRtd2h0TmVCZU9VeXNqM19NaFlwZmtUd3VWUldwX1JFM1lfMUFLcHJ2SUlCenZQcFdnSmRWVXJYY2VRblRYNDRWYldGNlBQTE01NTRmSFBFUlBjVGk4OVZxWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "620e0a00321b",
+      "title": "Har Norge vært for naivt? Om islam, kultur og integrering",
+      "published": "2026-12-17T18:22:29+00:00",
+      "summary": "Har Norge vært for naivt? Om islam, kultur og integrering&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak1PQmlZTjU1bmd0b1dKNlBWNzdHcjhwX1ZyTjZlRWdaanZJTUZwa1RHTkk5UmkyOURVd0pTVjgxMUFUWDA1TUtJallBdGNVdWQ5b2tqeFNmcHQyNGVlZ3JLYnRoemQwbHJCc0hNVHFfTXBQR1ltT21vNmJrUjRlNzZYdEhWckUyRktROS1KcTRmQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "85d1189a4c22",
+      "title": "Tysk forbrukerorganisasjon oppfordrer til boikott av norsk laks",
+      "published": "2026-12-17T16:30:00+00:00",
+      "summary": "Tysk forbrukerorganisasjon oppfordrer til boikott av norsk laks&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY1dMeEN6Y2h5OHZpa1JHRDVNZzl0SFU4VllPSWM0QThlYnRvQ0NBemRubm1qcm54RW5VZ2FYQWQtWFpmQU44LVRfZTJxV3VWNWgtMmhVYVF3UU5tdHJKUWthbFM3aUp6Z2ZLRTFqa2I5SjBuWXd6SU10WUtTZ2pfWXpxY0lHMTVYbWVPSWJ5dUhONC1CYXRldlYtZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9d5e36d61075",
+      "title": "Trump sa nei i siste minutt",
+      "published": "2026-12-17T05:45:26+00:00",
+      "summary": "Trump sa nei i siste minutt&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ZVdsRUViUXNoc3pOeFhnMFRENjVrak0yRGdCYUtFNC05bkFzS0RMVDZWQXJHVHBSLWExMUE0TVBDNHRxVC13VkhfQU1yUGlhZXRicHpvMmRIMFo0NzBuRWlmUlY0aFFSak1j?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1a1f7f472e62",
+      "title": "Ap/H/MDG: Frys av nettleie kan ha uante konsekvenser",
+      "published": "2026-12-15T17:54:04+00:00",
+      "summary": "Ap/H/MDG: Frys av nettleie kan ha uante konsekvenser&nbsp;&nbsp;Document.no",
       "sources": [
         {
           "name": "Document.no",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYXRBTXVNY2RKeHNKU0pRV0pHQVpzcnBWeXBQVkVCalVnV0FPaGJxa3VTU2VLcU1CNzZJc0J5WTAxUVRCNkVfdlZKSndHeHc3Mll6VGtPSDl6QWQ1OFZiTjdCRnFaQTU4OFNxanJMY0xwaDVzSm0zcFFSSjhJZWZ4NQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0JiMjQ2NnhzVmxjZXR5RUctSzJZUDFSTFRkdGxWdU8xendjNkxNd1k0UFFsOXY0MURJLUpXUEJsMjZQa1VUTy0za0U3dWhZMzhsUWxQOG1LNWg1cmtIVDRPdDA2LThjcmViZWpELUVpME9zSTQ0bmdER2hSUEQ5ZTVxUHRFLUJ0aEEwWG90SQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "c96b0104b85a",
-      "title": "SB1NO: Allocation of shares as part of remuneration for executive management",
-      "published": "2026-12-17T15:05:00+00:00",
-      "summary": "SB1NO: Allocation of shares as part of remuneration for executive management&nbsp;&nbsp;Finansavisen",
+      "id": "857e29bf7998",
+      "title": "Prisfrys på nettleie fikk ikke flertall på Stortinget: – Kan ha uante konsekvenser",
+      "published": "2026-12-15T17:38:45+00:00",
+      "summary": "Prisfrys på nettleie fikk ikke flertall på Stortinget: – Kan ha uante konsekvenser&nbsp;&nbsp;Finansavisen",
       "sources": [
         {
           "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaWJtYXgtUk5NM05LYTB0Zi1VNGh0TWZUaGt0ZnZuNTZBR24xZjA2WVc0ZmpjQ1NVWklZWFkzT0picllBVlc1bFFtcGtiV3AyRXMyb0h2X3Y3TTRDZjFYa3VIb2xOZ3FnVTM3aVJteGJFTHFtX01YLXhmaGh0NDhfX0pYbWx0UDBwUDFueDlRQm5ZU3lXbzlkbGZOaFQyUnZmSW4zTlZqUVBmbU5oT2RsSnByYUMyM1dxeWVLcnhLLTJKdV9UYmt4X3pfbjZhTUhjRjRyQUNKaUExcS1tSzF3QnYxWHgtbzhvdDB5Mlo4dkFQS25nMmtQcw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW5PaEtSNEZDVE1TQTV0amNlZjZuTDdYcDZWTjVya084MzExb0hGU0Rla3RGRW5XRmdFaHNqM19OeE5DdHFDZlFlRzljR2s1QUlDU3lJUmM3VVdZa09HOHUzTDBXU3I0dy04R1M0eFhmMXJ5M3NjMVg4d3pjcUtfdUZkSXM3aXZoTm53Qm9qT3BrOHpXQVlqTGRrd1VVeFVYcmVMM3U4VTBFMU43OUNER3NlSFJ1WDFIQ1E1UXVhZmlQdDZRTS1UVTdvYlUyQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "835466131f94",
-      "title": "TOMRA: Mandatory notification of trade by PDMR",
-      "published": "2026-12-17T14:29:42+00:00",
-      "summary": "TOMRA: Mandatory notification of trade by PDMR&nbsp;&nbsp;Finansavisen",
+      "id": "75d856d91d55",
+      "title": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene",
+      "published": "2026-12-15T12:49:51+00:00",
+      "summary": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYzgxRlZnX0Q5Zk1MM09sVzNtTHN5ejUxSjN2MTZtUDlocVlEV3UzSHpYT2VYZmkwclllMk9wUEh0Uy1QdnZDUDQ4bHR1VU1jNWdNZ3g5YmtFSkVkck5Kc3lidVFBemtlTmw3cDBBakN3VEgzRGFJeVFyVFRLWkJXaDBlWHJVWTFuR2stR1BjV0lpME1jeFFZVW1nYUVLOXlETHBoMmVLYWZoTFVkdFNFQmFNNHc5bjBrMlR1UGlEYndSRjl5eFB1S2NkWFlvQUd6?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2Jsd3FJaDA0WERJMlFuYVE5SXdHS2hrNzZtcEFObFhZVHVHcWRza3NKQXF4b25FOUFxSHZraFpQMXJkTkh0Z3daTndfbi1vSjBWVHhxZk1rZ3pJVjBjNWdMWS1yY0lsNVJ4cFpxRDBjVk15ek4tOFAzVkFVdFBodWhjMkJXWWZPeGdKUjdWbU91UmNMV2xCUHhobGdzQW5oVHpvZQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9d7c961cb0a8",
+      "title": "Disse lymfompasientene ville Riise tilbudt cellegiftfri behandling",
+      "published": "2026-12-15T06:38:16+00:00",
+      "summary": "Disse lymfompasientene ville Riise tilbudt cellegiftfri behandling&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb09NRFl1Qkp4LXh6aDNqbW9oLWJOSXJLZ2ZvWU9kelJkMUgtZkxEYUVIUk5nTnc0emxtRF91SE5Sc1ZEclZwRTNSeHFGSDJXazV1Um5Ic3F2d29pMUV6TlRJcldqUjMxMEVMejJWY2duRkl2Nkg5dHd0b0tqMVpRN3dQYTlfR08wZ2ZiTy1hbjBrLU9hR0N2QmVueHUzQVd2QVBjdVVyUDU5Qk5NQ3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2e5230384e2d",
+      "title": "– Vesten har mistet evnen til å tenke strategisk (+)",
+      "published": "2026-12-14T19:57:34+00:00",
+      "summary": "– Vesten har mistet evnen til å tenke strategisk (+)&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11QkhSWmRVN0NrdEY5X2hQYmJDdE9NbC1jZ2YyWkh1cko2WF95SHFCbjBCQjhnZlpGd3BIMHFfTEU1OUFDdTBzTEFBODJRaHNfVW5ybnNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b1c5500ea60f",
+      "title": "Vil gjøre cellegiftfri behandling til «en ny global standard»",
+      "published": "2026-12-14T08:40:15+00:00",
+      "summary": "Vil gjøre cellegiftfri behandling til «en ny global standard»&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZZZGpmaXEwc3FxX0Y0WWppUnR5aHVnYlptZGExaWhTU2tlZVZqQjlhcmM3NDR0a0JtS3BUM3EzNlh2bGx5SmtJQ2xCZmlUQWw0VDBidWdhOVlYZDdyZW9ub1VpUV9sV3NqWTZNZXg5QlJ3YmxvQl9uTXE3dnQ0blRBZUJ3dFVJSC00UmJvd3VZNXRrNko3YU9ibVljUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "067de1d56ba7",
+      "title": "Her er laget som starter serieavslutningen",
+      "published": "2026-12-13T14:47:06+00:00",
+      "summary": "Her er laget som starter serieavslutningen&nbsp;&nbsp;Brann",
+      "sources": [
+        {
+          "name": "Brann",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUXpQVXZZY1lGQW1YM1M0SEFJY3BkdFltTDdrb0VwS2NhWDZhLWJ1OWVvZ3Y5dEhwanE3VmZNYXpsZUtyNlNzeXNESkt1TEh3aFMtemgzV1ZLVEdmaHV1UUxLZkltMlN6U1A1cjAzeEVPVGFHRHhGWWxCYm5OQVJ6bEl3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "56e63f1ebee2",
+      "title": "Rødt-profil skapte oppstand på toppmøte: – Brøt ut panikk",
+      "published": "2026-12-13T13:51:25+00:00",
+      "summary": "Rødt-profil skapte oppstand på toppmøte: – Brøt ut panikk&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTDVMdm9xS3hMYkZkTUZzcG02VXBNQWp4NDdnbF9BeGoxVWtRcGNwT1NRaFZSOVdwUWxpTHpqRF9yTlhTV1p2dXZaeXVDTWRld21ZbWpZZ3dJcWhySDZxNjlBbGwxRlRob19xWXAybENlYXcxTHdZYklvdFBYUjl3ZmJsaE9ZSlJWVjA5SWoxRDBERW5CNVEyRktBbWlnMDhGOGFzckQwOE1QQzMxQ2lVWmswMG55dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3d3323042eb2",
+      "title": "SK Brann - Aalesunds FK live resultat, H2H og lagoppstilling",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "SK Brann - Aalesunds FK live resultat, H2H og lagoppstilling&nbsp;&nbsp;Sofascore",
+      "sources": [
+        {
+          "name": "Sofascore",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tb1dlMVJRX3lzaUxwMnRzY25Mdkd0RnlzVHVQeDJkTHR2c3E2TE91OG1Gd0IzY0ZsUkYwaVRjQnZWc09Va2pUd2NMTmxnRUJQbDhVN0tXbTZXeV9aaEp5OTJuLXlOU2JhUEp3OFB6c0NPUGt3WmROQVpDOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d5235c24f416",
+      "title": "Samlet i ti år mens hun ventet på nytt hus – nå selger hun fra stabburet",
+      "published": "2026-12-12T18:45:00+00:00",
+      "summary": "Samlet i ti år mens hun ventet på nytt hus – nå selger hun fra stabburet&nbsp;&nbsp;avisa-st.no",
+      "sources": [
+        {
+          "name": "avisa-st.no",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3NyZEtxYU1JX1dPa0w3WTRSWEZUSVBGSjQwQVhSY0hwTU1tdkpzckRZOTItVzRteXhaaGpOTVJPN2VENFQ0XzZ3RDlZVlpFcnRuVWlxeWliX2hkNEZ5RmVqcUVRQ3ZtTGFueHd5SnNzLXBxS1haSk9Fd2hUVHg0aXU1alJLeFQ5Q2lWUDZVWVpIWGtzMms4Nk45U1ExbVFlaUtWOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f7763cff2f1f",
+      "title": "Smittevernprofessor: – Setter folkehelsa på spill",
+      "published": "2026-12-12T07:22:19+00:00",
+      "summary": "Smittevernprofessor: – Setter folkehelsa på spill&nbsp;&nbsp;NRK",
+      "sources": [
+        {
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdDd5bElyVUFyVnZSekpKbllBblI5RVFFT3BrRjU4WTMtZ3dtS2FIYW13NERKR2FpQzFUNlVPZUtpNXhvQ1ZaQVA1YWRaazZabk4zUlBGaEU4VGVnamk5ZjRpYVNYSU5DUHM1MGlLMnIyMzBGZXdhSHh4VmQ0YVBCVzZtUE1jTktENHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "634476aaebf9",
+      "title": "Zelenskyj inviterer Trump og refser Brussel",
+      "published": "2026-12-12T05:11:48+00:00",
+      "summary": "Zelenskyj inviterer Trump og refser Brussel&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFRQckJja3hpa3UyZGI0Z0lnbFVWQ0ZQZDNmNWVBNERsNEh6MWwwZ2lFWlhZQVNrTlpFQ3JTSUlXeU9wTUtSTWNIaE43X0RyM2FGV3dHUEtfNTU4U2V5eGlIbmpBZE1SUTdYbWM1QUFYTUNaenpTQ193TlZ3RGc4Xw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -101,32 +315,6 @@
       ]
     },
     {
-      "id": "dc4766e9962d",
-      "title": "Stor blindtest av julekonfekt: En norsk favoritt slår knock-out på klassikerne",
-      "published": "2026-12-17T11:38:01+00:00",
-      "summary": "Stor blindtest av julekonfekt: En norsk favoritt slår knock-out på klassikerne&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEt6VV9TeV9xWGxhS0lKYkZDeWtRMEx4dS1jR1NIaVh2b29JN19OR3dOTTFUVFZUc3Fzdm1lNl9kaU9wZ2tXTk5TTVpXaUJlSldBdmNBV3IyTV9rTTZPZFg5OVZISmZZeURCcFBhQ2FLdlJxWUNqQUVZWVZEZE4yNkJfVnhhR1lETlJ0OWowaExBR1kybUJLQ1I3WTZQMElnMWhMNkVGM2RLbXB2ZW5wYXBfSDREY25hRWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "00f99a08f178",
-      "title": "Politiet raider kontorene til Vox",
-      "published": "2026-12-17T09:39:34+00:00",
-      "summary": "Politiet raider kontorene til Vox&nbsp;&nbsp;Document.no",
-      "sources": [
-        {
-          "name": "Document.no",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OSEJPRWo4XzVSUV9EanJYaU9HYUl2QmVRY3kxeXNpVHpQY3pGSEVuWXRhMWdybnZlWGFlZ2JjVEc1a2k2ZVRfdDVpNklrTE1kcHVGQnRLRXVydHNwOUdjcTRhRTZMMG9ScVRVMzlIS19vUHdJVW9z?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "20456006674f",
       "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program",
       "published": "2026-12-16T13:00:00+00:00",
@@ -146,32 +334,6 @@
       ]
     },
     {
-      "id": "e944f93ebe28",
-      "title": "STRO: Disclosure of large shareholding in StrongPoint ASA (STRO)",
-      "published": "2026-12-16T11:54:13+00:00",
-      "summary": "STRO: Disclosure of large shareholding in StrongPoint ASA (STRO)&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3hmS2FBWTB6ZFo3XzlOelpOTlpfZ0dlRnAxZ1g2N285THYtcVI3LURTckhyTFV1Unh0bnJWYzRFbVhyTldpNWp6TFpfV21jTWRoTzJIbUFIVkE2elBzTUFLOG93SWZOZEhjSmt3MTRLbEhTSldoUFI3RzlMQ1doaE1ZbTVGZlVzN3RDU1d1WGNLdWZ3VkdvTkt0X0syZ0VvcEJleHJoaFZ5X0RuM2R6eDVUSURVTm41MUY4OGcxQnlRMWZtZ0k5MlB2TVd3elh2VTREVWZiM3c0SEI0Y1JqOV9DY0h2Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1e81b0f437b3",
-      "title": "Nvidia Shield TV 2 med Android 16 dukker opp i YouTube-kode",
-      "published": "2026-12-16T09:44:50+00:00",
-      "summary": "Nvidia Shield TV 2 med Android 16 dukker opp i YouTube-kode&nbsp;&nbsp;ITavisen",
-      "sources": [
-        {
-          "name": "ITavisen",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBocDZGRTNhSVZFeXJqRkNvTXRpVzVvYzdCaW81TG5CZUJvY0tWR05KZ0RmR0ZRZ0ZuUjdZUWJSYWI3eGZYRlE3RjFjNkdha2VXU3dDNlRCeW5FejRtaGFyOE5zdFBmaFBub3VRaUJR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "4aa47a62b8db",
       "title": "4 trinn til omfattende hudpleie for akne med Trioderma kosmeceutical-eksperter.",
       "published": "2026-12-16T03:47:59+00:00",
@@ -189,32 +351,6 @@
           "keyword": "akne"
         }
       ]
-    },
-    {
-      "id": "8093b5992961",
-      "title": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år",
-      "published": "2026-12-15T15:00:00+00:00",
-      "summary": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år&nbsp;&nbsp;vikebladet.no",
-      "sources": [
-        {
-          "name": "vikebladet.no",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2RSRzQwV2ZhcU42ajJBemRyR0ppd05XQjJqYUloRFhldUptWGRCcU4wZ3VyNjdneE9CRWI1YVZCa2xPZFc1VkdlanFBNjVBUElZRGVqbmQ5ZHBaeG9JM1BZZzFoa3F3am1abU9rRV81MWx4elhhT2lLckNITHBSSjliVF9xWUdOZWU1a0NRVk5aaFp1S1NJZ21jeVlmalpSVnFnZVZwN2l3a1JLcFBET2F3UEE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "272de5a0dc92",
-      "title": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.",
-      "published": "2026-12-12T07:14:05+00:00",
-      "summary": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnhfb1RxcXhXRWtqbVpCYThEYlBUZ2FXVG5mdmNyMkJMOGg0V3B6Zk1xOWdMZG9kYVVIanAzdjJ3eGJqQUpwWUtPVzVmb3RCZl8tVWJwUXJ3MFRhbDdELXhtQWp1Y2U5S1RKS0UzRkdyaWg1NllJUXZoRjY0d3I1cTZGeEdZMlBIb2hYeF9ZSQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "fbbfb648067e",

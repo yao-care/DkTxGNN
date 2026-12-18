@@ -11,6 +11,18 @@
       "count": 1
     }
   ],
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "Nyheder om Acyclovir",
+      "count": 1
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Nyheder om long covid (sequela of covid-19)",
+      "count": 1
+    }
+  ],
   "/drugs/alitretinoin/": [
     {
       "url": "/news/alitretinoin/",
@@ -237,6 +249,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
       "count": 4
+    }
+  ],
+  "/drugs/famciclovir/": [
+    {
+      "url": "/news/famciclovir/",
+      "title": "Nyheder om Famciclovir",
+      "count": 1
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Nyheder om long covid (sequela of covid-19)",
+      "count": 1
     }
   ],
   "/drugs/felypressin/": [
