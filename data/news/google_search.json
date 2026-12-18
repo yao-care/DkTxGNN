@@ -1,122 +1,265 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T05:57:30.054248+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-18T13:26:12.792266+00:00",
+  "count": 15,
   "queries": [
-    "nyrebækkenbetændelse",
-    "nyrebækkenkræft",
-    "nyrecancer",
-    "nyrecellecarcinom",
-    "nyresten",
-    "næsehulesygdom",
-    "næsekatar",
-    "obsessiv-kompulsiv lidelse",
-    "obstruktiv gulsot",
-    "okulær rosacea",
-    "opticusneuritis",
-    "orbitacellulitis",
-    "ortostatisk tremor",
-    "osteitis deformans",
-    "osteoartrose",
-    "osteoradionekrose",
-    "overfladisk blærekræft",
-    "panic disorder",
-    "pankreatitis",
-    "papillitis",
-    "papillær konjunktivitis",
-    "parameningeal embryonal rhabdomyosarkom",
-    "paranoid personlighedsforstyrrelse",
-    "paratyfus",
-    "paroksysmal natlig hæmoglobinuri",
-    "perforeret mavesår",
-    "perikoronitis",
-    "periodisk paralyse",
-    "pityriasis lichenoides et varioliformis acuta",
-    "pladecellekræft",
-    "pladsangst",
-    "planocellulært karcinom",
-    "plaque psoriasis",
-    "pletskaldethed",
-    "pletvis skaldethed",
-    "pleura mesotheliom",
-    "pleuraempyem",
-    "pleuralt mesoteliom",
-    "pneumocystis lungebetændelse",
-    "pneumokoklungebetændelse",
-    "podagra",
-    "polyartikulær børnegigt",
-    "polyklonalt hyperviskositetssyndrom",
-    "polyp i livmoderen",
-    "postcovid",
-    "postmenopausal osteoporose",
-    "posttraumatisk belastningsreaktion",
-    "posttraumatisk stresslidelse",
-    "priapisme",
-    "primær arvelig glaukom",
-    "primær frigivelsesforstyrrelse i blodplader",
-    "primær hyperoxaluri",
-    "primær ovarieinsufficiens",
-    "primær skleroserende kolangitis",
-    "primært kutant B-celle-lymfom",
-    "progesteronreceptor-negativ brystkræft",
-    "progesteronreceptor-positiv brystkræft",
-    "proktitis",
-    "prostataforstørrelse",
-    "protesestomatitis"
+    "Skleroserende kolangitis",
+    "Slidgigt",
+    "Småcellet lungekarcinom",
+    "Solid pseudopapillært karcinom i bugspytkirtlen",
+    "Staphylococcus aureus-infektion",
+    "Svær non-proliferativ diabetisk retinopati",
+    "Sygdom i orbitalregionen",
+    "Symptomatisk hæmofili hos kvindelige bærere",
+    "TRAPS",
+    "Tay-Sachs",
+    "Tourette",
+    "Tourettes syndrom",
+    "Trigeminusnervetumor",
+    "Trikotillomani",
+    "Trombocytlagerpuljesygdom",
+    "Turners syndrom",
+    "Udøvelsesudløst malign hypertermi",
+    "Ureaplasma-urethritis",
+    "Ureter-tuberkulose",
+    "Urinblærekarcinom",
+    "Urinvejsinfektion",
+    "Uroligt bensyndrom",
+    "Urotelcarcinom i urethra prostatica",
+    "Variabelt proteasefølsom prionopati",
+    "Vulvær inverteret follikulær keratose",
+    "WHIM-syndrom",
+    "Wernicke-Korsakoffs syndrom",
+    "Wernickes encefalopati",
+    "Wildervancks syndrom",
+    "X-bundet ichthyosis uden steroidsulfatase-mangel",
+    "X-bundet iktyose",
+    "abdominal graviditet",
+    "abstinensdelirium",
+    "acne keloidalis",
+    "acne vulgaris",
+    "adenosarkom",
+    "adenosindeaminase-mangel",
+    "afhængig personlighedsforstyrrelse",
+    "afhængighed",
+    "after",
+    "aggressiv systemisk mastocytose",
+    "aklorhydri",
+    "akne",
+    "aksial spondylometafyseal dysplasi",
+    "akut cor pulmonale",
+    "akut monocytleukæmi",
+    "akut myeloid leukæmi",
+    "akut uratnefropati",
+    "alderdomsvorter",
+    "aldersbetinget grå stær",
+    "allergisk astma",
+    "allergisk chok",
+    "allergisk nældefeber",
+    "allergisk urticaria",
+    "allergisk øjenbetændelse",
+    "almindelig forkølelse",
+    "amyotrofisk lateral sklerose",
+    "amøbedysenteri",
+    "amøbedysenteri infektion",
+    "anafylaktisk chok"
   ],
-  "failed": 0,
+  "failed": 4,
   "news": [
     {
-      "id": "63d0c775221a",
-      "title": "Regionalt behandlingstilbud for voldsutsatte kvinner med rus- og traumelidelser - Oslo universitetssykehus",
-      "published": "2026-12-16T13:02:13+00:00",
-      "summary": "Regionalt behandlingstilbud for voldsutsatte kvinner med rus- og traumelidelser&nbsp;&nbsp;Oslo universitetssykehus",
+      "id": "4df161cb85b3",
+      "title": "Snorre spiser ultraprosessert - VGTV",
+      "published": "2026-12-18T12:16:42+00:00",
+      "summary": "Snorre spiser ultraprosessert&nbsp;&nbsp;VGTV",
       "sources": [
         {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPamZjZ2cwSDhsU1FWbG1TcGU4TnZoREZmZGZ5b05aMFR4eEthbTRvQjUyR3BTY0luVktFUEF4MG42eVF3Qlh3WVhxbFFGQUVVcVZXd1A3M3JLQ2xNN1VLdExUb0hpQlNnR0JKZXptdzJUR0pPWjkwMmtkWXo4NjhTN1dzaGgtdVZoM1U3bVhmaWV3NmxYRmxCMTBqYW5uR3FvTjhSZGFjSUNrZXJiRW9qcTVZSTVEMm5MQnBzUDFBNEJrYldGNVVpSXIxOElZSUpSSE1wWktTVTJYV3R6aFhocXFhanljZw?oc=5"
+          "name": "VGTV",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zb1ExWFpWT0FrNkJyamZKd2pSQ2JRQm5MZEI3Q3pXeGdBSjRzVkUxeVQ3YU9CY0tGWExFX1lnMHJmRktKcnlPSG5kTzBBc2RHQnY2ZmVGdmdaSFF0NGt1VkhrRHl4Zw?oc=5"
         }
       ],
-      "query": "posttraumatisk stresslidelse"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "354e12c0b9af",
-      "title": "Å styrke mennesket – slik kan soldater og nasjoner forberedes på høyintensiv krig - Geopolitika.no",
-      "published": "2026-12-12T05:05:21+00:00",
-      "summary": "Å styrke mennesket – slik kan soldater og nasjoner forberedes på høyintensiv krig&nbsp;&nbsp;Geopolitika.no",
+      "id": "4d39027e7188",
+      "title": "Adrian (37) lever av å snakke om hvordan han har det: – Ubehagelig hver gang jeg er på butikken - Bladet Vesterålen",
+      "published": "2026-12-18T06:55:22+00:00",
+      "summary": "Adrian (37) lever av å snakke om hvordan han har det: – Ubehagelig hver gang jeg er på butikken&nbsp;&nbsp;Bladet Vesterålen",
       "sources": [
         {
-          "name": "Geopolitika.no",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR25HWm5QS0Y1UnBBSmN1M0VyUkw5UDBsOUplckhwaFpZN3RlZW5meTBZT3k0ZENYQmJxclZ5Zm5aUTdNRGZ4c05LU2NpV19zSnIwSUxCdDMzNmpVMzl0eUVzYXFwVGtDOWF6dGc1LXRmRko4Wkx5TDd0bWFDd2I2d2ZiSUVNNkhHMHFGRU5rbnRZRGZqRnFjWXBVZm52QkE0NTZaNDZ2NA?oc=5"
+          "name": "Bladet Vesterålen",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGdaQkVCRzF3XzN0cWdGamJvdWFKa3lKVEpuVWRfTmk0blI5UEk2TWt1MkxOZGtuajNvNEJTQkR6cmNNQnp6Z1h6NmdVaWlxaHBlOVpNY0xDRmdNRW1JdHVCdE80cU5NSUtYaEVjLXJPZnZNMDVyUmVoTV9VaXJJcHR1cXlJUTFZOGVCaXc1VVYxaTU4NXFVLUxsVHA3N2E1VzgwOUdjNFIyRkJaY3RZLU5ITkVuMHdXX3g3YlVuOA?oc=5"
         }
       ],
-      "query": "posttraumatisk stresslidelse"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "47ec5580601b",
-      "title": "Norsk depresjonsstudie: –⁠ Jeg ble veldig overrasket - VG",
-      "published": "2026-12-11T11:43:23+00:00",
-      "summary": "Norsk depresjonsstudie: –⁠ Jeg ble veldig overrasket&nbsp;&nbsp;VG",
+      "id": "8093b5992961",
+      "title": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år - vikebladet.no",
+      "published": "2026-12-15T15:00:00+00:00",
+      "summary": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år&nbsp;&nbsp;vikebladet.no",
       "sources": [
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZHdMdGs5Rm5QcUZXTDFvaDZ5T2ZoYXlFbTlIZUR2MUhjSi1nQTBRVmxlTUQ2V0Vnd08xV29JUkozV2xIcGRYLWkzYUxRQzJBUmdWNnFmOS04ZU01X1ZlUDNIbjNXcW4zUnpidEFoZnpTd3N3eHMyM0VSVjN1YnRXb0VGeF8wRHJIUWZ0ekZWSnhXRllwSUE?oc=5"
+          "name": "vikebladet.no",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2RSRzQwV2ZhcU42ajJBemRyR0ppd05XQjJqYUloRFhldUptWGRCcU4wZ3VyNjdneE9CRWI1YVZCa2xPZFc1VkdlanFBNjVBUElZRGVqbmQ5ZHBaeG9JM1BZZzFoa3F3am1abU9rRV81MWx4elhhT2lLckNITHBSSjliVF9xWUdOZWU1a0NRVk5aaFp1S1NJZ21jeVlmalpSVnFnZVZwN2l3a1JLcFBET2F3UEE?oc=5"
         }
       ],
-      "query": "posttraumatisk stresslidelse"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "0cf32e669eda",
-      "title": "Mann i 30-årene får utsatt fengselsstraff etter dramatisk brann - Østlendingen",
-      "published": "2026-12-11T09:10:29+00:00",
-      "summary": "Mann i 30-årene får utsatt fengselsstraff etter dramatisk brann&nbsp;&nbsp;Østlendingen",
+      "id": "272de5a0dc92",
+      "title": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret. - Vietnam.vn",
+      "published": "2026-12-12T07:14:05+00:00",
+      "summary": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Østlendingen",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3JwT0Y1cWhiaUdvWFFmNEEybm1pMWI5QnBEbnlFbExybUdQVmJlTm40ZGhnSWdMMnJ0VE50aURGbmJGNmg0b2Y5cnBxMFJlcS1Xc0poT3BGckNWd28xS3laV1FiU1BJWVhMdlpZQjIzN19UajZKU19vaS1QOUx4REw2V2lZTUFjdVp0Z3JqRGNlVXhvdXN3bEl6MDY4WXFvVG5ac2xwWl9kT3NkLXl6b3pUNDVFSWhhbklCUQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnhfb1RxcXhXRWtqbVpCYThEYlBUZ2FXVG5mdmNyMkJMOGg0V3B6Zk1xOWdMZG9kYVVIanAzdjJ3eGJqQUpwWUtPVzVmb3RCZl8tVWJwUXJ3MFRhbDdELXhtQWp1Y2U5S1RKS0UzRkdyaWg1NllJUXZoRjY0d3I1cTZGeEdZMlBIb2hYeF9ZSQ?oc=5"
         }
       ],
-      "query": "posttraumatisk stresslidelse"
+      "query": "Tourettes syndrom"
+    },
+    {
+      "id": "586f0b8d8eab",
+      "title": "Annonsørinnhold: Åtte britiske krimserier du bør se i høst | BritBox - Aftenposten",
+      "published": "2026-12-18T10:25:12+00:00",
+      "summary": "Annonsørinnhold: Åtte britiske krimserier du bør se i høst | BritBox&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeklZVnpqb0JndHozOXlUTl9JSVZLYnJRYTlVejFLbV9DZ2w0bTFXYjdHOXJfS0hBNnVfblZZNFRaV2ROTGFpeXJ1bmN0cGlPVUNyUTFBNUdSc2NrMzYySzhmdkpoZkdxdWs3THBkSC1YVHpVYlMzMEZTOWR1LXZ4OTQyNElMRGtxRF9Id2tMYS1XUQ?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "f1895c4d0208",
+      "title": "Representantenes hus har overprøvd Trump - Document.no",
+      "published": "2026-12-17T16:21:37+00:00",
+      "summary": "Representantenes hus har overprøvd Trump&nbsp;&nbsp;Document.no",
+      "sources": [
+        {
+          "name": "Document.no",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYXRBTXVNY2RKeHNKU0pRV0pHQVpzcnBWeXBQVkVCalVnV0FPaGJxa3VTU2VLcU1CNzZJc0J5WTAxUVRCNkVfdlZKSndHeHc3Mll6VGtPSDl6QWQ1OFZiTjdCRnFaQTU4OFNxanJMY0xwaDVzSm0zcFFSSjhJZWZ4NQ?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "c96b0104b85a",
+      "title": "SB1NO: Allocation of shares as part of remuneration for executive management - Finansavisen",
+      "published": "2026-12-17T15:05:00+00:00",
+      "summary": "SB1NO: Allocation of shares as part of remuneration for executive management&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaWJtYXgtUk5NM05LYTB0Zi1VNGh0TWZUaGt0ZnZuNTZBR24xZjA2WVc0ZmpjQ1NVWklZWFkzT0picllBVlc1bFFtcGtiV3AyRXMyb0h2X3Y3TTRDZjFYa3VIb2xOZ3FnVTM3aVJteGJFTHFtX01YLXhmaGh0NDhfX0pYbWx0UDBwUDFueDlRQm5ZU3lXbzlkbGZOaFQyUnZmSW4zTlZqUVBmbU5oT2RsSnByYUMyM1dxeWVLcnhLLTJKdV9UYmt4X3pfbjZhTUhjRjRyQUNKaUExcS1tSzF3QnYxWHgtbzhvdDB5Mlo4dkFQS25nMmtQcw?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "835466131f94",
+      "title": "TOMRA: Mandatory notification of trade by PDMR - Finansavisen",
+      "published": "2026-12-17T14:29:42+00:00",
+      "summary": "TOMRA: Mandatory notification of trade by PDMR&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYzgxRlZnX0Q5Zk1MM09sVzNtTHN5ejUxSjN2MTZtUDlocVlEV3UzSHpYT2VYZmkwclllMk9wUEh0Uy1QdnZDUDQ4bHR1VU1jNWdNZ3g5YmtFSkVkck5Kc3lidVFBemtlTmw3cDBBakN3VEgzRGFJeVFyVFRLWkJXaDBlWHJVWTFuR2stR1BjV0lpME1jeFFZVW1nYUVLOXlETHBoMmVLYWZoTFVkdFNFQmFNNHc5bjBrMlR1UGlEYndSRjl5eFB1S2NkWFlvQUd6?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "05728d5d3e58",
+      "title": "After O’Clock på Glazart i Paris: kommende afterfester fra desember og fram til nyttår - Sortir à Paris",
+      "published": "2026-12-17T13:12:45+00:00",
+      "summary": "After O’Clock på Glazart i Paris: kommende afterfester fra desember og fram til nyttår&nbsp;&nbsp;Sortir à Paris",
+      "sources": [
+        {
+          "name": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnRxM3lSdVZSalZ2dkx1bmxhbm96Ym52THhmU1E4aGR4WFVoa2JkNEgzUUwzcmlOQTVjWEtyS1NFdGF3NVNxRFltZkdhX0k1WnBqTkJIbk9ubWx2aHg1NVNZWG4wb0lUQ05XaUpzdDRzdWd4eVMwQWIwSkJfWk1PWEJ0ZVEyM0tFMm8tWDBEd014RURUQWY1ZlZOOWZlRkxCVFQ0TW8xcjdvZXZIUnZ5MW0wdlpYUDVCYkpkUG8zc25UdmxyYlljOEV4Uzc3Sy11UTdjUjNSSlhNZ0x3dkdNejg2QnFuZng4?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "dc4766e9962d",
+      "title": "Stor blindtest av julekonfekt: En norsk favoritt slår knock-out på klassikerne - Nettavisen",
+      "published": "2026-12-17T11:38:01+00:00",
+      "summary": "Stor blindtest av julekonfekt: En norsk favoritt slår knock-out på klassikerne&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEt6VV9TeV9xWGxhS0lKYkZDeWtRMEx4dS1jR1NIaVh2b29JN19OR3dOTTFUVFZUc3Fzdm1lNl9kaU9wZ2tXTk5TTVpXaUJlSldBdmNBV3IyTV9rTTZPZFg5OVZISmZZeURCcFBhQ2FLdlJxWUNqQUVZWVZEZE4yNkJfVnhhR1lETlJ0OWowaExBR1kybUJLQ1I3WTZQMElnMWhMNkVGM2RLbXB2ZW5wYXBfSDREY25hRWc?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "00f99a08f178",
+      "title": "Politiet raider kontorene til Vox - Document.no",
+      "published": "2026-12-17T09:39:34+00:00",
+      "summary": "Politiet raider kontorene til Vox&nbsp;&nbsp;Document.no",
+      "sources": [
+        {
+          "name": "Document.no",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OSEJPRWo4XzVSUV9EanJYaU9HYUl2QmVRY3kxeXNpVHpQY3pGSEVuWXRhMWdybnZlWGFlZ2JjVEc1a2k2ZVRfdDVpNklrTE1kcHVGQnRLRXVydHNwOUdjcTRhRTZMMG9ScVRVMzlIS19vUHdJVW9z?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "20456006674f",
+      "title": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program - Finansavisen",
+      "published": "2026-12-16T13:00:00+00:00",
+      "summary": "AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "e944f93ebe28",
+      "title": "STRO: Disclosure of large shareholding in StrongPoint ASA (STRO) - Finansavisen",
+      "published": "2026-12-16T11:54:13+00:00",
+      "summary": "STRO: Disclosure of large shareholding in StrongPoint ASA (STRO)&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX3hmS2FBWTB6ZFo3XzlOelpOTlpfZ0dlRnAxZ1g2N285THYtcVI3LURTckhyTFV1Unh0bnJWYzRFbVhyTldpNWp6TFpfV21jTWRoTzJIbUFIVkE2elBzTUFLOG93SWZOZEhjSmt3MTRLbEhTSldoUFI3RzlMQ1doaE1ZbTVGZlVzN3RDU1d1WGNLdWZ3VkdvTkt0X0syZ0VvcEJleHJoaFZ5X0RuM2R6eDVUSURVTm41MUY4OGcxQnlRMWZtZ0k5MlB2TVd3elh2VTREVWZiM3c0SEI0Y1JqOV9DY0h2Zw?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "1e81b0f437b3",
+      "title": "Nvidia Shield TV 2 med Android 16 dukker opp i YouTube-kode - ITavisen",
+      "published": "2026-12-16T09:44:50+00:00",
+      "summary": "Nvidia Shield TV 2 med Android 16 dukker opp i YouTube-kode&nbsp;&nbsp;ITavisen",
+      "sources": [
+        {
+          "name": "ITavisen",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBocDZGRTNhSVZFeXJqRkNvTXRpVzVvYzdCaW81TG5CZUJvY0tWR05KZ0RmR0ZRZ0ZuUjdZUWJSYWI3eGZYRlE3RjFjNkdha2VXU3dDNlRCeW5FejRtaGFyOE5zdFBmaFBub3VRaUJR?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "4aa47a62b8db",
+      "title": "4 trinn til omfattende hudpleie for akne med Trioderma kosmeceutical-eksperter. - Vietnam.vn",
+      "published": "2026-12-16T03:47:59+00:00",
+      "summary": "4 trinn til omfattende hudpleie for akne med Trioderma kosmeceutical-eksperter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQalRYSUdqdmI1cGFRVlBZSURwSkoydWxzdEkyc1JvbjliTEJ5QndyY1pKWHd1RmZvQWVyQ3lMMG9mTExneXRQbnlhVXk3VTlEV0tzbkVZZlZPSFRFYlhoVGpMcnFLRUlaNGdHVW5kNmN2eHktdmJYZF95MTJzdTRLVTNOM282N2E2OWpIN1F1bjZJMmZYVzRQbHItWDhsUQ?oc=5"
+        }
+      ],
+      "query": "akne"
     }
   ]
 }

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om after (canker sore)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om after (canker sore). 6 artikler, 1 relaterede lægemidler."
+description: "Sundhedsnyheder om after (canker sore). 8 artikler, 1 relaterede lægemidler."
 permalink: /news/canker-sore/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Nyheder om after (canker sore)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om after (canker sore)?">
-<strong>after (canker sore)</strong> har i øjeblikket <strong>6 nyhedsartikler</strong> og 1 relaterede lægemidler.
+<strong>after (canker sore)</strong> har i øjeblikket <strong>8 nyhedsartikler</strong> og 1 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Denne side samler de seneste sundhedsnyheder om “after” og viser særskilt d
 </ul>
 </div>
 
-## Relaterede nyheder (6)
+## Relaterede nyheder (8)
+
+### [After O’Clock på Glazart i Paris: kommende afterfester fra desember og fram til nyttår - Sortir à Paris](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnRxM3lSdVZSalZ2dkx1bmxhbm96Ym52THhmU1E4aGR4WFVoa2JkNEgzUUwzcmlOQTVjWEtyS1NFdGF3NVNxRFltZkdhX0k1WnBqTkJIbk9ubWx2aHg1NVNZWG4wb0lUQ05XaUpzdDRzdWd4eVMwQWIwSkJfWk1PWEJ0ZVEyM0tFMm8tWDBEd014RURUQWY1ZlZOOWZlRkxCVFQ0TW8xcjdvZXZIUnZ5MW0wdlpYUDVCYkpkUG8zc25UdmxyYlljOEV4Uzc3Sy11UTdjUjNSSlhNZ0x3dkdNejg2QnFuZng4?oc=5)
+
+2026-12-17
+
+Kilde: [Sortir à Paris](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnRxM3lSdVZSalZ2dkx1bmxhbm96Ym52THhmU1E4aGR4WFVoa2JkNEgzUUwzcmlOQTVjWEtyS1NFdGF3NVNxRFltZkdhX0k1WnBqTkJIbk9ubWx2aHg1NVNZWG4wb0lUQ05XaUpzdDRzdWd4eVMwQWIwSkJfWk1PWEJ0ZVEyM0tFMm8tWDBEd014RURUQWY1ZlZOOWZlRkxCVFQ0TW8xcjdvZXZIUnZ5MW0wdlpYUDVCYkpkUG8zc25UdmxyYlljOEV4Uzc3Sy11UTdjUjNSSlhNZ0x3dkdNejg2QnFuZng4?oc=5)
+
+---
+
+### [AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program](https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5)
+
+2026-12-16
+
+Kilde: [Finansavisen](https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5)
+
+---
 
 ### [Kommer den berømte thailandske konditorkjeden After You til Ho Chi Minh-byen snart?](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUVZHeHA0aVEyLXJYM0VDQ0IxU2FhSF9FRmFIZDVDd3dfLVB4UHQ1b0xPNjB2QjZnZ1UwbFkyZFlscVZDaTlMVUdJaWhON0ZrUjhFbXJjdi1RTFktYnZKbWlIcndyX0hjclN4dWJZZFYwYlU4U3ZEX1huVkVSMzl6cUJRTkU5ZUx3eEZaVm9rc3VHVHZZNFpn?oc=5)
 

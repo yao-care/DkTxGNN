@@ -1,4 +1,28 @@
 {
+  "/drugs/acitretin/": [
+    {
+      "url": "/news/acitretin/",
+      "title": "Nyheder om Acitretin",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/alitretinoin/": [
+    {
+      "url": "/news/alitretinoin/",
+      "title": "Nyheder om Alitretinoin",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/amikacin/": [
     {
       "url": "/news/amikacin/",
@@ -39,12 +63,12 @@
     {
       "url": "/news/benzylpenicillin/",
       "title": "Nyheder om Benzylpenicillin",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/canker-sore/",
       "title": "Nyheder om after (canker sore)",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/biperiden/": [
@@ -126,6 +150,18 @@
       "count": 4
     }
   ],
+  "/drugs/clotrimazole/": [
+    {
+      "url": "/news/clotrimazole/",
+      "title": "Nyheder om Clotrimazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
@@ -164,6 +200,18 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/desogestrel/": [
+    {
+      "url": "/news/desogestrel/",
+      "title": "Nyheder om Desogestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
       "count": 1
     }
   ],
@@ -224,6 +272,18 @@
     {
       "url": "/news/urinary-bladder-neoplasm/",
       "title": "Nyheder om blæresvulst (urinary bladder neoplasm)",
+      "count": 1
+    }
+  ],
+  "/drugs/fulvestrant/": [
+    {
+      "url": "/news/fulvestrant/",
+      "title": "Nyheder om Fulvestrant",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
       "count": 1
     }
   ],
@@ -323,6 +383,30 @@
       "count": 1
     }
   ],
+  "/drugs/ketoconazole/": [
+    {
+      "url": "/news/ketoconazole/",
+      "title": "Nyheder om Ketoconazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/levonorgestrel/": [
+    {
+      "url": "/news/levonorgestrel/",
+      "title": "Nyheder om Levonorgestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/lipegfilgrastim/": [
     {
       "url": "/news/lipegfilgrastim/",
@@ -332,6 +416,54 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/maraviroc/": [
+    {
+      "url": "/news/maraviroc/",
+      "title": "Nyheder om Maraviroc",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/mebendazole/": [
+    {
+      "url": "/news/mebendazole/",
+      "title": "Nyheder om Mebendazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/methionine/": [
+    {
+      "url": "/news/methionine/",
+      "title": "Nyheder om Methionine",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/miconazole/": [
+    {
+      "url": "/news/miconazole/",
+      "title": "Nyheder om Miconazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
       "count": 1
     }
   ],
@@ -462,6 +594,30 @@
       "count": 4
     }
   ],
+  "/drugs/rifampicin/": [
+    {
+      "url": "/news/rifampicin/",
+      "title": "Nyheder om Rifampicin",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/risdiplam/": [
+    {
+      "url": "/news/risdiplam/",
+      "title": "Nyheder om Risdiplam",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/ropinirole/": [
     {
       "url": "/news/ropinirole/",
@@ -519,6 +675,18 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/trifarotene/": [
+    {
+      "url": "/news/trifarotene/",
+      "title": "Nyheder om Trifarotene",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
       "count": 1
     }
   ],
