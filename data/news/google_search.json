@@ -1,109 +1,161 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T22:28:08.021383+00:00",
-  "count": 3,
+  "fetched_at": "2026-12-19T01:43:29.297282+00:00",
+  "count": 7,
   "queries": [
-    "spedalskhed",
-    "spinalstenose i lænden",
-    "spinocerebellar ataksi",
-    "spontan koronar arteriedissektion",
-    "sportshjerte",
-    "spredning af kræft",
-    "spytkirtelkræft",
-    "stafylokok-skoldet-hud-syndrom",
-    "stafylokokinfektion",
-    "stankelbenvorter",
-    "stemmebåndspolyp",
-    "stiff person syndrom",
-    "stiff person syndrome",
-    "stofmisbrug",
-    "stofskiftehormonresistens",
-    "strubekatar",
-    "strubelågsbetændelse",
-    "svamp",
-    "svamp i skeden",
-    "svampeinfektion i spiserøret",
-    "svangerskabsforgiftning",
-    "svær affektiv lidelse",
-    "svær medfødt neutropeni",
-    "svær overvægt",
-    "svær præeklampsi",
-    "svømmeøre",
-    "syg sinus syndrom",
-    "synsnervebetændelse",
-    "sår i spiserøret",
-    "tandkødsbetændelse",
-    "tandkødsretraktion",
-    "tarmobstruktion",
-    "tarmslyng",
-    "telogent effluvium",
-    "testotoksikose",
-    "thyroideahormonresistens",
-    "tilbagetrukket tandkød",
-    "torveskræk",
-    "trakealstenose",
-    "transversel myelitis",
-    "traumatisk glaukom",
-    "trigeminale autonome hovedpiner",
-    "trigeminusneuralgi",
-    "trigeminusschwannom",
-    "triggerpunkter",
-    "trombocytopeni",
-    "trombocytopeni på grund af immundestruktion",
-    "trombocytopenisk purpura",
-    "trombofili",
-    "trombotisk sygdom",
-    "trombotisk trombocytopenisk purpura",
-    "tropisk malaria",
-    "tvangslidelse",
-    "tvangstanker",
-    "tyfoidfeber",
-    "tyfus",
-    "tyføs feber",
-    "tørre øjne",
-    "tørøjesyndrom",
-    "udeblevet menstruation"
+    "Griscellis syndrom",
+    "HBOC",
+    "HER2-positiv brystcancer",
+    "HER2-positiv brystkarcinom",
+    "HER2-positiv brystkræft",
+    "HIV-infektion",
+    "Heparin-cofaktor-2-mangel",
+    "Hepatisk porfyri",
+    "Hepatitis E-virusinfektion",
+    "Hjernestammeinfarkt",
+    "Hjertesygdom",
+    "Hjertetumor",
+    "Hodgkin lymfom",
+    "Hodgkins lymfom",
+    "Homozygot familiær hyperkolesterolæmi",
+    "Hovedpine",
+    "Humant herpesvirus 8-relateret tumor",
+    "Hurlers syndrom",
+    "Hvirvelanomalier med variabel endokrin og T-celledysfunktion",
+    "Hyperamylasæmi",
+    "Hyperfosfatæmi",
+    "Hypermobilitet af coccyx",
+    "Hyperthyroidisme",
+    "Hypertrikose",
+    "Hypervitaminose",
+    "Hypofysecancer",
+    "Hypotrichosis simplex i hovedbunden",
+    "IPMN",
+    "Ikke-seminomatøs læsion",
+    "Infektiøs otitis media",
+    "Interventrikulært septumaneurisme",
+    "Intrakraniel arteriosklerose",
+    "Irritabel tarm-syndrom",
+    "Iskæmisk sygdom",
+    "Isotretinoin-lignende syndrom",
+    "K-vitaminmangelblødning",
+    "Kaliummangelsygdom",
+    "Kallmanns syndrom",
+    "Kaposis sarkom",
+    "Kolesterolester-transferprotein-mangel",
+    "Kolobomatøs mikroftalmi-rhizomel dysplasi-syndrom",
+    "Kongenit ichthyosiform erytrodermi",
+    "Konjunktivitis",
+    "Koronararteriesygdom",
+    "Korsakoffs syndrom",
+    "Krabbes sygdom",
+    "Kraniofacial konodysplasi",
+    "Kronisk hepatitis B-virusinfektion",
+    "Kronisk hepatitis C-virusinfektion",
+    "Kuldeurticaria",
+    "Kvindelig brystkræft",
+    "LAL-D",
+    "Langerhanscellehistiocytose",
+    "Laubry-Pezzi syndrom",
+    "Leddegigt",
+    "Lepra",
+    "Lesch-Nyhan syndrom",
+    "Lesch-Nyhans syndrom",
+    "Lewy body demens",
+    "Lewy-legeme demens"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "ced3b5930df9",
-      "title": "Slaktegjengen slaktet motstanden i Counter-Strike-finalen - Gamer.no",
-      "published": "2026-12-18T12:14:59+00:00",
-      "summary": "Slaktegjengen slaktet motstanden i Counter-Strike-finalen&nbsp;&nbsp;Gamer.no",
+      "id": "ae16e2e5d4a0",
+      "title": "Må betale flere millioner i erstatning - 730.no",
+      "published": "2026-12-17T10:29:20+00:00",
+      "summary": "Må betale flere millioner i erstatning&nbsp;&nbsp;730.no",
       "sources": [
         {
-          "name": "Gamer.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdTFDNnhsM2d6RHlqMXdLX1gxdkQ2T2FuZGxMUXpnYWpEdmdJS1VDakFCU252R2pXVzBlMXJRaWhCMkJlbmtLOUNYdlN0VV9vQTVUVmwzZi1OcktiUE9aYmdxN1dXYXpFaXBYQ29WR0NCNE91blYyYlVJbjN2bzZGa3JJMXpPQi1tUjk4S2pGeVRaSWozZnpSbDJR?oc=5"
+          "name": "730.no",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54MnZ1eUZmLW5CTkw4eHh1S0hwOUVyajR0R2JFUmJhVngwLXZwbDBJY2xkejV1dE1mdTVwb3RWLUx5OXhxLXhJS2JNdEp5N05MV1VCMkJSNDdZY2NLX2ZTVm1NQQ?oc=5"
         }
       ],
-      "query": "svamp"
+      "query": "Hodgkins lymfom"
     },
     {
-      "id": "541d13ea15c6",
-      "title": "Svampebob Firkant - TV 2 Play",
-      "published": "2026-12-14T03:35:44+00:00",
-      "summary": "Svampebob Firkant&nbsp;&nbsp;TV 2 Play",
+      "id": "6ed9123c2916",
+      "title": "Khloé Kardashians selskap må betale 9 millioner dollar - VG",
+      "published": "2026-12-17T06:55:12+00:00",
+      "summary": "Khloé Kardashians selskap må betale 9 millioner dollar&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "TV 2 Play",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10N2xfRHlhZ0pYYXNzcTNlZVo5SDRsNUNQT25VaDRzbExjRl91Q09SaDAtWnZDNmVBV0NSeWw5Rk1OZkpUbGtSb2MwUjd3TjlyWHg2TW5Fckx1bktsZzQ4ZWh5Zw?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUxLWkpTNFFTQlZZaTdMS0pURkEtSVpncGFZSnlyVGVYWXoyZTcyeEdiQXh2VmNnemY5UkJabVpqVjI1SGxwZ2M0N1gwc01QQklfeDdLX0xqSFVubGh3c0NsM2pjT1FLb0hWdTIwaXNnZVAtYkpZelRHdnFkMnhOcTAtbVZQY3Y5bzV2aWxHd1ZhcENHeVE?oc=5"
         }
       ],
-      "query": "svamp"
+      "query": "Hodgkins lymfom"
     },
     {
-      "id": "5cb4b0934dd7",
-      "title": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem. - Aftenposten",
-      "published": "2026-12-12T07:00:00+00:00",
-      "summary": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.&nbsp;&nbsp;Aftenposten",
+      "id": "b1c5500ea60f",
+      "title": "Vil gjøre cellegiftfri behandling til «en ny global standard» - HealthTalk",
+      "published": "2026-12-14T08:40:15+00:00",
+      "summary": "Vil gjøre cellegiftfri behandling til «en ny global standard»&nbsp;&nbsp;HealthTalk",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUVhYkNqVUxkbU9XMzl4Q0NVdlFVaGtsc3BXb1p0ZW4taGVPWmgtOUlyelM1SkJGY1dBcnlLZURHbWR1aWNDNlNPTWNYal94ZlNXWVdXbkhSZFRlUENGM0pEUURLa3N4dVoyaTVUclhxZWxVeW40NGJBaUVyc0xXTHNQTENrRVlPNlE5YTlhLVNuSmg5Q1N2c3F4SHdqOVJPYXBhUjF4bFFwd0lCSDRCTElickhJX0xlVndNMmRzZ0V0VnhnY3dXNWczOWo3endh?oc=5"
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZZZGpmaXEwc3FxX0Y0WWppUnR5aHVnYlptZGExaWhTU2tlZVZqQjlhcmM3NDR0a0JtS3BUM3EzNlh2bGx5SmtJQ2xCZmlUQWw0VDBidWdhOVlYZDdyZW9ub1VpUV9sV3NqWTZNZXg5QlJ3YmxvQl9uTXE3dnQ0blRBZUJ3dFVJSC00UmJvd3VZNXRrNko3YU9ibVljUQ?oc=5"
         }
       ],
-      "query": "tvangstanker"
+      "query": "Hodgkins lymfom"
+    },
+    {
+      "id": "f9d49c9aa22a",
+      "title": "Leger avslører den «gylne» temperaturen til te og kaffe som bidrar til å beskytte kardiovaskulær og tarmhelse. - Vietnam.vn",
+      "published": "2026-12-18T22:15:52+00:00",
+      "summary": "Leger avslører den «gylne» temperaturen til te og kaffe som bidrar til å beskytte kardiovaskulær og tarmhelse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVpZS3BiNXZCVmVUdTV2OTQybHRnZk81aU9xdEM0bzc5UFM1aTFrQkZyeUJ4ZVRudktwSmpScHhoaHJPaGEwTkpSUjVmcnJBTTR4T19hWmw1dnZtajMyUWtycDhnVTZyeVJENjJsZXVXMGJvUGFONEd3VUZNS1hudnNDdm9tUXVsWTdQalY1VXU3Z1hLVUw4MkNxbkVCYlZyVkJV?oc=5"
+        }
+      ],
+      "query": "Irritabel tarm-syndrom"
+    },
+    {
+      "id": "d026ce9026eb",
+      "title": "Internasjonal vitenskapelig konferanse \"Oppdateringer om fordøyelses- og lever- og galdeveissykdommer i 2026\" - Vietnam.vn",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Internasjonal vitenskapelig konferanse \"Oppdateringer om fordøyelses- og lever- og galdeveissykdommer i 2026\"&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUl9NcnA4d2d1OXllVzhQQUNnOXVGTkZzVmhXYjNDYk15bTlXSTllUWpmYWdyLU9wSmIzU0x1QWdZVU5fSTBvQUg5REhxaHZWb0pySHp4dV9PS1NqcXNZN2VHdEJvdTlLQmE0T284cEpCd2J0b2U0T1V6bnRHQ1F5WnJqdTA5RmVWLU1DSElMdmNwZXc?oc=5"
+        }
+      ],
+      "query": "Irritabel tarm-syndrom"
+    },
+    {
+      "id": "3d38d38f8b5d",
+      "title": "(+) Anders Hegseth får kulturprisen og Vrakpant mottar kulturstipendet - Fjell-Ljom",
+      "published": "2026-12-14T08:09:00+00:00",
+      "summary": "(+) Anders Hegseth får kulturprisen og Vrakpant mottar kulturstipendet&nbsp;&nbsp;Fjell-Ljom",
+      "sources": [
+        {
+          "name": "Fjell-Ljom",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1RtakZoUUstWHVId2pXcWdHUmxyQU5lOUVKWTVTTTNTV2Vja2pnalp1Zi1lcW1DQUtlLTk1YWxJd3F4bkIxTlJQZ1dVVVMyU3A4anpDNWlyMTZmYkpDaE5LUGx0X0JEQ01RNTlXdUtWTUdGRE1EcW5JWFVpc09tblhkSGo5YXVTY3BvWjZJNUNJc29uVGxhTnpldXpIbmJWRnVvaFliQkVMNExYZTBleS1yX0pudS11LS1UVi1kLTdDdTQ3V1dHX3ltZEthRXFZTFIyNWNR?oc=5"
+        }
+      ],
+      "query": "Lewy body demens"
+    },
+    {
+      "id": "52c781a15460",
+      "title": "Holtålen, Kultur | Fem tiår med dugnad i Hessdalen og Ålen: Anders fikk gjev pris - Arbeidets Rett",
+      "published": "2026-12-13T19:16:00+00:00",
+      "summary": "Holtålen, Kultur | Fem tiår med dugnad i Hessdalen og Ålen: Anders fikk gjev pris&nbsp;&nbsp;Arbeidets Rett",
+      "sources": [
+        {
+          "name": "Arbeidets Rett",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFI2QXhSNV91Q0cwaWQ5OFc3OWNtSnZTc3BOTHg1M2hPNkwwUnUtNDllVWF2VzJMdTRsVkxmallBeHlOQ013WE1ob0t3MmNUUGxqc25ubklIcDhPbVpzWl9FOGFNdFVGUXl4N3drMnhaWU1wb0RpeURrcDQ5ZlJhN3FBeG9VSTN4b0ZTR0xRWkw3VEF4cXpCQ092ZS1VUQ?oc=5"
+        }
+      ],
+      "query": "Lewy body demens"
     }
   ]
 }

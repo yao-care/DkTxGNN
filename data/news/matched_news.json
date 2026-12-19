@@ -1,43 +1,95 @@
 {
-  "last_updated": "2026-12-18T22:28:58.446722+00:00",
-  "total_count": 41,
+  "last_updated": "2026-12-19T01:44:19.650445+00:00",
+  "total_count": 45,
   "matched_count": 38,
   "news": [
     {
-      "id": "ced3b5930df9",
-      "title": "Slaktegjengen slaktet motstanden i Counter-Strike-finalen",
-      "published": "2026-12-18T12:14:59+00:00",
-      "summary": "Slaktegjengen slaktet motstanden i Counter-Strike-finalen&nbsp;&nbsp;Gamer.no",
+      "id": "f9d49c9aa22a",
+      "title": "Leger avslører den «gylne» temperaturen til te og kaffe som bidrar til å beskytte kardiovaskulær og tarmhelse.",
+      "published": "2026-12-18T22:15:52+00:00",
+      "summary": "Leger avslører den «gylne» temperaturen til te og kaffe som bidrar til å beskytte kardiovaskulær og tarmhelse.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Gamer.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdTFDNnhsM2d6RHlqMXdLX1gxdkQ2T2FuZGxMUXpnYWpEdmdJS1VDakFCU252R2pXVzBlMXJRaWhCMkJlbmtLOUNYdlN0VV9vQTVUVmwzZi1OcktiUE9aYmdxN1dXYXpFaXBYQ29WR0NCNE91blYyYlVJbjN2bzZGa3JJMXpPQi1tUjk4S2pGeVRaSWozZnpSbDJR?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVpZS3BiNXZCVmVUdTV2OTQybHRnZk81aU9xdEM0bzc5UFM1aTFrQkZyeUJ4ZVRudktwSmpScHhoaHJPaGEwTkpSUjVmcnJBTTR4T19hWmw1dnZtajMyUWtycDhnVTZyeVJENjJsZXVXMGJvUGFONEd3VUZNS1hudnNDdm9tUXVsWTdQalY1VXU3Z1hLVUw4MkNxbkVCYlZyVkJV?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "541d13ea15c6",
-      "title": "Svampebob Firkant - TV 2 Play",
-      "published": "2026-12-14T03:35:44+00:00",
-      "summary": "Svampebob Firkant&nbsp;&nbsp;TV 2 Play",
+      "id": "ae16e2e5d4a0",
+      "title": "Må betale flere millioner i erstatning",
+      "published": "2026-12-17T10:29:20+00:00",
+      "summary": "Må betale flere millioner i erstatning&nbsp;&nbsp;730.no",
       "sources": [
         {
-          "name": "TV 2 Play",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10N2xfRHlhZ0pYYXNzcTNlZVo5SDRsNUNQT25VaDRzbExjRl91Q09SaDAtWnZDNmVBV0NSeWw5Rk1OZkpUbGtSb2MwUjd3TjlyWHg2TW5Fckx1bktsZzQ4ZWh5Zw?oc=5"
+          "name": "730.no",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54MnZ1eUZmLW5CTkw4eHh1S0hwOUVyajR0R2JFUmJhVngwLXZwbDBJY2xkejV1dE1mdTVwb3RWLUx5OXhxLXhJS2JNdEp5N05MV1VCMkJSNDdZY2NLX2ZTVm1NQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "5cb4b0934dd7",
-      "title": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.",
-      "published": "2026-12-12T07:00:00+00:00",
-      "summary": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.&nbsp;&nbsp;Aftenposten",
+      "id": "6ed9123c2916",
+      "title": "Khloé Kardashians selskap må betale 9 millioner dollar",
+      "published": "2026-12-17T06:55:12+00:00",
+      "summary": "Khloé Kardashians selskap må betale 9 millioner dollar&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUVhYkNqVUxkbU9XMzl4Q0NVdlFVaGtsc3BXb1p0ZW4taGVPWmgtOUlyelM1SkJGY1dBcnlLZURHbWR1aWNDNlNPTWNYal94ZlNXWVdXbkhSZFRlUENGM0pEUURLa3N4dVoyaTVUclhxZWxVeW40NGJBaUVyc0xXTHNQTENrRVlPNlE5YTlhLVNuSmg5Q1N2c3F4SHdqOVJPYXBhUjF4bFFwd0lCSDRCTElickhJX0xlVndNMmRzZ0V0VnhnY3dXNWczOWo3endh?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUxLWkpTNFFTQlZZaTdMS0pURkEtSVpncGFZSnlyVGVYWXoyZTcyeEdiQXh2VmNnemY5UkJabVpqVjI1SGxwZ2M0N1gwc01QQklfeDdLX0xqSFVubGh3c0NsM2pjT1FLb0hWdTIwaXNnZVAtYkpZelRHdnFkMnhOcTAtbVZQY3Y5bzV2aWxHd1ZhcENHeVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b1c5500ea60f",
+      "title": "Vil gjøre cellegiftfri behandling til «en ny global standard»",
+      "published": "2026-12-14T08:40:15+00:00",
+      "summary": "Vil gjøre cellegiftfri behandling til «en ny global standard»&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZZZGpmaXEwc3FxX0Y0WWppUnR5aHVnYlptZGExaWhTU2tlZVZqQjlhcmM3NDR0a0JtS3BUM3EzNlh2bGx5SmtJQ2xCZmlUQWw0VDBidWdhOVlYZDdyZW9ub1VpUV9sV3NqWTZNZXg5QlJ3YmxvQl9uTXE3dnQ0blRBZUJ3dFVJSC00UmJvd3VZNXRrNko3YU9ibVljUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3d38d38f8b5d",
+      "title": "(+) Anders Hegseth får kulturprisen og Vrakpant mottar kulturstipendet",
+      "published": "2026-12-14T08:09:00+00:00",
+      "summary": "(+) Anders Hegseth får kulturprisen og Vrakpant mottar kulturstipendet&nbsp;&nbsp;Fjell-Ljom",
+      "sources": [
+        {
+          "name": "Fjell-Ljom",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1RtakZoUUstWHVId2pXcWdHUmxyQU5lOUVKWTVTTTNTV2Vja2pnalp1Zi1lcW1DQUtlLTk1YWxJd3F4bkIxTlJQZ1dVVVMyU3A4anpDNWlyMTZmYkpDaE5LUGx0X0JEQ01RNTlXdUtWTUdGRE1EcW5JWFVpc09tblhkSGo5YXVTY3BvWjZJNUNJc29uVGxhTnpldXpIbmJWRnVvaFliQkVMNExYZTBleS1yX0pudS11LS1UVi1kLTdDdTQ3V1dHX3ltZEthRXFZTFIyNWNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "52c781a15460",
+      "title": "Holtålen, Kultur | Fem tiår med dugnad i Hessdalen og Ålen: Anders fikk gjev pris - Arbeidets Rett",
+      "published": "2026-12-13T19:16:00+00:00",
+      "summary": "Holtålen, Kultur | Fem tiår med dugnad i Hessdalen og Ålen: Anders fikk gjev pris&nbsp;&nbsp;Arbeidets Rett",
+      "sources": [
+        {
+          "name": "Arbeidets Rett",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFI2QXhSNV91Q0cwaWQ5OFc3OWNtSnZTc3BOTHg1M2hPNkwwUnUtNDllVWF2VzJMdTRsVkxmallBeHlOQ013WE1ob0t3MmNUUGxqc25ubklIcDhPbVpzWl9FOGFNdFVGUXl4N3drMnhaWU1wb0RpeURrcDQ5ZlJhN3FBeG9VSTN4b0ZTR0xRWkw3VEF4cXpCQ092ZS1VUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d026ce9026eb",
+      "title": "Internasjonal vitenskapelig konferanse \"Oppdateringer om fordøyelses- og lever- og galdeveissykdommer i 2026\"",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Internasjonal vitenskapelig konferanse \"Oppdateringer om fordøyelses- og lever- og galdeveissykdommer i 2026\"&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUl9NcnA4d2d1OXllVzhQQUNnOXVGTkZzVmhXYjNDYk15bTlXSTllUWpmYWdyLU9wSmIzU0x1QWdZVU5fSTBvQUg5REhxaHZWb0pySHp4dV9PS1NqcXNZN2VHdEJvdTlLQmE0T284cEpCd2J0b2U0T1V6bnRHQ1F5WnJqdTA5RmVWLU1DSElMdmNwZXc?oc=5"
         }
       ],
       "matched_keywords": []
