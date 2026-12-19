@@ -1,95 +1,101 @@
 {
-  "last_updated": "2026-12-19T17:57:25.143466+00:00",
-  "total_count": 46,
-  "matched_count": 38,
+  "last_updated": "2026-12-19T21:44:25.871508+00:00",
+  "total_count": 45,
+  "matched_count": 39,
   "news": [
     {
-      "id": "a8aeb5f44baa",
-      "title": "Å tvinge kreftceller til å konsumere sukker åpner nye veier for behandlingsforskning.",
-      "published": "2026-12-19T13:11:16+00:00",
-      "summary": "Å tvinge kreftceller til å konsumere sukker åpner nye veier for behandlingsforskning.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a5e60edbf8e3",
+      "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
+      "published": "2026-12-18T07:32:15+00:00",
+      "summary": "Diabetes kan skade øynene dine lenge før du merker det&nbsp;&nbsp;Universitetet i Oslo",
+      "sources": [
+        {
+          "name": "Universitetet i Oslo",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        }
+      ]
+    },
+    {
+      "id": "8e51e09761a0",
+      "title": "Tobakksrøyk påvirker øynene.",
+      "published": "2026-12-18T00:37:24+00:00",
+      "summary": "Tobakksrøyk påvirker øynene.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbVE5SXNUUXd0d2VEd0RPeDVTWVJUeU5wRjJBYTYxMXdva00wSG5SNnZyTG43YWk4YzRtaWVIUkdnU0tDaEtxbFU1SVhtUFJIWFpjYUZSMU1oOFdodHQ4MUctM3J2dTNmd2stZkI1WmFBQk44SC1IOVlLekF2UTAwaXdrc2FTMF9qLVhLZ291bmt1ejJFY2ZnRlZ3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrel9lM0pwTUhSTjRtc0Rwa2dsT0tRSHdua1FOZHRrczRIODJJWUlOcU91clNxQng5czdhUnFhMFVyTU5SdWV1Zm8zcnZ4VnVDakZFWWwtQkQ0MkpLTDZMMW1ESTdvUmxPWlE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ebfd4df49f9b",
-      "title": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser - Oslo universitetssykehus",
-      "published": "2026-12-18T16:20:11+00:00",
-      "summary": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser&nbsp;&nbsp;Oslo universitetssykehus",
+      "id": "a5261f8b0953",
+      "title": "(+) Tidlig matintroduksjon: Fant ikke vedvarende effekt på matallergi - Dagens Medisin",
+      "published": "2026-12-16T12:56:33+00:00",
+      "summary": "(+) Tidlig matintroduksjon: Fant ikke vedvarende effekt på matallergi&nbsp;&nbsp;Dagens Medisin",
       "sources": [
         {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdlZfQjROX1liWnFlbHo5MnEwR3k0VkM2STcwUm44cW5xNzRZN3Bqdl9NX1A0dUh5YS0yQlBpRWM2dUkzMXVBUGlqdVZuZjV5YXhuc1htdnd3SGtGR0M3TGVFalh6Sk9KeERqaTJpTGgycU1QalZIdnl0Z0xPdXYtMk1GYm10NURNV1phZ1hTcEFlR2ZFLUt1bThLS1FyY3hXaTNiaVNUTE14VENKV2FBMmZpNFpsd3Vvc2RnTWNaYTZwZUtGeVRIMkp0M3dwWVR3TFNUY3hHUXpDc1U0d1FpN1J3VFRhSF9ZRGhZWUptWmhCcS1Cbzl3TndCUGctZGJuRGc3RC1wR05TTUZxdjhj?oc=5"
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRjJRT2YxR0tmX285Wm5yLUY4MEM5emlMZFJfQlQ3TkVadUZTTHJ1eDFkZGJwaDBjc0p6bVZzclh2Y0hXbGpsTHp5ejJNWmRMSHU1VUVWcGhjUGVjZ2k2NDJ6UXpSaHVSQlNyeW1LY2FOc2dNSlZ1dUZMLW1fcmZsZDNYN3ZpcnFLTjMwbGdYd29Od3d5ZlQ5NUJ5NkdiTllWV2NLT3ZBUjZabW5qbVVDLUZIUFBjLUJrZDhLV01FclluSklQbTdUby1EYV9IWXMxcGVz?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "51f6f5aacf35",
-      "title": "Solarier er for huden som tobakksrøyk for lungene - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Solarier er for huden som tobakksrøyk for lungene&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
+      "id": "5ea6a515ded3",
+      "title": "Seponeringssyndromer med glukokortikoider - Tidsskrift for Den norske legeforening",
+      "published": "2026-12-15T11:43:07+00:00",
+      "summary": "Seponeringssyndromer med glukokortikoider&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
       "sources": [
         {
           "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDZSTE1vTDhWZWJTTVYzV2x4aFlFX3hzY0tQN3d1V3AzallpWlhCaFItbmhPZHdqTlZlc3BwQ0xheGU5NWtWX1NnX2RDM0tEY2JNTW1pVUwza3lfNklUWGc4ZEVoUzg3OTdyRnlxX0tNUXJFNjBZc0RDZ1lvZU5uVkV3QzVYNUlx?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVNqeTNnbzFoV2JpOGJ1N21ucFJQZHJ0cWlrMmJfZENlaVR2VHhOYkllSXZVZVlONXhONGpzeDA1Q1kwR2pPTmZncDFEMmpCenVuVkV3TE1BbHBYRzJvenRIVk9NM0RCa2hZc3k0aWY4RldxUHprOHdWaDFfbjkxMktoV25laWx1cTl5bTBZRQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ce4bf67b1243",
-      "title": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?",
-      "published": "2026-12-17T13:15:11+00:00",
-      "summary": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?&nbsp;&nbsp;Invezz",
+      "id": "5dec2e49f3e5",
+      "title": "En kvinne som lider av «sikader som summer i hodet hennes hver natt», reiser til Hanoi for å søke medisinsk hjelp.",
+      "published": "2026-12-15T03:11:57+00:00",
+      "summary": "En kvinne som lider av «sikader som summer i hodet hennes hver natt», reiser til Hanoi for å søke medisinsk hjelp.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Invezz",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd1hwT29Fb3NudUstcVd6V19KWVprREpOcHpfdFFqYUpZWnBTQjVlcHhZMkx3d1FXMEJWUEJ4WkdJRnpfTS1keEY5WUliRmhKQ2JzMnB2WklRanNybnJHck9GSFRMdk1iV0w0RW9aQmRiYlEzbURNUV9pYWtydzhwb1QtbXdPbUE0MUFHMHRXMXF1UHROeERBbm41cUJBSnY1eHlRRmhsM0Y?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN3JkcTB3LVpTSFdVUEVGWDNsTEpUb2FYT2lDNU41X0VTOTFuQXFsdVNabWUxUl8tc1BQa2JvOGhJeTNmSEZxTTRpN0U5YjRKdjRYUUwzcWY3MDV0bWJrYThrdEpQUXFyT19CNWxQRGF6bVNKbDJNd1BVUnpZRVZBNk83dE9obUdOc05YNGJiMUJSQVhvRkNuOWVPYw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "63d0c775221a",
-      "title": "Regionalt behandlingstilbud for voldsutsatte kvinner med rus- og traumelidelser - Oslo universitetssykehus",
-      "published": "2026-12-16T13:02:13+00:00",
-      "summary": "Regionalt behandlingstilbud for voldsutsatte kvinner med rus- og traumelidelser&nbsp;&nbsp;Oslo universitetssykehus",
+      "id": "8079f44ccd7c",
+      "title": "Bør babyer få smake på peanøtt, melk, hvete og egg tidlig for å forebygge allergi? - Oslo Universitetssykehus",
+      "published": "2026-12-14T11:23:31+00:00",
+      "summary": "Bør babyer få smake på peanøtt, melk, hvete og egg tidlig for å forebygge allergi?&nbsp;&nbsp;Oslo Universitetssykehus",
       "sources": [
         {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPamZjZ2cwSDhsU1FWbG1TcGU4TnZoREZmZGZ5b05aMFR4eEthbTRvQjUyR3BTY0luVktFUEF4MG42eVF3Qlh3WVhxbFFGQUVVcVZXd1A3M3JLQ2xNN1VLdExUb0hpQlNnR0JKZXptdzJUR0pPWjkwMmtkWXo4NjhTN1dzaGgtdVZoM1U3bVhmaWV3NmxYRmxCMTBqYW5uR3FvTjhSZGFjSUNrZXJiRW9qcTVZSTVEMm5MQnBzUDFBNEJrYldGNVVpSXIxOElZSUpSSE1wWktTVTJYV3R6aFhocXFhanljZw?oc=5"
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SRHNYMElUblNra0lHTHE2ZGU2V0xaTERURjZMUzNQSnVWSXdiOTB2b3RkWUdQZlRCbElzNWhCZWo3SjNENTZDXzY3SDdMTGpCcTdDRUg3cFpvZUtoa3pLcDU0amZpSWxnN3F5bE5OWWM?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "567da5af48e6",
-      "title": "Norsk kreftmedisin leverte: Nå jakter de storebror",
-      "published": "2026-12-15T15:49:58+00:00",
-      "summary": "Norsk kreftmedisin leverte: Nå jakter de storebror&nbsp;&nbsp;Finansavisen",
+      "id": "ea083e4e7839",
+      "title": "Kim (49) var småbarnsfar da han «ble blind på et kvarter»: – Jeg tenkte: Hva faen er det som skjer? - Drammens Tidende",
+      "published": "2026-12-13T02:55:00+00:00",
+      "summary": "Kim (49) var småbarnsfar da han «ble blind på et kvarter»: – Jeg tenkte: Hva faen er det som skjer?&nbsp;&nbsp;Drammens Tidende",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHM0dmJvdWY0M0Jmc3YxZ0ZqRkJHODc2dDEzcWdyZnRBallPV2tHWjhpcVVXQ0VMWmpZaDF3NDViSC0ybjFHUXhxQ2hRejhQUzQtRThEd3Nram5fU0dOWlRPaDhpN0ZLVGp2NmpvNS1oeGR2T01UTzRTYVpFVVRNS0p6SlJnZHl4dGlyb2xaTWFmWjBsUXpQZEtYdlluX1RyZ3RMRA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "98f66dac8e5a",
-      "title": "Kort Forklart: Frykt og trusler på norske topprestauranter",
-      "published": "2026-12-14T14:34:42+00:00",
-      "summary": "Kort Forklart: Frykt og trusler på norske topprestauranter&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVRGZRRTZtVVV0QjU5Q1FaSEJHbF9UNTBCU3NDRXBDTjNNdzJwMTRLVWRYOVE5T3MwbEF1OGRELWNiTV9nS2lmNVQwS296X0kxazJkTlBzTE9DeXRlaW55d05TMFlOaFFf?oc=5"
+          "name": "Drammens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV3FkcnREcmdURlJBbXhVckp4a2RKMUJqeERvQ2ttbTdOaFpVM1BtY3Ruc0VQck1RZUF0UDMzUGROVTJpMmRqek5LcVZab3d1NWplbDFyMmN0QnprUVFaeFJ3ek4yc3puSVc3SzZTQlF0WkwyTEVMcEx6TlhvYmU4eHVoQlhMU3BQdUhhRXhkYXB2a3MzRzJfSzY1MEY5a0ptQ0hoSnpLdmwzY1B3RW1Dbi1uelZzNldCWjE5QnYtUQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -119,19 +125,6 @@
           "keyword": "Melanom"
         }
       ]
-    },
-    {
-      "id": "409a27dfe6bb",
-      "title": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft",
-      "published": "2026-12-14T06:38:50+00:00",
-      "summary": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lWWU4Z2RYM3lUUTZSVEp4MVpEc1R5VjhqUUVLdUZxRXNMZmpEQjBFd0EyOVlaUzdVWTdqWWxyWi1DdUY0cmZhWjI4ZDZwU2dKZGhoSFM1bllPdHNUMm9qblRuSnhQV1JiT0tUOWJsMjVRWDg?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "6b8fbc7fc117",
