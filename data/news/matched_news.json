@@ -1,43 +1,134 @@
 {
-  "last_updated": "2026-12-19T13:38:46.501907+00:00",
-  "total_count": 41,
+  "last_updated": "2026-12-19T17:57:25.143466+00:00",
+  "total_count": 46,
   "matched_count": 38,
   "news": [
     {
-      "id": "ced3b5930df9",
-      "title": "Slaktegjengen slaktet motstanden i Counter-Strike-finalen",
-      "published": "2026-12-18T12:14:59+00:00",
-      "summary": "Slaktegjengen slaktet motstanden i Counter-Strike-finalen&nbsp;&nbsp;Gamer.no",
+      "id": "a8aeb5f44baa",
+      "title": "Å tvinge kreftceller til å konsumere sukker åpner nye veier for behandlingsforskning.",
+      "published": "2026-12-19T13:11:16+00:00",
+      "summary": "Å tvinge kreftceller til å konsumere sukker åpner nye veier for behandlingsforskning.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Gamer.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdTFDNnhsM2d6RHlqMXdLX1gxdkQ2T2FuZGxMUXpnYWpEdmdJS1VDakFCU252R2pXVzBlMXJRaWhCMkJlbmtLOUNYdlN0VV9vQTVUVmwzZi1OcktiUE9aYmdxN1dXYXpFaXBYQ29WR0NCNE91blYyYlVJbjN2bzZGa3JJMXpPQi1tUjk4S2pGeVRaSWozZnpSbDJR?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbVE5SXNUUXd0d2VEd0RPeDVTWVJUeU5wRjJBYTYxMXdva00wSG5SNnZyTG43YWk4YzRtaWVIUkdnU0tDaEtxbFU1SVhtUFJIWFpjYUZSMU1oOFdodHQ4MUctM3J2dTNmd2stZkI1WmFBQk44SC1IOVlLekF2UTAwaXdrc2FTMF9qLVhLZ291bmt1ejJFY2ZnRlZ3?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d5314867a9b7",
-      "title": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år",
-      "published": "2026-12-14T06:53:47+00:00",
-      "summary": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år&nbsp;&nbsp;HealthTalk",
+      "id": "ebfd4df49f9b",
+      "title": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser - Oslo universitetssykehus",
+      "published": "2026-12-18T16:20:11+00:00",
+      "summary": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser&nbsp;&nbsp;Oslo universitetssykehus",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEpDNzBVRWhEUUk1MFZOUmJra2hES2N0b0F0UFdRU21SMHVnU0NtZHJZZ3pZXzhlWkdqcEZZQXJYbUc0OG1DYkM3Ry1PU2tya0JETjVlbjlsbUFUc0h5XzZoMUpoVWhEN1BXazYwaFZQUkFjOG50SGpZRHQ0clZ4VzRpSkFyclVvOFNoazBLVnAyTEptdGI2MGNzWkF2NlVwR1BCWWMwQ2tJMnROaUxF?oc=5"
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdlZfQjROX1liWnFlbHo5MnEwR3k0VkM2STcwUm44cW5xNzRZN3Bqdl9NX1A0dUh5YS0yQlBpRWM2dUkzMXVBUGlqdVZuZjV5YXhuc1htdnd3SGtGR0M3TGVFalh6Sk9KeERqaTJpTGgycU1QalZIdnl0Z0xPdXYtMk1GYm10NURNV1phZ1hTcEFlR2ZFLUt1bThLS1FyY3hXaTNiaVNUTE14VENKV2FBMmZpNFpsd3Vvc2RnTWNaYTZwZUtGeVRIMkp0M3dwWVR3TFNUY3hHUXpDc1U0d1FpN1J3VFRhSF9ZRGhZWUptWmhCcS1Cbzl3TndCUGctZGJuRGc3RC1wR05TTUZxdjhj?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "541d13ea15c6",
-      "title": "Svampebob Firkant - TV 2 Play",
-      "published": "2026-12-14T03:35:44+00:00",
-      "summary": "Svampebob Firkant&nbsp;&nbsp;TV 2 Play",
+      "id": "51f6f5aacf35",
+      "title": "Solarier er for huden som tobakksrøyk for lungene - Tidsskrift for Den norske legeforening",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "Solarier er for huden som tobakksrøyk for lungene&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
       "sources": [
         {
-          "name": "TV 2 Play",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10N2xfRHlhZ0pYYXNzcTNlZVo5SDRsNUNQT25VaDRzbExjRl91Q09SaDAtWnZDNmVBV0NSeWw5Rk1OZkpUbGtSb2MwUjd3TjlyWHg2TW5Fckx1bktsZzQ4ZWh5Zw?oc=5"
+          "name": "Tidsskrift for Den norske legeforening",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDZSTE1vTDhWZWJTTVYzV2x4aFlFX3hzY0tQN3d1V3AzallpWlhCaFItbmhPZHdqTlZlc3BwQ0xheGU5NWtWX1NnX2RDM0tEY2JNTW1pVUwza3lfNklUWGc4ZEVoUzg3OTdyRnlxX0tNUXJFNjBZc0RDZ1lvZU5uVkV3QzVYNUlx?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ce4bf67b1243",
+      "title": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?",
+      "published": "2026-12-17T13:15:11+00:00",
+      "summary": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?&nbsp;&nbsp;Invezz",
+      "sources": [
+        {
+          "name": "Invezz",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd1hwT29Fb3NudUstcVd6V19KWVprREpOcHpfdFFqYUpZWnBTQjVlcHhZMkx3d1FXMEJWUEJ4WkdJRnpfTS1keEY5WUliRmhKQ2JzMnB2WklRanNybnJHck9GSFRMdk1iV0w0RW9aQmRiYlEzbURNUV9pYWtydzhwb1QtbXdPbUE0MUFHMHRXMXF1UHROeERBbm41cUJBSnY1eHlRRmhsM0Y?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "63d0c775221a",
+      "title": "Regionalt behandlingstilbud for voldsutsatte kvinner med rus- og traumelidelser - Oslo universitetssykehus",
+      "published": "2026-12-16T13:02:13+00:00",
+      "summary": "Regionalt behandlingstilbud for voldsutsatte kvinner med rus- og traumelidelser&nbsp;&nbsp;Oslo universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPamZjZ2cwSDhsU1FWbG1TcGU4TnZoREZmZGZ5b05aMFR4eEthbTRvQjUyR3BTY0luVktFUEF4MG42eVF3Qlh3WVhxbFFGQUVVcVZXd1A3M3JLQ2xNN1VLdExUb0hpQlNnR0JKZXptdzJUR0pPWjkwMmtkWXo4NjhTN1dzaGgtdVZoM1U3bVhmaWV3NmxYRmxCMTBqYW5uR3FvTjhSZGFjSUNrZXJiRW9qcTVZSTVEMm5MQnBzUDFBNEJrYldGNVVpSXIxOElZSUpSSE1wWktTVTJYV3R6aFhocXFhanljZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "567da5af48e6",
+      "title": "Norsk kreftmedisin leverte: Nå jakter de storebror",
+      "published": "2026-12-15T15:49:58+00:00",
+      "summary": "Norsk kreftmedisin leverte: Nå jakter de storebror&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHM0dmJvdWY0M0Jmc3YxZ0ZqRkJHODc2dDEzcWdyZnRBallPV2tHWjhpcVVXQ0VMWmpZaDF3NDViSC0ybjFHUXhxQ2hRejhQUzQtRThEd3Nram5fU0dOWlRPaDhpN0ZLVGp2NmpvNS1oeGR2T01UTzRTYVpFVVRNS0p6SlJnZHl4dGlyb2xaTWFmWjBsUXpQZEtYdlluX1RyZ3RMRA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "98f66dac8e5a",
+      "title": "Kort Forklart: Frykt og trusler på norske topprestauranter",
+      "published": "2026-12-14T14:34:42+00:00",
+      "summary": "Kort Forklart: Frykt og trusler på norske topprestauranter&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVRGZRRTZtVVV0QjU5Q1FaSEJHbF9UNTBCU3NDRXBDTjNNdzJwMTRLVWRYOVE5T3MwbEF1OGRELWNiTV9nS2lmNVQwS296X0kxazJkTlBzTE9DeXRlaW55d05TMFlOaFFf?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6cc1a15e16af",
+      "title": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom",
+      "published": "2026-12-14T11:18:39+00:00",
+      "summary": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPYXg5U3BpQUpMLU1xTllkcVNtWUtQQW54eDhMS19hTTJsc3gxMFBMd0VKVmpJZ05rYk9FNlItOXU0dHRqSEcyWlhFZk1ZV1d4cXk1X29RX1kwU3dIekhZNjVpQ0hlUFYxdEJUWFl1TGxkVlpLM3BkTGhfT0RZR2NoakVOOEo4QnNUb3p1V1hEQ1haLUhjVjg0enhtTktWWXB1VWJCeFBCYk9mWm9KTklmQjVXZWhnNmdkWV9hclZIWU9JQ3JCM3dxejgzc1RrRmNhMll0dDBpd1pmQkVlakpuUnVxTEpmRnpfTmRxODhlUlB3WkxBOTBTcHZNYUVTTklmZGozU2V2X3RON3ZzUEw3NmFmTWc3R0lLNXQwdUJuelI1UDIxOWR5MWZMaU9yTVJxSG4zeldn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "drug",
+          "slug": "pembrolizumab",
+          "keyword": "pembrolizumab",
+          "name": "Pembrolizumab",
+          "url": "/drugs/pembrolizumab/"
+        },
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom"
+        }
+      ]
+    },
+    {
+      "id": "409a27dfe6bb",
+      "title": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft",
+      "published": "2026-12-14T06:38:50+00:00",
+      "summary": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft&nbsp;&nbsp;MEDWATCH.no",
+      "sources": [
+        {
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lWWU4Z2RYM3lUUTZSVEp4MVpEc1R5VjhqUUVLdUZxRXNMZmpEQjBFd0EyOVlaUzdVWTdqWWxyWi1DdUY0cmZhWjI4ZDZwU2dKZGhoSFM1bllPdHNUMm9qblRuSnhQV1JiT0tUOWJsMjVRWDg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -210,32 +301,6 @@
           "type": "indication",
           "name": "bipolar disorder",
           "keyword": "bipolar lidelse"
-        }
-      ]
-    },
-    {
-      "id": "6cc1a15e16af",
-      "title": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom",
-      "published": "2026-12-14T11:18:39+00:00",
-      "summary": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPYXg5U3BpQUpMLU1xTllkcVNtWUtQQW54eDhMS19hTTJsc3gxMFBMd0VKVmpJZ05rYk9FNlItOXU0dHRqSEcyWlhFZk1ZV1d4cXk1X29RX1kwU3dIekhZNjVpQ0hlUFYxdEJUWFl1TGxkVlpLM3BkTGhfT0RZR2NoakVOOEo4QnNUb3p1V1hEQ1haLUhjVjg0enhtTktWWXB1VWJCeFBCYk9mWm9KTklmQjVXZWhnNmdkWV9hclZIWU9JQ3JCM3dxejgzc1RrRmNhMll0dDBpd1pmQkVlakpuUnVxTEpmRnpfTmRxODhlUlB3WkxBOTBTcHZNYUVTTklmZGozU2V2X3RON3ZzUEw3NmFmTWc3R0lLNXQwdUJuelI1UDIxOWR5MWZMaU9yTVJxSG4zeldn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "drug",
-          "slug": "pembrolizumab",
-          "keyword": "pembrolizumab",
-          "name": "Pembrolizumab",
-          "url": "/drugs/pembrolizumab/"
-        },
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "Melanom"
         }
       ]
     },
