@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-20T05:43:04.148574+00:00",
+  "generated": "2026-12-20T11:14:47.507540+00:00",
   "count": 41,
   "news": [
+    {
+      "id": "0940e821a443",
+      "title": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus",
+      "published": "2026-12-14T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar lidelse",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1bb29e0b2849",
       "title": "Scoringsglede blir til støtte for ADHD Norge / Aalesund",
@@ -820,31 +845,6 @@
         {
           "name": "Røyken og Hurums Avis",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10algtSC1MYkxyYVZSNnRPMDd5Z0lTZlN6LU9zQmNpb2lqaFVhdHExTzd1ejNGNnhWMXlzcVhrcjF1SzhtRWN6cVpzdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar lidelse",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0940e821a443",
-      "title": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus",
-      "published": "2026-12-14T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5"
         }
       ],
       "keywords": [

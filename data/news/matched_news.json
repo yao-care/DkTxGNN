@@ -1,43 +1,140 @@
 {
-  "last_updated": "2026-12-20T05:43:03.970756+00:00",
-  "total_count": 49,
+  "last_updated": "2026-12-20T11:14:47.336194+00:00",
+  "total_count": 50,
   "matched_count": 41,
   "news": [
     {
-      "id": "6d12cca95fd0",
-      "title": "Overvåking av implementeringen av pneumokokkvaksinasjon i fire kommuner: Quang Trung, Doai Duong, Dam Thuy og Trung Khanh.",
-      "published": "2026-12-18T16:23:55+00:00",
-      "summary": "Overvåking av implementeringen av pneumokokkvaksinasjon i fire kommuner: Quang Trung, Doai Duong, Dam Thuy og Trung Khanh.&nbsp;&nbsp;Vietnam.vn",
+      "id": "702fea2f0b59",
+      "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked",
+      "published": "2026-12-20T10:00:00+00:00",
+      "summary": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked&nbsp;&nbsp;iHarstad",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUhhREpfdDBadkdPSW9SWW5sUzhlRWlNTUM0cVFKclVpdjVoVW1qSWk2YUdIUmlpOW90Y1MtdEtLQTNIZm9vanluODN6eEYzVzVOZHlaczk3R2Vmb19TVGJHNkNaUFpjNUZXdkZfRGxGUjJ3cEtIV09yVmVzSGt5YlpRb0xjUFktUjlRenNTZXFtWTBRZWlfUmNPeGNucWlFeUtiNVFxVWRZTnFobDNSXzV3SXhpMkI2Zjk0Snd4TQ?oc=5"
+          "name": "iHarstad",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ebfd4df49f9b",
-      "title": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser - Oslo universitetssykehus",
-      "published": "2026-12-18T16:20:11+00:00",
-      "summary": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser&nbsp;&nbsp;Oslo universitetssykehus",
+      "id": "be9197780581",
+      "title": "Færre ME-diagnoser kan bety flere syke i sengene",
+      "published": "2026-12-17T13:41:36+00:00",
+      "summary": "Færre ME-diagnoser kan bety flere syke i sengene&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTFVbXpWUXJxQjNnaGpkMzlscThHaEpfMFoxUlQ3R0xMR3JiV2dzc1J2TndzblpQMzBaNE9KYXF5bnM0Y3o0d3lPZkJxaXAybjhJWmw1N1FnUGFVYTZhUmFmdU5WWGtxaW9uWkttc0RWdElwZ3BLLXpaYUI1VHI1c01MQjRNd1hGZUFGVkhWajhyemc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "41bf8b66931a",
+      "title": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS",
+      "published": "2026-12-16T17:33:24+00:00",
+      "summary": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWmhIVHFSZzZ1bjVqeVR2MlJpSTJiSDNrZ2lObi1XLThRVWw2alZHUk5fQllVMmgwMlJJNzY0V3JEYVlfSFRSRFBMU3NJamd1WUZvWEtudUhfZDlLWVZ1T2RzS2RYM29rOG9OeHJSOTFMQ1ZYcHM4TEl5dkZHRmd3anpEUy1mX0laTnk5al90OFJUMVRVcVhlQXVrenlURmM0dGt5TzMtY3pSMVVJTy1iak9mZE1GTmc2R2ZFUTJDaXJVN2hGcW1faXpISlpySDIwXzU0cFZObw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f69f79cdc873",
+      "title": "SISTE: Politikerne trosser alle protestene – legger ned skole - Tønsbergs Blad",
+      "published": "2026-12-16T09:36:51+00:00",
+      "summary": "SISTE: Politikerne trosser alle protestene – legger ned skole&nbsp;&nbsp;Tønsbergs Blad",
+      "sources": [
+        {
+          "name": "Tønsbergs Blad",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSko2OTRWa3UxR3NVdXcxUnpDUlgtUGlHaUlnMXJ6ZXBRLTAxVlFaX0xSQnNZWF9taGtIbmFWdGROV094WlNacjhaOWZkME50dDZ2NU1wREo4b3RkeDJ1bEhFS0J6alJzNlVsMnd0TXhlMzVoN1VHNWphTUYydVdkYVhOeFk2S2FIQ0FjQ3J1Q2E4NC1TWUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "45d707bbf8c2",
+      "title": "– Alle i enerom, så de ikke spiser hverandre",
+      "published": "2026-12-15T14:51:20+00:00",
+      "summary": "– Alle i enerom, så de ikke spiser hverandre&nbsp;&nbsp;Klikk.no",
+      "sources": [
+        {
+          "name": "Klikk.no",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlRzUzB2dVFJZzJDN0F2bEhNNHN4Yy1OenI5UDdFMC1iUFFoSlZINFJueGJNdFhLRmM4Y055N2U5bDRXa0xCQkM5dXBzMW5CejhkNkZRTG1XV2FHV0txOUxqcU5PRFVLZzJXWGk4Vy1MUHE1TWlYNU5xRWVqaXQzbVhTZW93YWVTS2tPaklMUWg3ZGNqeXVaZmJfZms?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6b8641fbe865",
+      "title": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3",
+      "published": "2026-12-15T13:18:06+00:00",
+      "summary": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXBwU1pDVW91QTBISzJ6bGZRZlczSkVWamYtYmExeEMxRmhmRE03MGpmWTcyWERDT0tyblJiZXdaT01VMG9BcnU0UkRxZ0RtRHZpbjJuSXlnZVZFWTAyUGNaaXJXMUhfOHAxaWFCM3ZyaDMxMWo2NWktSkgxdVpCMGZ6NEdWTTA4ZW5KNmFvcjlLa09fWWdVNTBiMWpfbFlOTnc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a9c086de0d11",
+      "title": "Hogrefe tilbyr sertifiserings­­kurs i CFT 20-R for PPT",
+      "published": "2026-12-14T14:33:01+00:00",
+      "summary": "Hogrefe tilbyr sertifiserings­­kurs i CFT 20-R for PPT&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjV4eFpFQ3lZbjFkRWJaTHdxVjRLX0VXTXY1Sjl6UDJFSERhcVUzR28wYzJBWU5WSFBnYjlUMlJWczVfX1FlQnJiM25yUzdKR2ZmTDlQQTBCa0tPMEwyQUdVd0FSU2F0S3UyN2R3YnY2d3lnc2VOVGFQS0Jnd0NTQV83QjZ5LVBscmxMbVdNMTBXVGM2c2JHbDR4LTVwelZteGtBbklWVmtIUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0940e821a443",
+      "title": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS&nbsp;&nbsp;Oslo universitetssykehus",
       "sources": [
         {
           "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdlZfQjROX1liWnFlbHo5MnEwR3k0VkM2STcwUm44cW5xNzRZN3Bqdl9NX1A0dUh5YS0yQlBpRWM2dUkzMXVBUGlqdVZuZjV5YXhuc1htdnd3SGtGR0M3TGVFalh6Sk9KeERqaTJpTGgycU1QalZIdnl0Z0xPdXYtMk1GYm10NURNV1phZ1hTcEFlR2ZFLUt1bThLS1FyY3hXaTNiaVNUTE14VENKV2FBMmZpNFpsd3Vvc2RnTWNaYTZwZUtGeVRIMkp0M3dwWVR3TFNUY3hHUXpDc1U0d1FpN1J3VFRhSF9ZRGhZWUptWmhCcS1Cbzl3TndCUGctZGJuRGc3RC1wR05TTUZxdjhj?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar lidelse"
+        }
+      ]
+    },
+    {
+      "id": "1360f78d4444",
+      "title": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders) - Oslo universitetssykehus",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders)&nbsp;&nbsp;Oslo universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmhVUkVVLUoyUHJmQnd1VzRTTzBRTDZza01ITEVpWXZmTUpOaTg0UFpZQ3c0SEgyd1Fib2E2UlJYSGgwaGhoZVNqR3ltRTBKU3JBWWpteXlOdDlUZGlpRGNRSXBzaGk3N25uVmVONVk1aVpBRUJXREdXdGtBc1VIby1wbHIwVnRVVDdnVGRJdnpuUkhoZVhleWhLM21sXzlQSXc2NkRNQTdrMElhTWJzcHU2dGg2d2hubEtV?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e8e3ad5b449e",
-      "title": "Jobben gir Linn følelsen av å være verdifull",
-      "published": "2026-12-17T05:38:22+00:00",
-      "summary": "Jobben gir Linn følelsen av å være verdifull&nbsp;&nbsp;Telemarksavisa",
+      "id": "1017fde60c84",
+      "title": "(+) Toini (18): – Jeg ble ofte truet på livet",
+      "published": "2026-12-14T07:06:41+00:00",
+      "summary": "(+) Toini (18): – Jeg ble ofte truet på livet&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNclFTT25UTnh0UW9XWU5MVUxGbkI0ekJBaWQ3TDBCRjhrcFlYMm04cFVwSnZGMXhzOXNVclZCMXJzbjJnWkVCRjg4emZVQkNCYU9BQi1iV1hLcnVGTVA1ektMaDRzWlZWWFpWNHo1YzZZSm50cXBNSFAwSFMyVDJYYURwaVlTaHl6RWppUnRYZ2JnWkxtTWhsSmFjQjNXU2JyZ0FwTw?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXYXFGWUhRZ2hRRzZxZVhlNVZrM19JM05TSUtKcmQ3VTJlRXhwZ0tFQUE3cEdMdmRmQ1E0bkZQMFhuWTczRGYtSk1PRjBpb00zbkktN0NDY2cxWmw4Si1WSUY3a2c5MkU2UGs2Mi1HWGdpSEpOcHkwR05zTFo?oc=5"
         }
       ],
       "matched_keywords": []
@@ -81,32 +178,6 @@
       ]
     },
     {
-      "id": "062c5ca79501",
-      "title": "Profil ga bort bonus: – Et viktig tema for meg",
-      "published": "2026-12-16T15:32:01+00:00",
-      "summary": "Profil ga bort bonus: – Et viktig tema for meg&nbsp;&nbsp;smp.no",
-      "sources": [
-        {
-          "name": "smp.no",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOem85UC1JQXY3TmkxQVVxd21UdE1GOTJvdFluTHZyZ0tBTEIxV1JxSjlZdU9qcWJmYXhCUjBQb0JHLUVtS0tEbkpNWEx4NkxyUFFTNGE1Znp5NjhaOXJkNG9uRmI0WTMxX3FyTmJkNDIzZlhpdmJ1T2JYYVYxMU5BcWt1OHVOWVV3SEhZYnpxNUowNHdFdnRTUUZUUFNJQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4062b37777be",
-      "title": "Når psykisk uhelse blir inngangsbilletten til hjelp",
-      "published": "2026-12-16T13:10:25+00:00",
-      "summary": "Når psykisk uhelse blir inngangsbilletten til hjelp&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1dYT21ma1IwRFlBWXhBWXNhY0RCRXZmU3RXZzBsZmlPZUJkeVR2RWZxSEpxYURpMHZrdkFuSm1SV0pyZnJlZWJLMEV0WTMzV2lUYnFJMWZzNTd0enk3c3hxN1dkUlJBeU5qSm1FNWk4NTJXZ21WWEdxbWoxZ0R5LW4zN1JMQWdwUHFIa2xOSXRLQm93S0lLbURkM1ljYWd4YmEtMl95WHRITlgwSnpzYmNhbWJBYnZudnBJTA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "fcf9665e0f59",
       "title": "Jannes ADHD-jul: Fem grep mot kaoset",
       "published": "2026-12-16T09:10:51+00:00",
@@ -124,19 +195,6 @@
           "keyword": "ADHD"
         }
       ]
-    },
-    {
-      "id": "e4da40189e41",
-      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.",
-      "published": "2026-12-16T08:48:36+00:00",
-      "summary": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "fa9e280f454b",
@@ -175,32 +233,6 @@
           "keyword": "ADHD"
         }
       ]
-    },
-    {
-      "id": "f89762c081a2",
-      "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger",
-      "published": "2026-12-14T09:54:32+00:00",
-      "summary": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger&nbsp;&nbsp;NHI.no",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0IyQTJjYUdrQVlibUtDNVkwRWJLaFduekZRMTJDWXoxWVVsVHhnVnhuZncyaWhHQjhmOXB4clpTcnB2YkZNYk9kNnkzMDZ0cTFQYzBhV0kzWkVncXg1Sk5yUzVrVU5sTE1PZVZqUlZvOEE3SkRjeFJoRDBqSU9OWXVLakdJSnI1bEkwRTNQMlJmZndzNzN4enpWN0VwYlZsa1RkLUNrZk1USW14OWdrTA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "efb4a3c64e86",
-      "title": "Snakker ut om diagnosen",
-      "published": "2026-12-13T12:03:17+00:00",
-      "summary": "Snakker ut om diagnosen&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkhoVXpQeVRQbVZxSWIxQTB2ZmktaUZXNHJfYzhZZ3gtejUwcHBlOXdlVnQ0TFVZR0dYZXU4QjVNMUdJS21ROUlYSVpnWkwybF9yM252aGFCcWJ1LVE2Tl9WZHFJNmtoWFB0RHZSNnQ2SzlKdVJLcWs5LTZHRVZTblpnNElTZF9MblIzSExTbVlOSk5LVFE?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "6b8fbc7fc117",
@@ -389,25 +421,6 @@
         {
           "name": "Røyken og Hurums Avis",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10algtSC1MYkxyYVZSNnRPMDd5Z0lTZlN6LU9zQmNpb2lqaFVhdHExTzd1ejNGNnhWMXlzcVhrcjF1SzhtRWN6cVpzdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar lidelse"
-        }
-      ]
-    },
-    {
-      "id": "0940e821a443",
-      "title": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS&nbsp;&nbsp;Oslo universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5"
         }
       ],
       "matched_keywords": [
