@@ -1,57 +1,7 @@
 {
-  "generated": "2026-12-20T16:22:50.679452+00:00",
+  "generated": "2026-12-20T20:20:23.418884+00:00",
   "count": 41,
   "news": [
-    {
-      "id": "f4169ed89db0",
-      "title": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose?",
-      "published": "2026-12-14T06:40:41+00:00",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGNsalB2NEtQcUZZcTlSTFRla3o4Mi15eHhhcnlKQ1BzcVplemt0eUxTV3VMUnZvQjY3aHhVNUJwbE1yU2FELWNIUF83UGY0NVM5LW83d2ZYQ1RiMlZjWk9HSzNfOTJjYVl1MVFBYVZUblotLU8tZWVETDF3M1lCX2l5Zk8zbVo0ZGdNX2dualhxLVJHZUhHZUhTSGVlVnRxbHdQcUdfYUtKYXJD?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "myelomatose",
-          "related_drugs": [
-            {
-              "slug": "amsacrine",
-              "name": "Amsacrine",
-              "url": "/drugs/amsacrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0940e821a443",
-      "title": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus",
-      "published": "2026-12-14T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar lidelse",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "1bb29e0b2849",
       "title": "Scoringsglede blir til støtte for ADHD Norge / Aalesund",
@@ -572,6 +522,56 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4169ed89db0",
+      "title": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose?",
+      "published": "2026-12-14T06:40:41+00:00",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGNsalB2NEtQcUZZcTlSTFRla3o4Mi15eHhhcnlKQ1BzcVplemt0eUxTV3VMUnZvQjY3aHhVNUJwbE1yU2FELWNIUF83UGY0NVM5LW83d2ZYQ1RiMlZjWk9HSzNfOTJjYVl1MVFBYVZUblotLU8tZWVETDF3M1lCX2l5Zk8zbVo0ZGdNX2dualhxLVJHZUhHZUhTSGVlVnRxbHdQcUdfYUtKYXJD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myelomatose",
+          "related_drugs": [
+            {
+              "slug": "amsacrine",
+              "name": "Amsacrine",
+              "url": "/drugs/amsacrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0940e821a443",
+      "title": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus",
+      "published": "2026-12-14T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar lidelse",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
             }
           ]
         }

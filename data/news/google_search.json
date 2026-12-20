@@ -1,226 +1,239 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-20T16:21:54.767202+00:00",
-  "count": 12,
+  "fetched_at": "2026-12-20T20:19:28.048431+00:00",
+  "count": 13,
   "queries": [
-    "misbrug af hallucinogener",
-    "mitralklapsygdom",
-    "modermærkekræft",
-    "monocytleukæmi",
-    "monogen fedme",
-    "monoklonal gammopati",
-    "mononucleose",
-    "mononukleose",
-    "multifokal choroiditis",
-    "multipelt myelom",
-    "mundsvamp",
-    "mundsår",
-    "musefeber",
-    "muskelinvasiv blærekræft",
-    "mycetom",
-    "myelomatose",
-    "myofasciel smerte",
-    "myokardieiskæmi",
-    "mælk-alkali-syndrom",
-    "narcissisme",
-    "narcissistisk personlighedsforstyrrelse",
-    "nefrogen diabetes insipidus",
-    "nefrolitiasis",
-    "nefrotisk syndrom",
-    "neovaskulært glaukom",
-    "nephropathia epidemica",
-    "nervesmerter",
-    "neuroblastom",
-    "neurose",
-    "nikotinafhængig",
-    "nikotinafhængighed",
-    "nokardiose",
-    "nonseminom",
-    "normal brystlignende subtype af brystkarcinom",
-    "nukleær katarakt",
-    "nyreaplasi",
-    "nyrebækkenbetændelse",
-    "nyrebækkenkræft",
-    "nyrecancer",
-    "nyrecellecarcinom",
-    "nyresten",
-    "næsehulesygdom",
-    "næsekatar",
-    "obsessiv-kompulsiv lidelse",
-    "obstruktiv gulsot",
-    "okulær rosacea",
-    "opticusneuritis",
-    "orbitacellulitis",
-    "ortostatisk tremor",
-    "osteitis deformans",
-    "osteoartrose",
-    "osteoradionekrose",
-    "overfladisk blærekræft",
-    "panic disorder",
-    "pankreatitis",
-    "papillitis",
-    "papillær konjunktivitis",
-    "parameningeal embryonal rhabdomyosarkom",
-    "paranoid personlighedsforstyrrelse",
-    "paratyfus"
+    "vasospastisk angina",
+    "veno-okklusiv leversygdom",
+    "ventrikelseptumdefekt",
+    "venøs tromboemboli",
+    "vibrio",
+    "vibrioinfektion",
+    "vinkelblokglaukom",
+    "vitaminmangel",
+    "voksent astrocytært tumor",
+    "von Gierkes sygdom",
+    "vorter",
+    "væske i mellemøret",
+    "xantogranulomatøs pyelonefritis",
+    "Øjensygdom",
+    "åbenvinkelglaukom",
+    "åbenvinklet grøn stær",
+    "åreknuder",
+    "åreknuder i bækkenet",
+    "æggeledergraviditet",
+    "øjenbetændelse",
+    "øjenkatar",
+    "øregangsbetændelse",
+    "øsofageal candidiasis",
+    "øsofageal kandidiasis",
+    "16p11.2-mikrodeletionssyndrom",
+    "ADA-mangel",
+    "ADHD",
+    "ALCAPA",
+    "APBD",
+    "ARVC",
+    "Aarskog-Scott syndrom",
+    "Aarskogs syndrom",
+    "Aftøs stomatitis",
+    "Agorafobi",
+    "Akrodermatitis chronica atrophicans",
+    "Akromesomel dysplasi af Hunter-Thompson-typen",
+    "Akut kvindelig bækkenperitonitis",
+    "Akut pulmonal hjertesygdom",
+    "Akut smitsom konjunktivitis",
+    "Almindelige vorter",
+    "Alopeci",
+    "Ambras-type hypertrichosis universalis congenita",
+    "Amenoré",
+    "Anafylaksi",
+    "Angstlidelse",
+    "Aortamisdannelse",
+    "Autoimmun oophoritis",
+    "Autosomal ichthyosis-syndrom med fatalt sygdomsforløb",
+    "Autosomal trombocytopeni med normale blodplader",
+    "B-celleneoplasi",
+    "BPES",
+    "Bechterew",
+    "Bechterews sygdom",
+    "Benign paroksystisk torticollis hos spædbørn",
+    "Benign prostatahyperplasi",
+    "Beta-ketothiolase-mangel",
+    "Bilateral parasagittal parieto-occipital polymikrogyri",
+    "Bilateral parasagittal parieto-okcipital polymikrogyri",
+    "Blau syndrom",
+    "Botryoid embryonal rhabdomyosarkom i vagina"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "fde9fce4799f",
-      "title": "Seks grupper av mennesker har høyere risiko for å utvikle leukemi. - Vietnam.vn",
-      "published": "2026-12-18T02:30:14+00:00",
-      "summary": "Seks grupper av mennesker har høyere risiko for å utvikle leukemi.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ebfd4df49f9b",
+      "title": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser - Oslo universitetssykehus",
+      "published": "2026-12-18T16:20:11+00:00",
+      "summary": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser&nbsp;&nbsp;Oslo universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdlZfQjROX1liWnFlbHo5MnEwR3k0VkM2STcwUm44cW5xNzRZN3Bqdl9NX1A0dUh5YS0yQlBpRWM2dUkzMXVBUGlqdVZuZjV5YXhuc1htdnd3SGtGR0M3TGVFalh6Sk9KeERqaTJpTGgycU1QalZIdnl0Z0xPdXYtMk1GYm10NURNV1phZ1hTcEFlR2ZFLUt1bThLS1FyY3hXaTNiaVNUTE14VENKV2FBMmZpNFpsd3Vvc2RnTWNaYTZwZUtGeVRIMkp0M3dwWVR3TFNUY3hHUXpDc1U0d1FpN1J3VFRhSF9ZRGhZWUptWmhCcS1Cbzl3TndCUGctZGJuRGc3RC1wR05TTUZxdjhj?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "e8e3ad5b449e",
+      "title": "Jobben gir Linn følelsen av å være verdifull - Telemarksavisa",
+      "published": "2026-12-17T05:38:22+00:00",
+      "summary": "Jobben gir Linn følelsen av å være verdifull&nbsp;&nbsp;Telemarksavisa",
+      "sources": [
+        {
+          "name": "Telemarksavisa",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNclFTT25UTnh0UW9XWU5MVUxGbkI0ekJBaWQ3TDBCRjhrcFlYMm04cFVwSnZGMXhzOXNVclZCMXJzbjJnWkVCRjg4emZVQkNCYU9BQi1iV1hLcnVGTVA1ektMaDRzWlZWWFpWNHo1YzZZSm50cXBNSFAwSFMyVDJYYURwaVlTaHl6RWppUnRYZ2JnWkxtTWhsSmFjQjNXU2JyZ0FwTw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "1bb29e0b2849",
+      "title": "Scoringsglede blir til støtte for ADHD Norge / Aalesund - Aalesund",
+      "published": "2026-12-16T17:48:44+00:00",
+      "summary": "Scoringsglede blir til støtte for ADHD Norge / Aalesund&nbsp;&nbsp;Aalesund",
+      "sources": [
+        {
+          "name": "Aalesund",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "f368c0b272b5",
+      "title": "Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling - Bypatrioten",
+      "published": "2026-12-16T16:14:17+00:00",
+      "summary": "Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling&nbsp;&nbsp;Bypatrioten",
+      "sources": [
+        {
+          "name": "Bypatrioten",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "062c5ca79501",
+      "title": "Profil ga bort bonus: – Et viktig tema for meg - smp.no",
+      "published": "2026-12-16T15:32:01+00:00",
+      "summary": "Profil ga bort bonus: – Et viktig tema for meg&nbsp;&nbsp;smp.no",
+      "sources": [
+        {
+          "name": "smp.no",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOem85UC1JQXY3TmkxQVVxd21UdE1GOTJvdFluTHZyZ0tBTEIxV1JxSjlZdU9qcWJmYXhCUjBQb0JHLUVtS0tEbkpNWEx4NkxyUFFTNGE1Znp5NjhaOXJkNG9uRmI0WTMxX3FyTmJkNDIzZlhpdmJ1T2JYYVYxMU5BcWt1OHVOWVV3SEhZYnpxNUowNHdFdnRTUUZUUFNJQQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "4062b37777be",
+      "title": "Når psykisk uhelse blir inngangsbilletten til hjelp - Psykologisk.no",
+      "published": "2026-12-16T13:10:25+00:00",
+      "summary": "Når psykisk uhelse blir inngangsbilletten til hjelp&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1dYT21ma1IwRFlBWXhBWXNhY0RCRXZmU3RXZzBsZmlPZUJkeVR2RWZxSEpxYURpMHZrdkFuSm1SV0pyZnJlZWJLMEV0WTMzV2lUYnFJMWZzNTd0enk3c3hxN1dkUlJBeU5qSm1FNWk4NTJXZ21WWEdxbWoxZ0R5LW4zN1JMQWdwUHFIa2xOSXRLQm93S0lLbURkM1ljYWd4YmEtMl95WHRITlgwSnpzYmNhbWJBYnZudnBJTA?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "fcf9665e0f59",
+      "title": "Jannes ADHD-jul: Fem grep mot kaoset - VG",
+      "published": "2026-12-16T09:10:51+00:00",
+      "summary": "Jannes ADHD-jul: Fem grep mot kaoset&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "6b8641fbe865",
+      "title": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3 - Psykologisk.no",
+      "published": "2026-12-15T13:18:06+00:00",
+      "summary": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXBwU1pDVW91QTBISzJ6bGZRZlczSkVWamYtYmExeEMxRmhmRE03MGpmWTcyWERDT0tyblJiZXdaT01VMG9BcnU0UkRxZ0RtRHZpbjJuSXlnZVZFWTAyUGNaaXJXMUhfOHAxaWFCM3ZyaDMxMWo2NWktSkgxdVpCMGZ6NEdWTTA4ZW5KNmFvcjlLa09fWWdVNTBiMWpfbFlOTnc?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "fa9e280f454b",
+      "title": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon",
+      "published": "2026-12-15T09:29:34+00:00",
+      "summary": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet&nbsp;&nbsp;NTB Kommunikasjon",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "b7551a99d964",
+      "title": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner? - Aftenposten",
+      "published": "2026-12-14T15:00:00+00:00",
+      "summary": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "6d12cca95fd0",
+      "title": "Overvåking av implementeringen av pneumokokkvaksinasjon i fire kommuner: Quang Trung, Doai Duong, Dam Thuy og Trung Khanh. - Vietnam.vn",
+      "published": "2026-12-18T16:23:55+00:00",
+      "summary": "Overvåking av implementeringen av pneumokokkvaksinasjon i fire kommuner: Quang Trung, Doai Duong, Dam Thuy og Trung Khanh.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yb3JoMHJBekNzNzNTdWZBanB5VDFDenNfQTNYY0tVVWhwdmU2eXRNZTl2dGw0Z21kcVpOeUVUS2R2ckNOWUYtZzRIY2F3Mkg5dXVmSkVJNF9XejgyVXFwdXBOaVZROVNYNFpzLTdiQVQ1VjJZQkQtdlVSSkh4Zw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUhhREpfdDBadkdPSW9SWW5sUzhlRWlNTUM0cVFKclVpdjVoVW1qSWk2YUdIUmlpOW90Y1MtdEtLQTNIZm9vanluODN6eEYzVzVOZHlaczk3R2Vmb19TVGJHNkNaUFpjNUZXdkZfRGxGUjJ3cEtIV09yVmVzSGt5YlpRb0xjUFktUjlRenNTZXFtWTBRZWlfUmNPeGNucWlFeUtiNVFxVWRZTnFobDNSXzV3SXhpMkI2Zjk0Snd4TQ?oc=5"
         }
       ],
-      "query": "myelomatose"
+      "query": "Anafylaksi"
     },
     {
-      "id": "e9c21b9a7cbc",
-      "title": "(+) Norske forskere har bidratt til en av de største nyhetene på kongressen - Dagens Medisin",
-      "published": "2026-12-15T13:30:00+00:00",
-      "summary": "(+) Norske forskere har bidratt til en av de største nyhetene på kongressen&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVDlQbTRabUsxbXJvUmQ0NEd5Y0d3S2d6VDlyaGcxSkF4cjJwOE8yQUhkZFZzR3dCejJzb1dJdExMTkYyci1NZXVTR09yX1pMOHFsSHZqNUdpYlNEblRxck5fVWFpd28zek4wT05xcGtYNlllSnViRkdWMmF6Tkt2MGQ2WmQ4aFRzNDlEcTY2S0RJNDk5OWdYNmU0UGFPdlI2S0ljTzlWUVp6YzJaWDhlU2hBaWp3MGhMcEszeHJrakRVSE1BQzM3ZWF6anBHN2c?oc=5"
-        }
-      ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "92e52a783baa",
-      "title": "(+) Prisvinnende forskning: Målet er å finne ny behandling til høyrisikopasienter - Dagens Medisin",
-      "published": "2026-12-14T16:30:00+00:00",
-      "summary": "(+) Prisvinnende forskning: Målet er å finne ny behandling til høyrisikopasienter&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPajRPeHBLekpHeFpGTEZSdmxIa2tRaHZ4aDlRYmVxTGU3bzNmZ0xhbjBxS1l2Z04yVGN5b2VqdG80VksxZkpjc1Q5NzBLNFR4czhqMWw0NU4yTWxfek5JbXo5c21fWnFRZDl2T2hwNlJtS280cWtMdWx6OGt1VXVxWlZmdnpuRWtlWUFoNmdZWHJSSUhUeVlfd1RCMUlkNWR3aTMyTzBON2NHNU42dG04aVZjZGFXYVVHTG9sR0VIUlJ5bldvTjVfQ1MtTmpiakU4TUEwa0xR?oc=5"
-        }
-      ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "6cdd93be8abf",
-      "title": "Norsk studie: Fra to sprøyter til én – langt færre fikk nerveplager - HealthTalk",
-      "published": "2026-12-14T12:38:10+00:00",
-      "summary": "Norsk studie: Fra to sprøyter til én – langt færre fikk nerveplager&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2hETlNROGd1d2JOb1B2azJ2eUxnRGFGcWFpa0gzb0lOQURGX19VSUJucERaTkp4YVV3R1A5dEI0T0hLQ1BOWHNxcXBibUw4bzI5Q3I4ekpmNzlvcmZlOWdrVE82TG14VzhoV0hZaHN2N2U2OS1ZY0k3NkdvOHpsWDBnZzVDZWJ4SW5BcVA0ZjBDbEJDMG8wV05ZdGFQRnJlbHpFSnV2V2NLTkE1azc4?oc=5"
-        }
-      ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "d5314867a9b7",
-      "title": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år - HealthTalk",
-      "published": "2026-12-14T06:53:47+00:00",
-      "summary": "Ble behandlet før myelomatosen ble aktiv – flere levde etter sju år&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEpDNzBVRWhEUUk1MFZOUmJra2hES2N0b0F0UFdRU21SMHVnU0NtZHJZZ3pZXzhlWkdqcEZZQXJYbUc0OG1DYkM3Ry1PU2tya0JETjVlbjlsbUFUc0h5XzZoMUpoVWhEN1BXazYwaFZQUkFjOG50SGpZRHQ0clZ4VzRpSkFyclVvOFNoazBLVnAyTEptdGI2MGNzWkF2NlVwR1BCWWMwQ2tJMnROaUxF?oc=5"
-        }
-      ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "f4169ed89db0",
-      "title": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose? - HealthTalk",
-      "published": "2026-12-14T06:40:41+00:00",
-      "summary": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose?&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGNsalB2NEtQcUZZcTlSTFRla3o4Mi15eHhhcnlKQ1BzcVplemt0eUxTV3VMUnZvQjY3aHhVNUJwbE1yU2FELWNIUF83UGY0NVM5LW83d2ZYQ1RiMlZjWk9HSzNfOTJjYVl1MVFBYVZUblotLU8tZWVETDF3M1lCX2l5Zk8zbVo0ZGdNX2dualhxLVJHZUhHZUhTSGVlVnRxbHdQcUdfYUtKYXJD?oc=5"
-        }
-      ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "69f9e0e9dfa9",
-      "title": "(+) Nordisk studie på ASH: – Dette kommer til å få store konsekvenser - Dagens Medisin",
-      "published": "2026-12-13T18:30:00+00:00",
-      "summary": "(+) Nordisk studie på ASH: – Dette kommer til å få store konsekvenser&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQejdDeXZvcW5lVXhRRTRpT2VweFc2dVZOTkJFOXpQQTZiNC05Nk1VaWNfcVVUWEZfYW91MEVPUFB4d3NiQnIwaDJvZDlXUFdGNTF6SEFadUF5UEVTbUpvbV9SN0Vkd05xaExXVXdYZnhFWTVqcS1nVGc0SzNSY3lKRy1Bd0IzRTRjaFdPQjgzYXdjdkp4bUZGVFd4Rk94UGFtNTVIczJHbWlYRjJBVHU3UkVCdFctRmlGUFp4bU1aemlYem1qbW9ZZl9leTRzeVRZU2xz?oc=5"
-        }
-      ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "ea2158f1bb5f",
-      "title": "Ei tydeleg stemme for dei svake: – Eg har aldri tenkt å halde kjeft - nyss.no",
-      "published": "2026-12-20T14:00:00+00:00",
-      "summary": "Ei tydeleg stemme for dei svake: – Eg har aldri tenkt å halde kjeft&nbsp;&nbsp;nyss.no",
-      "sources": [
-        {
-          "name": "nyss.no",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXFPSFFLdUdZTGJweFB1eUpFWDFDSzB1UzVJM0xWOVFHbmxrWEZ5ZXpkMElnZE9YNFNHVjhNUklpZ2p6RkV6bXhtSjMtSWxoM19YREY3VXZ3TTlYYUhCNUFhUmUyT1hDaHBBUm9SUklxb2tlQlpxbGljMGwyTkNNZWItVUdYSGJlSjl4dTYyTjRKQk4xVlNfNEZzSjItWnduLThtcg?oc=5"
-        }
-      ],
-      "query": "nefrotisk syndrom"
-    },
-    {
-      "id": "9cfd843bfb49",
-      "title": "Khanh Hoa avis og radio og fjernsyn donerte i fellesskap 40,5 millioner dong for å støtte familier i ekstremt vanskelige omstendigheter i Phuoc Dinh kommune. - Vietnam.vn",
-      "published": "2026-12-18T18:48:19+00:00",
-      "summary": "Khanh Hoa avis og radio og fjernsyn donerte i fellesskap 40,5 millioner dong for å støtte familier i ekstremt vanskelige omstendigheter i Phuoc Dinh kommune.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e4da40189e41",
+      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann. - Vietnam.vn",
+      "published": "2026-12-16T08:48:36+00:00",
+      "summary": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQLUtHT0V5eWhONzRjb081ZU5Fd2plU1gtcVFhcG96YzRfYXEyM2NsNUlpdFB0OVVYSjlzTUlIVUtFVkNwSmdicWppdTBoVTdnVFM1Smp2dHR4T2o3WVNiRjhWb2tLYVRNbjdUa1g3MkdRQy1QdnJubXZpSmJqdkRnaWFGQ1FXS1FtellTM0EtMnhVMXZRY2RyZW5UaDllMnoxYUoyWU5URDhza1I4WUZabXBBM040dWV4eWxmcC00WGt2WmFxOEdEVy15WGJtRmMzXzYzekI2U0lENmxXZmw5X1NReDdnWFUzX0EzalNoYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
         }
       ],
-      "query": "nefrotisk syndrom"
+      "query": "Anafylaksi"
     },
     {
-      "id": "10c3812cafd7",
-      "title": "Med magesmerter og generalisert ødem fikk en ung jente diagnosen nyretrombose på grunn av lupus. - Vietnam.vn",
-      "published": "2026-12-17T10:21:56+00:00",
-      "summary": "Med magesmerter og generalisert ødem fikk en ung jente diagnosen nyretrombose på grunn av lupus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8f86da0006d5",
+      "title": "Bệnh viện Đa khoa tỉnh Thanh Hóa nhận giải thưởng Kim cương của Hội Đột quỵ thế giới - Vietnam.vn",
+      "published": "2026-12-19T17:18:57+00:00",
+      "summary": "Bệnh viện Đa khoa tỉnh Thanh Hóa nhận giải thưởng Kim cương của Hội Đột quỵ thế giới&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd04yNm15UXlLZ3BDN1MySTQzQVdnS011d2o1VVhWTXR1RmhSNWdweGl0aDh1Rll5VnpCUUhiTXktQ1NuSmFhREU4UF92SWhzU2ItSkl2TFNzdkdqTFRiMi1LRVlQTHllcHZXZnczX3BjZ2tjYmotMThiMDQ4OXhCZ2Y1cUlzamRlZF9FdDVJRXhGejhock9KQmYtdWNzckRfZ3c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOFM2Mzc1OTVnSkxMbzU5YUl2VlhVRTdFbnI1MXNwVmI2Ty14U2JtWHA3amNfYWhFY1pXNnNVbXNMYlg5U1B4bllJSjk3RjJSckV3V0xKa1M2Tjg3Q3F0R3doUTN5WTh6M3dQdy10RVlrM3B4Q19kdVBvY1I3SXF5TlVDZ2p2NzlqbExBdnYtVWtHa3NJN09WR2ZNRFJfUkpxdXdDWGN0M1dEZmhaR0x3?oc=5"
         }
       ],
-      "query": "nefrotisk syndrom"
-    },
-    {
-      "id": "fcec85c66b04",
-      "title": "Med magesmerter og generalisert hevelse fikk en 14 år gammel jente diagnosen den farlige sykdommen lupus erythematosus. - Vietnam.vn",
-      "published": "2026-12-17T07:03:04+00:00",
-      "summary": "Med magesmerter og generalisert hevelse fikk en 14 år gammel jente diagnosen den farlige sykdommen lupus erythematosus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUE1ncTZ4SXY0TjlvY1hXU3RnRGR5dTdfcVQ1eTZ3MFFkOG1BVVJYWGhEcDl3dnR2UEM5elhFN1JuenpsdjNEWDMxYWlENEI2aWFGdkFZSFZpNHlWenJ3MWJQaTZYb0NNOHNtMlB5WkZBaUJKNEpPZE5jdUg2bG5WeVpsQTBNZ0I4ZlZtSnhmYUk5bDJ3ZVVCbXlXdldXeko2TkE?oc=5"
-        }
-      ],
-      "query": "nefrotisk syndrom"
-    },
-    {
-      "id": "f89762c081a2",
-      "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger - NHI.no",
-      "published": "2026-12-14T09:54:32+00:00",
-      "summary": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger&nbsp;&nbsp;NHI.no",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0IyQTJjYUdrQVlibUtDNVkwRWJLaFduekZRMTJDWXoxWVVsVHhnVnhuZncyaWhHQjhmOXB4clpTcnB2YkZNYk9kNnkzMDZ0cTFQYzBhV0kzWkVncXg1Sk5yUzVrVU5sTE1PZVZqUlZvOEE3SkRjeFJoRDBqSU9OWXVLakdJSnI1bEkwRTNQMlJmZndzNzN4enpWN0VwYlZsa1RkLUNrZk1USW14OWdrTA?oc=5"
-        }
-      ],
-      "query": "nervesmerter"
+      "query": "Benign prostatahyperplasi"
     }
   ]
 }
