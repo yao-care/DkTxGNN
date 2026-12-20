@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om PTSD (post-traumatic stress disorder)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om PTSD (post-traumatic stress disorder). 1 artikler, 1 relaterede lægemidler."
+description: "Sundhedsnyheder om PTSD (post-traumatic stress disorder). 2 artikler, 1 relaterede lægemidler."
 permalink: /news/post-traumatic-stress-disorder/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 ---
 
 # Nyheder om PTSD (post-traumatic stress disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om PTSD (post-traumatic stress disorder)?">
-<strong>PTSD (post-traumatic stress disorder)</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 1 relaterede lægemidler.
+<strong>PTSD (post-traumatic stress disorder)</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 1 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne side samler de seneste sundhedsnyheder om “PTSD” og viser særskilt de
 </ul>
 </div>
 
-## Relaterede nyheder (1)
+## Relaterede nyheder (2)
+
+### [Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent](https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5)
+
+2026-12-20
+
+Kilde: [inyheter.no](https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5)
+
+---
 
 ### [Fra LSD til PTSD - Ny Tid](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kWlZqT1dRcE5Fa2F3ck1CRlU5WGM1ZFRGTWsxSDRwRFJTRi1xZzFXMWxfQ1F2Y21lWDFSbVJ3T0NEVWppTkFFcVZoNUdqeUk?oc=5)
 
