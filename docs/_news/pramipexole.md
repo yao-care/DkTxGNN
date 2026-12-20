@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Pramipexole. 10 forudsagte indikationer."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # Nyheder om Pramipexole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Pramipexole?">
-<strong>Pramipexole</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 10 forudsagte indikationer.
+<strong>Pramipexole</strong> har i øjeblikket <strong>6 nyhedsartikler</strong> og 10 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Denne side kombinerer de AI-forudsagte indikationer for Pramipexole med de senes
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (4)
+## Relaterede nyheder (6)
+
+### [Scoringsglede blir til støtte for ADHD Norge / Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L4)</span>
+
+Kilde: [Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
+
+---
+
+### [Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L4)</span>
+
+Kilde: [Bypatrioten](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5)
+
+---
 
 ### [Jannes ADHD-jul: Fem grep mot kaoset](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5)
 

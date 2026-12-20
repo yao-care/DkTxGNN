@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om ADHD (attention deficit-hyperactivity disorder)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om ADHD (attention deficit-hyperactivity disorder). 4 artikler, 17 relaterede lægemidler."
+description: "Sundhedsnyheder om ADHD (attention deficit-hyperactivity disorder). 6 artikler, 17 relaterede lægemidler."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # Nyheder om ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 17 relaterede lægemidler.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har i øjeblikket <strong>6 nyhedsartikler</strong> og 17 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,23 @@ Denne side samler de seneste sundhedsnyheder om “ADHD” og viser særskilt de
 </ul>
 </div>
 
-## Relaterede nyheder (4)
+## Relaterede nyheder (6)
+
+### [Scoringsglede blir til støtte for ADHD Norge / Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
+
+2026-12-16
+
+Kilde: [Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
+
+---
+
+### [Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5)
+
+2026-12-16
+
+Kilde: [Bypatrioten](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5)
+
+---
 
 ### [Jannes ADHD-jul: Fem grep mot kaoset](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5)
 
