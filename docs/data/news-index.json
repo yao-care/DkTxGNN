@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-20T11:14:47.507540+00:00",
+  "generated": "2026-12-20T16:22:50.679452+00:00",
   "count": 41,
   "news": [
+    {
+      "id": "f4169ed89db0",
+      "title": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose?",
+      "published": "2026-12-14T06:40:41+00:00",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGNsalB2NEtQcUZZcTlSTFRla3o4Mi15eHhhcnlKQ1BzcVplemt0eUxTV3VMUnZvQjY3aHhVNUJwbE1yU2FELWNIUF83UGY0NVM5LW83d2ZYQ1RiMlZjWk9HSzNfOTJjYVl1MVFBYVZUblotLU8tZWVETDF3M1lCX2l5Zk8zbVo0ZGdNX2dualhxLVJHZUhHZUhTSGVlVnRxbHdQcUdfYUtKYXJD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myelomatose",
+          "related_drugs": [
+            {
+              "slug": "amsacrine",
+              "name": "Amsacrine",
+              "url": "/drugs/amsacrine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "0940e821a443",
       "title": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus",
@@ -1082,31 +1107,6 @@
               "slug": "vancomycin",
               "name": "Vancomycin",
               "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f4169ed89db0",
-      "title": "Kan to antistoffer erstatte stamcelletransplantasjon ved myelomatose?",
-      "published": "2026-12-14T06:40:41+00:00",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGNsalB2NEtQcUZZcTlSTFRla3o4Mi15eHhhcnlKQ1BzcVplemt0eUxTV3VMUnZvQjY3aHhVNUJwbE1yU2FELWNIUF83UGY0NVM5LW83d2ZYQ1RiMlZjWk9HSzNfOTJjYVl1MVFBYVZUblotLU8tZWVETDF3M1lCX2l5Zk8zbVo0ZGdNX2dualhxLVJHZUhHZUhTSGVlVnRxbHdQcUdfYUtKYXJD?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "myelomatose",
-          "related_drugs": [
-            {
-              "slug": "amsacrine",
-              "name": "Amsacrine",
-              "url": "/drugs/amsacrine/"
             }
           ]
         }
