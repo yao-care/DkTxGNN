@@ -1,8 +1,287 @@
 {
-  "last_updated": "2026-12-19T21:44:25.871508+00:00",
-  "total_count": 45,
+  "last_updated": "2026-12-20T00:06:12.228747+00:00",
+  "total_count": 59,
   "matched_count": 39,
   "news": [
+    {
+      "id": "6b8fbc7fc117",
+      "title": "Long covid: – Legene trenger veiledning nå",
+      "published": "2026-12-18T11:09:46+00:00",
+      "summary": "Long covid: – Legene trenger veiledning nå&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mV3lYZWZEak9zSlFfRTM2d2Y3RGdjd2MyaWhQQWd0Q3NGNWxFazRkT05pYlozZ3pjQmhxNW5kV2RDU0xmbDN3Zy1kZ3I1NVp5THdrT2VHTFRmaTdnX09fWXVEVzdXcHF6UTYxTWJsRDBFb05PN2RZWmxUTQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid"
+        }
+      ]
+    },
+    {
+      "id": "2f3b4a6bc6f5",
+      "title": "«På tide å la noen andre prøve seg?» - Bergens Tidende",
+      "published": "2026-12-18T09:38:13+00:00",
+      "summary": "«På tide å la noen andre prøve seg?»&nbsp;&nbsp;Bergens Tidende",
+      "sources": [
+        {
+          "name": "Bergens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTzdTUlNHV3FsdUVyWjF4MThyQVk4RUsyLTdxUkk2R2U1azR4SnFKZE8ydG81b2lYUEZuX0t6UWVJMm5ET01STXJEanVWR2Rtdko0bzJqNWw5MnFmckxRb3QteHoyOTdyRGMzZExIWTk1YVJyWUhndXNJMDJkNHN3TGtHZnhtSXhsaTdneWtaenkxSVk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8533d2a0a7e6",
+      "title": "Klar beskjed: – Lei av å bli pisset på - Bergens Tidende",
+      "published": "2026-12-18T04:19:21+00:00",
+      "summary": "Klar beskjed: – Lei av å bli pisset på&nbsp;&nbsp;Bergens Tidende",
+      "sources": [
+        {
+          "name": "Bergens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlc3Y3dnb0wwVEh0eVd4Q0RwY09xWW5YNW1KZGtxWl8wa0JhUmVWS0d6VHVzY01VZXFIcHpBdk53TkF0cnB0R1NSbEZXWjVQR1A4UXRrNThhTVdLY0VwdmhLcjZqM2JScE5XQjlkdVNHMmdIdGdyUG5rQ045OVlQVER4akpldVVhTm9xVkJ2alRZTG9NN3d3VjdaeHVjSDRmcmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cf0afbec29d0",
+      "title": "Straffebom og VAR-nedtur for Brann – til omspill i conferenceligaen",
+      "published": "2026-12-17T22:00:00+00:00",
+      "summary": "Straffebom og VAR-nedtur for Brann – til omspill i conferenceligaen&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1B2b0xmbjE0SG5keE8yd2hOdjRINjZMRnVObGpETm5DcV9FN1RGV3hpMVhXaFJhOWFzUUMxVVRNVEZlRGgyTHQ1UGJpcmJlUEExRl80SUs2Y0RFUGpzUW5OWUhObXg4UzRjSTVUODlWNlFyNjhlYnZwS3FjYTVQUmdXVHhSeVpJc3hoTnNEQjFDUDNDeXMzLWp1Umd1ZHNQS3RMRTNjWnNWY1MyTnFta1Z3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "71ad61a0f51d",
+      "title": "Redusert proteininntak kan bremse aldring",
+      "published": "2026-12-17T20:30:00+00:00",
+      "summary": "Redusert proteininntak kan bremse aldring&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01ZUlidUNkei0tamVTYUJPVHJFZDdXbERDcWFzWkVtTEpBVFpOUTRmVDlRb3N3SF9RMHJSR3J5UjJvZ1ZoenotMU1wUWc0ZUM0bzNlcVpxZl8zS1pJTDFHbjAwR1h0TVRRVWV4NmJMVnVYanR3cGdZRW55TTRpZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "df4981823298",
+      "title": "Her er laget som starter mot Gent / Brann",
+      "published": "2026-12-17T18:51:36+00:00",
+      "summary": "Her er laget som starter mot Gent / Brann&nbsp;&nbsp;Brann",
+      "sources": [
+        {
+          "name": "Brann",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcW5YV1pVdTR3c1ZwNzRtd2h0TmVCZU9VeXNqM19NaFlwZmtUd3VWUldwX1JFM1lfMUFLcHJ2SUlCenZQcFdnSmRWVXJYY2VRblRYNDRWYldGNlBQTE01NTRmSFBFUlBjVGk4OVZxWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "620e0a00321b",
+      "title": "Har Norge vært for naivt? Om islam, kultur og integrering",
+      "published": "2026-12-17T18:22:29+00:00",
+      "summary": "Har Norge vært for naivt? Om islam, kultur og integrering&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak1PQmlZTjU1bmd0b1dKNlBWNzdHcjhwX1ZyTjZlRWdaanZJTUZwa1RHTkk5UmkyOURVd0pTVjgxMUFUWDA1TUtJallBdGNVdWQ5b2tqeFNmcHQyNGVlZ3JLYnRoemQwbHJCc0hNVHFfTXBQR1ltT21vNmJrUjRlNzZYdEhWckUyRktROS1KcTRmQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c53569285c79",
+      "title": "Fossilbruken i veitrafikken ned 33 prosent på 10 år",
+      "published": "2026-12-17T18:00:00+00:00",
+      "summary": "Fossilbruken i veitrafikken ned 33 prosent på 10 år&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR0FwRFlkbElFZkJFY0lXcWpXc2N0ck1LdkV1Mk1vYmJXQTJNbDNjY1RxRGxzYU5USmc4WXNmOHVCWTQ5TUNTclIxUkRRZFdFWlVoR19rMlBBaTRyYjhRRmUxTEQ5VGh6SC1yTFZ4NUlBSXNVU3lFVUktQ2kzMmVGWUhyRHJVUW9NajhF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "85d1189a4c22",
+      "title": "Tysk forbrukerorganisasjon oppfordrer til boikott av norsk laks",
+      "published": "2026-12-17T16:30:00+00:00",
+      "summary": "Tysk forbrukerorganisasjon oppfordrer til boikott av norsk laks&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY1dMeEN6Y2h5OHZpa1JHRDVNZzl0SFU4VllPSWM0QThlYnRvQ0NBemRubm1qcm54RW5VZ2FYQWQtWFpmQU44LVRfZTJxV3VWNWgtMmhVYVF3UU5tdHJKUWthbFM3aUp6Z2ZLRTFqa2I5SjBuWXd6SU10WUtTZ2pfWXpxY0lHMTVYbWVPSWJ5dUhONC1CYXRldlYtZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e16a7db50b1a",
+      "title": "Regjeringen vil innføre meldeplikt for utenlandske investorer",
+      "published": "2026-12-17T15:30:00+00:00",
+      "summary": "Regjeringen vil innføre meldeplikt for utenlandske investorer&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVJEb2QwOHlXZkp0Yk9kanFPeTIyVTMzeWhPS2JGOU14ZEhfLUd6UXl1MG9nWldYeE5Tb3gwYk05b1lzNm5Ed3FNUWNKWGVFR251N3lSWjhtT3UycjFPRG5Sc0tXUjZtMEhvMWxGWFBNRkpBelBnSldyVFJvcHBLbnlQNU1qT2M0UWtzMXFqWTU0S3BjR0dHTA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9402d62e0066",
+      "title": "Vil øke bostøtten",
+      "published": "2026-12-17T14:15:00+00:00",
+      "summary": "Vil øke bostøtten&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KNDVYcXV0Q3RhdEc1d0lQRWRGNTlmNEM5akVEUVFtZk14NnNCX0cyTE11aDVzTGZESzJvM0NWMXZEbVkxWHZSUVlkNFZOVnlSUXZtaVJ1VEZSenhvRWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9d5e36d61075",
+      "title": "Trump sa nei i siste minutt",
+      "published": "2026-12-17T05:45:26+00:00",
+      "summary": "Trump sa nei i siste minutt&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ZVdsRUViUXNoc3pOeFhnMFRENjVrak0yRGdCYUtFNC05bkFzS0RMVDZWQXJHVHBSLWExMUE0TVBDNHRxVC13VkhfQU1yUGlhZXRicHpvMmRIMFo0NzBuRWlmUlY0aFFSak1j?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1a1f7f472e62",
+      "title": "Ap/H/MDG: Frys av nettleie kan ha uante konsekvenser",
+      "published": "2026-12-15T17:54:04+00:00",
+      "summary": "Ap/H/MDG: Frys av nettleie kan ha uante konsekvenser&nbsp;&nbsp;Document.no",
+      "sources": [
+        {
+          "name": "Document.no",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0JiMjQ2NnhzVmxjZXR5RUctSzJZUDFSTFRkdGxWdU8xendjNkxNd1k0UFFsOXY0MURJLUpXUEJsMjZQa1VUTy0za0U3dWhZMzhsUWxQOG1LNWg1cmtIVDRPdDA2LThjcmViZWpELUVpME9zSTQ0bmdER2hSUEQ5ZTVxUHRFLUJ0aEEwWG90SQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "857e29bf7998",
+      "title": "Prisfrys på nettleie fikk ikke flertall på Stortinget: – Kan ha uante konsekvenser",
+      "published": "2026-12-15T17:38:45+00:00",
+      "summary": "Prisfrys på nettleie fikk ikke flertall på Stortinget: – Kan ha uante konsekvenser&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW5PaEtSNEZDVE1TQTV0amNlZjZuTDdYcDZWTjVya084MzExb0hGU0Rla3RGRW5XRmdFaHNqM19OeE5DdHFDZlFlRzljR2s1QUlDU3lJUmM3VVdZa09HOHUzTDBXU3I0dy04R1M0eFhmMXJ5M3NjMVg4d3pjcUtfdUZkSXM3aXZoTm53Qm9qT3BrOHpXQVlqTGRrd1VVeFVYcmVMM3U4VTBFMU43OUNER3NlSFJ1WDFIQ1E1UXVhZmlQdDZRTS1UVTdvYlUyQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "75d856d91d55",
+      "title": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene",
+      "published": "2026-12-15T12:49:51+00:00",
+      "summary": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2Jsd3FJaDA0WERJMlFuYVE5SXdHS2hrNzZtcEFObFhZVHVHcWRza3NKQXF4b25FOUFxSHZraFpQMXJkTkh0Z3daTndfbi1vSjBWVHhxZk1rZ3pJVjBjNWdMWS1yY0lsNVJ4cFpxRDBjVk15ek4tOFAzVkFVdFBodWhjMkJXWWZPeGdKUjdWbU91UmNMV2xCUHhobGdzQW5oVHpvZQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9d7c961cb0a8",
+      "title": "Disse lymfompasientene ville Riise tilbudt cellegiftfri behandling",
+      "published": "2026-12-15T06:38:16+00:00",
+      "summary": "Disse lymfompasientene ville Riise tilbudt cellegiftfri behandling&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb09NRFl1Qkp4LXh6aDNqbW9oLWJOSXJLZ2ZvWU9kelJkMUgtZkxEYUVIUk5nTnc0emxtRF91SE5Sc1ZEclZwRTNSeHFGSDJXazV1Um5Ic3F2d29pMUV6TlRJcldqUjMxMEVMejJWY2duRkl2Nkg5dHd0b0tqMVpRN3dQYTlfR08wZ2ZiTy1hbjBrLU9hR0N2QmVueHUzQVd2QVBjdVVyUDU5Qk5NQ3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2e5230384e2d",
+      "title": "– Vesten har mistet evnen til å tenke strategisk (+)",
+      "published": "2026-12-14T19:57:34+00:00",
+      "summary": "– Vesten har mistet evnen til å tenke strategisk (+)&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11QkhSWmRVN0NrdEY5X2hQYmJDdE9NbC1jZ2YyWkh1cko2WF95SHFCbjBCQjhnZlpGd3BIMHFfTEU1OUFDdTBzTEFBODJRaHNfVW5ybnNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b1c5500ea60f",
+      "title": "Vil gjøre cellegiftfri behandling til «en ny global standard»",
+      "published": "2026-12-14T08:40:15+00:00",
+      "summary": "Vil gjøre cellegiftfri behandling til «en ny global standard»&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZZZGpmaXEwc3FxX0Y0WWppUnR5aHVnYlptZGExaWhTU2tlZVZqQjlhcmM3NDR0a0JtS3BUM3EzNlh2bGx5SmtJQ2xCZmlUQWw0VDBidWdhOVlYZDdyZW9ub1VpUV9sV3NqWTZNZXg5QlJ3YmxvQl9uTXE3dnQ0blRBZUJ3dFVJSC00UmJvd3VZNXRrNko3YU9ibVljUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "067de1d56ba7",
+      "title": "Her er laget som starter serieavslutningen",
+      "published": "2026-12-13T14:47:06+00:00",
+      "summary": "Her er laget som starter serieavslutningen&nbsp;&nbsp;Brann",
+      "sources": [
+        {
+          "name": "Brann",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUXpQVXZZY1lGQW1YM1M0SEFJY3BkdFltTDdrb0VwS2NhWDZhLWJ1OWVvZ3Y5dEhwanE3VmZNYXpsZUtyNlNzeXNESkt1TEh3aFMtemgzV1ZLVEdmaHV1UUxLZkltMlN6U1A1cjAzeEVPVGFHRHhGWWxCYm5OQVJ6bEl3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "56e63f1ebee2",
+      "title": "Rødt-profil skapte oppstand på toppmøte: – Brøt ut panikk",
+      "published": "2026-12-13T13:51:25+00:00",
+      "summary": "Rødt-profil skapte oppstand på toppmøte: – Brøt ut panikk&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTDVMdm9xS3hMYkZkTUZzcG02VXBNQWp4NDdnbF9BeGoxVWtRcGNwT1NRaFZSOVdwUWxpTHpqRF9yTlhTV1p2dXZaeXVDTWRld21ZbWpZZ3dJcWhySDZxNjlBbGwxRlRob19xWXAybENlYXcxTHdZYklvdFBYUjl3ZmJsaE9ZSlJWVjA5SWoxRDBERW5CNVEyRktBbWlnMDhGOGFzckQwOE1QQzMxQ2lVWmswMG55dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3d3323042eb2",
+      "title": "SK Brann - Aalesunds FK live resultat, H2H og lagoppstilling",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "SK Brann - Aalesunds FK live resultat, H2H og lagoppstilling&nbsp;&nbsp;Sofascore",
+      "sources": [
+        {
+          "name": "Sofascore",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tb1dlMVJRX3lzaUxwMnRzY25Mdkd0RnlzVHVQeDJkTHR2c3E2TE91OG1Gd0IzY0ZsUkYwaVRjQnZWc09Va2pUd2NMTmxnRUJQbDhVN0tXbTZXeV9aaEp5OTJuLXlOU2JhUEp3OFB6c0NPUGt3WmROQVpDOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "a5e60edbf8e3",
       "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
@@ -21,84 +300,6 @@
           "keyword": "diabetes"
         }
       ]
-    },
-    {
-      "id": "8e51e09761a0",
-      "title": "Tobakksrøyk påvirker øynene.",
-      "published": "2026-12-18T00:37:24+00:00",
-      "summary": "Tobakksrøyk påvirker øynene.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrel9lM0pwTUhSTjRtc0Rwa2dsT0tRSHdua1FOZHRrczRIODJJWUlOcU91clNxQng5czdhUnFhMFVyTU5SdWV1Zm8zcnZ4VnVDakZFWWwtQkQ0MkpLTDZMMW1ESTdvUmxPWlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a5261f8b0953",
-      "title": "(+) Tidlig matintroduksjon: Fant ikke vedvarende effekt på matallergi - Dagens Medisin",
-      "published": "2026-12-16T12:56:33+00:00",
-      "summary": "(+) Tidlig matintroduksjon: Fant ikke vedvarende effekt på matallergi&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRjJRT2YxR0tmX285Wm5yLUY4MEM5emlMZFJfQlQ3TkVadUZTTHJ1eDFkZGJwaDBjc0p6bVZzclh2Y0hXbGpsTHp5ejJNWmRMSHU1VUVWcGhjUGVjZ2k2NDJ6UXpSaHVSQlNyeW1LY2FOc2dNSlZ1dUZMLW1fcmZsZDNYN3ZpcnFLTjMwbGdYd29Od3d5ZlQ5NUJ5NkdiTllWV2NLT3ZBUjZabW5qbVVDLUZIUFBjLUJrZDhLV01FclluSklQbTdUby1EYV9IWXMxcGVz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5ea6a515ded3",
-      "title": "Seponeringssyndromer med glukokortikoider - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-15T11:43:07+00:00",
-      "summary": "Seponeringssyndromer med glukokortikoider&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
-      "sources": [
-        {
-          "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVNqeTNnbzFoV2JpOGJ1N21ucFJQZHJ0cWlrMmJfZENlaVR2VHhOYkllSXZVZVlONXhONGpzeDA1Q1kwR2pPTmZncDFEMmpCenVuVkV3TE1BbHBYRzJvenRIVk9NM0RCa2hZc3k0aWY4RldxUHprOHdWaDFfbjkxMktoV25laWx1cTl5bTBZRQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5dec2e49f3e5",
-      "title": "En kvinne som lider av «sikader som summer i hodet hennes hver natt», reiser til Hanoi for å søke medisinsk hjelp.",
-      "published": "2026-12-15T03:11:57+00:00",
-      "summary": "En kvinne som lider av «sikader som summer i hodet hennes hver natt», reiser til Hanoi for å søke medisinsk hjelp.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN3JkcTB3LVpTSFdVUEVGWDNsTEpUb2FYT2lDNU41X0VTOTFuQXFsdVNabWUxUl8tc1BQa2JvOGhJeTNmSEZxTTRpN0U5YjRKdjRYUUwzcWY3MDV0bWJrYThrdEpQUXFyT19CNWxQRGF6bVNKbDJNd1BVUnpZRVZBNk83dE9obUdOc05YNGJiMUJSQVhvRkNuOWVPYw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8079f44ccd7c",
-      "title": "Bør babyer få smake på peanøtt, melk, hvete og egg tidlig for å forebygge allergi? - Oslo Universitetssykehus",
-      "published": "2026-12-14T11:23:31+00:00",
-      "summary": "Bør babyer få smake på peanøtt, melk, hvete og egg tidlig for å forebygge allergi?&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SRHNYMElUblNra0lHTHE2ZGU2V0xaTERURjZMUzNQSnVWSXdiOTB2b3RkWUdQZlRCbElzNWhCZWo3SjNENTZDXzY3SDdMTGpCcTdDRUg3cFpvZUtoa3pLcDU0amZpSWxnN3F5bE5OWWM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ea083e4e7839",
-      "title": "Kim (49) var småbarnsfar da han «ble blind på et kvarter»: – Jeg tenkte: Hva faen er det som skjer? - Drammens Tidende",
-      "published": "2026-12-13T02:55:00+00:00",
-      "summary": "Kim (49) var småbarnsfar da han «ble blind på et kvarter»: – Jeg tenkte: Hva faen er det som skjer?&nbsp;&nbsp;Drammens Tidende",
-      "sources": [
-        {
-          "name": "Drammens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV3FkcnREcmdURlJBbXhVckp4a2RKMUJqeERvQ2ttbTdOaFpVM1BtY3Ruc0VQck1RZUF0UDMzUGROVTJpMmRqek5LcVZab3d1NWplbDFyMmN0QnprUVFaeFJ3ek4yc3puSVc3SzZTQlF0WkwyTEVMcEx6TlhvYmU4eHVoQlhMU3BQdUhhRXhkYXB2a3MzRzJfSzY1MEY5a0ptQ0hoSnpLdmwzY1B3RW1Dbi1uelZzNldCWjE5QnYtUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "6cc1a15e16af",
@@ -123,25 +324,6 @@
           "type": "indication",
           "name": "melanoma",
           "keyword": "Melanom"
-        }
-      ]
-    },
-    {
-      "id": "6b8fbc7fc117",
-      "title": "Long covid: – Legene trenger veiledning nå",
-      "published": "2026-12-18T11:09:46+00:00",
-      "summary": "Long covid: – Legene trenger veiledning nå&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mV3lYZWZEak9zSlFfRTM2d2Y3RGdjd2MyaWhQQWd0Q3NGNWxFazRkT05pYlozZ3pjQmhxNW5kV2RDU0xmbDN3Zy1kZ3I1NVp5THdrT2VHTFRmaTdnX09fWXVEVzdXcHF6UTYxTWJsRDBFb05PN2RZWmxUTQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "long covid"
         }
       ]
     },
