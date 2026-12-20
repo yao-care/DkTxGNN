@@ -5,7 +5,7 @@ parent: Kun kendte anvendelser (ingen nye forudsigelser)
 nav_order: 812
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Teriflunomide: kendte anvendelser og markedsstatus i Danmark; aktuelt ingen ny kandidatindikation"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ Alle kandidater, som TxGNN-modellen har foreslået for Teriflunomide, og som kan
 | Nye forudsagte indikationer | Ingen (alle sporbare modelkandidater er kendte anvendelser) |
 | Kendte anvendelser blandt modellens kandidater | 1 |
 | Evidensniveau | Ikke relevant |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 17 af 17) |
-| Antal markedsføringstilladelser | 17 (gyldige: 17) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 19 af 19) |
+| Antal markedsføringstilladelser | 19 (gyldige: 19) |
 
 ## Kendte anvendelser blandt modellens kandidater
 
@@ -82,7 +82,7 @@ Alle kandidater, som TxGNN-modellen har foreslået for Teriflunomide, og som kan
 | 28107484425 | Teriflunomid "Devatis" | filmovertrukne tabletter | Teriflunomid | Gyldig |
 | 28107484325 | Teriflunomid "Devatis" | filmovertrukne tabletter | Teriflunomid | Gyldig |
 
-Tabellen viser 5 af 17 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 19 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

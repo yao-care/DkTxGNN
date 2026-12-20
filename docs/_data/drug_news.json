@@ -1,25 +1,97 @@
 {
+  "/drugs/acitretin/": [
+    {
+      "url": "/news/acitretin/",
+      "title": "Nyheder om Acitretin",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "Nyheder om Acyclovir",
+      "count": 1
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Nyheder om long covid (sequela of covid-19)",
+      "count": 1
+    }
+  ],
+  "/drugs/alitretinoin/": [
+    {
+      "url": "/news/alitretinoin/",
+      "title": "Nyheder om Alitretinoin",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/amikacin/": [
     {
       "url": "/news/amikacin/",
       "title": "Nyheder om Amikacin",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 2
+      "count": 5
+    }
+  ],
+  "/drugs/amsacrine/": [
+    {
+      "url": "/news/amsacrine/",
+      "title": "Nyheder om Amsacrine",
+      "count": 1
+    },
+    {
+      "url": "/news/plasma-cell-myeloma/",
+      "title": "Nyheder om myelomatose (plasma cell myeloma)",
+      "count": 1
+    }
+  ],
+  "/drugs/baclofen/": [
+    {
+      "url": "/news/baclofen/",
+      "title": "Nyheder om Baclofen",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
     }
   ],
   "/drugs/benzylpenicillin/": [
     {
       "url": "/news/benzylpenicillin/",
       "title": "Nyheder om Benzylpenicillin",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/canker-sore/",
       "title": "Nyheder om after (canker sore)",
+      "count": 8
+    }
+  ],
+  "/drugs/biperiden/": [
+    {
+      "url": "/news/biperiden/",
+      "title": "Nyheder om Biperiden",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
       "count": 6
     }
   ],
@@ -33,6 +105,25 @@
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Nyheder om vitaminmangel (vitamin deficiency disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/bupropion/": [
+    {
+      "url": "/news/bupropion/",
+      "title": "Nyheder om Bupropion",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/carfilzomib/": [
+    {
+      "url": "/news/melanoma/",
+      "title": "Nyheder om Melanom (melanoma)",
+      "count": 1
     }
   ],
   "/drugs/catumaxomab/": [
@@ -51,23 +142,64 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheder om Cilastatin",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 2
+      "count": 5
+    }
+  ],
+  "/drugs/clomipramine/": [
+    {
+      "url": "/news/clomipramine/",
+      "title": "Nyheder om Clomipramine",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/clotrimazole/": [
+    {
+      "url": "/news/clotrimazole/",
+      "title": "Nyheder om Clotrimazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
     }
   ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
       "title": "Nyheder om Clozapine",
-      "count": 1
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
     },
     {
       "url": "/news/bipolar-disorder/",
       "title": "Nyheder om bipolar lidelse (bipolar disorder)",
+      "count": 3
+    }
+  ],
+  "/drugs/dacarbazine/": [
+    {
+      "url": "/news/dacarbazine/",
+      "title": "Nyheder om Dacarbazine",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nyheder om Melanom (melanoma)",
       "count": 1
     }
   ],
@@ -80,6 +212,54 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/desogestrel/": [
+    {
+      "url": "/news/desogestrel/",
+      "title": "Nyheder om Desogestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/diazepam/": [
+    {
+      "url": "/news/diazepam/",
+      "title": "Nyheder om Diazepam",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/droperidol/": [
+    {
+      "url": "/news/droperidol/",
+      "title": "Nyheder om Droperidol",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/famciclovir/": [
+    {
+      "url": "/news/famciclovir/",
+      "title": "Nyheder om Famciclovir",
+      "count": 1
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Nyheder om long covid (sequela of covid-19)",
       "count": 1
     }
   ],
@@ -116,6 +296,18 @@
     {
       "url": "/news/urinary-bladder-neoplasm/",
       "title": "Nyheder om blæresvulst (urinary bladder neoplasm)",
+      "count": 1
+    }
+  ],
+  "/drugs/fulvestrant/": [
+    {
+      "url": "/news/fulvestrant/",
+      "title": "Nyheder om Fulvestrant",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
       "count": 1
     }
   ],
@@ -171,24 +363,36 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheder om Imipenem",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 2
+      "count": 5
+    }
+  ],
+  "/drugs/imipramine/": [
+    {
+      "url": "/news/imipramine/",
+      "title": "Nyheder om Imipramine",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
     }
   ],
   "/drugs/iohexol/": [
     {
       "url": "/news/iohexol/",
       "title": "Nyheder om Iohexol",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/isocarboxazid/": [
@@ -200,6 +404,30 @@
     {
       "url": "/news/post-traumatic-stress-disorder/",
       "title": "Nyheder om PTSD (post-traumatic stress disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/ketoconazole/": [
+    {
+      "url": "/news/ketoconazole/",
+      "title": "Nyheder om Ketoconazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/levonorgestrel/": [
+    {
+      "url": "/news/levonorgestrel/",
+      "title": "Nyheder om Levonorgestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
       "count": 1
     }
   ],
@@ -215,16 +443,88 @@
       "count": 1
     }
   ],
+  "/drugs/maraviroc/": [
+    {
+      "url": "/news/maraviroc/",
+      "title": "Nyheder om Maraviroc",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/mebendazole/": [
+    {
+      "url": "/news/mebendazole/",
+      "title": "Nyheder om Mebendazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/methionine/": [
+    {
+      "url": "/news/methionine/",
+      "title": "Nyheder om Methionine",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/miconazole/": [
+    {
+      "url": "/news/miconazole/",
+      "title": "Nyheder om Miconazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/midazolam/": [
     {
       "url": "/news/midazolam/",
       "title": "Nyheder om Midazolam",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
-      "count": 4
+      "count": 7
+    }
+  ],
+  "/drugs/midodrine/": [
+    {
+      "url": "/news/midodrine/",
+      "title": "Nyheder om Midodrine",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/nortriptyline/": [
+    {
+      "url": "/news/nortriptyline/",
+      "title": "Nyheder om Nortriptyline",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
     }
   ],
   "/drugs/pegfilgrastim/": [
@@ -251,16 +551,131 @@
       "count": 1
     }
   ],
+  "/drugs/pembrolizumab/": [
+    {
+      "url": "/news/pembrolizumab/",
+      "title": "Nyheder om Pembrolizumab",
+      "count": 1
+    }
+  ],
+  "/drugs/pimozide/": [
+    {
+      "url": "/news/pimozide/",
+      "title": "Nyheder om Pimozide",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
   "/drugs/pioglitazone/": [
     {
       "url": "/news/pioglitazone/",
       "title": "Nyheder om Pioglitazone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheder om diabetes (diabetes mellitus)",
-      "count": 2
+      "count": 3
+    }
+  ],
+  "/drugs/pitolisant/": [
+    {
+      "url": "/news/pitolisant/",
+      "title": "Nyheder om Pitolisant",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/pramipexole/": [
+    {
+      "url": "/news/pramipexole/",
+      "title": "Nyheder om Pramipexole",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/procyclidine/": [
+    {
+      "url": "/news/procyclidine/",
+      "title": "Nyheder om Procyclidine",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/rifampicin/": [
+    {
+      "url": "/news/rifampicin/",
+      "title": "Nyheder om Rifampicin",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/risdiplam/": [
+    {
+      "url": "/news/risdiplam/",
+      "title": "Nyheder om Risdiplam",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/ropinirole/": [
+    {
+      "url": "/news/ropinirole/",
+      "title": "Nyheder om Ropinirole",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/rotigotine/": [
+    {
+      "url": "/news/rotigotine/",
+      "title": "Nyheder om Rotigotine",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/solriamfetol/": [
+    {
+      "url": "/news/solriamfetol/",
+      "title": "Nyheder om Solriamfetol",
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 6
     }
   ],
   "/drugs/sotatercept/": [
@@ -287,16 +702,28 @@
       "count": 1
     }
   ],
+  "/drugs/trifarotene/": [
+    {
+      "url": "/news/trifarotene/",
+      "title": "Nyheder om Trifarotene",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/vancomycin/": [
     {
       "url": "/news/vancomycin/",
       "title": "Nyheder om Vancomycin",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 2
+      "count": 5
     }
   ]
 }

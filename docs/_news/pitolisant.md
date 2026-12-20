@@ -1,16 +1,144 @@
 ---
-layout: id_redirect
-permalink: /news/pitolisant/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheder om Pitolisant"
+parent: Sundhedsnyheder
 nav_exclude: true
+description: "Sundhedsnyheder om Pitolisant. 3 forudsagte indikationer."
+permalink: /news/pitolisant/
+last_modified_at: 2026-12-20
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/pitolisant/">
-<meta http-equiv="refresh" content="0; url=/drugs/pitolisant/">
-<script>location="/drugs/pitolisant/"</script>
-<a href="/drugs/pitolisant/">/drugs/pitolisant/</a>
-</html>
+
+# Nyheder om Pitolisant
+
+[← Tilbage til nyhedsoversigten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheder er der om Pitolisant?">
+<strong>Pitolisant</strong> har i øjeblikket <strong>6 nyhedsartikler</strong> og 3 forudsagte indikationer.
+</p>
+
+<div class="key-takeaway">
+Denne side kombinerer de AI-forudsagte indikationer for Pitolisant med de seneste sundhedsnyheder. Indikationer markeret med orange har været omtalt i nyhederne for nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Lægemiddeloplysninger</strong>
+<ul>
+<li><strong>Evidensniveau</strong>: L5</li>
+<li><strong>Forudsagte indikationer (3)</strong>:<ul>
+<li>Insomni (insomnia (disease))</li>
+<li>opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)</li>
+<li>faciodigitogenitalt syndrom (faciodigitogenital syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/pitolisant/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
+</div>
+
+## Relaterede nyheder (6)
+
+### [Scoringsglede blir til støtte for ADHD Norge / Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
+
+---
+
+### [Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [Bypatrioten](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5)
+
+---
+
+### [Jannes ADHD-jul: Fem grep mot kaoset](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [VG](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5)
+
+---
+
+### [Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [NTB Kommunikasjon](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5)
+
+---
+
+### [Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5)
+
+---
+
+### [Medisinering for ADHD](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ya1otMjNxU04zZVVGampqeExRcGJjdmtHaEFfYXUzV05wRXdTaU5ZVzN1NjRVeGFvUFk0bFJ6dGN6ZUtjejgzZlByXzlSV2NaUHhCNWl0QW41Nl9XRUI0N0lBcDRTRjFTUkhKb2p4UGdwTlU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [altaposten.no](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ya1otMjNxU04zZVVGampqeExRcGJjdmtHaEFfYXUzV05wRXdTaU5ZVzN1NjRVeGFvUFk0bFJ6dGN6ZUtjejgzZlByXzlSV2NaUHhCNWl0QW41Nl9XRUI0N0lBcDRTRjFTUkhKb2p4UGdwTlU?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhederne på denne side indsamles automatisk og er kun til forskningsbrug; de udgør ikke medicinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

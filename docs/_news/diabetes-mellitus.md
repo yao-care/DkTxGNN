@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om diabetes (diabetes mellitus)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om diabetes (diabetes mellitus). 2 artikler, 6 relaterede lægemidler."
+description: "Sundhedsnyheder om diabetes (diabetes mellitus). 3 artikler, 6 relaterede lægemidler."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-19
 ---
 
 # Nyheder om diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 6 relaterede lægemidler.
+<strong>diabetes (diabetes mellitus)</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 6 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne side samler de seneste sundhedsnyheder om “diabetes” og viser særskil
 </ul>
 </div>
 
-## Relaterede nyheder (2)
+## Relaterede nyheder (3)
+
+### [Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5)
+
+2026-12-18
+
+Kilde: [Universitetet i Oslo](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5)
+
+---
 
 ### [Farlige komplikasjoner kan føre til at personer med diabetes mister synet.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmp0NFdYRVhOWTZTTlRudmtVMi1qNHB5blBUeFo1MFFVZE52eU9jQi1rdlRTZG0xOXoxOEpVeTFJak82UWtnU3AtNVQwWTNMdFVnSGxNR3hHLVRfOGgyUVlzRkI3UE84RnBxUTQyeWV3TUN6dm5hMVktdmgtWjkxZ21rWGEtaHZLeURlenUxbFVOT2tLcVd5eHF2ZFk?oc=5)
 

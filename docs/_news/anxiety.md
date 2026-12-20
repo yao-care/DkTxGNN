@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om angst (anxiety)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om angst (anxiety). 4 artikler, 2 relaterede lægemidler."
+description: "Sundhedsnyheder om angst (anxiety). 7 artikler, 2 relaterede lægemidler."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Nyheder om angst (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om angst (anxiety)?">
-<strong>angst (anxiety)</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 2 relaterede lægemidler.
+<strong>angst (anxiety)</strong> har i øjeblikket <strong>7 nyhedsartikler</strong> og 2 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ Denne side samler de seneste sundhedsnyheder om “angst” og viser særskilt d
 </ul>
 </div>
 
-## Relaterede nyheder (4)
+## Relaterede nyheder (7)
+
+### [Angst, hjertebank – hva kan dette være?](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WV0QybVhzd2ViTGltYjNxbTNDZWZUcWcxVElxY19IaE5WaW1pNXU0SUEwakRjSGFnN2prWFV1LXVOdVptWG9uTHYwckZLdjNRaHpCNjhMVlNHUHoybURCUlRhbHZSNF9y?oc=5)
+
+2026-12-17
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WV0QybVhzd2ViTGltYjNxbTNDZWZUcWcxVElxY19IaE5WaW1pNXU0SUEwakRjSGFnN2prWFV1LXVOdVptWG9uTHYwckZLdjNRaHpCNjhMVlNHUHoybURCUlRhbHZSNF9y?oc=5)
+
+---
+
+### [– Skriv, skriv, skriv. Ta konflikter. Og ikke minst: Lær deg å leve med angst.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVJxVXhnaE0tUVZuSmFrV2JRRkZmSnB6NjFwc1paSXM2eVR0dTV3VW4xQURTRGRscmQ0UFJxcFZWUjdKYnE1WWVzM2ZKejNrTEFkb0ZDWHNFeTdORlBEQVVwQjF5MW9WUm5TbTJLMUF0V0Fxd2k4T1BrdTllSXdCX1U5alRhRV9EUU14cDlvb1FVTWg1VnhtS3NiNGFsWXRBd3oxTTdJWDl5RWo5Nm03UGlaLUo5Zw?oc=5)
+
+2026-12-17
+
+Kilde: [Ballade.no](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVJxVXhnaE0tUVZuSmFrV2JRRkZmSnB6NjFwc1paSXM2eVR0dTV3VW4xQURTRGRscmQ0UFJxcFZWUjdKYnE1WWVzM2ZKejNrTEFkb0ZDWHNFeTdORlBEQVVwQjF5MW9WUm5TbTJLMUF0V0Fxd2k4T1BrdTllSXdCX1U5alRhRV9EUU14cDlvb1FVTWg1VnhtS3NiNGFsWXRBd3oxTTdJWDl5RWo5Nm03UGlaLUo5Zw?oc=5)
+
+---
+
+### [(+) Barn som spiser mye ultraprosessert, har mer angst og atferdsproblemer](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGY5bzExbDllc0xqV056T0pCQWlrdm9MZkF0dWl1TXF3eDRaSFY5cEZNVzY3OWNNQ0ZQYUZhaVY3Wm52SVA3a1pERTg1MzJwcmlUcUNONk5KaFJSWGxLWlpkdXBqQzI3VllONHBLbnA1Uld1QXpsd19mZ2Vlc0RTbWFtWDk4MXpXRlRBbGpuLXhyTnRHREtiekV2VE9RSjAtUUZXR2w4LVVtNHoweE9vZw?oc=5)
+
+2026-12-17
+
+Kilde: [Psykologisk.no](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGY5bzExbDllc0xqV056T0pCQWlrdm9MZkF0dWl1TXF3eDRaSFY5cEZNVzY3OWNNQ0ZQYUZhaVY3Wm52SVA3a1pERTg1MzJwcmlUcUNONk5KaFJSWGxLWlpkdXBqQzI3VllONHBLbnA1Uld1QXpsd19mZ2Vlc0RTbWFtWDk4MXpXRlRBbGpuLXhyTnRHREtiekV2VE9RSjAtUUZXR2w4LVVtNHoweE9vZw?oc=5)
+
+---
 
 ### [Å bruke idrett som «medisin for sjelen» hjelper elever med å redusere angst.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkpsQ2lTYjQtRHpGQUl3Z3VqaUdGQWJBb1RlRnhRSkZkazVsQUN3LXZXYk5sdHVtS2V6QTFHVnU2cE02UkVlOGlqOVk5THJjaGFwRDJnUTNFdTNOWDVOa3J5bzlXREN0SENRYTRMcHVicGM1WWVRZUFQWVBqTHpaZkxHSTBLMTJoZXRNZG9JWFNSMDZ2QlVuMU5n?oc=5)
 

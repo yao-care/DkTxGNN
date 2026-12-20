@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Benzylpenicillin. 7 forudsagte indikationer."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Nyheder om Benzylpenicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> har i øjeblikket <strong>6 nyhedsartikler</strong> og 7 forudsagte indikationer.
+<strong>Benzylpenicillin</strong> har i øjeblikket <strong>8 nyhedsartikler</strong> og 7 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Denne side kombinerer de AI-forudsagte indikationer for Benzylpenicillin med de 
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (6)
+## Relaterede nyheder (8)
+
+### [After O’Clock på Glazart i Paris: kommende afterfester fra desember og fram til nyttår - Sortir à Paris](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnRxM3lSdVZSalZ2dkx1bmxhbm96Ym52THhmU1E4aGR4WFVoa2JkNEgzUUwzcmlOQTVjWEtyS1NFdGF3NVNxRFltZkdhX0k1WnBqTkJIbk9ubWx2aHg1NVNZWG4wb0lUQ05XaUpzdDRzdWd4eVMwQWIwSkJfWk1PWEJ0ZVEyM0tFMm8tWDBEd014RURUQWY1ZlZOOWZlRkxCVFQ0TW8xcjdvZXZIUnZ5MW0wdlpYUDVCYkpkUG8zc25UdmxyYlljOEV4Uzc3Sy11UTdjUjNSSlhNZ0x3dkdNejg2QnFuZng4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">after</span>
+
+<span class="news-basis">Sammenhæng: “after” → forudsagt indikation “Aftøs stomatitis (canker sore)” (L5)</span>
+
+Kilde: [Sortir à Paris](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnRxM3lSdVZSalZ2dkx1bmxhbm96Ym52THhmU1E4aGR4WFVoa2JkNEgzUUwzcmlOQTVjWEtyS1NFdGF3NVNxRFltZkdhX0k1WnBqTkJIbk9ubWx2aHg1NVNZWG4wb0lUQ05XaUpzdDRzdWd4eVMwQWIwSkJfWk1PWEJ0ZVEyM0tFMm8tWDBEd014RURUQWY1ZlZOOWZlRkxCVFQ0TW8xcjdvZXZIUnZ5MW0wdlpYUDVCYkpkUG8zc25UdmxyYlljOEV4Uzc3Sy11UTdjUjNSSlhNZ0x3dkdNejg2QnFuZng4?oc=5)
+
+---
+
+### [AutoStore Holdings Ltd.: Cancellation of treasury shares after completion of Share Buy-back Program](https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5)
+
+2026-12-16 <span class="news-indication-tag">after</span>
+
+<span class="news-basis">Sammenhæng: “after” → forudsagt indikation “Aftøs stomatitis (canker sore)” (L5)</span>
+
+Kilde: [Finansavisen](https://news.google.com/rss/articles/CBMilwJBVV95cUxPYjBjbk0xRkhZa1U1bGpFT3hEWkktQlpRTEhvUkVpTWkxYmFIdFlDMFpjZU0wcHdzZTlvSHdMYW14eUx1ZDdCYTdnOGd5bnVnaEp1aUdrYjZJbnItWk1xb2QxRTFLUnZHQWpLX1VjN0QwQV8zRTlTandxMC12UXdpWUpzV2J0Tk1OcFgwd0s1aTZ6NlBOVktWYUpOeGVFdGxIaklTS1BkTmpnM0pYd0ZoUW55NTFBMS1PNUFLUFg5QktHTGRTQ1lMLTlXaDRKTVlHeUdMdkFEY0JVeVcxX0pEMlN4NFNjYlRHOU44UHZPT2VwZHRWUTdCUVhORjV6aHdfenl2S1NGbG5VaGprQjV5bXEza1BfX0k?oc=5)
+
+---
 
 ### [Kommer den berømte thailandske konditorkjeden After You til Ho Chi Minh-byen snart?](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUVZHeHA0aVEyLXJYM0VDQ0IxU2FhSF9FRmFIZDVDd3dfLVB4UHQ1b0xPNjB2QjZnZ1UwbFkyZFlscVZDaTlMVUdJaWhON0ZrUjhFbXJjdi1RTFktYnZKbWlIcndyX0hjclN4dWJZZFYwYlU4U3ZEX1huVkVSMzl6cUJRTkU5ZUx3eEZaVm9rc3VHVHZZNFpn?oc=5)
 
