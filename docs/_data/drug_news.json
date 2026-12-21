@@ -39,12 +39,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Nyheder om Amikacin",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/amsacrine/": [
@@ -142,12 +142,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheder om Cilastatin",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/clomipramine/": [
@@ -375,12 +375,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheder om Imipenem",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/imipramine/": [
@@ -730,12 +730,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Nyheder om Vancomycin",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/volanesorsen/": [

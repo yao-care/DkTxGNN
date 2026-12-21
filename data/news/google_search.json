@@ -1,356 +1,200 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-21T16:18:36.348496+00:00",
-  "count": 22,
+  "fetched_at": "2026-12-21T23:14:31.546334+00:00",
+  "count": 10,
   "queries": [
-    "X-bundet iktyose",
-    "abdominal graviditet",
-    "abstinensdelirium",
-    "acne keloidalis",
-    "acne vulgaris",
-    "adenosarkom",
-    "adenosindeaminase-mangel",
-    "afhængig personlighedsforstyrrelse",
-    "afhængighed",
-    "after",
-    "aggressiv systemisk mastocytose",
-    "aklorhydri",
-    "akne",
-    "aksial spondylometafyseal dysplasi",
-    "akut cor pulmonale",
-    "akut monocytleukæmi",
-    "akut myeloid leukæmi",
-    "akut uratnefropati",
-    "alderdomsvorter",
-    "aldersbetinget grå stær",
-    "allergisk astma",
-    "allergisk chok",
-    "allergisk nældefeber",
-    "allergisk urticaria",
-    "allergisk øjenbetændelse",
-    "almindelig forkølelse",
-    "amyotrofisk lateral sklerose",
-    "amøbedysenteri",
-    "amøbedysenteri infektion",
-    "anafylaktisk chok",
-    "analatresi",
-    "analpolyp",
-    "aneurisme i hjernen",
-    "angiodysplasi",
-    "angiolipom",
-    "angioødem",
-    "angst",
-    "angstfobi",
-    "angsttilstand",
-    "ankyloserende spondylitis",
-    "ansigtsneuralgi",
-    "anstrengelsesudløst anafylaksi",
-    "antisyntetasesyndrom",
-    "anxiety disorder",
-    "apopleksi",
-    "aregenerativ anæmi",
-    "arthritis",
-    "artrose",
-    "arvelig bryst- og æggestokkræft",
-    "arvelig hårtab",
-    "arvelig tendens til blodpropper",
-    "arvelig trombofili",
-    "arveligt angioødem",
-    "arytmogen højre ventrikel kardiomyopati",
-    "arytmogen kardiomyopati",
-    "astrovirus",
-    "atlethjerte",
-    "atopisk konjunktivitis",
-    "atrofisk vaginitis",
-    "attakvis multipel sklerose"
+    "pleuraempyem",
+    "pleuralt mesoteliom",
+    "pneumocystis lungebetændelse",
+    "pneumokoklungebetændelse",
+    "podagra",
+    "polyartikulær børnegigt",
+    "polyklonalt hyperviskositetssyndrom",
+    "polyp i livmoderen",
+    "postcovid",
+    "postmenopausal osteoporose",
+    "posttraumatisk belastningsreaktion",
+    "posttraumatisk stresslidelse",
+    "priapisme",
+    "primær arvelig glaukom",
+    "primær frigivelsesforstyrrelse i blodplader",
+    "primær hyperoxaluri",
+    "primær ovarieinsufficiens",
+    "primær skleroserende kolangitis",
+    "primært kutant B-celle-lymfom",
+    "progesteronreceptor-negativ brystkræft",
+    "progesteronreceptor-positiv brystkræft",
+    "proktitis",
+    "prostataforstørrelse",
+    "protesestomatitis",
+    "protrombinmangel",
+    "præeklampsi",
+    "pseudoachondroplasi",
+    "pseudoallergi",
+    "pseudocroup",
+    "psoriasisgigt",
+    "pulsåreudvidelse i hjernen",
+    "pyruvatkinasemangel",
+    "rastløse ben",
+    "regnbuehindebetændelse",
+    "renal hypodysplasi",
+    "renal osteodystrofi",
+    "respirationsinsufficiens",
+    "respirationssvigt",
+    "restless legs",
+    "reumatoid artritis",
+    "reumatoid vaskulitis",
+    "rhesus-immunisering",
+    "rhesusuforlighed",
+    "ringorm",
+    "rygmarvsbetændelse",
+    "rygmarvskræft",
+    "salmonella",
+    "salmonellainfektion",
+    "salmonellose",
+    "schwannom",
+    "seboroisk dermatitis",
+    "seborrhoisk dermatitis",
+    "seborrhoisk eksem",
+    "seborrhoisk keratose",
+    "seglcelleanæmi",
+    "seglcellesygdom",
+    "sekretorisk otitis media",
+    "senfølger efter covid-19",
+    "septikæmisk pest",
+    "septisk artritis"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "75c6784cff57",
-      "title": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag? - NHI.no",
-      "published": "2026-12-21T06:39:07+00:00",
-      "summary": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag?&nbsp;&nbsp;NHI.no",
+      "id": "3b560186c52a",
+      "title": "Lene-Marie (34) fikk fem hjernerystelser på jobb. På det sykeste kjente hun ikke igjen sine egne venner - Namdalsavisa",
+      "published": "2026-12-21T03:00:00+00:00",
+      "summary": "Lene-Marie (34) fikk fem hjernerystelser på jobb. På det sykeste kjente hun ikke igjen sine egne venner&nbsp;&nbsp;Namdalsavisa",
       "sources": [
         {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXRKNG5ReGIyUk95Qk05LTFnM1BHaC11Rkp6WTZ6U1JuT2xpM2w5WVBfVDdWallFWTAyaG9zS0FrSVZadlYweUhYdGNLNnBZZmlkSHF3VjFBSXcwYVZJWExPNV8zSExYbXE0cVk4WUFyTy1IdFI5NU5CdTBNRFJpdjFaOXlneTQ1d2locVVZYzJqOUxadnI0TzZjQTgzejBqMW51WlQ2dmFreGx3?oc=5"
+          "name": "Namdalsavisa",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0hvSWVTQ0VXNnZqSU1SMjlyZHdDUEpQTkdhMkdEbG1CUHIxSENhU2tIemRqZ0V0WFllekFyRGx1Tk9LZ1FfM2NzalpudWFoSVVodUpNaHdpMXVCM1RIYkRldkJQeDl1OVFkMUpaWWNGYTF3eUI2WFdpSlkyb1hUSzVvanpKVm5NZzB0UWR6enA4WGg3SzQ0MnJmdEhUc0dRQ3pROTVPSXlBRDUxc2t4Skl4MWtPUE1ZTFNUWXJwOTBKNFBLRFoydUFRajlWSGViajBlNlVpQ1RZWDg?oc=5"
         }
       ],
-      "query": "after"
+      "query": "posttraumatisk stresslidelse"
     },
     {
-      "id": "3ad948925ed3",
-      "title": "Hunter Group ASA - Grant of share options to primary insiders - Finansavisen",
-      "published": "2026-12-20T22:28:44+00:00",
-      "summary": "Hunter Group ASA - Grant of share options to primary insiders&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTDM0VkdkYjdHWlNoTE9naFF2SFFvSXFRV1A3NDRWLVk2dmVCM1JrM2ZsMEFjR2FvYlJXT0FRTHRSdVlvRFY5OWUwWlRwakJtS2hJT25UVktpclQtYUgtQW5odU5KSm84bG0tWm9KNjZ0d085c05jU3RWci1DYVFkWkkxdFM4X01NbmpJQXV3c21vUlBSMVZHWmdQRnhraTRLZnVwcmR5UTJGUG9SZFdScXpMZi1lTHE0TEdTUnpycEVzWUw4bTY5WDZIOGRqX0xnMnc3YU5iX1puZHE2YmQzN3lVRQ?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "98bd82a01db8",
-      "title": "Haltet ut av Emirates - United - forsiden",
-      "published": "2026-12-20T21:39:50+00:00",
-      "summary": "Haltet ut av Emirates&nbsp;&nbsp;United - forsiden",
-      "sources": [
-        {
-          "name": "United - forsiden",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZUVF0UXJ2T0NsbnViRmNLb3hMTTJORFhKeW9BdjBvOXFBcmpZY1BzdG1ya1hLTDJSMlN1NE55c28tZHRSaVpfS2Nad0lzNk1OMTQzZnQ3OEQ5eHZtQkI3bTZYSEIzZXpCd2Nz?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "905207f537ef",
-      "title": "Vance møtt med buing: – Kom deg opp på scenen, mann - inyheter.no",
-      "published": "2026-12-20T07:50:48+00:00",
-      "summary": "Vance møtt med buing: – Kom deg opp på scenen, mann&nbsp;&nbsp;inyheter.no",
+      "id": "0f001678fce6",
+      "title": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent - inyheter.no",
+      "published": "2026-12-20T19:36:41+00:00",
+      "summary": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
           "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTBWSEhVa0ZRWEJJU3JsT2FxV2xpMXFWdFpRcE92d1h1R1hHMk10dWkyQ1lKckh6c2ZfdnRfRkVESDZEZW5qWGc2T3plb3lIbW16VGpRTzFYSEpwdkY0VDFPQl83WmlwYTYxOXViLW9mMUJwRGxkMjlTTWdkTF9CazlqRnVtZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5"
         }
       ],
-      "query": "after"
+      "query": "posttraumatisk stresslidelse"
     },
     {
-      "id": "4c35afb3f342",
-      "title": "Forklaring av scenen etter rulleteksten i Avengers: Doomsday: En rollefigur dukker overraskende opp igjen. - Vietnam.vn",
-      "published": "2026-12-20T04:52:44+00:00",
-      "summary": "Forklaring av scenen etter rulleteksten i Avengers: Doomsday: En rollefigur dukker overraskende opp igjen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "85163f49558f",
+      "title": "Trine tapte kampen om erstatning. Nå vil Høyre endre loven - Stavanger Aftenblad",
+      "published": "2026-12-20T16:58:47+00:00",
+      "summary": "Trine tapte kampen om erstatning. Nå vil Høyre endre loven&nbsp;&nbsp;Stavanger Aftenblad",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlY3dm9nazJfOF9tOFZZVFdHcmpYLXNXRURUM3RSeEs5M1ZDUTZIdjJBM1R5bWRlQ1J6cHV4RzdBZGR6aWFTdW5lQjVVYkpfaHNJN0o1NXFZazFCanhOZGp1eEVZRkhqeVhOYUFWOHBKRjM1R2ZmMzZubm9lMGpBSmREQVVHbUh3dGR5Y3QtMDEzVEJpZzlpcGJqUGdsdlQzTEhV?oc=5"
+          "name": "Stavanger Aftenblad",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWFrZjhlQkxmVzh1UjFYcnlZdy1ZMFZxTU9ETlpIbDZheW1hSkpKZl82b1MxTGZMa2VYOVNIbFc5LUtoMThQU19QanU5X3Q3ZnhJU3dmVDZoUFJkZG9FT3h6cy1kVkRGU1dPX1RTNFJzYm9QdEtKR2s1endRTDRYM092UDJ1NmhMeU5LRHR0R1lINTdBckh4Sk1WamdTcUNVYURnbw?oc=5"
         }
       ],
-      "query": "after"
+      "query": "posttraumatisk stresslidelse"
     },
     {
-      "id": "22250d0ba40b",
-      "title": "Gakpo-dobbel sikret seier: – Sensasjonelt! - TV 2",
-      "published": "2026-12-19T19:24:04+00:00",
-      "summary": "Gakpo-dobbel sikret seier: – Sensasjonelt!&nbsp;&nbsp;TV 2",
+      "id": "60ba55b75e18",
+      "title": "Hårcelleleukemi - NHI.no",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Hårcelleleukemi&nbsp;&nbsp;NHI.no",
       "sources": [
         {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UQmM1cjhnX3lFSnVkNVhGVEliQnJ2OV9sei0wY3Q0RVR4SEJVcjVFM2lKbVJ1blhSTmFuSGdpVE1MMGpFTFN2VWUzVVpvNWN2cWgwNnRNRmVlLTVxUWc4N3YtYVRkTHlhbXJSOE96SmpZNDBka292Qy1RUDRuZw?oc=5"
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kbWRVaWtyUjJCRVpzeXM2alB2ZmxQMUsyT3MzWElPbVFiM2hBQV85MW1lU29BZ0Z2NU1pcjZwX3h5ZWlZd2ROaFNCa292SHdtYi1raEFQU1B3SS1GV29CelpLSklUWUdIR1ZHQm9B?oc=5"
         }
       ],
-      "query": "after"
+      "query": "ringorm"
     },
     {
-      "id": "95ec9b467248",
-      "title": "– Verste jeg har sett - TV 2",
-      "published": "2026-12-19T16:59:14+00:00",
-      "summary": "– Verste jeg har sett&nbsp;&nbsp;TV 2",
+      "id": "4e3deb3ed17d",
+      "title": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis",
+      "published": "2026-12-18T15:55:32+00:00",
+      "summary": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn&nbsp;&nbsp;Moss Avis",
       "sources": [
         {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xMWZEa015Qkd5OHBta1BCSllHQzIyd3VObDdubUl6VGxfUExjRUJUNEszN0szaVV6Q0pLNUdURjVVS0FMbFNKOTFnV1p4aUpNdkl4YVJDdGNUOWswRFNFVFlUUnY?oc=5"
+          "name": "Moss Avis",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5"
         }
       ],
-      "query": "after"
+      "query": "salmonella"
     },
     {
-      "id": "584d5b6bf315",
-      "title": "Gigatabbe da Haaland ble matchvinner: – Verste jeg har sett - TV 2",
-      "published": "2026-12-19T16:59:14+00:00",
-      "summary": "Gigatabbe da Haaland ble matchvinner: – Verste jeg har sett&nbsp;&nbsp;TV 2",
+      "id": "8ebf25ba6a70",
+      "title": "Funn av salmonella i kebab: Nå reagerer Mattilsynet - Dagens.no",
+      "published": "2026-12-18T15:29:22+00:00",
+      "summary": "Funn av salmonella i kebab: Nå reagerer Mattilsynet&nbsp;&nbsp;Dagens.no",
       "sources": [
         {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXNmb2k0TnpEWE0xUjNZUkJmeW4zQmFsWmwtT19kUGhldFlxLThaU0NON2d3eHNlNS1mWUY5LVhCcUoxdzRhZ2puS0ZYeEVNdWN2aW9FQ2NJTHhaeDlMVjRtUkRGZlQ3c1ViRVhWNEhmSUZwQ0dtR0hTLVE5YTE2TV9DaUY2S3pJZnNCdXY0Q01sSUJMdmc?oc=5"
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5"
         }
       ],
-      "query": "after"
+      "query": "salmonella"
     },
     {
-      "id": "64cc0a3a1880",
-      "title": "Annonsørinnhold: Bøkene som forteller de beste VM-historiene - Aftenposten",
-      "published": "2026-12-18T21:02:15+00:00",
-      "summary": "Annonsørinnhold: Bøkene som forteller de beste VM-historiene&nbsp;&nbsp;Aftenposten",
+      "id": "c50c83561297",
+      "title": "Måtte avlive 38.000 kyllinger på grunn av salmonella - Nationen",
+      "published": "2026-12-18T03:30:00+00:00",
+      "summary": "Måtte avlive 38.000 kyllinger på grunn av salmonella&nbsp;&nbsp;Nationen",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUGNGMHJkMS1XNDlwUnZLXzNXZXQ0UU14dmJJT0lCU29TUmdjckxVTUEtV21LeUszd1k1b2tkWFoyaUlRUXhTR1Z3dWJKY3didnYzR1hIblRXaC02bGhIcDZXM3pWU2tHRWFvZFUxNk1JdEJjMEZPRjNhNzVZb1ZPcQ?oc=5"
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5"
         }
       ],
-      "query": "after"
+      "query": "salmonella"
     },
     {
-      "id": "586f0b8d8eab",
-      "title": "Annonsørinnhold: Åtte britiske krimserier du bør se i høst | BritBox - Aftenposten",
-      "published": "2026-12-18T10:25:12+00:00",
-      "summary": "Annonsørinnhold: Åtte britiske krimserier du bør se i høst | BritBox&nbsp;&nbsp;Aftenposten",
+      "id": "3a2681e9e735",
+      "title": "Måtte destruere over 5,5 tonn kebabkjøtt etter salmonellafunn - VG",
+      "published": "2026-12-18T00:25:07+00:00",
+      "summary": "Måtte destruere over 5,5 tonn kebabkjøtt etter salmonellafunn&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeklZVnpqb0JndHozOXlUTl9JSVZLYnJRYTlVejFLbV9DZ2w0bTFXYjdHOXJfS0hBNnVfblZZNFRaV2ROTGFpeXJ1bmN0cGlPVUNyUTFBNUdSc2NrMzYySzhmdkpoZkdxdWs3THBkSC1YVHpVYlMzMEZTOWR1LXZ4OTQyNElMRGtxRF9Id2tMYS1XUQ?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1FVSWJJTHF1cWlMZ29vdVBBWVp0elVybm8zdmV5djc5T1k1WXFxRXh2bE8zVWdDVG1oTlJ1MHBBSm1uYThNdTREbG90Y1R0RW1mV2I4MHFMZENvMXNaaGNXOXNtNFk2U09CSE9BYXBLVVZITi1fY2paUWVYWEtURWp2SXJGMnJrQWxQbndadzh5dTd6NVhqaEVSaURvUzA?oc=5"
         }
       ],
-      "query": "after"
+      "query": "salmonella"
     },
     {
-      "id": "1e6261e98adf",
-      "title": "Levde et brutalt dobbeltliv: – Jeg blir aldri den samme igjen - TV 2",
-      "published": "2026-12-21T15:01:19+00:00",
-      "summary": "Levde et brutalt dobbeltliv: – Jeg blir aldri den samme igjen&nbsp;&nbsp;TV 2",
+      "id": "67a243c8aaa7",
+      "title": "Måtte kaste 5,5 tonn kebabkjøtt etter salmonella-funn - Nationen",
+      "published": "2026-12-17T10:05:11+00:00",
+      "summary": "Måtte kaste 5,5 tonn kebabkjøtt etter salmonella-funn&nbsp;&nbsp;Nationen",
       "sources": [
         {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlJSYWdqd2xxSUh3MFJfdWVkMTlNQXZYTl9IaXpMaWVaUjBTN0lJTm5taFhaSmxaNXBpV080WE83UW4yM2lvTExYbC1wZ0lnU2lEUkhDMVVEclk5UXJRMFhRVUh4cHpNX2xkeE4xbjRKRGxpdmJxWE55dEI3dnQtOEhTNTlEVW01Ti1ZM3lnbDNCOG1hejJ6YkpfNA?oc=5"
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWt0c0M4c1lic29XVUNVNzNMZVZ4Z3lOVGJfdEV0S3N0U1RBUnZFa1o5ekNwUDVZUEQxMld5QUZjcTZGeDd6Wm1VRXlzMkpQNlRvdmc0WXBZeXVidzFTTkZIdENSSU9hNzkyY00xVGkyX01YbDhmZklCRzFUOWg3QVdaME0wZVAwLXJwcE5ENF9LZGRSOTdB?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "salmonella"
     },
     {
-      "id": "810fc1d705cb",
-      "title": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn - Psykologisk.no",
-      "published": "2026-12-21T05:00:00+00:00",
-      "summary": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn&nbsp;&nbsp;Psykologisk.no",
+      "id": "9600ac58143b",
+      "title": "University of Florida tester KI for å gjøre terapeutisk mat tryggere - Unite.AI",
+      "published": "2026-12-16T23:16:37+00:00",
+      "summary": "University of Florida tester KI for å gjøre terapeutisk mat tryggere&nbsp;&nbsp;Unite.AI",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5"
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ka2VfeWYyeGlsVFA3TWVreklPMGdYVDRWcWw4Z3V2MmMweUswX3U2N0N3SFRVWWNWZ0pPVUFnLXdMajhiSDJrWDFwekZnc01QUm9RMzZtd0FXYzFiRDE4YXBqSkJVWjJ3VzFCeUVJSjNpTFVjd05hblJDZXM0UQ?oc=5"
         }
       ],
-      "query": "angst"
-    },
-    {
-      "id": "879b402de336",
-      "title": "(+) Fastleger ber pasienter tenke seg om før de oppgir angst eller depresjon på jobb - Dagens Medisin",
-      "published": "2026-12-21T03:00:00+00:00",
-      "summary": "(+) Fastleger ber pasienter tenke seg om før de oppgir angst eller depresjon på jobb&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQakhYek8xTC1TWlhxbEs1SldrTmtuNVB2WjFIbGFXM01JbS1wYUNyUzlseHZYdVZoQTdqajduYWRPUmlrUTJFbWljSkpxVndZSURucGdGbVYyZ21LeTQteVdScVZmN3A2SzFFQUhRbW1vMlA3NXk0eFJ1Y0Jfbk1uVUR4QndaWEZaMUJnZkVVc1JteEt1cENYVVZlbG0tWFAydVkwZVF2RzFPVFYwUXI4UVhtWlgyOUxZbTNacHJEdUh1SHVHX1lwd0dhcmJYV0JnUzBQeDJycVgtaUt1YXBCRFl3M1ljTnFDaVExYg?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "2a35b3d52272",
-      "title": "Ikke la cyberspace bli et sted for å spre frykt og løgner. - Vietnam.vn",
-      "published": "2026-12-20T09:17:15+00:00",
-      "summary": "Ikke la cyberspace bli et sted for å spre frykt og løgner.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVI1R2lMeWNOYXpyRzlib3NvZ1A3a1BjTVYtSXFUNnJlR3JtTU1xNWtfTUIwaVE5ODdYWHhndGFvTGhVNEVLcTNISE9Yc2lUTVFiY1gyQTVEM2ZDTUg1VXMxem4zQ2pHcHQwQXlXUVd4NE41SlJjeGNubjVrSkxpcEhYUlpqYklGS0h0em9hdllKOWhMUEdFOVNMdURtQQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "40cbdca94b9c",
-      "title": "Varsler mer uro i markedene rundt kunstig intelligens (+) - Dagens Næringsliv | DN",
-      "published": "2026-12-20T09:10:00+00:00",
-      "summary": "Varsler mer uro i markedene rundt kunstig intelligens (+)&nbsp;&nbsp;Dagens Næringsliv | DN",
-      "sources": [
-        {
-          "name": "Dagens Næringsliv | DN",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h3dTY2aE40SlBjV3BodUIxdllWUnlEOFJiVFNYalVLa1BhN2tULV82Tk9mVEl3dUV4TGJZXzNQSnZYUVVsUEZWOWsyMkhXMnd0eGpycF83cXU3ZWVUV1ZXODdMYzJHclozRFRvLXRyckdzeXE2aWgtUTVwLVdjVWw0eUpkbV9EaFhYaGo3dkdkblZIY2ROaFN5TEFObzFtQVVaNERJMHU?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "9b93fb5f72d5",
-      "title": "Kristiansand, Rus | Fra rus og milliongjeld til egen bedrift: – Jeg har helt andre verdier nå - KRS - Avisen Kristiansand",
-      "published": "2026-12-20T07:30:00+00:00",
-      "summary": "Kristiansand, Rus | Fra rus og milliongjeld til egen bedrift: – Jeg har helt andre verdier nå&nbsp;&nbsp;KRS - Avisen Kristiansand",
-      "sources": [
-        {
-          "name": "KRS - Avisen Kristiansand",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMFRrOFBGMEJyaVhhd2VtN0tmWGowaURuVWU2Ym5oZ2N2Z3g5SlU3VzcwaGhsUVhNNTBYdVNlbVhYUld1bHRvc3UxS2FCMk9zcHRWeU83b0VkQy1SX09jcFl0NVV6a2ZRUnZqdEVhUkR6SjdOT1FWa0poUHNLTExWRFNvdWNxLVVTSTgzamJYOHotT242LVB5bmpJVG0tQmE5NkNHbklHdw?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "ef711d4105f0",
-      "title": "For første gang i Norge har forskere kartlagt hvilke plager personer med tinnitus har - Forskning.no",
-      "published": "2026-12-19T23:03:56+00:00",
-      "summary": "For første gang i Norge har forskere kartlagt hvilke plager personer med tinnitus har&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUGdBVlQ1UlgyWjRiRnBEUGtMV2ZmaDZvdUdrQ3BVcld4ZjBSck00b21EdHdlR1FheDYzaTBLQ3RJbjFhOUNTNTI4bVRwTE1oclBqQkUwWVViSmszLVc4LTE3SUJERXFXSFN2b3VHcjZqU3hPdmJkRkhQUVpiQjdaelVRZlJnSTgxRzVWcDFiM0VCak1TZkVZTXdrbHl2bTM4Q1pobXE4MGJRNnc2aVlqVUJYZENIaUszOU9ZeGR1UEhFZzBnS2laQ21tQTAxaWJSZzB5d09RcTdMM2IwdXh3Ml83eUx2M1JIa3VNc3c0dE5KVk5ucnZRajVR?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "fad7c1acacb3",
-      "title": "Kort tid etter åpning har over 500 eidsvollinger fått hjelp. Snittalderen er 40 år: – Folk oppgir å få det bedre - Eidsvoll Ullensaker Blad",
-      "published": "2026-12-18T23:01:00+00:00",
-      "summary": "Kort tid etter åpning har over 500 eidsvollinger fått hjelp. Snittalderen er 40 år: – Folk oppgir å få det bedre&nbsp;&nbsp;Eidsvoll Ullensaker Blad",
-      "sources": [
-        {
-          "name": "Eidsvoll Ullensaker Blad",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeWJ3TUw4dW5mZ0g1akR4MEl6Y1d6dWQwam9qYlMxOHBnWlhNS1luVV9pUFk2elRQdzg3TFVOZnp2TFNOZWdlZGNXQXJSeHVTZXBqTVNiV2hiT21hVFY2Y0hUbWF2bW1ZWjlkeTJ5SmZ0R256QXRjMjNNYl8yTkZBQ0NRUEZqUFIyT1BFZEY0ejVURUMwX2UzT0xqR0JDT2I5a1NhNmhPeDZPMkZia1ktWktTNU4zUHMxUzNfbTlBLVlrSDJrd1RDSTJEdldIU3NSNXRJOFlxSFdnQQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "efdf491a8a82",
-      "title": "Ida skulle bare på en sjekk – endte i ambulanse til Oslo - varden.no",
-      "published": "2026-12-18T18:46:26+00:00",
-      "summary": "Ida skulle bare på en sjekk – endte i ambulanse til Oslo&nbsp;&nbsp;varden.no",
-      "sources": [
-        {
-          "name": "varden.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVHI3bzdkOU9ta25ZN3lFRHhVRXFhcFNva0lsbDliZzNtVnRWQmxrSXFvMDZtcnNKSGVsUWdFWTN5eUc5WU1IR3pobnhEMTkzZzZ1QzlUOFoyN3NOa2U4TlBtdkVFbHRnTjBzTVB0TGhYb29lQWhDLUlJNk5HX1lkV2lpR0RZWDNiZUdLSFhJTkZ0c1d3alBXRTNR?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "3342ceff0ffe",
-      "title": "Jordskred truer hundrevis av mennesker i den fjellrike A Lưới-regionen. - Vietnam.vn",
-      "published": "2026-12-18T17:49:29+00:00",
-      "summary": "Jordskred truer hundrevis av mennesker i den fjellrike A Lưới-regionen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZy1rZWdSY1VxNk1XMFZQZFliNUFyTmNQMHhQbzlObU92RWVINW5FdjR3NjF3Tlo0dE9iMVlWQVhDUWpIdVhVZU93QUsxdmVSQl9ZMm43YlpXLUZxVWdILVJhZmJraU9FdXgyYlhqMm1aNGlPYzJiaFF6Ynh5YkpGWA?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "a30a0ecc845d",
-      "title": "(+) Sykehuset har innført «kloke valg» om bildediagnostikk. Nå forsker de på effekten - Dagens Medisin",
-      "published": "2026-12-21T10:50:19+00:00",
-      "summary": "(+) Sykehuset har innført «kloke valg» om bildediagnostikk. Nå forsker de på effekten&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZEJrQ2ZxTzhmZkgxX0RRT1ZTTmhWQVBFQ3FlWm12WjRyTUd2dVktUXVKcUl0YXNJYVJxQTRKeHplMXlwZVJDQ0J1VTRPWktZeVVoSkVGTy10UHRnZDJ6cHJLcXdKckNaazRmRm9uUExmdGdTNnNCVUtGR0NMZERTUElTMTBvdFA5bWNrMENlNm1GUlBBWkVGUE8xNmZvaGI1dl9oOTE5ZXYzeUNfdUZ3REl0T0U1NkhhLVNtbXpOOTFhal9oUHhIamhCb1A5RzZyS1pDZjM2dFRkVWsxTks2dzFzal9ZRDFySHI4?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "05f1abf9738b",
-      "title": "Ny artroseforskning - ikke gjør dette! - Dagbladet",
-      "published": "2026-12-15T23:48:52+00:00",
-      "summary": "Ny artroseforskning - ikke gjør dette!&nbsp;&nbsp;Dagbladet",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYU0zREliTXBLNVV2SDhjWWNDVzJkLXBLMTE4S2lsdzBpaU41cnU0M21zZVFtcXN2ZzNlTVF2U3R0RVA1R0RCRXFfaU1HVXNZWnN0N1B5aERCdzVVRHI3dXcyYnNGNzhkbmI2LXF1cWRxMVk1ZWdsN2FNNEwtMlU?oc=5"
-        }
-      ],
-      "query": "artrose"
+      "query": "salmonella"
     }
   ]
 }
