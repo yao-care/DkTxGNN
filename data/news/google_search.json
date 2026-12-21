@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-21T16:08:07.179668+00:00",
-  "count": 23,
+  "fetched_at": "2026-12-21T16:18:36.348496+00:00",
+  "count": 22,
   "queries": [
     "X-bundet iktyose",
     "abdominal graviditet",
@@ -64,7 +64,7 @@
     "atrofisk vaginitis",
     "attakvis multipel sklerose"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
       "id": "75c6784cff57",
@@ -335,19 +335,6 @@
         {
           "name": "Dagens Medisin",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZEJrQ2ZxTzhmZkgxX0RRT1ZTTmhWQVBFQ3FlWm12WjRyTUd2dVktUXVKcUl0YXNJYVJxQTRKeHplMXlwZVJDQ0J1VTRPWktZeVVoSkVGTy10UHRnZDJ6cHJLcXdKckNaazRmRm9uUExmdGdTNnNCVUtGR0NMZERTUElTMTBvdFA5bWNrMENlNm1GUlBBWkVGUE8xNmZvaGI1dl9oOTE5ZXYzeUNfdUZ3REl0T0U1NkhhLVNtbXpOOTFhal9oUHhIamhCb1A5RzZyS1pDZjM2dFRkVWsxTks2dzFzal9ZRDFySHI4?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "7ddfbd34fca6",
-      "title": "Samtidig artroskopi av begge knærne for en pasient med hjertet plassert på høyre side. - Vietnam.vn",
-      "published": "2026-12-17T01:41:24+00:00",
-      "summary": "Samtidig artroskopi av begge knærne for en pasient med hjertet plassert på høyre side.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGxRQy1DRllST0owcjNMRUk4Zl9FbTdfN2VqOVpYX0dTNXgxc0hhVEhaLW50bGUzTnNLY0pSYXVMbjZHNXRhaURDcUU3MXg4b1l6NGRyY25NMVg1aUVneVlYRGx5enpUOHl5dVFTS2JvMlo4XzE3c1l0cDhEM2FuZjNvcU81Zzl4WjJqdTktWnRIQkVRczVLSDVCOXpBanpmNmdV?oc=5"
         }
       ],
       "query": "artrose"
