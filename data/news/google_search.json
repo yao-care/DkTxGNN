@@ -1,343 +1,369 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-21T06:26:17.478867+00:00",
-  "count": 21,
+  "fetched_at": "2026-12-21T16:08:07.179668+00:00",
+  "count": 23,
   "queries": [
-    "kutant T-celle-lymfom",
-    "kyssesyge",
-    "kæbecyste",
-    "kønsvorter",
-    "langvarig covid",
-    "lavt antal blodplader",
-    "leverbetændelse type A",
-    "leverbetændelse type B",
-    "leverbetændelse type C",
-    "leverbetændelse type E",
-    "leverikte",
-    "leverinfarkt",
-    "liposarkom",
-    "livmoderpolyp",
-    "long covid",
-    "luftvejsmisdannelse",
-    "lumbal spinalstenose",
-    "lungehindekræft",
-    "lungehypertension",
-    "lungesvigt",
-    "lymfangioleiomyomatose",
-    "lysosomal syre lipase mangel",
-    "madurafod",
-    "malign hypertermi",
-    "malignt glaukom",
-    "malignt melanom",
-    "malignt pleuralt mesoteliom",
-    "mani",
-    "maniodepressiv",
-    "maniodepressivitet",
-    "manisk episode",
-    "mantelcellelymfom",
-    "mastopati",
-    "mavelammelse",
-    "mavesår",
-    "mavesår i tolvfingertarmen",
-    "mavesårssygdom",
-    "medial halscyste",
-    "median arcuate ligament syndrom",
-    "medicininduceret knogleskørhed",
-    "mekoniumaspiration",
-    "meningokokblodforgiftning",
-    "meningokokinfektion",
-    "meningokokker",
-    "meningokoksepsis",
-    "meningokoksygdom",
-    "metakromatisk leukodystrofi",
-    "metastaser",
-    "metastatisk kræft",
-    "migræne",
-    "migræne med hjernestammeaura",
-    "mild præeklampsi",
-    "mild svangerskabsforgiftning",
-    "misbrug",
-    "misbrug af hallucinogener",
-    "mitralklapsygdom",
-    "modermærkekræft",
-    "monocytleukæmi",
-    "monogen fedme",
-    "monoklonal gammopati"
+    "X-bundet iktyose",
+    "abdominal graviditet",
+    "abstinensdelirium",
+    "acne keloidalis",
+    "acne vulgaris",
+    "adenosarkom",
+    "adenosindeaminase-mangel",
+    "afhængig personlighedsforstyrrelse",
+    "afhængighed",
+    "after",
+    "aggressiv systemisk mastocytose",
+    "aklorhydri",
+    "akne",
+    "aksial spondylometafyseal dysplasi",
+    "akut cor pulmonale",
+    "akut monocytleukæmi",
+    "akut myeloid leukæmi",
+    "akut uratnefropati",
+    "alderdomsvorter",
+    "aldersbetinget grå stær",
+    "allergisk astma",
+    "allergisk chok",
+    "allergisk nældefeber",
+    "allergisk urticaria",
+    "allergisk øjenbetændelse",
+    "almindelig forkølelse",
+    "amyotrofisk lateral sklerose",
+    "amøbedysenteri",
+    "amøbedysenteri infektion",
+    "anafylaktisk chok",
+    "analatresi",
+    "analpolyp",
+    "aneurisme i hjernen",
+    "angiodysplasi",
+    "angiolipom",
+    "angioødem",
+    "angst",
+    "angstfobi",
+    "angsttilstand",
+    "ankyloserende spondylitis",
+    "ansigtsneuralgi",
+    "anstrengelsesudløst anafylaksi",
+    "antisyntetasesyndrom",
+    "anxiety disorder",
+    "apopleksi",
+    "aregenerativ anæmi",
+    "arthritis",
+    "artrose",
+    "arvelig bryst- og æggestokkræft",
+    "arvelig hårtab",
+    "arvelig tendens til blodpropper",
+    "arvelig trombofili",
+    "arveligt angioødem",
+    "arytmogen højre ventrikel kardiomyopati",
+    "arytmogen kardiomyopati",
+    "astrovirus",
+    "atlethjerte",
+    "atopisk konjunktivitis",
+    "atrofisk vaginitis",
+    "attakvis multipel sklerose"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "6b8fbc7fc117",
-      "title": "Long covid: – Legene trenger veiledning nå - inyheter.no",
-      "published": "2026-12-18T11:09:46+00:00",
-      "summary": "Long covid: – Legene trenger veiledning nå&nbsp;&nbsp;inyheter.no",
+      "id": "75c6784cff57",
+      "title": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag? - NHI.no",
+      "published": "2026-12-21T06:39:07+00:00",
+      "summary": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag?&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXRKNG5ReGIyUk95Qk05LTFnM1BHaC11Rkp6WTZ6U1JuT2xpM2w5WVBfVDdWallFWTAyaG9zS0FrSVZadlYweUhYdGNLNnBZZmlkSHF3VjFBSXcwYVZJWExPNV8zSExYbXE0cVk4WUFyTy1IdFI5NU5CdTBNRFJpdjFaOXlneTQ1d2locVVZYzJqOUxadnI0TzZjQTgzejBqMW51WlQ2dmFreGx3?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "3ad948925ed3",
+      "title": "Hunter Group ASA - Grant of share options to primary insiders - Finansavisen",
+      "published": "2026-12-20T22:28:44+00:00",
+      "summary": "Hunter Group ASA - Grant of share options to primary insiders&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTDM0VkdkYjdHWlNoTE9naFF2SFFvSXFRV1A3NDRWLVk2dmVCM1JrM2ZsMEFjR2FvYlJXT0FRTHRSdVlvRFY5OWUwWlRwakJtS2hJT25UVktpclQtYUgtQW5odU5KSm84bG0tWm9KNjZ0d085c05jU3RWci1DYVFkWkkxdFM4X01NbmpJQXV3c21vUlBSMVZHWmdQRnhraTRLZnVwcmR5UTJGUG9SZFdScXpMZi1lTHE0TEdTUnpycEVzWUw4bTY5WDZIOGRqX0xnMnc3YU5iX1puZHE2YmQzN3lVRQ?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "98bd82a01db8",
+      "title": "Haltet ut av Emirates - United - forsiden",
+      "published": "2026-12-20T21:39:50+00:00",
+      "summary": "Haltet ut av Emirates&nbsp;&nbsp;United - forsiden",
+      "sources": [
+        {
+          "name": "United - forsiden",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZUVF0UXJ2T0NsbnViRmNLb3hMTTJORFhKeW9BdjBvOXFBcmpZY1BzdG1ya1hLTDJSMlN1NE55c28tZHRSaVpfS2Nad0lzNk1OMTQzZnQ3OEQ5eHZtQkI3bTZYSEIzZXpCd2Nz?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "905207f537ef",
+      "title": "Vance møtt med buing: – Kom deg opp på scenen, mann - inyheter.no",
+      "published": "2026-12-20T07:50:48+00:00",
+      "summary": "Vance møtt med buing: – Kom deg opp på scenen, mann&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
           "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mV3lYZWZEak9zSlFfRTM2d2Y3RGdjd2MyaWhQQWd0Q3NGNWxFazRkT05pYlozZ3pjQmhxNW5kV2RDU0xmbDN3Zy1kZ3I1NVp5THdrT2VHTFRmaTdnX09fWXVEVzdXcHF6UTYxTWJsRDBFb05PN2RZWmxUTQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTBWSEhVa0ZRWEJJU3JsT2FxV2xpMXFWdFpRcE92d1h1R1hHMk10dWkyQ1lKckh6c2ZfdnRfRkVESDZEZW5qWGc2T3plb3lIbW16VGpRTzFYSEpwdkY0VDFPQl83WmlwYTYxOXViLW9mMUJwRGxkMjlTTWdkTF9CazlqRnVtZw?oc=5"
         }
       ],
-      "query": "long covid"
+      "query": "after"
     },
     {
-      "id": "3344fa013d7c",
-      "title": "AfD vil samle det andre har skilt - inyheter.no",
-      "published": "2026-12-18T04:09:35+00:00",
-      "summary": "AfD vil samle det andre har skilt&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42Vl84VTJHdHMzai1fQnVJUFhtbkhQRmRGcXE0aFR5TmdsWG4tRDVZb1dWVGV1UmlvUno2cWNwelpsR3pkeUJra2x3VkN5a0NpU2tINXEydUJnajlGb2xsOUItcmNRV01qODJxQmRKdlN4eTg?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "61c70ac25ea8",
-      "title": "– Trumps jerngrep om partiet er over - inyheter.no",
-      "published": "2026-12-17T23:23:33+00:00",
-      "summary": "– Trumps jerngrep om partiet er over&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HS2RVRTVKNUtidngwdlc5dlFvbDZkSjFRZEhwcUdJYW1vSnJJR3YxWHVWdzFzTERRZFhXc3ZxSkVNOFJEaVVmZVVtbldGUGJqOXktM1R5Ti13LTFiRzB5bGpERW1veEtoaW1QdFBNNU51c1NI?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "9e329be891a9",
-      "title": "Usikkerhet rundt Vedum sin framtid som SP-leder - inyheter.no",
-      "published": "2026-12-17T20:58:24+00:00",
-      "summary": "Usikkerhet rundt Vedum sin framtid som SP-leder&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTGZ3Qy1WYVZFSnFMekMwcTlQN3hlSjc1YTlwbzV5eG4xMk80YXZ2VjVuR28waFRZQzdFdHc4VWRLcU4yNlZucTBWT1htVEVjVjFfSWxkQTlWSm16NWdkSm1zaVdyVmsxMm9TRGlXN2d1QW85QzU5Mk92MnozUkdYZklJak0yUQ?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "5572460a0702",
-      "title": "To av tre ukrainere i jobb etter introduksjonsprogrammet – halvparten jobber heltid - inyheter.no",
-      "published": "2026-12-17T20:50:34+00:00",
-      "summary": "To av tre ukrainere i jobb etter introduksjonsprogrammet – halvparten jobber heltid&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTBiS1RyblQ1NnBxaTAwM3YzUHU5MDZNWE85b0o1OHIzMW8zOWgxVnVmMzhHeGY3ZWF3cVVIOFZqUzQ1anR0ZTYyLVVpQTZnX2U2Mk0tb01NNnk0cGlMOEgzNFRWYWlqb19oa2dydVpYaGJvZXRoM3RoeWh3R1BvVzZnUlV1Y3VXWFJCa2xvbE5ROWxmcE9paEpNVVlfUEJFenprbzZEdVQzNXZPYzhSN2NiNA?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "db19d698f51f",
-      "title": "Overveldende flertall i senatet for å reversere Trumps Epstein-veto - inyheter.no",
-      "published": "2026-12-17T20:15:31+00:00",
-      "summary": "Overveldende flertall i senatet for å reversere Trumps Epstein-veto&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMl9rVS04aGxic0YxczUtT1lnYkRSN3A0M2FTQUVqa3UyRHVleWo4d3NmbXNiM1E1Zkt0SGhfNlhfd1QzaXliYUVPY3hrd1VsY0o2S0g4WHNaenNNai1vYTFnb2VIVHkxQkQ4UDIwY1FwdUp3U0ZYN3ZQQTI1UUd0WXRnWXdLQTFZRXFYeWV4eWZMVVgyNENQaDJZZ0tTejFtclAtUUxXUWtDVzRY?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "620e0a00321b",
-      "title": "Har Norge vært for naivt? Om islam, kultur og integrering - inyheter.no",
-      "published": "2026-12-17T18:22:29+00:00",
-      "summary": "Har Norge vært for naivt? Om islam, kultur og integrering&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak1PQmlZTjU1bmd0b1dKNlBWNzdHcjhwX1ZyTjZlRWdaanZJTUZwa1RHTkk5UmkyOURVd0pTVjgxMUFUWDA1TUtJallBdGNVdWQ5b2tqeFNmcHQyNGVlZ3JLYnRoemQwbHJCc0hNVHFfTXBQR1ltT21vNmJrUjRlNzZYdEhWckUyRktROS1KcTRmQQ?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "a033eddec358",
-      "title": "Norden vil samkjøre 250 kampfly – se flyene i juleformasjon - inyheter.no",
-      "published": "2026-12-17T15:46:02+00:00",
-      "summary": "Norden vil samkjøre 250 kampfly – se flyene i juleformasjon&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQXdRZWVqMUw5ak5kMC0zdDA3anBkbFd1Rk5kR19NbG5udHdMbVlUWm04M0xQMmpJOTFRREdGSEFIaVYwR0h1dnFhVnFfS1I3N3E4cGFCRWI1UmV6ejRxU2ZWcllYZWw1M3hXeGZMMTBMcVFjMGN5WTE5anVVd0hiRGRUdGcxTjhxcFF0aDhFTERBenc?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "9d5e36d61075",
-      "title": "Trump sa nei i siste minutt - inyheter.no",
-      "published": "2026-12-17T05:45:26+00:00",
-      "summary": "Trump sa nei i siste minutt&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ZVdsRUViUXNoc3pOeFhnMFRENjVrak0yRGdCYUtFNC05bkFzS0RMVDZWQXJHVHBSLWExMUE0TVBDNHRxVC13VkhfQU1yUGlhZXRicHpvMmRIMFo0NzBuRWlmUlY0aFFSak1j?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "75d856d91d55",
-      "title": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene - Nettavisen",
-      "published": "2026-12-15T12:49:51+00:00",
-      "summary": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2Jsd3FJaDA0WERJMlFuYVE5SXdHS2hrNzZtcEFObFhZVHVHcWRza3NKQXF4b25FOUFxSHZraFpQMXJkTkh0Z3daTndfbi1vSjBWVHhxZk1rZ3pJVjBjNWdMWS1yY0lsNVJ4cFpxRDBjVk15ek4tOFAzVkFVdFBodWhjMkJXWWZPeGdKUjdWbU91UmNMV2xCUHhobGdzQW5oVHpvZQ?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "09d27c2c2736",
-      "title": "Nepal: Protester mot det dødelige israelske angrepet i Syria. - Vietnam.vn",
-      "published": "2026-12-19T03:05:24+00:00",
-      "summary": "Nepal: Protester mot det dødelige israelske angrepet i Syria.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4c35afb3f342",
+      "title": "Forklaring av scenen etter rulleteksten i Avengers: Doomsday: En rollefigur dukker overraskende opp igjen. - Vietnam.vn",
+      "published": "2026-12-20T04:52:44+00:00",
+      "summary": "Forklaring av scenen etter rulleteksten i Avengers: Doomsday: En rollefigur dukker overraskende opp igjen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLTdLcURJeEh1ZDJDV0ZFLXNLMDRlamxPMHE0Y3ZON1ZXT196dzJoZ1FubzJ6MEMwWV9QOEpVNnJId3MyTV9UR21xVGlkOEpTNmZpZGFNbXBWQkZYaGR0dUN6SHdpRF9ZZWZ1TkljVloxQ28tWkZkcEs4aS1QWHUtNzA4eXpVVGNOT0pKcFBTNjZiTUdhOUtaM3BB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlY3dm9nazJfOF9tOFZZVFdHcmpYLXNXRURUM3RSeEs5M1ZDUTZIdjJBM1R5bWRlQ1J6cHV4RzdBZGR6aWFTdW5lQjVVYkpfaHNJN0o1NXFZazFCanhOZGp1eEVZRkhqeVhOYUFWOHBKRjM1R2ZmMzZubm9lMGpBSmREQVVHbUh3dGR5Y3QtMDEzVEJpZzlpcGJqUGdsdlQzTEhV?oc=5"
         }
       ],
-      "query": "mani"
+      "query": "after"
     },
     {
-      "id": "2f3b4a6bc6f5",
-      "title": "«På tide å la noen andre prøve seg?» - Bergens Tidende",
-      "published": "2026-12-18T09:38:13+00:00",
-      "summary": "«På tide å la noen andre prøve seg?»&nbsp;&nbsp;Bergens Tidende",
+      "id": "22250d0ba40b",
+      "title": "Gakpo-dobbel sikret seier: – Sensasjonelt! - TV 2",
+      "published": "2026-12-19T19:24:04+00:00",
+      "summary": "Gakpo-dobbel sikret seier: – Sensasjonelt!&nbsp;&nbsp;TV 2",
       "sources": [
         {
-          "name": "Bergens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTzdTUlNHV3FsdUVyWjF4MThyQVk4RUsyLTdxUkk2R2U1azR4SnFKZE8ydG81b2lYUEZuX0t6UWVJMm5ET01STXJEanVWR2Rtdko0bzJqNWw5MnFmckxRb3QteHoyOTdyRGMzZExIWTk1YVJyWUhndXNJMDJkNHN3TGtHZnhtSXhsaTdneWtaenkxSVk?oc=5"
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UQmM1cjhnX3lFSnVkNVhGVEliQnJ2OV9sei0wY3Q0RVR4SEJVcjVFM2lKbVJ1blhSTmFuSGdpVE1MMGpFTFN2VWUzVVpvNWN2cWgwNnRNRmVlLTVxUWc4N3YtYVRkTHlhbXJSOE96SmpZNDBka292Qy1RUDRuZw?oc=5"
         }
       ],
-      "query": "mani"
+      "query": "after"
     },
     {
-      "id": "486c3fc25d85",
-      "title": "Frp-topp: – Strømprisene sender folk på Nav - Nettavisen",
-      "published": "2026-12-18T05:15:10+00:00",
-      "summary": "Frp-topp: – Strømprisene sender folk på Nav&nbsp;&nbsp;Nettavisen",
+      "id": "95ec9b467248",
+      "title": "– Verste jeg har sett - TV 2",
+      "published": "2026-12-19T16:59:14+00:00",
+      "summary": "– Verste jeg har sett&nbsp;&nbsp;TV 2",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXy1BeVZ3SWNHZ0Vla19rRnZoYmpnUVNXUDQ4UG5hcEV6SnpDRVIwbm1nUlJFVjA3NERfc1BjeVVOX1ZoNThlakJUMXI3WUdBRnlOel9qd3JmRVZ2dldGdDBSdXRvOXBSbTVSVmJ5bHVWYjRXdnVlM3RxRWVWUnhFY2NCakFwLTlzVVM0UkFuT1p6d00?oc=5"
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xMWZEa015Qkd5OHBta1BCSllHQzIyd3VObDdubUl6VGxfUExjRUJUNEszN0szaVV6Q0pLNUdURjVVS0FMbFNKOTFnV1p4aUpNdkl4YVJDdGNUOWswRFNFVFlUUnY?oc=5"
         }
       ],
-      "query": "mani"
+      "query": "after"
     },
     {
-      "id": "8533d2a0a7e6",
-      "title": "Klar beskjed: – Lei av å bli pisset på - Bergens Tidende",
-      "published": "2026-12-18T04:19:21+00:00",
-      "summary": "Klar beskjed: – Lei av å bli pisset på&nbsp;&nbsp;Bergens Tidende",
+      "id": "584d5b6bf315",
+      "title": "Gigatabbe da Haaland ble matchvinner: – Verste jeg har sett - TV 2",
+      "published": "2026-12-19T16:59:14+00:00",
+      "summary": "Gigatabbe da Haaland ble matchvinner: – Verste jeg har sett&nbsp;&nbsp;TV 2",
       "sources": [
         {
-          "name": "Bergens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlc3Y3dnb0wwVEh0eVd4Q0RwY09xWW5YNW1KZGtxWl8wa0JhUmVWS0d6VHVzY01VZXFIcHpBdk53TkF0cnB0R1NSbEZXWjVQR1A4UXRrNThhTVdLY0VwdmhLcjZqM2JScE5XQjlkdVNHMmdIdGdyUG5rQ045OVlQVER4akpldVVhTm9xVkJ2alRZTG9NN3d3VjdaeHVjSDRmcmc?oc=5"
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXNmb2k0TnpEWE0xUjNZUkJmeW4zQmFsWmwtT19kUGhldFlxLThaU0NON2d3eHNlNS1mWUY5LVhCcUoxdzRhZ2puS0ZYeEVNdWN2aW9FQ2NJTHhaeDlMVjRtUkRGZlQ3c1ViRVhWNEhmSUZwQ0dtR0hTLVE5YTE2TV9DaUY2S3pJZnNCdXY0Q01sSUJMdmc?oc=5"
         }
       ],
-      "query": "mani"
+      "query": "after"
     },
     {
-      "id": "cf0afbec29d0",
-      "title": "Straffebom og VAR-nedtur for Brann – til omspill i conferenceligaen - Nettavisen",
-      "published": "2026-12-17T22:00:00+00:00",
-      "summary": "Straffebom og VAR-nedtur for Brann – til omspill i conferenceligaen&nbsp;&nbsp;Nettavisen",
+      "id": "64cc0a3a1880",
+      "title": "Annonsørinnhold: Bøkene som forteller de beste VM-historiene - Aftenposten",
+      "published": "2026-12-18T21:02:15+00:00",
+      "summary": "Annonsørinnhold: Bøkene som forteller de beste VM-historiene&nbsp;&nbsp;Aftenposten",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1B2b0xmbjE0SG5keE8yd2hOdjRINjZMRnVObGpETm5DcV9FN1RGV3hpMVhXaFJhOWFzUUMxVVRNVEZlRGgyTHQ1UGJpcmJlUEExRl80SUs2Y0RFUGpzUW5OWUhObXg4UzRjSTVUODlWNlFyNjhlYnZwS3FjYTVQUmdXVHhSeVpJc3hoTnNEQjFDUDNDeXMzLWp1Umd1ZHNQS3RMRTNjWnNWY1MyTnFta1Z3?oc=5"
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUGNGMHJkMS1XNDlwUnZLXzNXZXQ0UU14dmJJT0lCU29TUmdjckxVTUEtV21LeUszd1k1b2tkWFoyaUlRUXhTR1Z3dWJKY3didnYzR1hIblRXaC02bGhIcDZXM3pWU2tHRWFvZFUxNk1JdEJjMEZPRjNhNzVZb1ZPcQ?oc=5"
         }
       ],
-      "query": "mani"
+      "query": "after"
     },
     {
-      "id": "df4981823298",
-      "title": "Her er laget som starter mot Gent / Brann - Brann",
-      "published": "2026-12-17T18:51:36+00:00",
-      "summary": "Her er laget som starter mot Gent / Brann&nbsp;&nbsp;Brann",
+      "id": "586f0b8d8eab",
+      "title": "Annonsørinnhold: Åtte britiske krimserier du bør se i høst | BritBox - Aftenposten",
+      "published": "2026-12-18T10:25:12+00:00",
+      "summary": "Annonsørinnhold: Åtte britiske krimserier du bør se i høst | BritBox&nbsp;&nbsp;Aftenposten",
       "sources": [
         {
-          "name": "Brann",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcW5YV1pVdTR3c1ZwNzRtd2h0TmVCZU9VeXNqM19NaFlwZmtUd3VWUldwX1JFM1lfMUFLcHJ2SUlCenZQcFdnSmRWVXJYY2VRblRYNDRWYldGNlBQTE01NTRmSFBFUlBjVGk4OVZxWQ?oc=5"
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeklZVnpqb0JndHozOXlUTl9JSVZLYnJRYTlVejFLbV9DZ2w0bTFXYjdHOXJfS0hBNnVfblZZNFRaV2ROTGFpeXJ1bmN0cGlPVUNyUTFBNUdSc2NrMzYySzhmdkpoZkdxdWs3THBkSC1YVHpVYlMzMEZTOWR1LXZ4OTQyNElMRGtxRF9Id2tMYS1XUQ?oc=5"
         }
       ],
-      "query": "mani"
+      "query": "after"
     },
     {
-      "id": "1a1f7f472e62",
-      "title": "Ap/H/MDG: Frys av nettleie kan ha uante konsekvenser - Document.no",
-      "published": "2026-12-15T17:54:04+00:00",
-      "summary": "Ap/H/MDG: Frys av nettleie kan ha uante konsekvenser&nbsp;&nbsp;Document.no",
+      "id": "1e6261e98adf",
+      "title": "Levde et brutalt dobbeltliv: – Jeg blir aldri den samme igjen - TV 2",
+      "published": "2026-12-21T15:01:19+00:00",
+      "summary": "Levde et brutalt dobbeltliv: – Jeg blir aldri den samme igjen&nbsp;&nbsp;TV 2",
       "sources": [
         {
-          "name": "Document.no",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0JiMjQ2NnhzVmxjZXR5RUctSzJZUDFSTFRkdGxWdU8xendjNkxNd1k0UFFsOXY0MURJLUpXUEJsMjZQa1VUTy0za0U3dWhZMzhsUWxQOG1LNWg1cmtIVDRPdDA2LThjcmViZWpELUVpME9zSTQ0bmdER2hSUEQ5ZTVxUHRFLUJ0aEEwWG90SQ?oc=5"
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlJSYWdqd2xxSUh3MFJfdWVkMTlNQXZYTl9IaXpMaWVaUjBTN0lJTm5taFhaSmxaNXBpV080WE83UW4yM2lvTExYbC1wZ0lnU2lEUkhDMVVEclk5UXJRMFhRVUh4cHpNX2xkeE4xbjRKRGxpdmJxWE55dEI3dnQtOEhTNTlEVW01Ti1ZM3lnbDNCOG1hejJ6YkpfNA?oc=5"
         }
       ],
-      "query": "mani"
+      "query": "angst"
     },
     {
-      "id": "d1b08545d3f1",
-      "title": "Prisfrys på nettleie fikk ikke flertall på Stortinget: – Kan ha uante konsekvenser - adressa.no",
-      "published": "2026-12-15T09:54:44+00:00",
-      "summary": "Prisfrys på nettleie fikk ikke flertall på Stortinget: – Kan ha uante konsekvenser&nbsp;&nbsp;adressa.no",
+      "id": "810fc1d705cb",
+      "title": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn - Psykologisk.no",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNODFEWE5hMGl0WlJTVkV0NzgyS2tmbkMtSzVOdENtT0F4em01Vl9rWVdpaTJRRlpXdlQxMThfV053NTlyUzU2amdJUG9vbXc2TjhLUEtxZmJDN0RCU2prWmZRTHVHQm80RjVHd1hKVnNacHdObGZWUXFqamYybmhRRWdXZHFhVEVMcmRQNEgwekEteTYwdU1pMDFlUVpLLUNFazRGYU4tQlVpTEN4Mk11MEdQdw?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5"
         }
       ],
-      "query": "mani"
+      "query": "angst"
     },
     {
-      "id": "9d7c961cb0a8",
-      "title": "Disse lymfompasientene ville Riise tilbudt cellegiftfri behandling - HealthTalk",
-      "published": "2026-12-15T06:38:16+00:00",
-      "summary": "Disse lymfompasientene ville Riise tilbudt cellegiftfri behandling&nbsp;&nbsp;HealthTalk",
+      "id": "879b402de336",
+      "title": "(+) Fastleger ber pasienter tenke seg om før de oppgir angst eller depresjon på jobb - Dagens Medisin",
+      "published": "2026-12-21T03:00:00+00:00",
+      "summary": "(+) Fastleger ber pasienter tenke seg om før de oppgir angst eller depresjon på jobb&nbsp;&nbsp;Dagens Medisin",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb09NRFl1Qkp4LXh6aDNqbW9oLWJOSXJLZ2ZvWU9kelJkMUgtZkxEYUVIUk5nTnc0emxtRF91SE5Sc1ZEclZwRTNSeHFGSDJXazV1Um5Ic3F2d29pMUV6TlRJcldqUjMxMEVMejJWY2duRkl2Nkg5dHd0b0tqMVpRN3dQYTlfR08wZ2ZiTy1hbjBrLU9hR0N2QmVueHUzQVd2QVBjdVVyUDU5Qk5NQ3c?oc=5"
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQakhYek8xTC1TWlhxbEs1SldrTmtuNVB2WjFIbGFXM01JbS1wYUNyUzlseHZYdVZoQTdqajduYWRPUmlrUTJFbWljSkpxVndZSURucGdGbVYyZ21LeTQteVdScVZmN3A2SzFFQUhRbW1vMlA3NXk0eFJ1Y0Jfbk1uVUR4QndaWEZaMUJnZkVVc1JteEt1cENYVVZlbG0tWFAydVkwZVF2RzFPVFYwUXI4UVhtWlgyOUxZbTNacHJEdUh1SHVHX1lwd0dhcmJYV0JnUzBQeDJycVgtaUt1YXBCRFl3M1ljTnFDaVExYg?oc=5"
         }
       ],
-      "query": "mantelcellelymfom"
+      "query": "angst"
     },
     {
-      "id": "b1c5500ea60f",
-      "title": "Vil gjøre cellegiftfri behandling til «en ny global standard» - HealthTalk",
-      "published": "2026-12-14T08:40:15+00:00",
-      "summary": "Vil gjøre cellegiftfri behandling til «en ny global standard»&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZZZGpmaXEwc3FxX0Y0WWppUnR5aHVnYlptZGExaWhTU2tlZVZqQjlhcmM3NDR0a0JtS3BUM3EzNlh2bGx5SmtJQ2xCZmlUQWw0VDBidWdhOVlYZDdyZW9ub1VpUV9sV3NqWTZNZXg5QlJ3YmxvQl9uTXE3dnQ0blRBZUJ3dFVJSC00UmJvd3VZNXRrNko3YU9ibVljUQ?oc=5"
-        }
-      ],
-      "query": "mantelcellelymfom"
-    },
-    {
-      "id": "5c57bed8d3e4",
-      "title": "Forhindre at meningokokker blir en folkehelsetrussel. - Vietnam.vn",
-      "published": "2026-12-20T15:23:10+00:00",
-      "summary": "Forhindre at meningokokker blir en folkehelsetrussel.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2a35b3d52272",
+      "title": "Ikke la cyberspace bli et sted for å spre frykt og løgner. - Vietnam.vn",
+      "published": "2026-12-20T09:17:15+00:00",
+      "summary": "Ikke la cyberspace bli et sted for å spre frykt og løgner.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0FmUmNvNEpReGZvdkNiVmV1V1IyTjdOWkdNd0dNcWtZaHZVYVlvVnk2akpKZVJDeHNaU21ST1dLZ0FVQTZ0clFzZEdQQTl5NDREWmM0VDI1UzRBNnJVaWhwWU1sdmlMRlZPUlh2Uzg5SDNjNldobGNRZHJvU09qOGxPZWo5U3QtSHpWV0Zn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVI1R2lMeWNOYXpyRzlib3NvZ1A3a1BjTVYtSXFUNnJlR3JtTU1xNWtfTUIwaVE5ODdYWHhndGFvTGhVNEVLcTNISE9Yc2lUTVFiY1gyQTVEM2ZDTUg1VXMxem4zQ2pHcHQwQXlXUVd4NE41SlJjeGNubjVrSkxpcEhYUlpqYklGS0h0em9hdllKOWhMUEdFOVNMdURtQQ?oc=5"
         }
       ],
-      "query": "meningokokker"
+      "query": "angst"
+    },
+    {
+      "id": "40cbdca94b9c",
+      "title": "Varsler mer uro i markedene rundt kunstig intelligens (+) - Dagens Næringsliv | DN",
+      "published": "2026-12-20T09:10:00+00:00",
+      "summary": "Varsler mer uro i markedene rundt kunstig intelligens (+)&nbsp;&nbsp;Dagens Næringsliv | DN",
+      "sources": [
+        {
+          "name": "Dagens Næringsliv | DN",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h3dTY2aE40SlBjV3BodUIxdllWUnlEOFJiVFNYalVLa1BhN2tULV82Tk9mVEl3dUV4TGJZXzNQSnZYUVVsUEZWOWsyMkhXMnd0eGpycF83cXU3ZWVUV1ZXODdMYzJHclozRFRvLXRyckdzeXE2aWgtUTVwLVdjVWw0eUpkbV9EaFhYaGo3dkdkblZIY2ROaFN5TEFObzFtQVVaNERJMHU?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "9b93fb5f72d5",
+      "title": "Kristiansand, Rus | Fra rus og milliongjeld til egen bedrift: – Jeg har helt andre verdier nå - KRS - Avisen Kristiansand",
+      "published": "2026-12-20T07:30:00+00:00",
+      "summary": "Kristiansand, Rus | Fra rus og milliongjeld til egen bedrift: – Jeg har helt andre verdier nå&nbsp;&nbsp;KRS - Avisen Kristiansand",
+      "sources": [
+        {
+          "name": "KRS - Avisen Kristiansand",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMFRrOFBGMEJyaVhhd2VtN0tmWGowaURuVWU2Ym5oZ2N2Z3g5SlU3VzcwaGhsUVhNNTBYdVNlbVhYUld1bHRvc3UxS2FCMk9zcHRWeU83b0VkQy1SX09jcFl0NVV6a2ZRUnZqdEVhUkR6SjdOT1FWa0poUHNLTExWRFNvdWNxLVVTSTgzamJYOHotT242LVB5bmpJVG0tQmE5NkNHbklHdw?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "ef711d4105f0",
+      "title": "For første gang i Norge har forskere kartlagt hvilke plager personer med tinnitus har - Forskning.no",
+      "published": "2026-12-19T23:03:56+00:00",
+      "summary": "For første gang i Norge har forskere kartlagt hvilke plager personer med tinnitus har&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUGdBVlQ1UlgyWjRiRnBEUGtMV2ZmaDZvdUdrQ3BVcld4ZjBSck00b21EdHdlR1FheDYzaTBLQ3RJbjFhOUNTNTI4bVRwTE1oclBqQkUwWVViSmszLVc4LTE3SUJERXFXSFN2b3VHcjZqU3hPdmJkRkhQUVpiQjdaelVRZlJnSTgxRzVWcDFiM0VCak1TZkVZTXdrbHl2bTM4Q1pobXE4MGJRNnc2aVlqVUJYZENIaUszOU9ZeGR1UEhFZzBnS2laQ21tQTAxaWJSZzB5d09RcTdMM2IwdXh3Ml83eUx2M1JIa3VNc3c0dE5KVk5ucnZRajVR?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "fad7c1acacb3",
+      "title": "Kort tid etter åpning har over 500 eidsvollinger fått hjelp. Snittalderen er 40 år: – Folk oppgir å få det bedre - Eidsvoll Ullensaker Blad",
+      "published": "2026-12-18T23:01:00+00:00",
+      "summary": "Kort tid etter åpning har over 500 eidsvollinger fått hjelp. Snittalderen er 40 år: – Folk oppgir å få det bedre&nbsp;&nbsp;Eidsvoll Ullensaker Blad",
+      "sources": [
+        {
+          "name": "Eidsvoll Ullensaker Blad",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeWJ3TUw4dW5mZ0g1akR4MEl6Y1d6dWQwam9qYlMxOHBnWlhNS1luVV9pUFk2elRQdzg3TFVOZnp2TFNOZWdlZGNXQXJSeHVTZXBqTVNiV2hiT21hVFY2Y0hUbWF2bW1ZWjlkeTJ5SmZ0R256QXRjMjNNYl8yTkZBQ0NRUEZqUFIyT1BFZEY0ejVURUMwX2UzT0xqR0JDT2I5a1NhNmhPeDZPMkZia1ktWktTNU4zUHMxUzNfbTlBLVlrSDJrd1RDSTJEdldIU3NSNXRJOFlxSFdnQQ?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "efdf491a8a82",
+      "title": "Ida skulle bare på en sjekk – endte i ambulanse til Oslo - varden.no",
+      "published": "2026-12-18T18:46:26+00:00",
+      "summary": "Ida skulle bare på en sjekk – endte i ambulanse til Oslo&nbsp;&nbsp;varden.no",
+      "sources": [
+        {
+          "name": "varden.no",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVHI3bzdkOU9ta25ZN3lFRHhVRXFhcFNva0lsbDliZzNtVnRWQmxrSXFvMDZtcnNKSGVsUWdFWTN5eUc5WU1IR3pobnhEMTkzZzZ1QzlUOFoyN3NOa2U4TlBtdkVFbHRnTjBzTVB0TGhYb29lQWhDLUlJNk5HX1lkV2lpR0RZWDNiZUdLSFhJTkZ0c1d3alBXRTNR?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "3342ceff0ffe",
+      "title": "Jordskred truer hundrevis av mennesker i den fjellrike A Lưới-regionen. - Vietnam.vn",
+      "published": "2026-12-18T17:49:29+00:00",
+      "summary": "Jordskred truer hundrevis av mennesker i den fjellrike A Lưới-regionen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZy1rZWdSY1VxNk1XMFZQZFliNUFyTmNQMHhQbzlObU92RWVINW5FdjR3NjF3Tlo0dE9iMVlWQVhDUWpIdVhVZU93QUsxdmVSQl9ZMm43YlpXLUZxVWdILVJhZmJraU9FdXgyYlhqMm1aNGlPYzJiaFF6Ynh5YkpGWA?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "a30a0ecc845d",
+      "title": "(+) Sykehuset har innført «kloke valg» om bildediagnostikk. Nå forsker de på effekten - Dagens Medisin",
+      "published": "2026-12-21T10:50:19+00:00",
+      "summary": "(+) Sykehuset har innført «kloke valg» om bildediagnostikk. Nå forsker de på effekten&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZEJrQ2ZxTzhmZkgxX0RRT1ZTTmhWQVBFQ3FlWm12WjRyTUd2dVktUXVKcUl0YXNJYVJxQTRKeHplMXlwZVJDQ0J1VTRPWktZeVVoSkVGTy10UHRnZDJ6cHJLcXdKckNaazRmRm9uUExmdGdTNnNCVUtGR0NMZERTUElTMTBvdFA5bWNrMENlNm1GUlBBWkVGUE8xNmZvaGI1dl9oOTE5ZXYzeUNfdUZ3REl0T0U1NkhhLVNtbXpOOTFhal9oUHhIamhCb1A5RzZyS1pDZjM2dFRkVWsxTks2dzFzal9ZRDFySHI4?oc=5"
+        }
+      ],
+      "query": "artrose"
+    },
+    {
+      "id": "7ddfbd34fca6",
+      "title": "Samtidig artroskopi av begge knærne for en pasient med hjertet plassert på høyre side. - Vietnam.vn",
+      "published": "2026-12-17T01:41:24+00:00",
+      "summary": "Samtidig artroskopi av begge knærne for en pasient med hjertet plassert på høyre side.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGxRQy1DRllST0owcjNMRUk4Zl9FbTdfN2VqOVpYX0dTNXgxc0hhVEhaLW50bGUzTnNLY0pSYXVMbjZHNXRhaURDcUU3MXg4b1l6NGRyY25NMVg1aUVneVlYRGx5enpUOHl5dVFTS2JvMlo4XzE3c1l0cDhEM2FuZjNvcU81Zzl4WjJqdTktWnRIQkVRczVLSDVCOXpBanpmNmdV?oc=5"
+        }
+      ],
+      "query": "artrose"
+    },
+    {
+      "id": "05f1abf9738b",
+      "title": "Ny artroseforskning - ikke gjør dette! - Dagbladet",
+      "published": "2026-12-15T23:48:52+00:00",
+      "summary": "Ny artroseforskning - ikke gjør dette!&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYU0zREliTXBLNVV2SDhjWWNDVzJkLXBLMTE4S2lsdzBpaU41cnU0M21zZVFtcXN2ZzNlTVF2U3R0RVA1R0RCRXFfaU1HVXNZWnN0N1B5aERCdzVVRHI3dXcyYnNGNzhkbmI2LXF1cWRxMVk1ZWdsN2FNNEwtMlU?oc=5"
+        }
+      ],
+      "query": "artrose"
     }
   ]
 }

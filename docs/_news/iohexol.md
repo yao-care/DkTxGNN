@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Iohexol. 2 forudsagte indikationer."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Nyheder om Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Iohexol?">
-<strong>Iohexol</strong> har i øjeblikket <strong>7 nyhedsartikler</strong> og 2 forudsagte indikationer.
+<strong>Iohexol</strong> har i øjeblikket <strong>8 nyhedsartikler</strong> og 2 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Iohexol med de seneste s
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (7)
+## Relaterede nyheder (8)
+
+### [(+) Fastleger ber pasienter tenke seg om før de oppgir angst eller depresjon på jobb - Dagens Medisin](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQakhYek8xTC1TWlhxbEs1SldrTmtuNVB2WjFIbGFXM01JbS1wYUNyUzlseHZYdVZoQTdqajduYWRPUmlrUTJFbWljSkpxVndZSURucGdGbVYyZ21LeTQteVdScVZmN3A2SzFFQUhRbW1vMlA3NXk0eFJ1Y0Jfbk1uVUR4QndaWEZaMUJnZkVVc1JteEt1cENYVVZlbG0tWFAydVkwZVF2RzFPVFYwUXI4UVhtWlgyOUxZbTNacHJEdUh1SHVHX1lwd0dhcmJYV0JnUzBQeDJycVgtaUt1YXBCRFl3M1ljTnFDaVExYg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Sammenhæng: “angst” → forudsagt indikation “angst (anxiety)” (L5)</span>
+
+Kilde: [Dagens Medisin](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQakhYek8xTC1TWlhxbEs1SldrTmtuNVB2WjFIbGFXM01JbS1wYUNyUzlseHZYdVZoQTdqajduYWRPUmlrUTJFbWljSkpxVndZSURucGdGbVYyZ21LeTQteVdScVZmN3A2SzFFQUhRbW1vMlA3NXk0eFJ1Y0Jfbk1uVUR4QndaWEZaMUJnZkVVc1JteEt1cENYVVZlbG0tWFAydVkwZVF2RzFPVFYwUXI4UVhtWlgyOUxZbTNacHJEdUh1SHVHX1lwd0dhcmJYV0JnUzBQeDJycVgtaUt1YXBCRFl3M1ljTnFDaVExYg?oc=5)
+
+---
 
 ### [Angst, hjertebank – hva kan dette være?](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WV0QybVhzd2ViTGltYjNxbTNDZWZUcWcxVElxY19IaE5WaW1pNXU0SUEwakRjSGFnN2prWFV1LXVOdVptWG9uTHYwckZLdjNRaHpCNjhMVlNHUHoybURCUlRhbHZSNF9y?oc=5)
 
