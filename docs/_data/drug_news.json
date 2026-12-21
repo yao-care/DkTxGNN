@@ -251,6 +251,18 @@
       "count": 6
     }
   ],
+  "/drugs/ethambutol/": [
+    {
+      "url": "/news/ethambutol/",
+      "title": "Nyheder om Ethambutol",
+      "count": 1
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Nyheder om meningokokker (meningococcal infection)",
+      "count": 1
+    }
+  ],
   "/drugs/famciclovir/": [
     {
       "url": "/news/famciclovir/",
@@ -724,6 +736,18 @@
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
       "count": 5
+    }
+  ],
+  "/drugs/volanesorsen/": [
+    {
+      "url": "/news/volanesorsen/",
+      "title": "Nyheder om Volanesorsen",
+      "count": 1
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Nyheder om meningokokker (meningococcal infection)",
+      "count": 1
     }
   ]
 }
