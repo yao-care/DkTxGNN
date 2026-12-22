@@ -1,200 +1,213 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T19:40:48.258777+00:00",
-  "count": 10,
+  "fetched_at": "2026-12-22T23:58:22.386618+00:00",
+  "count": 11,
   "queries": [
-    "Kaliummangelsygdom",
-    "Kallmanns syndrom",
-    "Kaposis sarkom",
-    "Kolesterolester-transferprotein-mangel",
-    "Kolobomatøs mikroftalmi-rhizomel dysplasi-syndrom",
-    "Kongenit ichthyosiform erytrodermi",
-    "Konjunktivitis",
-    "Koronararteriesygdom",
-    "Korsakoffs syndrom",
-    "Krabbes sygdom",
-    "Kraniofacial konodysplasi",
-    "Kronisk hepatitis B-virusinfektion",
-    "Kronisk hepatitis C-virusinfektion",
-    "Kuldeurticaria",
-    "Kvindelig brystkræft",
-    "LAL-D",
-    "Langerhanscellehistiocytose",
-    "Laubry-Pezzi syndrom",
-    "Leddegigt",
-    "Lepra",
-    "Lesch-Nyhan syndrom",
-    "Lesch-Nyhans syndrom",
-    "Lewy body demens",
-    "Lewy-legeme demens",
-    "Lingual-facial-bukkal dyskinesi",
-    "Lokaliseret pagetoid retikulose",
-    "Lyme borreliose",
-    "Lymes sygdom",
-    "Lymfosarkom",
-    "Lysosomal lagringssygdom med skeletinvolvering",
-    "Lægemiddelinduceret osteoporose",
-    "MALS",
-    "MALT lymfom",
-    "MALT-lymfom",
-    "MEN1",
-    "MEN2",
-    "MGUS",
-    "MPS I",
-    "Malign hypertensiv nyresygdom",
-    "Malign pleural mesotheliom",
-    "Manisk bipolar lidelse",
-    "May-Thurner syndrom",
-    "May-Thurners syndrom",
-    "Medfødt koronararterieanomali",
-    "Medulloblastom med udtalt nodularitet",
-    "Megaloblastær anæmi",
-    "Melanom",
-    "Methæmoglobinæmi",
-    "Monosomi X",
-    "Mucinøst adenokarcinom i rectum",
-    "Multipel endokrin neoplasi",
-    "Multipel systematrofi",
-    "Myelodysplastisk syndrom",
-    "Myeloid leukæmi",
-    "Myofascielt smertesyndrom",
-    "Mönckeberg arteriosklerose",
-    "Mönckebergs sklerose",
-    "Nasofaryngealt teratom",
-    "Nefrogent syndrom med uhensigtsmæssig antidiurese",
-    "Neoplasme i epiglottis"
+    "bipolar lidelse",
+    "blandet gonadal dysgenesi",
+    "blindtarmsbetændelse",
+    "blodtypeuforlighed",
+    "blærebilharziose",
+    "blærecancer",
+    "blæreekstrofi",
+    "blærekræft",
+    "blæresvulst",
+    "blæretumor",
+    "blødende mavesår",
+    "blødende øsofagusvaricer",
+    "blødersygdom",
+    "borreliose",
+    "botulisme",
+    "brystbyld",
+    "brystkarcinom i brystvorten",
+    "brysttumor luminal A eller B",
+    "brændende mund syndrom",
+    "brændende mundsyndrom",
+    "bughindebetændelse",
+    "bugspytkirtelbetændelse",
+    "bulbær polio",
+    "bulløs impetigo",
+    "bumser",
+    "burning mouth syndrom",
+    "bygkorn",
+    "byld i brystet",
+    "bækkenvaricer",
+    "børnegigt",
+    "børnelupus",
+    "børnesår",
+    "cauda equina syndrom",
+    "cauda equina-syndrom",
+    "central core myopati",
+    "centronukleær myopati",
+    "cerebellar ataksi",
+    "cervikal spondylose",
+    "cirrotisk kardiomyopati",
+    "coccygodyni",
+    "cor pulmonale",
+    "cyklisk neutropeni",
+    "cyster i brystet",
+    "cystinose",
+    "cystisk echinokokkose",
+    "cytomegalovirus",
+    "delirium tremens",
+    "demens med Lewy-legemer",
+    "dermatofibrosarkom",
+    "dermoidcyste",
+    "diabetisk nefropati",
+    "diabetisk nethindesygdom",
+    "diabetisk nyresygdom",
+    "diabetisk retinopati",
+    "diffus systemisk sklerose",
+    "dystymi",
+    "ekinokokkose",
+    "eksem",
+    "eksokrin bugspytkirtelinsufficiens",
+    "eksokrin pancreasinsufficiens"
   ],
-  "failed": 8,
+  "failed": 0,
   "news": [
     {
-      "id": "e03b1f30dfb3",
-      "title": "Melanom påvist fra en mørk lesjon på høyre tå. - Vietnam.vn",
-      "published": "2026-12-22T04:45:09+00:00",
-      "summary": "Melanom påvist fra en mørk lesjon på høyre tå.&nbsp;&nbsp;Vietnam.vn",
+      "id": "eb124eddcb9c",
+      "title": "Anne Cecilie Kaltenborn: – Ondskapen må ikke få siste ordet! - Klikk.no",
+      "published": "2026-12-22T19:11:00+00:00",
+      "summary": "Anne Cecilie Kaltenborn: – Ondskapen må ikke få siste ordet!&nbsp;&nbsp;Klikk.no",
+      "sources": [
+        {
+          "name": "Klikk.no",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOFJBY1BxR2FmXzk3UTVBbXFKY1JwaXlPYjlwbU0xckFycVAwdDhhVEYyQ0NNSHV6cEIyZERJcDNQUkkxbVB0TUFJX2tnZl9XeGtYX0tIRFh6ak5oeERNcVZraWNHQlNkQzkzRFpubFpZWllFZnNDcGJHaFpLOWJXcW1jUHg5ZkdjSlptdjZCV09ZTGI0cUNLOFU2Mmc?oc=5"
+        }
+      ],
+      "query": "bipolar lidelse"
+    },
+    {
+      "id": "d47b47b35cf6",
+      "title": "Sannheten om påstanden om at IVF-babyer er mer utsatt for autisme: Ikke bare se på hvordan babyen ble unnfanget. - Vietnam.vn",
+      "published": "2026-12-22T06:33:50+00:00",
+      "summary": "Sannheten om påstanden om at IVF-babyer er mer utsatt for autisme: Ikke bare se på hvordan babyen ble unnfanget.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmEtRkxnWUZ6WmljQTlZaGtreHhRNXg5R19vNzk4SnNMcHBmVzA5eElRbU1KLUhDUHVjb0U1RG84QXBLQkkxeHdJWFh4VU8zREwxRVV2eTZQTGQ4VlB4dUVBU1pqa3hHdFhmR1l2d0tKNkg5VUUxVzhERXg5VDhaYmJVa0l0a0swRzBCVjhwb1dacjg0NGNrUW81ekdyYURoaHBXb3FZRWs?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "bipolar lidelse"
     },
     {
-      "id": "8caf98f69593",
-      "title": "Tegn på kreft fra mørke striper på hender og tånegler. - Vietnam.vn",
-      "published": "2026-12-22T01:37:12+00:00",
-      "summary": "Tegn på kreft fra mørke striper på hender og tånegler.&nbsp;&nbsp;Vietnam.vn",
+      "id": "df4315cd7cf4",
+      "title": "Langvarig ustabilt humør hos foreldre: Det har noe å si for de minste barna - Forskning.no",
+      "published": "2026-12-21T23:01:33+00:00",
+      "summary": "Langvarig ustabilt humør hos foreldre: Det har noe å si for de minste barna&nbsp;&nbsp;Forskning.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc25Bdy1vTklHOGJ2Q3VxX2sxWGVVM0ZxMkFUcEdzUkNFU2hOVjhPYmdmZkFrZnI3Mm1ZWURHSXNKNkxuVUR6UTRuMGNDU0ZDQ1ozZ0FpRDJneHJleDdjWEh6R2hDQTdUODBqOVNXQ2hFVkNEQTlBQXV2WDJka0wtazlPOA?oc=5"
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVUNWakdPTFI2WW8xV2tpalhVeE1BRkJVWFJEMU5lcnhNV1hYVGFHYUN0TE5iYWJlVmQ4ZTAzb1lVV3pKYUR6UXFOQ3NMR1lucTRSRmgtMlM4UEVzWjdEcWY2MFhmVHhfTVdUWUJ1V2JmYkxmZjZQREtaZ19KRm40MWNFQldMd29UbFFiYXlFNURMYmlmMEk1aGIxdFRNZFhyZEFVcUZJLVl6M01MUlBvUnBnQjhRSkVUZi1wbXoxRThjemdCVU5Yb2tvZFM?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "bipolar lidelse"
     },
     {
-      "id": "dc52dc3b9b7d",
-      "title": "Beskytte samfunnet mot HPV-relaterte sykdommer: Når selvtilfredshet kan være en stor hindring. - Vietnam.vn",
-      "published": "2026-12-21T13:14:57+00:00",
-      "summary": "Beskytte samfunnet mot HPV-relaterte sykdommer: Når selvtilfredshet kan være en stor hindring.&nbsp;&nbsp;Vietnam.vn",
+      "id": "702fea2f0b59",
+      "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked - iHarstad",
+      "published": "2026-12-20T11:59:28+00:00",
+      "summary": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked&nbsp;&nbsp;iHarstad",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlQ4Nk5OVEI5N3JYU1lNTndxTDVMbWNUOTluRkJQakZGZTZ3X0V4bTdvbmwwQURwRE80dXVtc19ydlhOZTRBTHdqTzdUZVU1YkV2QjRPV0RZUHdsemlMLVRkVFV4SlJqWDBpTU5Lay1kcXhOLXdWd3JhN1VsUzNGbVg3Qm5tSUNJbEdhdGJWVUp1bWxNSjdIQ3Zxelg2SXc3c3ln?oc=5"
+          "name": "iHarstad",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "bipolar lidelse"
     },
     {
-      "id": "0986b5ea2595",
-      "title": "En mann fra Hanoi ble sjokkert da han fikk en kreftdiagnose basert utelukkende på et sår på tåen. - Vietnam.vn",
-      "published": "2026-12-21T10:44:53+00:00",
-      "summary": "En mann fra Hanoi ble sjokkert da han fikk en kreftdiagnose basert utelukkende på et sår på tåen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f69f79cdc873",
+      "title": "SISTE: Politikerne trosser alle protestene – legger ned skole - Tønsbergs Blad",
+      "published": "2026-12-16T09:36:51+00:00",
+      "summary": "SISTE: Politikerne trosser alle protestene – legger ned skole&nbsp;&nbsp;Tønsbergs Blad",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTF9qUUZkbXY0QWZCQ3c3XzJVeHlJM0RSMWgwdmo5N1dPQnMwVnJzdjQ3TjM2SjM1TFNhX0ZTOEE0MERJTHo0X2RRbUk5MG5xOVZ1NkhQSG5mUVZzclF6TzRDanJVTnJMb3RYZGtCNUdPYTQ2UmR1dWx3YXhqN2l6TDdSa3RjRjZEMXdmU2ZoYWppR0drbzJCSkxpQkpPVVdrLTRjZ3ZR?oc=5"
+          "name": "Tønsbergs Blad",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSko2OTRWa3UxR3NVdXcxUnpDUlgtUGlHaUlnMXJ6ZXBRLTAxVlFaX0xSQnNZWF9taGtIbmFWdGROV094WlNacjhaOWZkME50dDZ2NU1wREo4b3RkeDJ1bEhFS0J6alJzNlVsMnd0TXhlMzVoN1VHNWphTUYydVdkYVhOeFk2S2FIQ0FjQ3J1Q2E4NC1TWUE?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "bipolar lidelse"
     },
     {
-      "id": "e108d30f7f4f",
-      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom. - Vietnam.vn",
-      "published": "2026-12-21T09:45:35+00:00",
-      "summary": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "f3dc4de3033a",
-      "title": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft. - Vietnam.vn",
-      "published": "2026-12-21T07:02:21+00:00",
-      "summary": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "c38b33c54cbb",
-      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
-      "published": "2026-12-21T07:00:32+00:00",
-      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "2b10a9592d9d",
-      "title": "Ny blodprøve hjelper med å oppdage 89 % av tilfeller av tykktarmskreft. - Vietnam.vn",
-      "published": "2026-12-19T11:15:48+00:00",
-      "summary": "Ny blodprøve hjelper med å oppdage 89 % av tilfeller av tykktarmskreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVk93dlp3Y1N1ZGdTVWQ2TVlIWkpsMThOZlZEVHVoQWhJX2JCY29mSmZlVDMwNHJfd2ROaEg4R0ZIQm0xV1l3VFhrZjZQZFdBVkIyREdLQXJIMldLbURHS1V4RS05VzVYVm9TT1M5VWNseGo1OFVZSmpoLVI0SkhsX0pQRkFVc3JEOUg4YjY3cDlreDlmUWlKY05GQUw?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "ce4bf67b1243",
-      "title": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag? - Invezz",
-      "published": "2026-12-17T13:15:11+00:00",
-      "summary": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?&nbsp;&nbsp;Invezz",
-      "sources": [
-        {
-          "name": "Invezz",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd1hwT29Fb3NudUstcVd6V19KWVprREpOcHpfdFFqYUpZWnBTQjVlcHhZMkx3d1FXMEJWUEJ4WkdJRnpfTS1keEY5WUliRmhKQ2JzMnB2WklRanNybnJHck9GSFRMdk1iV0w0RW9aQmRiYlEzbURNUV9pYWtydzhwb1QtbXdPbUE0MUFHMHRXMXF1UHROeERBbm41cUJBSnY1eHlRRmhsM0Y?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "51f6f5aacf35",
-      "title": "Solarier er for huden som tobakksrøyk for lungene - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-17T07:47:53+00:00",
-      "summary": "Solarier er for huden som tobakksrøyk for lungene&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
+      "id": "dfc99b7b0350",
+      "title": "Brennpunkt om botox - Tidsskrift for Den norske legeforening",
+      "published": "2026-12-17T15:17:59+00:00",
+      "summary": "Brennpunkt om botox&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
       "sources": [
         {
           "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDZSTE1vTDhWZWJTTVYzV2x4aFlFX3hzY0tQN3d1V3AzallpWlhCaFItbmhPZHdqTlZlc3BwQ0xheGU5NWtWX1NnX2RDM0tEY2JNTW1pVUwza3lfNklUWGc4ZEVoUzg3OTdyRnlxX0tNUXJFNjBZc0RDZ1lvZU5uVkV3QzVYNUlx?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfNTVITEtGeDExUnBzUXZBdjM5UllUcFRiT1FWMFBZdmdSUnJpbmdfREJEX0lEM0NHeHVkTGowSTlLN0VVY0h5QlJtZU1Eckd6TlBsbkJ5amNKSzFZbGhBeGY2c2xrNEZMMnBTLXZtamwyOUNXR0xvU0FoWXBmX3M?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "botulisme"
+    },
+    {
+      "id": "f2050fbb690f",
+      "title": "Bør folk med nyresykdom konsumere honning? - Vietnam.vn",
+      "published": "2026-12-21T18:16:31+00:00",
+      "summary": "Bør folk med nyresykdom konsumere honning?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44Wmd0NUJQNzdyZGVFTlU2Q09zbDRWclZQNWhpRmxiNFpSWVhvM2RSa21DQWxHdDNrZWdjcVBWWHkxTS11ZFJkRndFTDVDUEVEY01UbjdLUDVRSUlEZlJiSmVKZ1d3QkgwN0ZBVEt2bWJpZWpNVG5lRXdLUEJSZw?oc=5"
+        }
+      ],
+      "query": "diabetisk nefropati"
+    },
+    {
+      "id": "32051cbdcf6f",
+      "title": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres. - Vietnam.vn",
+      "published": "2026-12-22T14:03:17+00:00",
+      "summary": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWlzNnR1REprVlc3UkRzQVdpM3NxTElPaUlObFVxQnBwSFJXQVc2MFE4bjlrTUE0bGp4S3ZybkIzMUxWdmFULVFHdmJJbnhieFZOTjVHcC1wUTUtMXdYUzdqeDdreEluekh6eEZaM3pXTVlkNmliNXg3WEtyeVJja08zZXFGOTFhc0U0eU5jS09INUh0RVdYRVFzNzVzRDFYckE?oc=5"
+        }
+      ],
+      "query": "diabetisk retinopati"
+    },
+    {
+      "id": "8e51e09761a0",
+      "title": "Tobakksrøyk påvirker øynene. - Vietnam.vn",
+      "published": "2026-12-18T00:37:24+00:00",
+      "summary": "Tobakksrøyk påvirker øynene.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrel9lM0pwTUhSTjRtc0Rwa2dsT0tRSHdua1FOZHRrczRIODJJWUlOcU91clNxQng5czdhUnFhMFVyTU5SdWV1Zm8zcnZ4VnVDakZFWWwtQkQ0MkpLTDZMMW1ESTdvUmxPWlE?oc=5"
+        }
+      ],
+      "query": "diabetisk retinopati"
+    },
+    {
+      "id": "7799b1e931e9",
+      "title": "Nye funn om matallergi hos barn - Forskning.no",
+      "published": "2026-12-22T23:01:36+00:00",
+      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
+        }
+      ],
+      "query": "eksem"
+    },
+    {
+      "id": "a5261f8b0953",
+      "title": "(+) Tidlig matintroduksjon: Fant ikke vedvarende effekt på matallergi - Dagens Medisin",
+      "published": "2026-12-16T12:56:33+00:00",
+      "summary": "(+) Tidlig matintroduksjon: Fant ikke vedvarende effekt på matallergi&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRjJRT2YxR0tmX285Wm5yLUY4MEM5emlMZFJfQlQ3TkVadUZTTHJ1eDFkZGJwaDBjc0p6bVZzclh2Y0hXbGpsTHp5ejJNWmRMSHU1VUVWcGhjUGVjZ2k2NDJ6UXpSaHVSQlNyeW1LY2FOc2dNSlZ1dUZMLW1fcmZsZDNYN3ZpcnFLTjMwbGdYd29Od3d5ZlQ5NUJ5NkdiTllWV2NLT3ZBUjZabW5qbVVDLUZIUFBjLUJrZDhLV01FclluSklQbTdUby1EYV9IWXMxcGVz?oc=5"
+        }
+      ],
+      "query": "eksem"
     }
   ]
 }
