@@ -123,7 +123,7 @@
     {
       "url": "/news/melanoma/",
       "title": "Nyheder om Melanom (melanoma)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/catumaxomab/": [
@@ -195,12 +195,12 @@
     {
       "url": "/news/dacarbazine/",
       "title": "Nyheder om Dacarbazine",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/melanoma/",
       "title": "Nyheder om Melanom (melanoma)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/denosumab/": [
