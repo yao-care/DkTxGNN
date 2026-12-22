@@ -39,12 +39,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Nyheder om Amikacin",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/amsacrine/": [
@@ -123,7 +123,7 @@
     {
       "url": "/news/melanoma/",
       "title": "Nyheder om Melanom (melanoma)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/catumaxomab/": [
@@ -142,12 +142,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheder om Cilastatin",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/clomipramine/": [
@@ -195,12 +195,12 @@
     {
       "url": "/news/dacarbazine/",
       "title": "Nyheder om Dacarbazine",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/melanoma/",
       "title": "Nyheder om Melanom (melanoma)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/denosumab/": [
@@ -249,6 +249,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
       "count": 6
+    }
+  ],
+  "/drugs/ethambutol/": [
+    {
+      "url": "/news/ethambutol/",
+      "title": "Nyheder om Ethambutol",
+      "count": 1
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Nyheder om meningokokker (meningococcal infection)",
+      "count": 1
     }
   ],
   "/drugs/famciclovir/": [
@@ -363,12 +375,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheder om Imipenem",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/imipramine/": [
@@ -387,24 +399,24 @@
     {
       "url": "/news/iohexol/",
       "title": "Nyheder om Iohexol",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/isocarboxazid/": [
     {
       "url": "/news/isocarboxazid/",
       "title": "Nyheder om Isocarboxazid",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/post-traumatic-stress-disorder/",
       "title": "Nyheder om PTSD (post-traumatic stress disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ketoconazole/": [
@@ -495,12 +507,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Nyheder om Midazolam",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/anxiety/",
       "title": "Nyheder om angst (anxiety)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/midodrine/": [
@@ -718,12 +730,24 @@
     {
       "url": "/news/vancomycin/",
       "title": "Nyheder om Vancomycin",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 5
+      "count": 8
+    }
+  ],
+  "/drugs/volanesorsen/": [
+    {
+      "url": "/news/volanesorsen/",
+      "title": "Nyheder om Volanesorsen",
+      "count": 1
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Nyheder om meningokokker (meningococcal infection)",
+      "count": 1
     }
   ]
 }

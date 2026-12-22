@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Isocarboxazid. 7 forudsagte indikationer."
 permalink: /news/isocarboxazid/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 ---
 
 # Nyheder om Isocarboxazid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Isocarboxazid?">
-<strong>Isocarboxazid</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 7 forudsagte indikationer.
+<strong>Isocarboxazid</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 7 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Isocarboxazid med de sen
 <p><a href="{{ '/drugs/isocarboxazid/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (1)
+## Relaterede nyheder (2)
+
+### [Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent](https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Sammenhæng: “PTSD” → forudsagt indikation “post-traumatic stress disorder” (L5)</span>
+
+Kilde: [inyheter.no](https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5)
+
+---
 
 ### [Fra LSD til PTSD - Ny Tid](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kWlZqT1dRcE5Fa2F3ck1CRlU5WGM1ZFRGTWsxSDRwRFJTRi1xZzFXMWxfQ1F2Y21lWDFSbVJ3T0NEVWppTkFFcVZoNUdqeUk?oc=5)
 

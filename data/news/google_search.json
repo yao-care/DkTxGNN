@@ -1,200 +1,213 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-20T11:13:54.798238+00:00",
-  "count": 10,
+  "fetched_at": "2026-12-22T04:18:48.113038+00:00",
+  "count": 11,
   "queries": [
-    "arvelig bryst- og æggestokkræft",
-    "arvelig hårtab",
-    "arvelig tendens til blodpropper",
-    "arvelig trombofili",
-    "arveligt angioødem",
-    "arytmogen højre ventrikel kardiomyopati",
-    "arytmogen kardiomyopati",
-    "astrovirus",
-    "atlethjerte",
-    "atopisk konjunktivitis",
-    "atrofisk vaginitis",
-    "attakvis multipel sklerose",
-    "attakvis sklerose",
-    "autoimmun trombocytopeni",
-    "bakteriel artritis",
-    "bakteriel ledbetændelse",
-    "barbituratmisbrug",
-    "basilarismigræne",
-    "betændelse i hjertets inderhinde",
-    "bihulebetændelse",
-    "bindehindebetændelse",
-    "binyreadenom",
-    "biotinstofskiftesygdom",
-    "bipolar affektiv sindslidelse",
-    "bipolar lidelse",
-    "blandet gonadal dysgenesi",
-    "blindtarmsbetændelse",
-    "blodtypeuforlighed",
-    "blærebilharziose",
-    "blærecancer",
-    "blæreekstrofi",
-    "blærekræft",
-    "blæresvulst",
-    "blæretumor",
-    "blødende mavesår",
-    "blødende øsofagusvaricer",
-    "blødersygdom",
-    "borreliose",
-    "botulisme",
-    "brystbyld",
-    "brystkarcinom i brystvorten",
-    "brysttumor luminal A eller B",
-    "brændende mund syndrom",
-    "brændende mundsyndrom",
-    "bughindebetændelse",
-    "bugspytkirtelbetændelse",
-    "bulbær polio",
-    "bulløs impetigo",
-    "bumser",
-    "burning mouth syndrom",
-    "bygkorn",
-    "byld i brystet",
-    "bækkenvaricer",
-    "børnegigt",
-    "børnelupus",
-    "børnesår",
-    "cauda equina syndrom",
-    "cauda equina-syndrom",
-    "central core myopati",
-    "centronukleær myopati"
+    "Interventrikulært septumaneurisme",
+    "Intrakraniel arteriosklerose",
+    "Irritabel tarm-syndrom",
+    "Iskæmisk sygdom",
+    "Isotretinoin-lignende syndrom",
+    "K-vitaminmangelblødning",
+    "Kaliummangelsygdom",
+    "Kallmanns syndrom",
+    "Kaposis sarkom",
+    "Kolesterolester-transferprotein-mangel",
+    "Kolobomatøs mikroftalmi-rhizomel dysplasi-syndrom",
+    "Kongenit ichthyosiform erytrodermi",
+    "Konjunktivitis",
+    "Koronararteriesygdom",
+    "Korsakoffs syndrom",
+    "Krabbes sygdom",
+    "Kraniofacial konodysplasi",
+    "Kronisk hepatitis B-virusinfektion",
+    "Kronisk hepatitis C-virusinfektion",
+    "Kuldeurticaria",
+    "Kvindelig brystkræft",
+    "LAL-D",
+    "Langerhanscellehistiocytose",
+    "Laubry-Pezzi syndrom",
+    "Leddegigt",
+    "Lepra",
+    "Lesch-Nyhan syndrom",
+    "Lesch-Nyhans syndrom",
+    "Lewy body demens",
+    "Lewy-legeme demens",
+    "Lingual-facial-bukkal dyskinesi",
+    "Lokaliseret pagetoid retikulose",
+    "Lyme borreliose",
+    "Lymes sygdom",
+    "Lymfosarkom",
+    "Lysosomal lagringssygdom med skeletinvolvering",
+    "Lægemiddelinduceret osteoporose",
+    "MALS",
+    "MALT lymfom",
+    "MALT-lymfom",
+    "MEN1",
+    "MEN2",
+    "MGUS",
+    "MPS I",
+    "Malign hypertensiv nyresygdom",
+    "Malign pleural mesotheliom",
+    "Manisk bipolar lidelse",
+    "May-Thurner syndrom",
+    "May-Thurners syndrom",
+    "Medfødt koronararterieanomali",
+    "Medulloblastom med udtalt nodularitet",
+    "Megaloblastær anæmi",
+    "Melanom",
+    "Methæmoglobinæmi",
+    "Monosomi X",
+    "Mucinøst adenokarcinom i rectum",
+    "Multipel endokrin neoplasi",
+    "Multipel systematrofi",
+    "Myelodysplastisk syndrom",
+    "Myeloid leukæmi"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "702fea2f0b59",
-      "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked - iHarstad",
-      "published": "2026-12-20T10:00:00+00:00",
-      "summary": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked&nbsp;&nbsp;iHarstad",
+      "id": "f9d49c9aa22a",
+      "title": "Leger avslører den «gylne» temperaturen til te og kaffe som bidrar til å beskytte kardiovaskulær og tarmhelse. - Vietnam.vn",
+      "published": "2026-12-18T22:15:52+00:00",
+      "summary": "Leger avslører den «gylne» temperaturen til te og kaffe som bidrar til å beskytte kardiovaskulær og tarmhelse.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "iHarstad",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVpZS3BiNXZCVmVUdTV2OTQybHRnZk81aU9xdEM0bzc5UFM1aTFrQkZyeUJ4ZVRudktwSmpScHhoaHJPaGEwTkpSUjVmcnJBTTR4T19hWmw1dnZtajMyUWtycDhnVTZyeVJENjJsZXVXMGJvUGFONEd3VUZNS1hudnNDdm9tUXVsWTdQalY1VXU3Z1hLVUw4MkNxbkVCYlZyVkJV?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "Irritabel tarm-syndrom"
     },
     {
-      "id": "be9197780581",
-      "title": "Færre ME-diagnoser kan bety flere syke i sengene - Psykologisk.no",
-      "published": "2026-12-17T13:41:36+00:00",
-      "summary": "Færre ME-diagnoser kan bety flere syke i sengene&nbsp;&nbsp;Psykologisk.no",
+      "id": "8caf98f69593",
+      "title": "Tegn på kreft fra mørke striper på hender og tånegler. - Vietnam.vn",
+      "published": "2026-12-22T01:37:12+00:00",
+      "summary": "Tegn på kreft fra mørke striper på hender og tånegler.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTFVbXpWUXJxQjNnaGpkMzlscThHaEpfMFoxUlQ3R0xMR3JiV2dzc1J2TndzblpQMzBaNE9KYXF5bnM0Y3o0d3lPZkJxaXAybjhJWmw1N1FnUGFVYTZhUmFmdU5WWGtxaW9uWkttc0RWdElwZ3BLLXpaYUI1VHI1c01MQjRNd1hGZUFGVkhWajhyemc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc25Bdy1vTklHOGJ2Q3VxX2sxWGVVM0ZxMkFUcEdzUkNFU2hOVjhPYmdmZkFrZnI3Mm1ZWURHSXNKNkxuVUR6UTRuMGNDU0ZDQ1ozZ0FpRDJneHJleDdjWEh6R2hDQTdUODBqOVNXQ2hFVkNEQTlBQXV2WDJka0wtazlPOA?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "Melanom"
     },
     {
-      "id": "41bf8b66931a",
-      "title": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS - Psykologisk.no",
-      "published": "2026-12-16T17:33:24+00:00",
-      "summary": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS&nbsp;&nbsp;Psykologisk.no",
+      "id": "53b81617fc05",
+      "title": "Sju nye krefttyper oppføres på yrkessykdomslista - altaposten.no",
+      "published": "2026-12-21T14:06:32+00:00",
+      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;altaposten.no",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWmhIVHFSZzZ1bjVqeVR2MlJpSTJiSDNrZ2lObi1XLThRVWw2alZHUk5fQllVMmgwMlJJNzY0V3JEYVlfSFRSRFBMU3NJamd1WUZvWEtudUhfZDlLWVZ1T2RzS2RYM29rOG9OeHJSOTFMQ1ZYcHM4TEl5dkZHRmd3anpEUy1mX0laTnk5al90OFJUMVRVcVhlQXVrenlURmM0dGt5TzMtY3pSMVVJTy1iak9mZE1GTmc2R2ZFUTJDaXJVN2hGcW1faXpISlpySDIwXzU0cFZObw?oc=5"
+          "name": "altaposten.no",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGsteWtuYzhwQkpUME9nbDY2Qi1TZHBFMFNJdW5RMllpRWZHeWgyeWdrSXBrTWl0UnVVbkhoTUZ6Sl90Tm16Yng2bUpEQU0xWGUtNWlCZU9sejQ4SnNmQ2J6XzdGUnF0NkFUNFQzT1ZlQ2JBREN6V0dwR3R5Qk9VLVpPdXloN1U2dDM5RzZfeWVYTTJIUkRvZlhzdXlqUjZh?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "Melanom"
     },
     {
-      "id": "f69f79cdc873",
-      "title": "SISTE: Politikerne trosser alle protestene – legger ned skole - Tønsbergs Blad",
-      "published": "2026-12-16T09:36:51+00:00",
-      "summary": "SISTE: Politikerne trosser alle protestene – legger ned skole&nbsp;&nbsp;Tønsbergs Blad",
+      "id": "0986b5ea2595",
+      "title": "En mann fra Hanoi ble sjokkert da han fikk en kreftdiagnose basert utelukkende på et sår på tåen. - Vietnam.vn",
+      "published": "2026-12-21T10:44:53+00:00",
+      "summary": "En mann fra Hanoi ble sjokkert da han fikk en kreftdiagnose basert utelukkende på et sår på tåen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Tønsbergs Blad",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSko2OTRWa3UxR3NVdXcxUnpDUlgtUGlHaUlnMXJ6ZXBRLTAxVlFaX0xSQnNZWF9taGtIbmFWdGROV094WlNacjhaOWZkME50dDZ2NU1wREo4b3RkeDJ1bEhFS0J6alJzNlVsMnd0TXhlMzVoN1VHNWphTUYydVdkYVhOeFk2S2FIQ0FjQ3J1Q2E4NC1TWUE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTF9qUUZkbXY0QWZCQ3c3XzJVeHlJM0RSMWgwdmo5N1dPQnMwVnJzdjQ3TjM2SjM1TFNhX0ZTOEE0MERJTHo0X2RRbUk5MG5xOVZ1NkhQSG5mUVZzclF6TzRDanJVTnJMb3RYZGtCNUdPYTQ2UmR1dWx3YXhqN2l6TDdSa3RjRjZEMXdmU2ZoYWppR0drbzJCSkxpQkpPVVdrLTRjZ3ZR?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "Melanom"
     },
     {
-      "id": "45d707bbf8c2",
-      "title": "– Alle i enerom, så de ikke spiser hverandre - Klikk.no",
-      "published": "2026-12-15T14:51:20+00:00",
-      "summary": "– Alle i enerom, så de ikke spiser hverandre&nbsp;&nbsp;Klikk.no",
+      "id": "a4421333a586",
+      "title": "Merkbare fremskritt innen kreftbehandling innen 2026 - Vietnam.vn",
+      "published": "2026-12-21T10:34:23+00:00",
+      "summary": "Merkbare fremskritt innen kreftbehandling innen 2026&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlRzUzB2dVFJZzJDN0F2bEhNNHN4Yy1OenI5UDdFMC1iUFFoSlZINFJueGJNdFhLRmM4Y055N2U5bDRXa0xCQkM5dXBzMW5CejhkNkZRTG1XV2FHV0txOUxqcU5PRFVLZzJXWGk4Vy1MUHE1TWlYNU5xRWVqaXQzbVhTZW93YWVTS2tPaklMUWg3ZGNqeXVaZmJfZms?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXFoN3dxdVphVTVqc2JBTXdBejh0c1JMbzJRN3I1VEZmdW5vMUdLQnZYaldHNkoxZFpuQk8yYlc1c01zRHdxQjVPVGhFSW83WWpZWG03ODhfZzFpSWdNMk95b0cyRVM4cmR3d3BwdEhjUlhaUWxYNmtiUTZ5OEVkX0FXa1o5NFVLdnc?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "Melanom"
     },
     {
-      "id": "6b8641fbe865",
-      "title": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3 - Psykologisk.no",
-      "published": "2026-12-15T13:18:06+00:00",
-      "summary": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3&nbsp;&nbsp;Psykologisk.no",
+      "id": "e108d30f7f4f",
+      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom. - Vietnam.vn",
+      "published": "2026-12-21T09:45:35+00:00",
+      "summary": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXBwU1pDVW91QTBISzJ6bGZRZlczSkVWamYtYmExeEMxRmhmRE03MGpmWTcyWERDT0tyblJiZXdaT01VMG9BcnU0UkRxZ0RtRHZpbjJuSXlnZVZFWTAyUGNaaXJXMUhfOHAxaWFCM3ZyaDMxMWo2NWktSkgxdVpCMGZ6NEdWTTA4ZW5KNmFvcjlLa09fWWdVNTBiMWpfbFlOTnc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "Melanom"
     },
     {
-      "id": "a9c086de0d11",
-      "title": "Hogrefe tilbyr sertifiserings­­kurs i CFT 20-R for PPT - Psykologisk.no",
-      "published": "2026-12-14T14:33:01+00:00",
-      "summary": "Hogrefe tilbyr sertifiserings­­kurs i CFT 20-R for PPT&nbsp;&nbsp;Psykologisk.no",
+      "id": "f3dc4de3033a",
+      "title": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft. - Vietnam.vn",
+      "published": "2026-12-21T07:02:21+00:00",
+      "summary": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjV4eFpFQ3lZbjFkRWJaTHdxVjRLX0VXTXY1Sjl6UDJFSERhcVUzR28wYzJBWU5WSFBnYjlUMlJWczVfX1FlQnJiM25yUzdKR2ZmTDlQQTBCa0tPMEwyQUdVd0FSU2F0S3UyN2R3YnY2d3lnc2VOVGFQS0Jnd0NTQV83QjZ5LVBscmxMbVdNMTBXVGM2c2JHbDR4LTVwelZteGtBbklWVmtIUQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "Melanom"
     },
     {
-      "id": "0940e821a443",
-      "title": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS - Oslo universitetssykehus",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Forskningsklinikk for pasienter med bipolar lidelse – Bipolarteamet ved Nydalen DPS&nbsp;&nbsp;Oslo universitetssykehus",
+      "id": "bc01bfea1896",
+      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo universitetssykehus",
+      "published": "2026-12-21T07:00:32+00:00",
+      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo universitetssykehus",
       "sources": [
         {
           "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGc5ZDRuT05ZMzl4alU3N0pwalFaTnZIcGM1U2NjN1ZmSUVxOWwxR1pNV3NUci1hYW4tQ0I2dlo0LW5uSlFmYzFBYThCYW5ybEFucUV6VkZMTUZFT19TaDdpeUhxU1FyU0lNV1BKazREQ29hb3NoNEhUd1lQXzIwbEdvNFBWVUczMWNEX1dBazRybEtTOUFOVUdZUkpGSU5kUHhQbkgwV0pvb3EtWHVlVGh6Y01ud2FJQUs1NDA4a0xiWDMtZ1A1X1ZwcTBhbmF5TTItclFuVThkcXA5Rnd0bjBPREdVVFpyU3Yw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "Melanom"
     },
     {
-      "id": "1360f78d4444",
-      "title": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders) - Oslo universitetssykehus",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "HERA-nettverket (Hormone-related Events in the Reproductive life course Among women with severe mental disorders)&nbsp;&nbsp;Oslo universitetssykehus",
+      "id": "2b10a9592d9d",
+      "title": "Ny blodprøve hjelper med å oppdage 89 % av tilfeller av tykktarmskreft. - Vietnam.vn",
+      "published": "2026-12-19T11:15:48+00:00",
+      "summary": "Ny blodprøve hjelper med å oppdage 89 % av tilfeller av tykktarmskreft.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmhVUkVVLUoyUHJmQnd1VzRTTzBRTDZza01ITEVpWXZmTUpOaTg0UFpZQ3c0SEgyd1Fib2E2UlJYSGgwaGhoZVNqR3ltRTBKU3JBWWpteXlOdDlUZGlpRGNRSXBzaGk3N25uVmVONVk1aVpBRUJXREdXdGtBc1VIby1wbHIwVnRVVDdnVGRJdnpuUkhoZVhleWhLM21sXzlQSXc2NkRNQTdrMElhTWJzcHU2dGg2d2hubEtV?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVk93dlp3Y1N1ZGdTVWQ2TVlIWkpsMThOZlZEVHVoQWhJX2JCY29mSmZlVDMwNHJfd2ROaEg4R0ZIQm0xV1l3VFhrZjZQZFdBVkIyREdLQXJIMldLbURHS1V4RS05VzVYVm9TT1M5VWNseGo1OFVZSmpoLVI0SkhsX0pQRkFVc3JEOUg4YjY3cDlreDlmUWlKY05GQUw?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "Melanom"
     },
     {
-      "id": "1017fde60c84",
-      "title": "(+) Toini (18): – Jeg ble ofte truet på livet - VG",
-      "published": "2026-12-14T07:06:41+00:00",
-      "summary": "(+) Toini (18): – Jeg ble ofte truet på livet&nbsp;&nbsp;VG",
+      "id": "ce4bf67b1243",
+      "title": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag? - Invezz",
+      "published": "2026-12-17T13:15:11+00:00",
+      "summary": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?&nbsp;&nbsp;Invezz",
       "sources": [
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXYXFGWUhRZ2hRRzZxZVhlNVZrM19JM05TSUtKcmQ3VTJlRXhwZ0tFQUE3cEdMdmRmQ1E0bkZQMFhuWTczRGYtSk1PRjBpb00zbkktN0NDY2cxWmw4Si1WSUY3a2c5MkU2UGs2Mi1HWGdpSEpOcHkwR05zTFo?oc=5"
+          "name": "Invezz",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd1hwT29Fb3NudUstcVd6V19KWVprREpOcHpfdFFqYUpZWnBTQjVlcHhZMkx3d1FXMEJWUEJ4WkdJRnpfTS1keEY5WUliRmhKQ2JzMnB2WklRanNybnJHck9GSFRMdk1iV0w0RW9aQmRiYlEzbURNUV9pYWtydzhwb1QtbXdPbUE0MUFHMHRXMXF1UHROeERBbm41cUJBSnY1eHlRRmhsM0Y?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
+      "query": "Melanom"
+    },
+    {
+      "id": "51f6f5aacf35",
+      "title": "Solarier er for huden som tobakksrøyk for lungene - Tidsskrift for Den norske legeforening",
+      "published": "2026-12-17T07:47:53+00:00",
+      "summary": "Solarier er for huden som tobakksrøyk for lungene&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
+      "sources": [
+        {
+          "name": "Tidsskrift for Den norske legeforening",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDZSTE1vTDhWZWJTTVYzV2x4aFlFX3hzY0tQN3d1V3AzallpWlhCaFItbmhPZHdqTlZlc3BwQ0xheGU5NWtWX1NnX2RDM0tEY2JNTW1pVUwza3lfNklUWGc4ZEVoUzg3OTdyRnlxX0tNUXJFNjBZc0RDZ1lvZU5uVkV3QzVYNUlx?oc=5"
+        }
+      ],
+      "query": "Melanom"
     }
   ]
 }
