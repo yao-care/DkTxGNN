@@ -1,161 +1,200 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T04:18:48.113038+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-22T12:09:34.137042+00:00",
+  "count": 25,
   "queries": [
-    "Interventrikulært septumaneurisme",
-    "Intrakraniel arteriosklerose",
-    "Irritabel tarm-syndrom",
-    "Iskæmisk sygdom",
-    "Isotretinoin-lignende syndrom",
-    "K-vitaminmangelblødning",
-    "Kaliummangelsygdom",
-    "Kallmanns syndrom",
-    "Kaposis sarkom",
-    "Kolesterolester-transferprotein-mangel",
-    "Kolobomatøs mikroftalmi-rhizomel dysplasi-syndrom",
-    "Kongenit ichthyosiform erytrodermi",
-    "Konjunktivitis",
-    "Koronararteriesygdom",
-    "Korsakoffs syndrom",
-    "Krabbes sygdom",
-    "Kraniofacial konodysplasi",
-    "Kronisk hepatitis B-virusinfektion",
-    "Kronisk hepatitis C-virusinfektion",
-    "Kuldeurticaria",
-    "Kvindelig brystkræft",
-    "LAL-D",
-    "Langerhanscellehistiocytose",
-    "Laubry-Pezzi syndrom",
-    "Leddegigt",
-    "Lepra",
-    "Lesch-Nyhan syndrom",
-    "Lesch-Nyhans syndrom",
-    "Lewy body demens",
-    "Lewy-legeme demens",
-    "Lingual-facial-bukkal dyskinesi",
-    "Lokaliseret pagetoid retikulose",
-    "Lyme borreliose",
-    "Lymes sygdom",
-    "Lymfosarkom",
-    "Lysosomal lagringssygdom med skeletinvolvering",
-    "Lægemiddelinduceret osteoporose",
-    "MALS",
-    "MALT lymfom",
-    "MALT-lymfom",
-    "MEN1",
-    "MEN2",
-    "MGUS",
-    "MPS I",
-    "Malign hypertensiv nyresygdom",
-    "Malign pleural mesotheliom",
-    "Manisk bipolar lidelse",
-    "May-Thurner syndrom",
-    "May-Thurners syndrom",
-    "Medfødt koronararterieanomali",
-    "Medulloblastom med udtalt nodularitet",
-    "Megaloblastær anæmi",
-    "Melanom",
-    "Methæmoglobinæmi",
-    "Monosomi X",
-    "Mucinøst adenokarcinom i rectum",
-    "Multipel endokrin neoplasi",
-    "Multipel systematrofi",
-    "Myelodysplastisk syndrom",
-    "Myeloid leukæmi"
+    "liposarkom",
+    "livmoderpolyp",
+    "long covid",
+    "luftvejsmisdannelse",
+    "lumbal spinalstenose",
+    "lungehindekræft",
+    "lungehypertension",
+    "lungesvigt",
+    "lymfangioleiomyomatose",
+    "lysosomal syre lipase mangel",
+    "madurafod",
+    "malign hypertermi",
+    "malignt glaukom",
+    "malignt melanom",
+    "malignt pleuralt mesoteliom",
+    "mani",
+    "maniodepressiv",
+    "maniodepressivitet",
+    "manisk episode",
+    "mantelcellelymfom",
+    "mastopati",
+    "mavelammelse",
+    "mavesår",
+    "mavesår i tolvfingertarmen",
+    "mavesårssygdom",
+    "medial halscyste",
+    "median arcuate ligament syndrom",
+    "medicininduceret knogleskørhed",
+    "mekoniumaspiration",
+    "meningokokblodforgiftning",
+    "meningokokinfektion",
+    "meningokokker",
+    "meningokoksepsis",
+    "meningokoksygdom",
+    "metakromatisk leukodystrofi",
+    "metastaser",
+    "metastatisk kræft",
+    "migræne",
+    "migræne med hjernestammeaura",
+    "mild præeklampsi",
+    "mild svangerskabsforgiftning",
+    "misbrug",
+    "misbrug af hallucinogener",
+    "mitralklapsygdom",
+    "modermærkekræft",
+    "monocytleukæmi",
+    "monogen fedme",
+    "monoklonal gammopati",
+    "mononucleose",
+    "mononukleose",
+    "multifokal choroiditis",
+    "multipelt myelom",
+    "mundsvamp",
+    "mundsår",
+    "musefeber",
+    "muskelinvasiv blærekræft",
+    "mycetom",
+    "myelomatose",
+    "myofasciel smerte",
+    "myokardieiskæmi"
   ],
-  "failed": 1,
+  "failed": 5,
   "news": [
     {
-      "id": "f9d49c9aa22a",
-      "title": "Leger avslører den «gylne» temperaturen til te og kaffe som bidrar til å beskytte kardiovaskulær og tarmhelse. - Vietnam.vn",
-      "published": "2026-12-18T22:15:52+00:00",
-      "summary": "Leger avslører den «gylne» temperaturen til te og kaffe som bidrar til å beskytte kardiovaskulær og tarmhelse.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6b8fbc7fc117",
+      "title": "Long covid: – Legene trenger veiledning nå - inyheter.no",
+      "published": "2026-12-18T11:09:46+00:00",
+      "summary": "Long covid: – Legene trenger veiledning nå&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVpZS3BiNXZCVmVUdTV2OTQybHRnZk81aU9xdEM0bzc5UFM1aTFrQkZyeUJ4ZVRudktwSmpScHhoaHJPaGEwTkpSUjVmcnJBTTR4T19hWmw1dnZtajMyUWtycDhnVTZyeVJENjJsZXVXMGJvUGFONEd3VUZNS1hudnNDdm9tUXVsWTdQalY1VXU3Z1hLVUw4MkNxbkVCYlZyVkJV?oc=5"
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mV3lYZWZEak9zSlFfRTM2d2Y3RGdjd2MyaWhQQWd0Q3NGNWxFazRkT05pYlozZ3pjQmhxNW5kV2RDU0xmbDN3Zy1kZ3I1NVp5THdrT2VHTFRmaTdnX09fWXVEVzdXcHF6UTYxTWJsRDBFb05PN2RZWmxUTQ?oc=5"
         }
       ],
-      "query": "Irritabel tarm-syndrom"
+      "query": "long covid"
     },
     {
-      "id": "8caf98f69593",
-      "title": "Tegn på kreft fra mørke striper på hender og tånegler. - Vietnam.vn",
-      "published": "2026-12-22T01:37:12+00:00",
-      "summary": "Tegn på kreft fra mørke striper på hender og tånegler.&nbsp;&nbsp;Vietnam.vn",
+      "id": "cec8b6634869",
+      "title": "Se 98-åringen ta 25 armhevinger – satte Guinness-rekord - inyheter.no",
+      "published": "2026-12-18T06:39:54+00:00",
+      "summary": "Se 98-åringen ta 25 armhevinger – satte Guinness-rekord&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc25Bdy1vTklHOGJ2Q3VxX2sxWGVVM0ZxMkFUcEdzUkNFU2hOVjhPYmdmZkFrZnI3Mm1ZWURHSXNKNkxuVUR6UTRuMGNDU0ZDQ1ozZ0FpRDJneHJleDdjWEh6R2hDQTdUODBqOVNXQ2hFVkNEQTlBQXV2WDJka0wtazlPOA?oc=5"
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYzREbU1HUVRjMzFHcDU3WWptenZ2RHFlWlZ6U2QzSHFnSGFsbmt4OFFTalMtNlRSbmtyUGxLUkwtWWh4dzVsRDhURjZ3SHRqcnN4NkhsdFhGV1BHX2hMSjkzREJ4Mm5sYkFOcW5Ma09JNGI0Ykc3RkZuLUZMX2pGRE9BV1VSZ05mbkprVzhR?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "long covid"
     },
     {
-      "id": "53b81617fc05",
-      "title": "Sju nye krefttyper oppføres på yrkessykdomslista - altaposten.no",
-      "published": "2026-12-21T14:06:32+00:00",
-      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;altaposten.no",
+      "id": "4284abd0ada1",
+      "title": "Putin vil ikke overta Europas problemer - inyheter.no",
+      "published": "2026-12-17T23:26:09+00:00",
+      "summary": "Putin vil ikke overta Europas problemer&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
-          "name": "altaposten.no",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGsteWtuYzhwQkpUME9nbDY2Qi1TZHBFMFNJdW5RMllpRWZHeWgyeWdrSXBrTWl0UnVVbkhoTUZ6Sl90Tm16Yng2bUpEQU0xWGUtNWlCZU9sejQ4SnNmQ2J6XzdGUnF0NkFUNFQzT1ZlQ2JBREN6V0dwR3R5Qk9VLVpPdXloN1U2dDM5RzZfeWVYTTJIUkRvZlhzdXlqUjZh?oc=5"
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fZlpPelZQSGxHX081czY0M0NuT3lMeVcxWVItY3RjaDhHd3B5YnVJVFNXTVBfc2FzTmRoMnBvNngzYV9KejFXazJTYmVqM2hWaVl2akVKRkZBYjNMVVZZR3JBX1diTXhqVE5mV2dKdjZ5Q1p4cmpjUlJzSQ?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "long covid"
     },
     {
-      "id": "0986b5ea2595",
-      "title": "En mann fra Hanoi ble sjokkert da han fikk en kreftdiagnose basert utelukkende på et sår på tåen. - Vietnam.vn",
-      "published": "2026-12-21T10:44:53+00:00",
-      "summary": "En mann fra Hanoi ble sjokkert da han fikk en kreftdiagnose basert utelukkende på et sår på tåen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "61c70ac25ea8",
+      "title": "– Trumps jerngrep om partiet er over - inyheter.no",
+      "published": "2026-12-17T23:23:33+00:00",
+      "summary": "– Trumps jerngrep om partiet er over&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTF9qUUZkbXY0QWZCQ3c3XzJVeHlJM0RSMWgwdmo5N1dPQnMwVnJzdjQ3TjM2SjM1TFNhX0ZTOEE0MERJTHo0X2RRbUk5MG5xOVZ1NkhQSG5mUVZzclF6TzRDanJVTnJMb3RYZGtCNUdPYTQ2UmR1dWx3YXhqN2l6TDdSa3RjRjZEMXdmU2ZoYWppR0drbzJCSkxpQkpPVVdrLTRjZ3ZR?oc=5"
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HS2RVRTVKNUtidngwdlc5dlFvbDZkSjFRZEhwcUdJYW1vSnJJR3YxWHVWdzFzTERRZFhXc3ZxSkVNOFJEaVVmZVVtbldGUGJqOXktM1R5Ti13LTFiRzB5bGpERW1veEtoaW1QdFBNNU51c1NI?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "long covid"
     },
     {
-      "id": "a4421333a586",
-      "title": "Merkbare fremskritt innen kreftbehandling innen 2026 - Vietnam.vn",
-      "published": "2026-12-21T10:34:23+00:00",
-      "summary": "Merkbare fremskritt innen kreftbehandling innen 2026&nbsp;&nbsp;Vietnam.vn",
+      "id": "9e329be891a9",
+      "title": "Usikkerhet rundt Vedum sin framtid som SP-leder - inyheter.no",
+      "published": "2026-12-17T20:58:24+00:00",
+      "summary": "Usikkerhet rundt Vedum sin framtid som SP-leder&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXFoN3dxdVphVTVqc2JBTXdBejh0c1JMbzJRN3I1VEZmdW5vMUdLQnZYaldHNkoxZFpuQk8yYlc1c01zRHdxQjVPVGhFSW83WWpZWG03ODhfZzFpSWdNMk95b0cyRVM4cmR3d3BwdEhjUlhaUWxYNmtiUTZ5OEVkX0FXa1o5NFVLdnc?oc=5"
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTGZ3Qy1WYVZFSnFMekMwcTlQN3hlSjc1YTlwbzV5eG4xMk80YXZ2VjVuR28waFRZQzdFdHc4VWRLcU4yNlZucTBWT1htVEVjVjFfSWxkQTlWSm16NWdkSm1zaVdyVmsxMm9TRGlXN2d1QW85QzU5Mk92MnozUkdYZklJak0yUQ?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "long covid"
     },
     {
-      "id": "e108d30f7f4f",
-      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom. - Vietnam.vn",
-      "published": "2026-12-21T09:45:35+00:00",
-      "summary": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5572460a0702",
+      "title": "To av tre ukrainere i jobb etter introduksjonsprogrammet – halvparten jobber heltid - inyheter.no",
+      "published": "2026-12-17T20:50:34+00:00",
+      "summary": "To av tre ukrainere i jobb etter introduksjonsprogrammet – halvparten jobber heltid&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTBiS1RyblQ1NnBxaTAwM3YzUHU5MDZNWE85b0o1OHIzMW8zOWgxVnVmMzhHeGY3ZWF3cVVIOFZqUzQ1anR0ZTYyLVVpQTZnX2U2Mk0tb01NNnk0cGlMOEgzNFRWYWlqb19oa2dydVpYaGJvZXRoM3RoeWh3R1BvVzZnUlV1Y3VXWFJCa2xvbE5ROWxmcE9paEpNVVlfUEJFenprbzZEdVQzNXZPYzhSN2NiNA?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "long covid"
     },
     {
-      "id": "f3dc4de3033a",
-      "title": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft. - Vietnam.vn",
-      "published": "2026-12-21T07:02:21+00:00",
-      "summary": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.&nbsp;&nbsp;Vietnam.vn",
+      "id": "db19d698f51f",
+      "title": "Overveldende flertall i senatet for å reversere Trumps Epstein-veto - inyheter.no",
+      "published": "2026-12-17T20:15:31+00:00",
+      "summary": "Overveldende flertall i senatet for å reversere Trumps Epstein-veto&nbsp;&nbsp;inyheter.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5"
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMl9rVS04aGxic0YxczUtT1lnYkRSN3A0M2FTQUVqa3UyRHVleWo4d3NmbXNiM1E1Zkt0SGhfNlhfd1QzaXliYUVPY3hrd1VsY0o2S0g4WHNaenNNai1vYTFnb2VIVHkxQkQ4UDIwY1FwdUp3U0ZYN3ZQQTI1UUd0WXRnWXdLQTFZRXFYeWV4eWZMVVgyNENQaDJZZ0tTejFtclAtUUxXUWtDVzRY?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "long covid"
+    },
+    {
+      "id": "a033eddec358",
+      "title": "Norden vil samkjøre 250 kampfly – se flyene i juleformasjon - inyheter.no",
+      "published": "2026-12-17T15:46:02+00:00",
+      "summary": "Norden vil samkjøre 250 kampfly – se flyene i juleformasjon&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQXdRZWVqMUw5ak5kMC0zdDA3anBkbFd1Rk5kR19NbG5udHdMbVlUWm04M0xQMmpJOTFRREdGSEFIaVYwR0h1dnFhVnFfS1I3N3E4cGFCRWI1UmV6ejRxU2ZWcllYZWw1M3hXeGZMMTBMcVFjMGN5WTE5anVVd0hiRGRUdGcxTjhxcFF0aDhFTERBenc?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "9d5e36d61075",
+      "title": "Trump sa nei i siste minutt - inyheter.no",
+      "published": "2026-12-17T05:45:26+00:00",
+      "summary": "Trump sa nei i siste minutt&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ZVdsRUViUXNoc3pOeFhnMFRENjVrak0yRGdCYUtFNC05bkFzS0RMVDZWQXJHVHBSLWExMUE0TVBDNHRxVC13VkhfQU1yUGlhZXRicHpvMmRIMFo0NzBuRWlmUlY0aFFSak1j?oc=5"
+        }
+      ],
+      "query": "long covid"
+    },
+    {
+      "id": "75d856d91d55",
+      "title": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene - Nettavisen",
+      "published": "2026-12-15T12:49:51+00:00",
+      "summary": "«Canadisk covid» øker kraftig: Dette bekymrer ekspertene&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2Jsd3FJaDA0WERJMlFuYVE5SXdHS2hrNzZtcEFObFhZVHVHcWRza3NKQXF4b25FOUFxSHZraFpQMXJkTkh0Z3daTndfbi1vSjBWVHhxZk1rZ3pJVjBjNWdMWS1yY0lsNVJ4cFpxRDBjVk15ek4tOFAzVkFVdFBodWhjMkJXWWZPeGdKUjdWbU91UmNMV2xCUHhobGdzQW5oVHpvZQ?oc=5"
+        }
+      ],
+      "query": "long covid"
     },
     {
       "id": "bc01bfea1896",
@@ -168,46 +207,189 @@
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "malignt melanom"
     },
     {
-      "id": "2b10a9592d9d",
-      "title": "Ny blodprøve hjelper med å oppdage 89 % av tilfeller av tykktarmskreft. - Vietnam.vn",
-      "published": "2026-12-19T11:15:48+00:00",
-      "summary": "Ny blodprøve hjelper med å oppdage 89 % av tilfeller av tykktarmskreft.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3352e4d4dd66",
+      "title": "Slutten på «Instagrammable»-kakene som folk sto i kø for å kjøpe i Sør-Korea. - Vietnam.vn",
+      "published": "2026-12-22T04:06:33+00:00",
+      "summary": "Slutten på «Instagrammable»-kakene som folk sto i kø for å kjøpe i Sør-Korea.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVk93dlp3Y1N1ZGdTVWQ2TVlIWkpsMThOZlZEVHVoQWhJX2JCY29mSmZlVDMwNHJfd2ROaEg4R0ZIQm0xV1l3VFhrZjZQZFdBVkIyREdLQXJIMldLbURHS1V4RS05VzVYVm9TT1M5VWNseGo1OFVZSmpoLVI0SkhsX0pQRkFVc3JEOUg4YjY3cDlreDlmUWlKY05GQUw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1JkaTY3MWRZbmlUMDlSU3dLOVA1akRoM3ZCMmJPZ3FhZC0wdzBVdG9HeTdpVFQ1QWZFU2p5c2VCemVkbk90dzFUNHVoLXlzczkzTWRmRXE0NnZ5X3l0ZE9IbUdSaDhuSUhQYnNDS3VQVjlIeGRWOXQ3eFkxM2lCTzZqS2RFbzY3c0d1Mm0weUNPc1U?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "mani"
     },
     {
-      "id": "ce4bf67b1243",
-      "title": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag? - Invezz",
-      "published": "2026-12-17T13:15:11+00:00",
-      "summary": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?&nbsp;&nbsp;Invezz",
+      "id": "904ea96f061b",
+      "title": "70’ - Gult kort til Kristall Máni Ingason - TV 2",
+      "published": "2026-12-21T10:56:06+00:00",
+      "summary": "70’ - Gult kort til Kristall Máni Ingason&nbsp;&nbsp;TV 2",
       "sources": [
         {
-          "name": "Invezz",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd1hwT29Fb3NudUstcVd6V19KWVprREpOcHpfdFFqYUpZWnBTQjVlcHhZMkx3d1FXMEJWUEJ4WkdJRnpfTS1keEY5WUliRmhKQ2JzMnB2WklRanNybnJHck9GSFRMdk1iV0w0RW9aQmRiYlEzbURNUV9pYWtydzhwb1QtbXdPbUE0MUFHMHRXMXF1UHROeERBbm41cUJBSnY1eHlRRmhsM0Y?oc=5"
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSDlORzRnQktaZUpLcUllVE0taWRlV09kNE14b3B6WXpvNGY1YjhQMGxXaW5pel83ajR0RmdxZXowbEFEN0JPbFFVVndScVBia1Bub3ZnX3FONUJfZzBjUDNnTXAtNlV1WWNqZXljRVJfckRubjlMTlJnemktYWJhVnhOaWRmSWRFbV9MQ3hVUGc4R2wzNGJlT3BjMWI1bHVGX1h3VmhCMlpaQ3pHQ2Q4UXpjT3U5YUplNGNRWFBibC03ekgwWmpSX25XbkNsT1BnTFJ3SzYySW1tYlF6NTRMcXNNVlQ5MWVhVkNCbm54aDNCVWlFM0VqckZiVUlJNHpvQ3d4MWozazJLcUQxZkhsR3RYclpKRFdpbFg4anVrRWI1RFM2RFd6N3JvWHduWXNCZ0E?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "mani"
     },
     {
-      "id": "51f6f5aacf35",
-      "title": "Solarier er for huden som tobakksrøyk for lungene - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-17T07:47:53+00:00",
-      "summary": "Solarier er for huden som tobakksrøyk for lungene&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
+      "id": "09d27c2c2736",
+      "title": "Nepal: Protester mot det dødelige israelske angrepet i Syria. - Vietnam.vn",
+      "published": "2026-12-19T03:05:24+00:00",
+      "summary": "Nepal: Protester mot det dødelige israelske angrepet i Syria.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDZSTE1vTDhWZWJTTVYzV2x4aFlFX3hzY0tQN3d1V3AzallpWlhCaFItbmhPZHdqTlZlc3BwQ0xheGU5NWtWX1NnX2RDM0tEY2JNTW1pVUwza3lfNklUWGc4ZEVoUzg3OTdyRnlxX0tNUXJFNjBZc0RDZ1lvZU5uVkV3QzVYNUlx?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLTdLcURJeEh1ZDJDV0ZFLXNLMDRlamxPMHE0Y3ZON1ZXT196dzJoZ1FubzJ6MEMwWV9QOEpVNnJId3MyTV9UR21xVGlkOEpTNmZpZGFNbXBWQkZYaGR0dUN6SHdpRF9ZZWZ1TkljVloxQ28tWkZkcEs4aS1QWHUtNzA4eXpVVGNOT0pKcFBTNjZiTUdhOUtaM3BB?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "mani"
+    },
+    {
+      "id": "2f3b4a6bc6f5",
+      "title": "«På tide å la noen andre prøve seg?» - Bergens Tidende",
+      "published": "2026-12-18T09:38:13+00:00",
+      "summary": "«På tide å la noen andre prøve seg?»&nbsp;&nbsp;Bergens Tidende",
+      "sources": [
+        {
+          "name": "Bergens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTzdTUlNHV3FsdUVyWjF4MThyQVk4RUsyLTdxUkk2R2U1azR4SnFKZE8ydG81b2lYUEZuX0t6UWVJMm5ET01STXJEanVWR2Rtdko0bzJqNWw5MnFmckxRb3QteHoyOTdyRGMzZExIWTk1YVJyWUhndXNJMDJkNHN3TGtHZnhtSXhsaTdneWtaenkxSVk?oc=5"
+        }
+      ],
+      "query": "mani"
+    },
+    {
+      "id": "486c3fc25d85",
+      "title": "Frp-topp: – Strømprisene sender folk på Nav - Nettavisen",
+      "published": "2026-12-18T05:15:10+00:00",
+      "summary": "Frp-topp: – Strømprisene sender folk på Nav&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXy1BeVZ3SWNHZ0Vla19rRnZoYmpnUVNXUDQ4UG5hcEV6SnpDRVIwbm1nUlJFVjA3NERfc1BjeVVOX1ZoNThlakJUMXI3WUdBRnlOel9qd3JmRVZ2dldGdDBSdXRvOXBSbTVSVmJ5bHVWYjRXdnVlM3RxRWVWUnhFY2NCakFwLTlzVVM0UkFuT1p6d00?oc=5"
+        }
+      ],
+      "query": "mani"
+    },
+    {
+      "id": "8533d2a0a7e6",
+      "title": "Klar beskjed: – Lei av å bli pisset på - Bergens Tidende",
+      "published": "2026-12-18T04:19:21+00:00",
+      "summary": "Klar beskjed: – Lei av å bli pisset på&nbsp;&nbsp;Bergens Tidende",
+      "sources": [
+        {
+          "name": "Bergens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlc3Y3dnb0wwVEh0eVd4Q0RwY09xWW5YNW1KZGtxWl8wa0JhUmVWS0d6VHVzY01VZXFIcHpBdk53TkF0cnB0R1NSbEZXWjVQR1A4UXRrNThhTVdLY0VwdmhLcjZqM2JScE5XQjlkdVNHMmdIdGdyUG5rQ045OVlQVER4akpldVVhTm9xVkJ2alRZTG9NN3d3VjdaeHVjSDRmcmc?oc=5"
+        }
+      ],
+      "query": "mani"
+    },
+    {
+      "id": "cf0afbec29d0",
+      "title": "Straffebom og VAR-nedtur for Brann – til omspill i conferenceligaen - Nettavisen",
+      "published": "2026-12-17T22:00:00+00:00",
+      "summary": "Straffebom og VAR-nedtur for Brann – til omspill i conferenceligaen&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1B2b0xmbjE0SG5keE8yd2hOdjRINjZMRnVObGpETm5DcV9FN1RGV3hpMVhXaFJhOWFzUUMxVVRNVEZlRGgyTHQ1UGJpcmJlUEExRl80SUs2Y0RFUGpzUW5OWUhObXg4UzRjSTVUODlWNlFyNjhlYnZwS3FjYTVQUmdXVHhSeVpJc3hoTnNEQjFDUDNDeXMzLWp1Umd1ZHNQS3RMRTNjWnNWY1MyTnFta1Z3?oc=5"
+        }
+      ],
+      "query": "mani"
+    },
+    {
+      "id": "df4981823298",
+      "title": "Her er laget som starter mot Gent / Brann - Brann",
+      "published": "2026-12-17T18:51:36+00:00",
+      "summary": "Her er laget som starter mot Gent / Brann&nbsp;&nbsp;Brann",
+      "sources": [
+        {
+          "name": "Brann",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcW5YV1pVdTR3c1ZwNzRtd2h0TmVCZU9VeXNqM19NaFlwZmtUd3VWUldwX1JFM1lfMUFLcHJ2SUlCenZQcFdnSmRWVXJYY2VRblRYNDRWYldGNlBQTE01NTRmSFBFUlBjVGk4OVZxWQ?oc=5"
+        }
+      ],
+      "query": "mani"
+    },
+    {
+      "id": "1a1f7f472e62",
+      "title": "Ap/H/MDG: Frys av nettleie kan ha uante konsekvenser - Document.no",
+      "published": "2026-12-15T17:54:04+00:00",
+      "summary": "Ap/H/MDG: Frys av nettleie kan ha uante konsekvenser&nbsp;&nbsp;Document.no",
+      "sources": [
+        {
+          "name": "Document.no",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0JiMjQ2NnhzVmxjZXR5RUctSzJZUDFSTFRkdGxWdU8xendjNkxNd1k0UFFsOXY0MURJLUpXUEJsMjZQa1VUTy0za0U3dWhZMzhsUWxQOG1LNWg1cmtIVDRPdDA2LThjcmViZWpELUVpME9zSTQ0bmdER2hSUEQ5ZTVxUHRFLUJ0aEEwWG90SQ?oc=5"
+        }
+      ],
+      "query": "mani"
+    },
+    {
+      "id": "857e29bf7998",
+      "title": "Prisfrys på nettleie fikk ikke flertall på Stortinget: – Kan ha uante konsekvenser - Finansavisen",
+      "published": "2026-12-15T17:38:45+00:00",
+      "summary": "Prisfrys på nettleie fikk ikke flertall på Stortinget: – Kan ha uante konsekvenser&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW5PaEtSNEZDVE1TQTV0amNlZjZuTDdYcDZWTjVya084MzExb0hGU0Rla3RGRW5XRmdFaHNqM19OeE5DdHFDZlFlRzljR2s1QUlDU3lJUmM3VVdZa09HOHUzTDBXU3I0dy04R1M0eFhmMXJ5M3NjMVg4d3pjcUtfdUZkSXM3aXZoTm53Qm9qT3BrOHpXQVlqTGRrd1VVeFVYcmVMM3U4VTBFMU43OUNER3NlSFJ1WDFIQ1E1UXVhZmlQdDZRTS1UVTdvYlUyQQ?oc=5"
+        }
+      ],
+      "query": "mani"
+    },
+    {
+      "id": "e886e39a8b8d",
+      "title": "– Det føles feil å jobbe jul uten Rakel - Sykepleien",
+      "published": "2026-12-22T05:29:01+00:00",
+      "summary": "– Det føles feil å jobbe jul uten Rakel&nbsp;&nbsp;Sykepleien",
+      "sources": [
+        {
+          "name": "Sykepleien",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1teXhOQkNxZmRocHlTN1FBSmJwNzVWaFR4ZTk5T2dUOUJORnFmVUlQaWd3SHg4R2Z4a1pEdXl6dHk2Yk13RjlDVkVxYlBPTUtXZks3eU5rdENldFZhb2pNdzlVTWh3dWVv?oc=5"
+        }
+      ],
+      "query": "manisk episode"
+    },
+    {
+      "id": "5c57bed8d3e4",
+      "title": "Forhindre at meningokokker blir en folkehelsetrussel. - Vietnam.vn",
+      "published": "2026-12-20T15:23:10+00:00",
+      "summary": "Forhindre at meningokokker blir en folkehelsetrussel.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0FmUmNvNEpReGZvdkNiVmV1V1IyTjdOWkdNd0dNcWtZaHZVYVlvVnk2akpKZVJDeHNaU21ST1dLZ0FVQTZ0clFzZEdQQTl5NDREWmM0VDI1UzRBNnJVaWhwWU1sdmlMRlZPUlh2Uzg5SDNjNldobGNRZHJvU09qOGxPZWo5U3QtSHpWV0Zn?oc=5"
+        }
+      ],
+      "query": "meningokokker"
+    },
+    {
+      "id": "eae8018e5272",
+      "title": "Kan man fortsatt få CAR-T etter Blenrep? - HealthTalk",
+      "published": "2026-12-21T07:18:15+00:00",
+      "summary": "Kan man fortsatt få CAR-T etter Blenrep?&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVBlQWZJalhFTFc0Q2U4YkVfODc0eGpPWThfVUJXZ052NVRMWE1MODhoOTNQcWJtYkczR1pkREdkbnBYU1l5MldrRnBfSlpnZnpiSjlkZlR5YUhSb3dKZVB3blZPWlVLSFY1N3FLZkExVE5rQ1ZEbkM3WEx5d1VMazFOX25JUlBEMGZqWjE3cDYwdw?oc=5"
+        }
+      ],
+      "query": "myelomatose"
+    },
+    {
+      "id": "e9c21b9a7cbc",
+      "title": "(+) Norske forskere har bidratt til en av de største nyhetene på kongressen - Dagens Medisin",
+      "published": "2026-12-15T13:30:00+00:00",
+      "summary": "(+) Norske forskere har bidratt til en av de største nyhetene på kongressen&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVDlQbTRabUsxbXJvUmQ0NEd5Y0d3S2d6VDlyaGcxSkF4cjJwOE8yQUhkZFZzR3dCejJzb1dJdExMTkYyci1NZXVTR09yX1pMOHFsSHZqNUdpYlNEblRxck5fVWFpd28zek4wT05xcGtYNlllSnViRkdWMmF6Tkt2MGQ2WmQ4aFRzNDlEcTY2S0RJNDk5OWdYNmU0UGFPdlI2S0ljTzlWUVp6YzJaWDhlU2hBaWp3MGhMcEszeHJrakRVSE1BQzM3ZWF6anBHN2c?oc=5"
+        }
+      ],
+      "query": "myelomatose"
     }
   ]
 }

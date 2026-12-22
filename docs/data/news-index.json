@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-22T04:19:39.015800+00:00",
+  "generated": "2026-12-22T12:10:30.898661+00:00",
   "count": 49,
   "news": [
     {
-      "id": "e108d30f7f4f",
-      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.",
-      "published": "2026-12-21T09:45:35+00:00",
+      "id": "bc01bfea1896",
+      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo universitetssykehus",
+      "published": "2026-12-21T07:00:32+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
         }
       ],
       "keywords": [
@@ -22,13 +22,73 @@
       ]
     },
     {
-      "id": "bc01bfea1896",
-      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo universitetssykehus",
-      "published": "2026-12-21T07:00:32+00:00",
+      "id": "5c57bed8d3e4",
+      "title": "Forhindre at meningokokker blir en folkehelsetrussel.",
+      "published": "2026-12-20T15:23:10+00:00",
       "sources": [
         {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0FmUmNvNEpReGZvdkNiVmV1V1IyTjdOWkdNd0dNcWtZaHZVYVlvVnk2akpKZVJDeHNaU21ST1dLZ0FVQTZ0clFzZEdQQTl5NDREWmM0VDI1UzRBNnJVaWhwWU1sdmlMRlZPUlh2Uzg5SDNjNldobGNRZHJvU09qOGxPZWo5U3QtSHpWV0Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "meningokokker",
+          "related_drugs": [
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "volanesorsen",
+              "name": "Volanesorsen",
+              "url": "/drugs/volanesorsen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b8fbc7fc117",
+      "title": "Long covid: – Legene trenger veiledning nå",
+      "published": "2026-12-18T11:09:46+00:00",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mV3lYZWZEak9zSlFfRTM2d2Y3RGdjd2MyaWhQQWd0Q3NGNWxFazRkT05pYlozZ3pjQmhxNW5kV2RDU0xmbDN3Zy1kZ3I1NVp5THdrT2VHTFRmaTdnX09fWXVEVzdXcHF6UTYxTWJsRDBFb05PN2RZWmxUTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long covid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e108d30f7f4f",
+      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.",
+      "published": "2026-12-21T09:45:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
         }
       ],
       "keywords": [
@@ -205,66 +265,6 @@
               "slug": "iohexol",
               "name": "Iohexol",
               "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5c57bed8d3e4",
-      "title": "Forhindre at meningokokker blir en folkehelsetrussel.",
-      "published": "2026-12-20T15:23:10+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0FmUmNvNEpReGZvdkNiVmV1V1IyTjdOWkdNd0dNcWtZaHZVYVlvVnk2akpKZVJDeHNaU21ST1dLZ0FVQTZ0clFzZEdQQTl5NDREWmM0VDI1UzRBNnJVaWhwWU1sdmlMRlZPUlh2Uzg5SDNjNldobGNRZHJvU09qOGxPZWo5U3QtSHpWV0Zn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningokokker",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "volanesorsen",
-              "name": "Volanesorsen",
-              "url": "/drugs/volanesorsen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6b8fbc7fc117",
-      "title": "Long covid: – Legene trenger veiledning nå",
-      "published": "2026-12-18T11:09:46+00:00",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mV3lYZWZEak9zSlFfRTM2d2Y3RGdjd2MyaWhQQWd0Q3NGNWxFazRkT05pYlozZ3pjQmhxNW5kV2RDU0xmbDN3Zy1kZ3I1NVp5THdrT2VHTFRmaTdnX09fWXVEVzdXcHF6UTYxTWJsRDBFb05PN2RZWmxUTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "long covid",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
