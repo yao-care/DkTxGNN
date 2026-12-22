@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Dacarbazine?">
-<strong>Dacarbazine</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 1 forudsagte indikationer.
+<strong>Dacarbazine</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 1 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Dacarbazine med de senes
 <p><a href="{{ '/drugs/dacarbazine/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (3)
+## Relaterede nyheder (4)
+
+### [Melanom påvist fra en mørk lesjon på høyre tå.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Sammenhæng: “Melanom” → oprindelig indikation</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5)
+
+---
 
 ### [En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5)
 
@@ -45,13 +55,13 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDN
 
 ---
 
-### [Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo universitetssykehus](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5)
+### [Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">Melanom</span>
 
 <span class="news-basis">Sammenhæng: “Melanom” → oprindelig indikation</span>
 
-Kilde: [Oslo universitetssykehus](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5)
+Kilde: [Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5)
 
 ---
 
