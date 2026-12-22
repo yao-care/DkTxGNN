@@ -21,10 +21,10 @@ Evidensniveauerne går fra L1 (stærkere klinisk evidens) til L5 (kun modelforud
 
 - `/` Forudsigelser for Lægemiddelrepositionering — Danmark — AI-baserede forudsigelser af ny anvendelse af lægemidler for 807 lægemidler godkendt af Lægemiddelstyrelsen (DKMA). TxGNN-modellen finder mulige nye terapeutiske anvendelser med evidensbaseret validering.
 - `/drugs/` Alle lægemidler — Alle valideringsrapporter for lægemidler og statistik over evidensniveauer i DkTxGNN.
-- `/evidence-high/` Høj evidens (L1-L2) — Kandidater til lægemiddelrepositionering på L1-L2 i DkTxGNN, understøttet af kliniske forsøg eller systematiske oversigter.
+- `/evidence-high/` Høj evidens (L1-L2) — 44 lægemidler på evidensniveau L1–L2 på dette websted (Danmark), fx Bendamustine, Busulfan, Clofarabine, med vigtigste forudsagte indikation, tilladelser fra Lægemiddelstyrelsen og kontrollog for hvert.
 - `/clinical-trial-evidence/` Lægemidler med forsøgsevidens for en ny indikation — Lægemidler fra Lægemiddelstyrelsens liste, hvis af TxGNN forudsagte nye indikation har evidens fra kliniske forsøg (L1-L2): indikation, niveau, forsøg.
-- `/evidence-medium/` Moderat evidens (L3-L4) — Kandidater til lægemiddelrepositionering på L3-L4 i DkTxGNN, understøttet af observationsbaseret eller præklinisk evidens.
-- `/evidence-low/` Kun modelforudsigelse (L5) — L5-kandidater i DkTxGNN: kun modelforudsigelse, endnu uden klinisk evidens eller litteraturevidens.
+- `/evidence-medium/` Moderat evidens (L3-L4) — 70 lægemidler på evidensniveau L3–L4 på dette websted (Danmark), fx Abatacept, Acitretin, Alprazolam, med vigtigste forudsagte indikation, tilladelser fra Lægemiddelstyrelsen og kontrollog for hvert.
+- `/evidence-low/` Kun modelforudsigelse (L5) — 632 lægemidler på evidensniveau L5 på dette websted (Danmark), fx Acyclovir, Adalimumab, Aflibercept, med vigtigste forudsagte indikation, tilladelser fra Lægemiddelstyrelsen og kontrollog for hvert.
 - `/methodology/` Metode — Sådan producerer og validerer DkTxGNN sine forudsigelser: forudsigelse med TxGNN-modellen (dyb læring), evidensindsamling, gradering fra L1 til L5 og beslutningsanbefalinger.
 - `/guide/` Brugervejledning — Brugervejledning til DkTxGNN: sådan slår du lægemidler op, læser evidensniveauer og fortolker anbefalinger.
 - `/sources/` Datakilder — Datakilderne bag DkTxGNN: registreringsdata fra DKMA, TxGNN, ClinicalTrials.gov, PubMed og DrugBank.
