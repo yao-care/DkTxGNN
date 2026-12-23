@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 137
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "bumetanide"
 predicted_indications: ["acute pulmonary heart disease"]
-description: "Bumetanide: forudsagt ny indikation Akut pulmonal hjertesygdom (acute pulmonary heart disease) (evidensniveau L5). I Danmark, markedsføringstilladelser: 17 (gyldige: 17)"
+description: "Bumetanide: forudsagt ny indikation Akut pulmonal hjertesygdom (acute pulmonary heart disease) (evidensniveau L5). I Danmark, markedsføringstilladelser: 17 (gyldige: 16)"
 ---
 
 # Bumetanide
@@ -50,8 +50,8 @@ Der er ingen registrerede kliniske forsøg for denne sygdom og kun indirekte lit
 | Forudsagt ny indikation | Akut pulmonal hjertesygdom (acute pulmonary heart disease) |
 | TxGNN-forudsigelsesscore | 0.9958 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 17 af 17) |
-| Antal markedsføringstilladelser | 17 (gyldige: 17) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 16 af 17) |
+| Antal markedsføringstilladelser | 17 (gyldige: 16) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?

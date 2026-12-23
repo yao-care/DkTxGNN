@@ -5,10 +5,10 @@ parent: Moderat evidens (L3-L4)
 nav_order: 312
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "ephedrine"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
-description: "Ephedrine: forudsagt ny indikation Sygdom i næsehulen (nasal cavity disease) (evidensniveau L4). I Danmark, markedsføringstilladelser: 8 (gyldige: 8)"
+description: "Ephedrine: forudsagt ny indikation Sygdom i næsehulen (nasal cavity disease) (evidensniveau L4). I Danmark, markedsføringstilladelser: 8 (gyldige: 7)"
 ---
 
 # Ephedrine
@@ -52,8 +52,8 @@ men der er kun **0 registrerede kliniske forsøg** og **2 ældre publikationer m
 | Forudsagt ny indikation | Sygdom i næsehulen (nasal cavity disease) |
 | TxGNN-forudsigelsesscore | 0.9990 |
 | Evidensniveau | L4 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 8 af 8) |
-| Antal markedsføringstilladelser | 8 (gyldige: 8) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 8) |
+| Antal markedsføringstilladelser | 8 (gyldige: 7) |
 | Anbefalet beslutning | Hold |
 
 ---

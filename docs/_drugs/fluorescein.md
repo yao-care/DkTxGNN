@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 365
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Fluorescein: forudsagt ny indikation Prinzmetal-angina (evidensniveau L5). Oprindelig indikation: Ikke oplyst i de indsamlede data (godkendelsernes indikationstekst er…"
 monitor_inn: "fluorescein"
 predicted_indications: ["Prinzmetal angina", "antithrombin deficiency type 2", "rheumatoid arthritis", "factor 5 excess with spontaneous thrombosis", "hemoglobinopathy", "heparin cofactor 2 deficiency", "thrombophilia", "hyperthyroidism", "partial deletion of the short arm of chromosome 16", "beta-thalassemia with other manifestations"]
@@ -50,8 +50,8 @@ Fluorescein er et diagnostisk farvestof, som anvendes til fluorescein-angiografi
 | Forudsagt ny indikation | Prinzmetal-angina |
 | TxGNN-forudsigelsesscore | 0,9981 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 4 af 4) |
-| Antal markedsføringstilladelser | 4 (gyldige: 4) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 4) |
+| Antal markedsføringstilladelser | 4 (gyldige: 3) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -101,9 +101,9 @@ Ingen af disse publikationer undersøger fluorescein som behandling.
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28103992906 | Anatera | injektionsvæske, opløsning | Fluoresceinnatrium | Gyldig |
-| 28106677121 | Fluorescein Alcon | injektionsvæske, opløsning | Fluoresceinnatrium | Gyldig |
 | 28105812816 | Fluorescein Paranova | injektionsvæske, opløsning | Fluoresceinnatrium | Gyldig |
 | 28105934017 | Combiflure | øjendråber, opløsning | Fluoresceinnatrium, Oxybuprocainhydrochlorid | Gyldig |
+| 28106677121 | Fluorescein Alcon | injektionsvæske, opløsning | Fluoresceinnatrium | Afregistreret |
 
 Tabellen viser alle 4 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

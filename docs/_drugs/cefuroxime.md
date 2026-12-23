@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "cefuroxime"
 predicted_indications: ["hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "Peptostreptococcus infectious disease", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy"]
-last_modified_at: 2026-11-24
-description: "Cefuroxime: forudsagt ny indikation hyperamylasæmi (hyperamylasemia) (evidensniveau L5). I Danmark, markedsføringstilladelser: 16 (gyldige: 16)"
+last_modified_at: 2026-12-23
+description: "Cefuroxime: forudsagt ny indikation hyperamylasæmi (hyperamylasemia) (evidensniveau L5). I Danmark, markedsføringstilladelser: 16 (gyldige: 15)"
 ---
 
 # Cefuroxime
@@ -50,8 +50,8 @@ Cefuroxim er et cefalosporin af anden generation, der hæmmer bakteriers cellev�
 | Forudsagt ny indikation | hyperamylasæmi (hyperamylasemia) |
 | TxGNN-forudsigelsesscore | 0,9976 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 16 af 16) |
-| Antal markedsføringstilladelser | 16 (gyldige: 16) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 15 af 16) |
+| Antal markedsføringstilladelser | 16 (gyldige: 15) |
 | Anbefalet beslutning | Hold |
 
 ---

@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 603
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "olanzapine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia"]
 description: "Olanzapine: forudsagt ny indikation Godartet paroksysmal torticollis hos spædbørn (benign paroxysmal torticollis of infancy) (evidensniveau L5). Oprindelig indikation: Ikke registreret i de lokale da…"
@@ -52,7 +52,7 @@ Bemærk: Der er yderligere to forudsagte indikationer i de data, der er udarbejd
 | Forudsagt ny indikation | Godartet paroksysmal torticollis hos spædbørn (benign paroxysmal torticollis of infancy) |
 | TxGNN-forudsigelsesscore | 0.9954 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 12) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 
@@ -86,11 +86,11 @@ Der er i øjeblikket ingen relateret litteratur tilgængelig for denne indikatio
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28106106218 | Farpenta | filmovertrukne tabletter | OLANZAPIN | Gyldig |
-| 28106106318 | Farpenta | filmovertrukne tabletter | OLANZAPIN | Gyldig |
-| 28106106418 | Farpenta | filmovertrukne tabletter | OLANZAPIN | Gyldig |
 | 28106105918 | Farpenta | filmovertrukne tabletter | OLANZAPIN | Gyldig |
 | 28106106018 | Farpenta | filmovertrukne tabletter | OLANZAPIN | Gyldig |
+| 28104125807 | Kynapine ODT | smeltetabletter | OLANZAPIN | Gyldig |
+| 28104125907 | Kynapine ODT | smeltetabletter | OLANZAPIN | Gyldig |
+| 28104126007 | Kynapine ODT | smeltetabletter | OLANZAPIN | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

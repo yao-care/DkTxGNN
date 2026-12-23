@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 253
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-23
 monitor_inn: "dexamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo", "prolapse of lacrimal gland"]
 description: "Dexamethasone: forudsagt ny indikation Alopecia mucinosa (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
@@ -48,7 +48,7 @@ Dexamethason er et syntetisk glukokortikoid med kraftig antiinflammatorisk og im
 | Forudsagt ny indikation | Alopecia mucinosa |
 | TxGNN-forudsigelsesscore | 0.9999 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 19) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 16) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 
@@ -74,9 +74,9 @@ Der er i øjeblikket ingen relateret litteratur for alopecia mucinosa.
 |---------|------|------|------|------|
 | 28106606821 | Axiumopto | øjendråber, opløsning, enkeltdosisbeholder | DEXAMETHASONNATRIUMPHOSPHAT | Gyldig |
 | 28106377919 | Dexacur | injektions-/infusionsvæske, opløsning | DEXAMETHASONNATRIUMPHOSPHAT | Gyldig |
-| 28106997123 | Dexafree | øjendråber, opløsning, enkeltdosisbeholder | DEXAMETHASONNATRIUMPHOSPHAT | Gyldig |
-| 28107118724 | Dexafree | øjendråber, opløsning, enkeltdosisbeholder | DEXAMETHASONNATRIUMPHOSPHAT | Gyldig |
-| 28107468125 | Dexafree | øjendråber, opløsning, enkeltdosisbeholder | DEXAMETHASONNATRIUMPHOSPHAT | Gyldig |
+| 28105008911 | Dexametason "Abcur" | tabletter | DEXAMETHASON | Gyldig |
+| 28105009011 | Dexametason "Abcur" | tabletter | DEXAMETHASON | Gyldig |
+| 28106553720 | Dexametason Abcur | tabletter | DEXAMETHASON | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

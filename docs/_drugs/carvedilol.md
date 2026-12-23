@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "CARVEDILOL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Carvedilol: forudsagt ny indikation malign hypertensiv nyresygdom (malignant hypertensive renal disease) (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
 ---
 
@@ -48,7 +48,7 @@ Carvedilol er en betablokker, som er registreret på det danske marked. TxGNN-mo
 | Forudsagt ny indikation | malign hypertensiv nyresygdom (malignant hypertensive renal disease) |
 | TxGNN-forudsigelsesscore | 0,9955 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 19) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 
@@ -72,11 +72,11 @@ Der er for øjeblikket ingen relateret litteratur tilgængelig for denne forudsa
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28107355925 | Carvedilol "2care4" | tabletter | CARVEDILOL | Gyldig |
 | 28107343425 | Carvedilol "Abacus Medicine" | tabletter | CARVEDILOL | Gyldig |
 | 28105005411 | Carvedilol "Aurobindo" | filmovertrukne tabletter | CARVEDILOL | Gyldig |
 | 28105005511 | Carvedilol "Aurobindo" | filmovertrukne tabletter | CARVEDILOL | Gyldig |
 | 28105005311 | Carvedilol "Aurobindo" | filmovertrukne tabletter | CARVEDILOL | Gyldig |
+| 28103451802 | Carvedilol "HEXAL" | tabletter | CARVEDILOL | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 210
 evidence_level: L3
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Clonazepam: forudsagt ny indikation Rastløse ben-syndrom (restless legs syndrome) (evidensniveau L3). Oprindelig indikation: Early myoclonic encephalopathy, absence-epilepsi…"
 monitor_inn: "CLONAZEPAM"
 predicted_indications: ["restless legs syndrome", "insomnia (disease)", "trigeminal nerve neoplasm"]
@@ -52,8 +52,8 @@ Forudsigelsen understøttes af **0 registrerede kliniske forsøg** og **20 publi
 | Forudsagt ny indikation | Rastløse ben-syndrom (restless legs syndrome) |
 | TxGNN-forudsigelsesscore | 0,9965 |
 | Evidensniveau | L3 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 14 af 14) |
-| Antal markedsføringstilladelser | 14 (gyldige: 14) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 12 af 14) |
+| Antal markedsføringstilladelser | 14 (gyldige: 12) |
 | Anbefalet beslutning | Proceed with Guardrails (fortsæt med sikkerhedsforanstaltninger) |
 
 ---
@@ -99,9 +99,9 @@ Currently ingen relaterede kliniske forsøg registreret.
 |---------|------|------|------|------|
 | 28107322125 | Clonazepam "G.L. Pharma" | tabletter | CLONAZEPAM | Gyldig |
 | 28107322225 | Clonazepam "G.L. Pharma" | tabletter | CLONAZEPAM | Gyldig |
-| 28106911323 | Clonazepam "Holsten" | tabletter | CLONAZEPAM | Gyldig |
-| 28106911523 | Clonazepam "Holsten" | tabletter | CLONAZEPAM | Gyldig |
 | 28106546820 | Iqtopam | koncentrat til injektions-/infusionsvæske, opløsning | CLONAZEPAM | Gyldig |
+| 28100646174 | Rivotril | orale dråber | CLONAZEPAM | Gyldig |
+| 28100645874 | Rivotril | tabletter | CLONAZEPAM | Gyldig |
 
 Tabellen viser 5 af 14 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

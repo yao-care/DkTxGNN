@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 572
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "Mupirocin"
 predicted_indications: ["pleural empyema (disease)", "punctate epithelial keratoconjunctivitis"]
-description: "Mupirocin: forudsagt ny indikation Pleural empyem (pleural empyema (disease)) (evidensniveau L5). I Danmark, markedsføringstilladelser: 9 (gyldige: 9)"
+description: "Mupirocin: forudsagt ny indikation Pleural empyem (pleural empyema (disease)) (evidensniveau L5). I Danmark, markedsføringstilladelser: 9 (gyldige: 6)"
 ---
 
 # Mupirocin
@@ -52,8 +52,8 @@ men der er **ingen registrerede kliniske forsøg** og **ingen publikationer** ti
 | Forudsagt ny indikation | Pleural empyem (pleural empyema (disease)) |
 | TxGNN-forudsigelsesscore | 0.9949 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 9 af 9) |
-| Antal markedsføringstilladelser | 9 (gyldige: 9) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 6 af 9) |
+| Antal markedsføringstilladelser | 9 (gyldige: 6) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -90,7 +90,7 @@ Der er i øjeblikket ingen relateret litteratur tilgængelig for pleural empyem.
 | 28107560526 | Bactroban | creme | Mupirocincalcium | Gyldig |
 | 28101502892 | Bactroban | salve | Mupirocin | Gyldig |
 | 28101525292 | Bactroban Nasal | næsesalve | Mupirocincalcium | Gyldig |
-| 28105814216 | Bactroban Nasal | næsesalve | Mupirocincalcium | Gyldig |
+| 28107022123 | Bactroban Nasal | næsesalve | Mupirocincalcium | Gyldig |
 
 Tabellen viser 5 af 9 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

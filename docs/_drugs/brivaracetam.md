@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "BRIVARACETAM"
 predicted_indications: ["beta-ketothiolase deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Brivaracetam: forudsagt ny indikation Beta-ketothiolase-mangel (evidensniveau L5). Oprindelig indikation: Partiel epilepsi og partiel motorisk epilepsi"
 ---
 
@@ -50,7 +50,7 @@ Brivaracetam er et antiepileptisk lægemiddel, hvis tilknyttede anvendelser i vi
 | Forudsagt ny indikation | Beta-ketothiolase-mangel |
 | TxGNN-forudsigelsesscore | 0,9914 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 

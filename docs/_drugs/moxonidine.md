@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 571
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "moxonidine"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "primary hereditary glaucoma"]
-description: "Moxonidine: forudsagt ny indikation Hypotrichosis simplex i hovedbunden (hypotrichosis simplex of the scalp) (evidensniveau L5). I Danmark, markedsføringstilladelser: 12 (gyldige: 12)"
+description: "Moxonidine: forudsagt ny indikation Hypotrichosis simplex i hovedbunden (hypotrichosis simplex of the scalp) (evidensniveau L5). I Danmark, markedsføringstilladelser: 12 (gyldige: 10)"
 ---
 
 # Moxonidine
@@ -52,8 +52,8 @@ men der er **0 kliniske forsøg** og **0 publikationer** til at understøtte den
 | Forudsagt ny indikation | Hypotrichosis simplex i hovedbunden (hypotrichosis simplex of the scalp) |
 | TxGNN-forudsigelsesscore | 0.9995 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 12 af 12) |
-| Antal markedsføringstilladelser | 12 (gyldige: 12) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 10 af 12) |
+| Antal markedsføringstilladelser | 12 (gyldige: 10) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -96,7 +96,7 @@ Til orientering er der for den bredere forudsigelse **alopeci** (rang 4) knyttet
 | 28107532325 | Moxonat | filmovertrukne tabletter | MOXONIDIN | Gyldig |
 | 28103304101 | Moxonat | filmovertrukne tabletter | MOXONIDIN | Gyldig |
 | 28103304201 | Moxonat | filmovertrukne tabletter | MOXONIDIN | Gyldig |
-| 28107590726 | Moxonat | filmovertrukne tabletter | MOXONIDIN | Gyldig |
+| 28107623526 | Moxonidin "2care4" | filmovertrukne tabletter | MOXONIDIN | Gyldig |
 
 Tabellen viser 5 af 12 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

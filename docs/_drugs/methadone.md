@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 536
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Methadone: forudsagt ny indikation Tourettes syndrom (evidensniveau L4). Oprindelig indikation: Ikke oplyst"
 monitor_inn: "methadone"
 predicted_indications: ["Tourette syndrome", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "headache disorder", "manic bipolar affective disorder", "trigeminal autonomic cephalalgia", "common cold"]
@@ -56,8 +56,8 @@ Methadon er et opioid. Der foreligger ingen godkendt human indikation i de data,
 | Forudsagt ny indikation | Tourettes syndrom |
 | TxGNN-prædiktionsscore | 0,9976 |
 | Evidensniveau | L4 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 12 af 12) |
-| Antal markedsføringstilladelser | 12 (gyldige: 12) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 10 af 12) |
+| Antal markedsføringstilladelser | 12 (gyldige: 10) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -99,7 +99,7 @@ Der er i øjeblikket ingen relaterede kliniske forsøg registreret.
 | 28105952017 | Marlodon | tabletter | Methadonhydrochlorid | Gyldig |
 | 28105952117 | Marlodon | tabletter | Methadonhydrochlorid | Gyldig |
 | 28105951817 | Marlodon | tabletter | Methadonhydrochlorid | Gyldig |
-| 28105990317 | Metadon "2care4" | tabletter | Methadonhydrochlorid | Gyldig |
+| 28105990417 | Metadon "2care4" | tabletter | Methadonhydrochlorid | Gyldig |
 
 Tabellen viser 5 af 12 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

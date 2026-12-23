@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "VALSARTAN"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease", "Prinzmetal angina"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Valsartan: forudsagt ny indikation Malign hypertensiv nyresygdom (evidensniveau L5). Oprindelig indikation: Hypertension"
 ---
 
@@ -50,7 +50,7 @@ Valsartan er en angiotensin II-receptorblokker, som oprindeligt anvendes til beh
 | Forudsagt ny indikation | Malign hypertensiv nyresygdom |
 | TxGNN-forudsigelsesscore | 0,9997 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 19) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 
@@ -86,11 +86,11 @@ Der er i øjeblikket ingen relaterede kliniske forsøg registreret for denne ind
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28106321219 | Daratekan | filmovertrukne tabletter | VALSARTAN | Gyldig |
 | 28104683110 | Diovan | oral opløsning | VALSARTAN | Gyldig |
 | 28103954106 | ValHelen | filmovertrukne tabletter | VALSARTAN | Gyldig |
 | 28103953906 | ValHelen | filmovertrukne tabletter | VALSARTAN | Gyldig |
 | 28103954006 | ValHelen | filmovertrukne tabletter | VALSARTAN | Gyldig |
+| 28105296113 | Valsartan "Jubilant" | filmovertrukne tabletter | VALSARTAN | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "clonidine"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "Tourette syndrome", "obesity disorder", "hypervitaminosis", "proximal 16p11.2 microdeletion syndrome", "migraine disorder", "manic bipolar affective disorder"]
-last_modified_at: 2026-11-24
-description: "Clonidine: forudsagt ny indikation Faciodigitogenitalt syndrom (faciodigitogenital syndrome) (evidensniveau L5). I Danmark, markedsføringstilladelser: 5 (gyldige: 5)"
+last_modified_at: 2026-12-23
+description: "Clonidine: forudsagt ny indikation Faciodigitogenitalt syndrom (faciodigitogenital syndrome) (evidensniveau L5). I Danmark, markedsføringstilladelser: 5 (gyldige: 4)"
 ---
 
 # Clonidine
@@ -48,8 +48,8 @@ Clonidin er en alfa-2-adrenerg agonist, som dæmper noradrenerg aktivitet i cent
 | Forudsagt ny indikation | Faciodigitogenitalt syndrom (faciodigitogenital syndrome) |
 | TxGNN-forudsigelsesscore | 0,9999 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 5 af 5) |
-| Antal markedsføringstilladelser | 5 (gyldige: 5) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 4 af 5) |
+| Antal markedsføringstilladelser | 5 (gyldige: 4) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?
@@ -73,10 +73,10 @@ Der er for øjeblikket ingen relateret litteratur tilgængelig.
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28106697421 | Caruxin | injektionsvæske, opløsning | CLONIDINHYDROCHLORID | Gyldig |
-| 28107209924 | Clonidinhydrochlorid "Orifarm" | injektionsvæske, opløsning | CLONIDINHYDROCHLORID | Gyldig |
 | 28107093123 | Clopressan | filmovertrukne tabletter | CLONIDINHYDROCHLORID | Gyldig |
 | 28106489020 | Clotaxip | injektionsvæske, opløsning | CLONIDINHYDROCHLORID | Gyldig |
 | 28107236124 | Vempadix | tabletter | CLONIDINHYDROCHLORID | Gyldig |
+| 28107209924 | Clonidinhydrochlorid "Orifarm" | injektionsvæske, opløsning | CLONIDINHYDROCHLORID | Afregistreret |
 
 Tabellen viser alle 5 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

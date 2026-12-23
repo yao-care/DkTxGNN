@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 109
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "betamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions"]
 description: "Betamethasone: forudsagt ny indikation Follikulær mucinose (alopecia mucinosa) (evidensniveau L4). I Danmark, markedsføringstilladelser: mindst 20"
@@ -54,7 +54,7 @@ Betamethason er et kortikosteroid, som i Lægemiddelstyrelsens data findes som t
 | Forudsagt ny indikation | Follikulær mucinose (alopecia mucinosa) |
 | TxGNN-forudsigelsesscore | 0.9997 |
 | Evidensniveau | L4 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 
@@ -80,11 +80,11 @@ Der er for øjeblikket ingen relaterede kliniske forsøg registreret.
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28105719615 | Bekuval | kutanopløsning | BETAMETHASONVALERAT | Gyldig |
 | 28105719715 | Bemeson | creme | BETAMETHASONVALERAT | Gyldig |
 | 28107355125 | Betamethason "Ebb Medical" | creme | BETAMETHASONVALERAT | Gyldig |
 | 28106657721 | Betamethason "Nordic Prime" | creme | BETAMETHASONVALERAT | Gyldig |
 | 28107180924 | Betamethason "Orifarm" | creme | BETAMETHASONVALERAT | Gyldig |
+| 28107481325 | Betnovat | kutanemulsion | BETAMETHASONVALERAT | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

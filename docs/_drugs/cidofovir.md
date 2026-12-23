@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 193
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Cidofovir: forudsagt ny indikation Skleroserende kolangitis (evidensniveau L5). Oprindelig indikation: Ikke angivet i de tilgængelige data (godkendelsesteksten er tom)"
 monitor_inn: "cidofovir"
 predicted_indications: ["sclerosing cholangitis", "rheumatoid arthritis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
@@ -52,8 +52,8 @@ men der er **0 kliniske forsøg** og **0 publikationer** til støtte for denne f
 | Forudsagt ny indikation | Skleroserende kolangitis |
 | TxGNN-forudsigelsesscore | 0,9994 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 2 af 2) |
-| Antal markedsføringstilladelser | 2 (gyldige: 2) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 1 af 2) |
+| Antal markedsføringstilladelser | 2 (gyldige: 1) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -83,7 +83,7 @@ Hertil kommer, at cidofovir har en betydelig risiko for nyretoksicitet, hvilket 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28106338519 | Cidofovir "Macure" | koncentrat til infusionsvæske, opløsning | Cidofovirdihydrat | Gyldig |
-| 28107018623 | Cidofovir Carefarm | koncentrat til infusionsvæske, opløsning | Cidofovirdihydrat | Gyldig |
+| 28107018623 | Cidofovir Carefarm | koncentrat til infusionsvæske, opløsning | Cidofovirdihydrat | Afregistreret |
 
 Tabellen viser alle 2 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

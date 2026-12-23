@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 523
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Mebendazole: forudsagt ny indikation Akne (evidensniveau L5). Oprindelig indikation: Enterobiasis (trådorm), askaridiasis (spolorm)…"
 monitor_inn: "mebendazole"
 predicted_indications: ["acne (disease)"]
@@ -50,8 +50,8 @@ Mebendazol er et ormemiddel, der oprindeligt bruges til behandling af parasitinf
 | Forudsagt ny indikation | Akne |
 | TxGNN-forudsigelsesscore | 0,9920 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 9 af 9) |
-| Antal markedsføringstilladelser | 9 (gyldige: 9) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 9) |
+| Antal markedsføringstilladelser | 9 (gyldige: 7) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -90,9 +90,9 @@ Den eneste identificerede publikation er en case-rapport om en parasitinfektion.
 |---------|------|------|------|------|
 | 28100993478 | Vermox | oral suspension | MEBENDAZOL | Gyldig |
 | 28105817716 | Vermox | oral suspension | MEBENDAZOL | Gyldig |
-| 28107132224 | Vermox | oral suspension | MEBENDAZOL | Gyldig |
 | 28107375325 | Vermox | oral suspension | MEBENDAZOL | Gyldig |
 | 28107549526 | Vermox | oral suspension | MEBENDAZOL | Gyldig |
+| 28100993578 | Vermox | tabletter | MEBENDAZOL | Gyldig |
 
 Tabellen viser 5 af 9 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

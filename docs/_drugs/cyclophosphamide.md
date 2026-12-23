@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "cyclophosphamide"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Cyclophosphamide: forudsagt ny indikation Hvirvelanomalier med variabel endokrin og T-celledysfunktion (vertebral anomalies and variable endocrine and T-cell dysfunction) (evidensniveau L5)."
 ---
 
@@ -50,8 +50,8 @@ Forudsigelsen støttes af **0 kliniske forsøg** og **0 publikationer**, så den
 | Forudsagt ny indikation | Hvirvelanomalier med variabel endokrin og T-celledysfunktion (vertebral anomalies and variable endocrine and T-cell dysfunction) |
 | TxGNN-forudsigelsesscore | 0.9938 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 9 af 9) |
-| Antal markedsføringstilladelser | 9 (gyldige: 9) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 9) |
+| Antal markedsføringstilladelser | 9 (gyldige: 7) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?
@@ -79,8 +79,8 @@ Der findes for nuværende ingen relateret litteratur.
 | 28106914623 | Cyclophosphamide "Accord" | koncentrat til injektions-/infusionsvæske, opløsning | CYCLOPHOSPHAMIDMONOHYDRAT | Gyldig |
 | 28106820622 | Cyclophosphamide "Sandoz" | koncentrat til injektions-/infusionsvæske, opløsning | CYCLOPHOSPHAMIDMONOHYDRAT | Gyldig |
 | 28106140418 | Cyclophosphamid "2care4" | overtrukne tabletter | CYCLOPHOSPHAMID, VANDFRIT | Gyldig |
-| 28106977023 | Cyclophosphamid Carefarm | overtrukne tabletter | CYCLOPHOSPHAMID, VANDFRIT | Gyldig |
-| 28106277719 | Cyclophosphamid Carefarm | pulver til injektionsvæske, opløsning | CYCLOPHOSPHAMID, VANDFRIT | Gyldig |
+| 28100270558 | Sendoxan | overtrukne tabletter | CYCLOPHOSPHAMID, VANDFRIT | Gyldig |
+| 28100974864 | Sendoxan | pulver til injektionsvæske, opløsning | CYCLOPHOSPHAMID, VANDFRIT | Gyldig |
 
 Tabellen viser 5 af 9 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

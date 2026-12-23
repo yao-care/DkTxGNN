@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 395
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "GLUCAGON"
 predicted_indications: ["irritable bowel syndrome"]
-description: "Glucagon: forudsagt ny indikation Irritabel tyktarm (irritable bowel syndrome) (evidensniveau L5). I Danmark, markedsføringstilladelser: 8 (gyldige: 8)"
+description: "Glucagon: forudsagt ny indikation Irritabel tyktarm (irritable bowel syndrome) (evidensniveau L5). I Danmark, markedsføringstilladelser: 8 (gyldige: 7)"
 ---
 
 # Glucagon
@@ -48,8 +48,8 @@ Glucagon er et peptidhormon, der bruges som glukoseforøgende middel, og som i D
 | Forudsagt ny indikation | Irritabel tyktarm (irritable bowel syndrome) |
 | TxGNN-forudsigelsesscore | 0.9924 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 8 af 8) |
-| Antal markedsføringstilladelser | 8 (gyldige: 8) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 8) |
+| Antal markedsføringstilladelser | 8 (gyldige: 7) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?
@@ -91,8 +91,8 @@ Ingen publikationer undersøger glucagon ved irritabel tyktarm; de nedenstående
 | 28106149818 | Baqsimi | nasal pulver i enkeltdosisbeholder | GLUCAGON | Gyldig |
 | 28100410862 | GlucaGen | pulver og solvens til injektionsvæske, opløsning | GLUCAGONHYDROCHLORID | Gyldig |
 | 28105097612 | GlucaGen Hypokit | pulver og solvens til injektionsvæske, opløsning | GLUCAGON | Gyldig |
-| 28105625715 | GlucaGen Hypokit | pulver og solvens til injektionsvæske, opløsning | GLUCAGONHYDROCHLORID | Gyldig |
 | 28106368619 | Ogluo | injektionsvæske, opløsning i fyldt injektionssprøjte | GLUCAGON | Gyldig |
+| 28106368719 | Ogluo | injektionsvæske, opløsning i fyldt injektionssprøjte | GLUCAGON | Gyldig |
 
 Tabellen viser 5 af 8 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

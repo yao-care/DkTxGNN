@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 842
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Topiramate: forudsagt ny indikation Trigeminusnervetumor (rang 1) (evidensniveau L5). Oprindelig indikation: Epilepsi med generaliserede tonisk-kloniske anfald, partiel epilepsi…"
 monitor_inn: "topiramate"
 predicted_indications: ["trigeminal nerve neoplasm"]
@@ -52,7 +52,7 @@ Blandt de øvrige forudsigelser har **audiogene anfald** den stærkeste støtte 
 | Forudsagt ny indikation | Trigeminusnervetumor (rang 1) |
 | TxGNN-forudsigelsesscore | 0,9970 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 19) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 

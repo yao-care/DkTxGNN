@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 857
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "tretinoin"
 predicted_indications: ["rheumatoid nodulosis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "juvenile idiopathic arthritis", "juvenile chronic polyarthritis", "juvenile arthritis due to defect in LACC1", "osteoarthritis", "pseudoachondroplasia", "acromesomelic dysplasia, Hunter-Thompson type", "Quinquaud's folliculitis decalvans"]
-description: "Tretinoin: forudsagt ny indikation Reumatoid nodulose (rheumatoid nodulosis) (evidensniveau L5). I Danmark, markedsføringstilladelser: 2 (gyldige: 2)"
+description: "Tretinoin: forudsagt ny indikation Reumatoid nodulose (rheumatoid nodulosis) (evidensniveau L5). I Danmark, markedsføringstilladelser: 2 (gyldige: 1)"
 ---
 
 # Tretinoin
@@ -52,8 +52,8 @@ men der er **ingen registrerede kliniske forsøg** og **ingen relevant litteratu
 | Forudsagt ny indikation | Reumatoid nodulose (rheumatoid nodulosis) |
 | TxGNN-forudsigelsesscore | 0.9984 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 2 af 2) |
-| Antal markedsføringstilladelser | 2 (gyldige: 2) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 1 af 2) |
+| Antal markedsføringstilladelser | 2 (gyldige: 1) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -89,7 +89,7 @@ Der er for tiden ingen relateret litteratur for reumatoid nodulose.
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28104895411 | Acnatac | gel | CLINDAMYCINPHOSPHAT, Tretinoin | Gyldig |
-| 28106949623 | Acnatac | gel | CLINDAMYCINPHOSPHAT, Tretinoin | Gyldig |
+| 28106949623 | Acnatac | gel | CLINDAMYCINPHOSPHAT, Tretinoin | Afregistreret |
 
 Tabellen viser alle 2 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

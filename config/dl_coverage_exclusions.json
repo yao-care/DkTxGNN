@@ -1,0 +1,8 @@
+{
+  "note": "2026-12-23：check_dl_coverage.py 會檢查沒有頁面的證據包。這些證據包的藥已經有自己的公開頁（鹽類／別名寫法重複），照 2026-11-19 重複頁規則不另開頁；證據包本身已用 batch_collect_bundles.py --patch-empty 補上 DL 預測。每筆附理由。",
+  "exclusions": {
+    "paracetamol": "跟公開頁 acetaminophen 同一個藥（丹麥文 paracetamol＝acetaminophen）；篩過已知用途後保留 0 個預測，不另開頁",
+    "pazopanib_hydrochloride": "鹽類寫法，跟公開頁 pazopanib 同一個藥、預測相同（liposarcoma 等 6 項），不另開頁",
+    "rosuvastatin_calcium": "鹽類寫法，跟公開頁 rosuvastatin 同一個藥、預測相同（cholesterol-ester transfer protein deficiency 等 6 項），不另開頁"
+  }
+}

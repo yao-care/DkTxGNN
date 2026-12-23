@@ -7,8 +7,8 @@ evidence_level: L4
 indication_count: 10
 monitor_inn: "bicalutamide"
 predicted_indications: ["hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "leprosy", "multiple endocrine neoplasia", "pulmonary hypertension", "female breast carcinoma", "nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-11-24
-description: "Bicalutamide: forudsagt ny indikation Hypertrikose (hypertrichosis (disease)) (evidensniveau L4). I Danmark, markedsføringstilladelser: 16 (gyldige: 16)"
+last_modified_at: 2026-12-23
+description: "Bicalutamide: forudsagt ny indikation Hypertrikose (hypertrichosis (disease)) (evidensniveau L4). I Danmark, markedsføringstilladelser: 16 (gyldige: 14)"
 ---
 
 # Bicalutamide
@@ -48,8 +48,8 @@ Bicalutamid er en ikke-steroid androgenreceptorantagonist. TxGNN-modellen foruds
 | Forudsagt ny indikation | Hypertrikose (hypertrichosis (disease)) |
 | TxGNN-forudsigelsesscore | 0.9969 |
 | Evidensniveau | L4 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 16 af 16) |
-| Antal markedsføringstilladelser | 16 (gyldige: 16) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 14 af 16) |
+| Antal markedsføringstilladelser | 16 (gyldige: 14) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?
@@ -77,8 +77,8 @@ Der er for tiden ingen relaterede kliniske forsøg registreret.
 | 28104304108 | Bicalustad | filmovertrukne tabletter | BICALUTAMID | Gyldig |
 | 28104255607 | Bicalutamid "Bluefish" | filmovertrukne tabletter | BICALUTAMID | Gyldig |
 | 28104255507 | Bicalutamid "Bluefish" | filmovertrukne tabletter | BICALUTAMID | Gyldig |
-| 28107112424 | Bicalutamid "Epione Medicine" | filmovertrukne tabletter | BICALUTAMID | Gyldig |
 | 28104884811 | Bicalutamid "Fair-Med" | filmovertrukne tabletter | BICALUTAMID | Gyldig |
+| 28104884611 | Bicalutamid "Fair-Med" | filmovertrukne tabletter | BICALUTAMID | Gyldig |
 
 Tabellen viser 5 af 16 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

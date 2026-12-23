@@ -5,10 +5,10 @@ parent: Moderat evidens (L3-L4)
 nav_order: 671
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "polymyxin b"
 predicted_indications: ["bronchitis", "laryngotracheitis"]
-description: "Polymyxin B: forudsagt ny indikation Bronkitis (bronchitis) (evidensniveau L4). I Danmark, markedsføringstilladelser: 7 (gyldige: 7)"
+description: "Polymyxin B: forudsagt ny indikation Bronkitis (bronchitis) (evidensniveau L4). I Danmark, markedsføringstilladelser: 7 (gyldige: 5)"
 ---
 
 # Polymyxin B
@@ -48,8 +48,8 @@ Polymyxin B er et antibiotikum mod gramnegative bakterier, som i Danmark er godk
 | Forudsagt ny indikation | Bronkitis (bronchitis) |
 | TxGNN-forudsigelsesscore | 0.9987 |
 | Evidensniveau | L4 (for bronkitis) |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 7) |
-| Antal markedsføringstilladelser | 7 (gyldige: 7) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 5 af 7) |
+| Antal markedsføringstilladelser | 7 (gyldige: 5) |
 | Anbefalet beslutning | Hold |
 
 Bemærk: Der blev forudsagt tre indikationer. Bronkitis har højest score, men svagest direkte evidens. Se afsnittet om alternative forudsigelser nedenfor.
@@ -90,10 +90,10 @@ Nedenfor er de mest relevante publikationer for bronkitis (op til 10).
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28100427563 | Hydrocortison m.terramycin+polymyxin-B | øjen- og øredråber, suspension | HYDROCORTISONACETAT, OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
-| 28107137824 | Hydrocortison med Terramycin og Polymyxin B | øjen- og øredråber, suspension | HYDROCORTISONACETAT, OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
-| 28107092023 | Hydroterrapol | øjen- og øredråber, suspension | HYDROCORTISONACETAT, OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
 | 28100286458 | Terramycin-Polymyxin B | øjensalve | OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
 | 28107471825 | Terramycin-Polymyxin B | øjensalve | OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
+| 28100052255 | Terramycin-Polymyxin B | salve | OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
+| 28106910223 | Terraxin | øjen- og øredråber, suspension | HYDROCORTISONACETAT, OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
 
 Tabellen viser 5 af 7 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

@@ -5,7 +5,7 @@ parent: Høj evidens (L1-L2)
 nav_order: 476
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "lamotrigine"
 predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia"]
 description: "Lamotrigine: forudsagt ny indikation Trigeminal nerve neoplasm (evidensniveau L2). I Danmark, markedsføringstilladelser: mindst 20"
@@ -51,7 +51,7 @@ TxGNN-modellen forudsiger, at det også kan have effekt ved **trigeminusneuralgi
 | Forudsagt ny indikation | Trigeminal nerve neoplasm |
 | TxGNN-forudsigelsesscore | 0.9997 |
 | Evidensniveau | L2 (trigeminusneuralgi) |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Proceed with Guardrails (trigeminusneuralgi) |
 
@@ -107,9 +107,9 @@ Et udvalg af de mest relevante publikationer for trigeminusneuralgi:
 |---------|------|------|------|------|
 | 28101390489 | Lamictal | tabletter | LAMOTRIGIN | Gyldig |
 | 28106286519 | Lamictal | tabletter | LAMOTRIGIN | Gyldig |
-| 28107105024 | Lamictal | tabletter | LAMOTRIGIN | Gyldig |
 | 28101479091 | Lamictal | tabletter | LAMOTRIGIN | Gyldig |
 | 28101390289 | Lamictal | tabletter | LAMOTRIGIN | Gyldig |
+| 28101390389 | Lamictal | tabletter | LAMOTRIGIN | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

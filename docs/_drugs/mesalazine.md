@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 533
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "mesalazine"
 predicted_indications: ["congenital hypotrichosis with juvenile macular dystrophy", "osteoarthritis", "rheumatoid arthritis", "seborrheic keratosis", "vulvar inverted follicular keratosis", "pseudoachondroplasia"]
 description: "Mesalazine: forudsagt ny indikation Congenital hypotrichosis with juvenile macular dystrophy (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
@@ -49,7 +49,7 @@ TxGNN-modellen forudsiger, at lægemidlet kan have effekt ved **reumatoid artrit
 | Forudsagt ny indikation | Congenital hypotrichosis with juvenile macular dystrophy |
 | TxGNN-forudsigelsesscore | 0.9965 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 17) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 

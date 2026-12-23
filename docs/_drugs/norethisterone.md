@@ -3,7 +3,7 @@ layout: default
 title: Norethisterone
 parent: Kun kendte anvendelser (ingen nye forudsigelser)
 nav_order: 593
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "norethisterone"
 description: "Norethisterone: kendte anvendelser og markedsstatus i Danmark; aktuelt ingen ny kandidatindikation"
 predicted_indications: []
@@ -41,8 +41,8 @@ Evidensniveau: **N/A** | Forudsagte indikationer: **0** stk.
 | Punkt | Indhold |
 |------|------|
 | Oprindelig indikation | Ikke registreret i de lokale data |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 18 af 18) |
-| Antal markedsføringstilladelser | 18 (gyldige: 18) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 16 af 18) |
+| Antal markedsføringstilladelser | 18 (gyldige: 16) |
 
 *Bemærkning: Der er hverken afsluttede RCT'er eller kliniske forsøg for den nye indikation. Litteraturen er indirekte og belyser mekanismer og bivirkningsmønstre, så L4 (mekanistisk/indirekte evidens) er det mest passende niveau.*
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ALFACALCIDOL"
 predicted_indications: ["craniofacial conodysplasia", "acromesomelic dysplasia, Campailla Martinelli type", "renal tubular acidosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Alfacalcidol: forudsagt ny indikation Kraniofacial konodysplasi (craniofacial conodysplasia) (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
 ---
 
@@ -50,7 +50,7 @@ Der er **ingen kliniske forsøg og ingen publikationer** i de data, der er indsa
 | Forudsagt ny indikation | Kraniofacial konodysplasi (craniofacial conodysplasia) |
 | TxGNN-forudsigelsesscore | 0,9955 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 

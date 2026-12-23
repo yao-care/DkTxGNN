@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 394
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "glimepiride"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
 description: "Glimepiride: forudsagt ny indikation Classic stiff person syndrome (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
@@ -52,7 +52,7 @@ men der er **ingen registrerede kliniske forsøg** og **ingen relevant litteratu
 | Forudsagt ny indikation | Classic stiff person syndrome |
 | TxGNN-prædiktionsscore | 0.9975 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 

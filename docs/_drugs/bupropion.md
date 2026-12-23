@@ -7,8 +7,8 @@ evidence_level: L2
 indication_count: 10
 monitor_inn: "bupropion"
 predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "proximal 16p11.2 microdeletion syndrome", "hypervitaminosis", "benign paroxysmal torticollis of infancy", "trigeminal nerve neoplasm", "obsolete hypertelorism (disease)"]
-last_modified_at: 2026-11-24
-description: "Bupropion: forudsagt ny indikation Opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder) (evidensniveau L2). I Danmark, markedsføringstilladelser: 7 (gyldige: 7)"
+last_modified_at: 2026-12-23
+description: "Bupropion: forudsagt ny indikation Opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder) (evidensniveau L2). I Danmark, markedsføringstilladelser: 7 (gyldige: 6)"
 ---
 
 # Bupropion
@@ -50,8 +50,8 @@ og i de indsamlede data indgår **6 kliniske forsøg** (heraf 1 afsluttet fase 3
 | Forudsagt ny indikation | Opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder) |
 | TxGNN-forudsigelsesscore | 0,9999 |
 | Evidensniveau | L2 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 7) |
-| Antal markedsføringstilladelser | 7 (gyldige: 7) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 6 af 7) |
+| Antal markedsføringstilladelser | 7 (gyldige: 6) |
 | Anbefalet beslutning | Fortsæt med sikkerhedsforanstaltninger |
 
 ## Hvorfor er denne forudsigelse rimelig?
@@ -84,8 +84,8 @@ Der er for øjeblikket ingen relateret litteratur tilgængelig for denne forudsi
 | 28106683621 | Bupropion hydrochloride "Zentiva" | tabletter med modificeret udløsning | BUPROPIONHYDROCHLORID | Gyldig |
 | 28107141424 | Bupropionhydrochlorid "Stada" | tabletter med modificeret udløsning | BUPROPIONHYDROCHLORID | Gyldig |
 | 28103134700 | Zyban | depottabletter | BUPROPIONHYDROCHLORID | Gyldig |
-| 28106868622 | Zyban | depottabletter | BUPROPIONHYDROCHLORID | Gyldig |
 | 28107190924 | Zyban | depottabletter | BUPROPIONHYDROCHLORID | Gyldig |
+| 28107242324 | Zyban | depottabletter | BUPROPIONHYDROCHLORID | Gyldig |
 
 Tabellen viser 5 af 7 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

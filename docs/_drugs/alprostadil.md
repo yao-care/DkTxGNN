@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Alprostadil"
 predicted_indications: ["aortic malformation", "congenital tricuspid stenosis", "congenital valvular dysplasia", "straddling or overriding tricuspid valve", "tricuspid valve prolapse (disease)", "anomaly of the tricuspid subvalvular apparatus", "double outlet right ventricle with atrioventricular septal defect, pulmonary stenosis, heterotaxy", "heart septal defect", "endemic goiter"]
-last_modified_at: 2026-11-24
-description: "Alprostadil: forudsagt ny indikation Aortamisdannelse (aortic malformation) (evidensniveau L5). I Danmark, markedsføringstilladelser: 13 (gyldige: 13)"
+last_modified_at: 2026-12-23
+description: "Alprostadil: forudsagt ny indikation Aortamisdannelse (aortic malformation) (evidensniveau L5). I Danmark, markedsføringstilladelser: 13 (gyldige: 11)"
 ---
 
 # Alprostadil
@@ -48,8 +48,8 @@ Alprostadil er et syntetisk prostaglandin E1, som bl.a. anvendes til at holde du
 | Forudsagt ny indikation | Aortamisdannelse (aortic malformation) |
 | TxGNN-forudsigelsesscore | 0.9998 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 13 af 13) |
-| Antal markedsføringstilladelser | 13 (gyldige: 13) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 11 af 13) |
+| Antal markedsføringstilladelser | 13 (gyldige: 11) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er denne forudsigelse rimelig?
@@ -84,10 +84,10 @@ Ingen af publikationerne undersøger direkte alprostadil ved aortamisdannelse so
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28106375619 | Alprostadil "2care4" | pulver og solvens til injektionsvæske, opløsning | ALPROSTADIL | Gyldig |
-| 28106977123 | Alprostadil Carefarm | koncentrat til infusionsvæske, opløsning | ALPROSTADIL | Gyldig |
 | 28103222001 | Caverject Dual | pulver og solvens til injektionsvæske, opløsning | ALPROSTADIL | Gyldig |
 | 28103222101 | Caverject Dual | pulver og solvens til injektionsvæske, opløsning | ALPROSTADIL | Gyldig |
 | 28106795022 | Caverject Dual | pulver og solvens til injektionsvæske, opløsning | ALPROSTADIL | Gyldig |
+| 28107656126 | Caverject Dual | pulver og solvens til injektionsvæske, opløsning | ALPROSTADIL | Gyldig |
 
 Tabellen viser 5 af 13 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

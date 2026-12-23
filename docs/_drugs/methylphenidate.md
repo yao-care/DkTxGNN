@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 540
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "methylphenidate"
 predicted_indications: ["faciodigitogenital syndrome", "chondromyxoid fibroma", "specific developmental disorder", "dysthymic disorder"]
 description: "Methylphenidate: forudsagt ny indikation Faciodigitogenital syndrome (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
@@ -51,7 +51,7 @@ TxGNN-modellen forudsiger, at det kan have effekt ved **specifik udviklingsforst
 | Forudsagt ny indikation | Faciodigitogenital syndrome |
 | TxGNN-forudsigelsesscore | 1.0000 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 

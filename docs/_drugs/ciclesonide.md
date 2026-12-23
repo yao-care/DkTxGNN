@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "ciclesonide"
 predicted_indications: ["atopic eczema", "2-hydroxyethyl methacrylate sensitization", "dermatitis, atopic", "bronchitis", "contact dermatitis"]
-last_modified_at: 2026-12-15
-description: "Ciclesonide: forudsagt ny indikation Atopisk eksem (atopic eczema) (evidensniveau L5). I Danmark, markedsføringstilladelser: 13 (gyldige: 13)"
+last_modified_at: 2026-12-23
+description: "Ciclesonide: forudsagt ny indikation Atopisk eksem (atopic eczema) (evidensniveau L5). I Danmark, markedsføringstilladelser: 13 (gyldige: 11)"
 ---
 
 # Ciclesonide
@@ -48,8 +48,8 @@ Ciclesonide er et inhaleret kortikosteroid, der aktiveres til des-ciclesonide, o
 | Forudsagt ny indikation | Atopisk eksem (atopic eczema) |
 | TxGNN-forudsigelsesscore | 0,9996 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 13 af 13) |
-| Antal markedsføringstilladelser | 13 (gyldige: 13) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 11 af 13) |
+| Antal markedsføringstilladelser | 13 (gyldige: 11) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?
@@ -75,10 +75,10 @@ Der er i øjeblikket ingen relateret litteratur for den forudsagte hovedindikati
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28103707804 | Alvesco | inhalationsspray, opløsning | CICLESONID | Gyldig |
-| 28106652421 | Alvesco | inhalationsspray, opløsning | CICLESONID | Gyldig |
 | 28103707704 | Alvesco | inhalationsspray, opløsning | CICLESONID | Gyldig |
-| 28106438820 | Alvesco | inhalationsspray, opløsning | CICLESONID | Gyldig |
 | 28106932823 | Ciclesonide "Glenmark" | inhalationsspray, opløsning | CICLESONID | Gyldig |
+| 28106932123 | Ciclesonide "Glenmark" | inhalationsspray, opløsning | CICLESONID | Gyldig |
+| 28106883622 | Ciclesonide "Orifarm" | inhalationsspray, opløsning | CICLESONID | Gyldig |
 
 Tabellen viser 5 af 13 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

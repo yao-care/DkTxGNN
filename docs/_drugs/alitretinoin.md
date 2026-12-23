@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Alitretinoin"
 predicted_indications: ["amenorrhea (disease)", "acne (disease)", "atypical coarctation of aorta", "pregnancy associated osteoporosis", "aortic malformation", "postmenopausal osteoporosis", "autosomal dominant neovascular inflammatory vitreoretinopathy", "breast fibrocystic disease", "benign mammary dysplasia", "Worth syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Alitretinoin: forudsagt ny indikation Amenorré (evidensniveau L5). Oprindelig indikation: Ikke angivet i de indsamlede data (godkendelsesteksten er tom)"
 ---
 
@@ -50,8 +50,8 @@ Alitretinoin (9-cis-retinsyre) er et retinoid, der aktiverer retinsyre- og retin
 | Forudsagt ny indikation | Amenorré |
 | TxGNN-forudsigelsesscore | 0,9999 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 8 af 8) |
-| Antal markedsføringstilladelser | 8 (gyldige: 8) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 6 af 8) |
+| Antal markedsføringstilladelser | 8 (gyldige: 6) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -84,11 +84,11 @@ Der er i øjeblikket ingen relateret litteratur om alitretinoin ved amenorré.
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28107632626 | Alitretinoin "Ebb Medical" | kapsler, bløde | ALITRETINOIN | Gyldig |
-| 28107150024 | Alitretinoin "Nordic Prime" | kapsler, bløde | ALITRETINOIN | Gyldig |
 | 28106235019 | Alitretinoin "Orifarm" | kapsler, bløde | ALITRETINOIN | Gyldig |
 | 28106235119 | Alitretinoin "Orifarm" | kapsler, bløde | ALITRETINOIN | Gyldig |
 | 28107613826 | Alitretinoin Orifarm | kapsler, bløde | ALITRETINOIN | Gyldig |
+| 28107056323 | Alitretinoin Orifarm | kapsler, bløde | ALITRETINOIN | Gyldig |
+| 28104200807 | Toctino | kapsler, bløde | ALITRETINOIN | Gyldig |
 
 Tabellen viser 5 af 8 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

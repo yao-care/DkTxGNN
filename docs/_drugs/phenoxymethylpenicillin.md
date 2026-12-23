@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 652
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Phenoxymethylpenicillin: forudsagt ny indikation Epiglottitis (evidensniveau L5). Oprindelig indikation: Streptokokinfektion, luftvejsinfektioner, faryngitis…"
 monitor_inn: "phenoxymethylpenicillin"
 predicted_indications: ["epiglottitis", "laryngitis"]
@@ -51,7 +51,7 @@ TxGNN-modellen forudsiger, at det kan være effektivt mod **epiglottitis** (og s
 | Forudsagt ny indikation | Epiglottitis |
 | TxGNN-forudsigelsesscore | 0,9990 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 
@@ -93,9 +93,9 @@ Der er ingen litteratur for epiglottitis. For den næstrangerede forudsigelse, l
 |---------|------|------|------|------|
 | 28106762622 | Fenoximetylpenicillin "EQL" | filmovertrukne tabletter | Phenoxymethylpenicillinkalium | Gyldig |
 | 28106762522 | Fenoximetylpenicillin "EQL" | filmovertrukne tabletter | Phenoxymethylpenicillinkalium | Gyldig |
-| 28106210019 | Ospen | filmovertrukne tabletter | Phenoxymethylpenicillinkalium | Gyldig |
 | 28106419220 | Ospen | filmovertrukne tabletter | Phenoxymethylpenicillinkalium | Gyldig |
 | 28107362024 | Ospen | filmovertrukne tabletter | Phenoxymethylpenicillinkalium | Gyldig |
+| 28105258113 | Ospen | filmovertrukne tabletter | Phenoxymethylpenicillinkalium | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

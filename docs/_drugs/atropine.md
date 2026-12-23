@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 86
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Atropine: forudsagt ny indikation Migræne (migraine disorder) (evidensniveau L4). Oprindelig indikation: Ikke angivet i de indsamlede data (godkendt indikationstekst er tom f…"
 monitor_inn: "atropine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
@@ -50,8 +50,8 @@ Atropin er en uselektiv muskarin acetylcholinreceptorantagonist, som er markedsf
 | Forudsagt ny indikation | Migræne (migraine disorder) |
 | TxGNN-forudsigelsesscore | 0.9956 |
 | Evidensniveau | L4 (kun præklinisk/mekanistisk og indirekte litteratur) |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 11 af 11) |
-| Antal markedsføringstilladelser | 11 (gyldige: 11) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 8 af 11) |
+| Antal markedsføringstilladelser | 11 (gyldige: 8) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -97,11 +97,11 @@ Bemærk: Yderligere hentede publikationer (om topiramat-relaterede øjenbivirkni
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28105760116 | Atropin "2care4" | injektionsvæske, opløsning | ATROPINSULFAT | Gyldig |
 | 28107019523 | Atropin "Abboxia" | injektionsvæske, opløsning | ATROPINSULFAT | Gyldig |
 | 28107019623 | Atropin "Abboxia" | injektionsvæske, opløsning | ATROPINSULFAT | Gyldig |
 | 28104888411 | Atropin "Aguettant" | injektionsvæske, opløsning i fyldt injektionssprøjte | ATROPINSULFAT | Gyldig |
 | 28105653015 | Atropin "Aguettant" | injektionsvæske, opløsning i fyldt injektionssprøjte | ATROPINSULFAT | Gyldig |
+| 28101604685 | Atropin "SAD" | injektionsvæske, opløsning | ATROPINSULFAT | Gyldig |
 
 Tabellen viser 5 af 11 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

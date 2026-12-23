@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "TRANDOLAPRIL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Trandolapril: forudsagt ny indikation Malign hypertensiv nyresygdom (evidensniveau L5). Oprindelig indikation: Hypertension"
 ---
 
@@ -50,8 +50,8 @@ Trandolapril er en ACE-hæmmer, som i videnskabsgrafen (PrimeKG) er knyttet til 
 | Forudsagt ny indikation | Malign hypertensiv nyresygdom |
 | TxGNN-forudsigelsesscore | 0,9992 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 18 af 18) |
-| Antal markedsføringstilladelser | 18 (gyldige: 18) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 14 af 18) |
+| Antal markedsføringstilladelser | 18 (gyldige: 14) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -85,10 +85,10 @@ Der er for tiden ingen relateret litteratur for malign hypertensiv nyresygdom.
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28107397625 | Gopten | kapsler, hårde | TRANDOLAPRIL | Gyldig |
-| 28107461825 | Gopten | kapsler, hårde | TRANDOLAPRIL | Gyldig |
 | 28107358225 | Gopten | kapsler, hårde | TRANDOLAPRIL | Gyldig |
 | 28107397525 | Gopten | kapsler, hårde | TRANDOLAPRIL | Gyldig |
 | 28101493892 | Odrik | kapsler, hårde | TRANDOLAPRIL | Gyldig |
+| 28107431525 | Odrik | kapsler, hårde | TRANDOLAPRIL | Gyldig |
 
 Tabellen viser 5 af 18 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

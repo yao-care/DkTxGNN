@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 368
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "flupentixol"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "congenital disorder of glycosylation with defective fucosylation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "hydranencephaly (disease)", "myopia X-linked", "syndromic myopia", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
-description: "Flupentixol: forudsagt ny indikation Retinal dystrophy with or without extraocular anomalies (evidensniveau L5). I Danmark, markedsføringstilladelser: 4 (gyldige: 4)"
+description: "Flupentixol: forudsagt ny indikation Retinal dystrophy with or without extraocular anomalies (evidensniveau L5). I Danmark, markedsføringstilladelser: 4 (gyldige: 3)"
 ---
 
 # Flupentixol
@@ -50,8 +50,8 @@ men der findes **0 kliniske forsøg** og **0 publikationer**, som understøtter 
 | Forudsagt ny indikation | Retinal dystrophy with or without extraocular anomalies |
 | TxGNN-forudsigelsesscore | 0.9999 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 4 af 4) |
-| Antal markedsføringstilladelser | 4 (gyldige: 4) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 4) |
+| Antal markedsføringstilladelser | 4 (gyldige: 3) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er denne forudsigelse (ikke) rimelig?
@@ -78,10 +78,10 @@ Der er på nuværende tidspunkt ingen relateret litteratur tilgængelig.
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28106552120 | Fluanxol | filmovertrukne tabletter | Flupentixoldihydrochlorid | Gyldig |
 | 28104769810 | Fluanxol | filmovertrukne tabletter | Flupentixoldihydrochlorid | Gyldig |
 | 28104769610 | Fluanxol Mite | filmovertrukne tabletter | Flupentixoldihydrochlorid | Gyldig |
 | 28104769710 | Fluanxol Mite | filmovertrukne tabletter | Flupentixoldihydrochlorid | Gyldig |
+| 28106552120 | Fluanxol | filmovertrukne tabletter | Flupentixoldihydrochlorid | Afregistreret |
 
 Tabellen viser alle 4 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

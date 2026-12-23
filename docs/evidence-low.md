@@ -3,7 +3,7 @@ layout: default
 title: Kun modelforudsigelse (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "632 lægemidler på evidensniveau L5 på dette websted (Danmark), fx Acyclovir, Adalimumab, Aflibercept, med vigtigste forudsagte indikation, tilladelser fra Lægemiddelstyrelsen og kontrollog for hvert."
+description: "632 lægemidler på evidensniveau L5 på dette websted (Danmark), fx Adalimumab, Aflibercept, Alanine, med vigtigste forudsagte indikation, tilladelser fra Lægemiddelstyrelsen og kontrollog for hvert."
 ---
 
 # Kun modelforudsigelse (L5)

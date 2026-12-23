@@ -3,7 +3,7 @@ layout: default
 title: Olodaterol
 parent: Kun kendte anvendelser (ingen nye forudsigelser)
 nav_order: 606
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "OLODATEROL"
 description: "Olodaterol: kendte anvendelser og markedsstatus i Danmark; aktuelt ingen ny kandidatindikation"
 predicted_indications: []
@@ -41,8 +41,8 @@ Evidensniveau: **N/A** | Forudsagte indikationer: **0** stk.
 | Punkt | Indhold |
 |------|------|
 | Oprindelig indikation | Ikke registreret i de lokale data |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 8 af 8) |
-| Antal markedsføringstilladelser | 8 (gyldige: 8) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 8) |
+| Antal markedsføringstilladelser | 8 (gyldige: 7) |
 
 ---
 

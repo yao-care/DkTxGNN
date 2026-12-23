@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 610
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "omeprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Omeprazole: forudsagt ny indikation Duodenal obstruction (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
@@ -52,7 +52,7 @@ Evidensen består af **1 klinisk forsøg** (ikke direkte relevant) og **15 publi
 | Forudsagt ny indikation | Duodenal obstruction |
 | TxGNN-forudsigelsesscore | 0.9964 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 
@@ -98,11 +98,11 @@ Protonpumpehæmmere påvirker dog ikke direkte galde og tolvfingertarmsindhold. 
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28107133624 | Aciniks | enterokapsler, hårde | OMEPRAZOL | Gyldig |
 | 28107318125 | Lappoxo | oral opløsning | OMEPRAZOL | Gyldig |
 | 28107318225 | Lappoxo | oral opløsning | OMEPRAZOL | Gyldig |
 | 28101875697 | Losec | enterotabletter | Omeprazolmagnesium | Gyldig |
 | 28106852322 | Omedipram | enterokapsler, hårde | OMEPRAZOL | Gyldig |
+| 28106229919 | Omeprazol "2care4" | enterokapsler, hårde | OMEPRAZOL | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

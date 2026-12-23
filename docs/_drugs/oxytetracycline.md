@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 620
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "oxytetracycline"
 predicted_indications: ["chronic rhinosinusitis", "chronic ethmoidal sinusitis", "paranasal sinus neoplasm (disease)", "punctate epithelial keratoconjunctivitis", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "otitis externa"]
-description: "Oxytetracycline: forudsagt ny indikation Chronic rhinosinusitis (evidensniveau L5). I Danmark, markedsføringstilladelser: 8 (gyldige: 8)"
+description: "Oxytetracycline: forudsagt ny indikation Chronic rhinosinusitis (evidensniveau L5). I Danmark, markedsføringstilladelser: 8 (gyldige: 6)"
 ---
 
 # Oxytetracycline
@@ -52,8 +52,8 @@ Evidensen består af **0 registrerede kliniske forsøg** og **18 publikationer**
 | Forudsagt ny indikation | Chronic rhinosinusitis |
 | TxGNN-forudsigelsesscore | 0.9961 |
 | Evidensniveau | L5 for kronisk rhinosinuitis; L3 for otitis externa |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 8 af 8) |
-| Antal markedsføringstilladelser | 8 (gyldige: 8) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 6 af 8) |
+| Antal markedsføringstilladelser | 8 (gyldige: 6) |
 | Anbefalet beslutning | Hold for kronisk rhinosinuitis; Proceed with Guardrails (forskningsspørgsmål) for otitis externa |
 
 *Bemærkning: Den højest rangerede forudsigelse (kronisk rhinosinuitis) har ingen evidens. Rapporten fokuserer derfor også på otitis externa, hvor der findes data.*
@@ -105,9 +105,9 @@ Der er ingen litteratur for de øvrige forudsagte indikationer.
 |---------|------|------|------|------|
 | 28100427563 | Hydrocortison m.terramycin+polymyxin-B | øjen- og øredråber, suspension | HYDROCORTISONACETAT, OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
 | 28100049355 | Hydrocortison med Terramycin | salve | HYDROCORTISON, OXYTETRACYCLINHYDROCHLORID | Gyldig |
-| 28107137824 | Hydrocortison med Terramycin og Polymyxin B | øjen- og øredråber, suspension | HYDROCORTISONACETAT, OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
-| 28107092023 | Hydroterrapol | øjen- og øredråber, suspension | HYDROCORTISONACETAT, OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
 | 28100286458 | Terramycin-Polymyxin B | øjensalve | OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
+| 28107471825 | Terramycin-Polymyxin B | øjensalve | OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
+| 28100052255 | Terramycin-Polymyxin B | salve | OXYTETRACYCLINHYDROCHLORID, Polymyxin B sulfat | Gyldig |
 
 Tabellen viser 5 af 8 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

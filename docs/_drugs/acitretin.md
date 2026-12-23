@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 20
 evidence_level: L3
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Acitretin: forudsagt ny indikation Akne (acne) (evidensniveau L3). Oprindelig indikation: Ikke tilgængelig i de indsamlede data"
 monitor_inn: "ACITRETIN"
 predicted_indications: ["acne (disease)", "pediatric systemic lupus erythematosus", "fetal erythroblastosis", "familial cutaneous telangiectasia and oropharyngeal predisposition cancer syndrome"]
@@ -51,8 +51,8 @@ TxGNN-modellen forudsiger, at lægemidlet kan have effekt mod **akne**. Evidense
 | Forudsagt ny indikation | Akne (acne) |
 | TxGNN-forudsigelsesscore | 0,9994 |
 | Evidensniveau | L3 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 8 af 8) |
-| Antal markedsføringstilladelser | 8 (gyldige: 8) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 8) |
+| Antal markedsføringstilladelser | 8 (gyldige: 7) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -105,8 +105,8 @@ Der er ikke fundet randomiserede kontrollerede studier af acitretin ved acne vul
 | 28105627515 | Acitretin "Orifarm" | kapsler, hårde | ACITRETIN | Gyldig |
 | 28105628015 | Acitretin "Orifarm" | kapsler, hårde | ACITRETIN | Gyldig |
 | 28101312487 | Neotigason | kapsler, hårde | ACITRETIN | Gyldig |
-| 28107461025 | Neotigason | kapsler, hårde | ACITRETIN | Gyldig |
 | 28107634526 | Neotigason | kapsler, hårde | ACITRETIN | Gyldig |
+| 28101312587 | Neotigason | kapsler, hårde | ACITRETIN | Gyldig |
 
 Tabellen viser 5 af 8 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

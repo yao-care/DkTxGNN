@@ -5,10 +5,10 @@ parent: Moderat evidens (L3-L4)
 nav_order: 678
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "pravastatin"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "hypoalphalipoproteinemia", "cholesterol-ester transfer protein deficiency"]
-description: "Pravastatin: forudsagt ny indikation HIV infectious disease (evidensniveau L4). I Danmark, markedsføringstilladelser: 9 (gyldige: 9)"
+description: "Pravastatin: forudsagt ny indikation HIV infectious disease (evidensniveau L4). I Danmark, markedsføringstilladelser: 9 (gyldige: 8)"
 ---
 
 # Pravastatin
@@ -52,8 +52,8 @@ Evidensen for netop denne forudsigelse er svag: Det eneste registrerede forsøg 
 | Forudsagt ny indikation | HIV infectious disease |
 | TxGNN-forudsigelsesscore | 0.9974 |
 | Evidensniveau | L4 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 9 af 9) |
-| Antal markedsføringstilladelser | 9 (gyldige: 9) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 8 af 9) |
+| Antal markedsføringstilladelser | 9 (gyldige: 8) |
 | Anbefalet beslutning | Hold |
 
 ---

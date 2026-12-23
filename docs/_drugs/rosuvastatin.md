@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 736
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "Rosuvastatin"
 predicted_indications: ["cholesterol-ester transfer protein deficiency", "brain stem infarction", "HIV infectious disease", "hypoalphalipoproteinemia", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "ABri amyloidosis"]
 description: "Rosuvastatin: forudsagt ny indikation Cholesterol-ester transfer protein deficiency (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
@@ -52,7 +52,7 @@ Bemærk, at homozygot familiær hyperkolesterolæmi allerede er blandt de oprind
 | Forudsagt ny indikation | Cholesterol-ester transfer protein deficiency |
 | TxGNN-forudsigelsesscore | 0.9954 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 19) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Proceed with Guardrails (fortsæt med sikkerhedsforanstaltninger) |
 

@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 452
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "ipratropium"
 predicted_indications: ["nasal cavity disease", "pharyngitis", "acute laryngopharyngitis", "respiratory malformation", "papillary conjunctivitis", "Rienhoff syndrome", "tracheal disease", "anaphylaxis", "food-dependent exercise-induced anaphylaxis"]
 description: "Ipratropium: forudsagt ny indikation Nasal cavity disease (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
@@ -51,7 +51,7 @@ Forudsigelsen understøttes af **25 registrerede kliniske forsøg** og **20 publ
 | Forudsagt ny indikation | Nasal cavity disease |
 | TxGNN-forudsigelsesscore | 0.9986 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Proceed with Guardrails (fortsæt med sikkerhedsforanstaltninger) |
 
@@ -109,11 +109,11 @@ Listen viser et udvalg af de mest relevante forsøg. Flere af forsøgene er æld
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28103238101 | Atrovent | inhalationsspray, opløsning | IPRATROPIUMBROMIDMONOHYDRAT | Gyldig |
 | 28107478125 | Atrovent | inhalationsspray, opløsning | IPRATROPIUMBROMIDMONOHYDRAT | Gyldig |
 | 28107479225 | Atrovent | inhalationsspray, opløsning | IPRATROPIUMBROMIDMONOHYDRAT | Gyldig |
 | 28107526125 | Atrovent | inhalationsspray, opløsning | IPRATROPIUMBROMIDMONOHYDRAT | Gyldig |
 | 28107549726 | Atrovent | inhalationsspray, opløsning | IPRATROPIUMBROMIDMONOHYDRAT | Gyldig |
+| 28107562626 | Atrovent | inhalationsspray, opløsning | IPRATROPIUMBROMIDMONOHYDRAT | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

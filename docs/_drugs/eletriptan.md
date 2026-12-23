@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 297
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "eletriptan"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis", "sciatic neuropathy"]
-description: "Eletriptan: forudsagt ny indikation Atrophoderma vermiculata (evidensniveau L5). I Danmark, markedsføringstilladelser: 8 (gyldige: 8)"
+description: "Eletriptan: forudsagt ny indikation Atrophoderma vermiculata (evidensniveau L5). I Danmark, markedsføringstilladelser: 8 (gyldige: 7)"
 ---
 
 # Eletriptan
@@ -51,8 +51,8 @@ men der er **ingen registrerede kliniske forsøg** og kun **indirekte litteratur
 | Forudsagt ny indikation | Atrophoderma vermiculata |
 | TxGNN-forudsigelsesscore | 0.9994 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 8 af 8) |
-| Antal markedsføringstilladelser | 8 (gyldige: 8) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 8) |
+| Antal markedsføringstilladelser | 8 (gyldige: 7) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -101,8 +101,8 @@ Ingen af publikationerne omhandler specifikt migræne med hjernestammeaura.
 | 28106772522 | Eletriptan "Nordic Prime" | filmovertrukne tabletter | Eletriptanhydrobromid | Gyldig |
 | 28106019717 | Eletriptan "Orion" | filmovertrukne tabletter | Eletriptanhydrobromid | Gyldig |
 | 28106019817 | Eletriptan "Orion" | filmovertrukne tabletter | Eletriptanhydrobromid | Gyldig |
-| 28107414025 | Eletriptan Viatris | filmovertrukne tabletter | Eletriptanhydrobromid | Gyldig |
 | 28107529425 | Eletriptan Viatris | filmovertrukne tabletter | Eletriptanhydrobromid | Gyldig |
+| 28103230801 | Relpax | filmovertrukne tabletter | Eletriptanhydrobromid | Gyldig |
 
 Tabellen viser 5 af 8 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

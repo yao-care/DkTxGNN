@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 689
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "progesterone"
 predicted_indications: ["breast fibrocystic disease", "benign mammary dysplasia", "renal hypoplasia, bilateral", "renal hypoplasia (disease)", "blunt duct adenosis of breast", "apocrine adenosis of breast"]
 description: "Progesterone: forudsagt ny indikation Fibrocystisk brystsygdom (breast fibrocystic disease) (evidensniveau L4). I Danmark, markedsføringstilladelser: mindst 20"
@@ -56,7 +56,7 @@ Der er **ingen registrerede kliniske forsøg** og **20 publikationer** i de inds
 | Forudsagt ny indikation | Fibrocystisk brystsygdom (breast fibrocystic disease) |
 | TxGNN-forudsigelsesscore | 0.9998 |
 | Evidensniveau | L4 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold |
 
@@ -99,7 +99,7 @@ Ingen af publikationerne tester progesteron som behandling. De er udvalgt efter 
 | 28101706794 | Crinone | vaginalgel | PROGESTERON | Gyldig |
 | 28103925606 | Crinone | vaginalgel | PROGESTERON | Gyldig |
 | 28104999011 | Crinone | vaginalgel | PROGESTERON | Gyldig |
-| 28105607915 | Crinone | vaginalgel | PROGESTERON | Gyldig |
+| 28106676021 | Crinone | vaginalgel | PROGESTERON | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

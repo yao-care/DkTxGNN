@@ -7,7 +7,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 525
 evidence_level: L5
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 predicted_indications: []
 ---
 
@@ -52,7 +52,7 @@ Melatonin (DB01065) er et endogent neurohormom, der primært er forbundet med re
 | Forudsagt ny indikation | Ingen forudsigelser tilgængelige |
 | TxGNN-forudsigelsesscore | N/A |
 | Bevisniveau | N/A — pipeline har ikke produceret output |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | **Vent** |
 

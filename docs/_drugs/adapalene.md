@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "adapalene"
 predicted_indications: ["zinc, elevated plasma"]
-last_modified_at: 2026-11-24
-description: "Adapalene: forudsagt ny indikation Zink, forhøjet i plasma (zinc, elevated plasma) (evidensniveau L5). I Danmark, markedsføringstilladelser: 15 (gyldige: 15)"
+last_modified_at: 2026-12-23
+description: "Adapalene: forudsagt ny indikation Zink, forhøjet i plasma (zinc, elevated plasma) (evidensniveau L5). I Danmark, markedsføringstilladelser: 15 (gyldige: 14)"
 ---
 
 # Adapalene
@@ -52,8 +52,8 @@ men der er i dag **ingen kliniske forsøg** og **ingen publikationer** i de data
 | Forudsagt ny indikation | Zink, forhøjet i plasma (zinc, elevated plasma) |
 | TxGNN-forudsigelsesscore | 0,9951 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 15 af 15) |
-| Antal markedsføringstilladelser | 15 (gyldige: 15) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 14 af 15) |
+| Antal markedsføringstilladelser | 15 (gyldige: 14) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -88,9 +88,9 @@ Der er i øjeblikket ingen relateret litteratur tilgængelig.
 |---------|------|------|------|------|
 | 28106359619 | Adapalen "2care4" | creme | ADAPALEN | Gyldig |
 | 28107516125 | Adapalen "Cabo" | creme | ADAPALEN | Gyldig |
-| 28107400125 | Adapalen "Nordic Prime" | creme | ADAPALEN | Gyldig |
 | 28107308325 | Differine | creme | ADAPALEN | Gyldig |
 | 28101942297 | Redap | creme | ADAPALEN | Gyldig |
+| 28101713294 | Redap | gel | ADAPALEN | Gyldig |
 
 Tabellen viser 5 af 15 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

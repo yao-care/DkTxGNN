@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 232
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "dalteparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets", "pseudo-von Willebrand disease", "atypical hemolytic-uremic syndrome with thrombomodulin anomaly", "neuropathy, painful"]
 description: "Dalteparin: forudsagt ny indikation Trombofili på grund af protein C-mangel, autosomal recessiv (thrombophilia due to protein C deficiency… (evidensniveau L5). Oprindelig indikation: Ikke registreret…"
@@ -52,8 +52,8 @@ Der er **ingen kliniske forsøg** og **ingen publikationer**, som direkte unders
 | Forudsagt ny indikation | Trombofili på grund af protein C-mangel, autosomal recessiv (thrombophilia due to protein C deficiency, autosomal recessive) |
 | TxGNN-forudsigelsesscore | 0.9988 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 12 af 13) |
-| Antal markedsføringstilladelser | 13 (gyldige: 12) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 11 af 13) |
+| Antal markedsføringstilladelser | 13 (gyldige: 11) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -92,7 +92,7 @@ Der er for øjeblikket ingen relateret litteratur tilgængelig.
 | 28101294987 | Fragmin | injektionsvæske, opløsning | Dalteparinnatrium | Gyldig |
 | 28105591713 | Fragmin | injektionsvæske, opløsning i fyldt injektionssprøjte | Dalteparinnatrium | Gyldig |
 | 28105591813 | Fragmin | injektionsvæske, opløsning i fyldt injektionssprøjte | Dalteparinnatrium | Gyldig |
-| 28105598815 | Fragmin | injektionsvæske, opløsning i fyldt injektionssprøjte | Dalteparinnatrium | Gyldig |
+| 28105591913 | Fragmin | injektionsvæske, opløsning i fyldt injektionssprøjte | Dalteparinnatrium | Gyldig |
 
 Tabellen viser 5 af 13 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

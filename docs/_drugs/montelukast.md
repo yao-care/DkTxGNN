@@ -5,7 +5,7 @@ parent: Høj evidens (L1-L2)
 nav_order: 566
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Montelukast: forudsagt ny indikation Bronkitis (evidensniveau L2). Oprindelig indikation: Allergisk rhinitis, vasomotorisk rhinitis…"
 monitor_inn: "montelukast"
 predicted_indications: ["bronchitis", "atopic eczema"]
@@ -52,7 +52,7 @@ Der er **17 kliniske forsøg** og **20 publikationer** knyttet til denne forudsi
 | Forudsagt ny indikation | Bronkitis |
 | TxGNN-forudsigelsesscore | 0,9995 |
 | Evidensniveau | L2 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 20) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: mindst 18) |
 | Antal markedsføringstilladelser | mindst 20 |
 | Anbefalet beslutning | Hold (forskningsspørgsmål; evidensen er heterogen og uens) |
 
@@ -110,11 +110,11 @@ De mest relevante forsøg (op til 10) er vist nedenfor.
 
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
-| 28105906017 | Montegran | granulat | MONTELUKASTNATRIUM | Gyldig |
 | 28107308625 | Montelukast "Abacus Medicine" | granulat | MONTELUKASTNATRIUM | Gyldig |
 | 28104765310 | Montelukast "Accord Healthcare" | filmovertrukne tabletter | MONTELUKASTNATRIUM | Gyldig |
 | 28107265124 | Montelukast "Carefarm" | granulat | MONTELUKASTNATRIUM | Gyldig |
 | 28107687526 | Montelukast "Concorde" | tyggetabletter | MONTELUKASTNATRIUM | Gyldig |
+| 28104129207 | Montelukast "Krka" | filmovertrukne tabletter | MONTELUKASTNATRIUM | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
 

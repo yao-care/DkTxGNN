@@ -182,7 +182,7 @@
     "l": "L2",
     "i": "Opmærksomhedsforstyrrelse med hyperaktivitet",
     "lt": 7,
-    "lv": 7,
+    "lv": 6,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -215,7 +215,7 @@
     "l": "L2",
     "i": "Manisk bipolar affektiv lidelse",
     "lt": 0,
-    "lv": 20,
+    "lv": 18,
     "r": 2,
     "rs": "\"Der foreligger ikke detaljerede data om clozapins virkningsmekanisme i de data, der er indsamlet til denne…",
     "x": 0
@@ -281,7 +281,7 @@
     "l": "L2",
     "i": "trigeminal nerve neoplasm",
     "lt": 0,
-    "lv": 20,
+    "lv": 18,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -314,7 +314,7 @@
     "l": "L2",
     "i": "Akne",
     "lt": 0,
-    "lv": 20,
+    "lv": 12,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -325,7 +325,7 @@
     "l": "L2",
     "i": "bronchitis",
     "lt": 0,
-    "lv": 20,
+    "lv": 18,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -543,7 +543,7 @@
     "l": "L3",
     "i": "acne (disease)",
     "lt": 8,
-    "lv": 8,
+    "lv": 7,
     "r": 0,
     "rs": "",
     "x": 0
@@ -554,7 +554,7 @@
     "l": "L3",
     "i": "Søvnløshed",
     "lt": 0,
-    "lv": 20,
+    "lv": 18,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -587,7 +587,7 @@
     "l": "L3",
     "i": "Rastløse ben-syndrom",
     "lt": 14,
-    "lv": 14,
+    "lv": 12,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -796,7 +796,7 @@
     "l": "L4",
     "i": "Migræne",
     "lt": 11,
-    "lv": 11,
+    "lv": 8,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -807,7 +807,7 @@
     "l": "L4",
     "i": "Follikulær mucinose",
     "lt": 0,
-    "lv": 20,
+    "lv": 18,
     "r": 3,
     "rs": "„markedsført som creme og salve“ → findes som topikale præparater (bl.a. creme, salve, kutanopløsning…",
     "x": 0
@@ -818,7 +818,7 @@
     "l": "L4",
     "i": "Hypertrikose",
     "lt": 16,
-    "lv": 16,
+    "lv": 14,
     "r": 0,
     "rs": "",
     "x": 0
@@ -829,7 +829,7 @@
     "l": "L4",
     "i": "acute intermittent porphyria",
     "lt": 0,
-    "lv": 20,
+    "lv": 18,
     "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -928,7 +928,7 @@
     "l": "L4",
     "i": "Sygdom i næsehulen",
     "lt": 8,
-    "lv": 8,
+    "lv": 7,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -1027,7 +1027,7 @@
     "l": "L4",
     "i": "Tourette syndrome",
     "lt": 12,
-    "lv": 12,
+    "lv": 10,
     "r": 4,
     "rs": "Fjernet: \"(det eneste danske produkt er veterinært)\"",
     "x": 0
@@ -1137,7 +1137,7 @@
     "l": "L4",
     "i": "Bronkitis",
     "lt": 7,
-    "lv": 7,
+    "lv": 5,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -1159,7 +1159,7 @@
     "l": "L4",
     "i": "HIV infectious disease",
     "lt": 9,
-    "lv": 9,
+    "lv": 8,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -1192,7 +1192,7 @@
     "l": "L4",
     "i": "Fibrocystisk brystsygdom",
     "lt": 0,
-    "lv": 20,
+    "lv": 18,
     "r": 2,
     "rs": "„da den markedsførte form er vagitorier“ → præparaterne er hovedsageligt vaginale",
     "x": 0
@@ -1280,7 +1280,7 @@
     "l": "L4",
     "i": "Rhabdomyosarkom",
     "lt": 3,
-    "lv": 3,
+    "lv": 2,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -1323,17 +1323,6 @@
   "with_reviews": 460,
   "rows": [
    {
-    "t": "Acyclovir",
-    "u": "/drugs/acyclovir/",
-    "l": "L5",
-    "i": "Punktformet epitelial keratokonjunktivitis",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "„godkendelserne omfatter kun creme“ → dataene omfatter bl.a. en øjensalve",
-    "x": 0
-   },
-   {
     "t": "Adalimumab",
     "u": "/drugs/adalimumab/",
     "l": "L5",
@@ -1364,17 +1353,6 @@
     "lv": 20,
     "r": 2,
     "rs": "Enkeltstof/kombination rettet",
-    "x": 0
-   },
-   {
-    "t": "Alfacalcidol",
-    "u": "/drugs/alfacalcidol/",
-    "l": "L5",
-    "i": "Kraniofacial konodysplasi",
-    "lt": 0,
-    "lv": 20,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -1444,28 +1422,6 @@
     "x": 0
    },
    {
-    "t": "Baclofen",
-    "u": "/drugs/baclofen/",
-    "l": "L5",
-    "i": "attention deficit-hyperactivity disorder",
-    "lt": 0,
-    "lv": 20,
-    "r": 3,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Bimatoprost",
-    "u": "/drugs/bimatoprost/",
-    "l": "L5",
-    "i": "malformation syndrome with odontal and/or periodontal component",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Bisoprolol",
     "u": "/drugs/bisoprolol/",
     "l": "L5",
@@ -1473,28 +1429,6 @@
     "lt": 0,
     "lv": 20,
     "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Brivaracetam",
-    "u": "/drugs/brivaracetam/",
-    "l": "L5",
-    "i": "beta-ketothiolase deficiency",
-    "lt": 0,
-    "lv": 20,
-    "r": 3,
-    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
-    "x": 0
-   },
-   {
-    "t": "Budesonide",
-    "u": "/drugs/budesonide/",
-    "l": "L5",
-    "i": "atopic eczema",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
@@ -1521,17 +1455,6 @@
     "x": 0
    },
    {
-    "t": "Carvedilol",
-    "u": "/drugs/carvedilol/",
-    "l": "L5",
-    "i": "malign hypertensiv nyresygdom",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Cholecalciferol",
     "u": "/drugs/cholecalciferol/",
     "l": "L5",
@@ -1551,28 +1474,6 @@
     "lv": 20,
     "r": 1,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Clarithromycin",
-    "u": "/drugs/clarithromycin/",
-    "l": "L5",
-    "i": "hyperamylasæmi",
-    "lt": 0,
-    "lv": 20,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Clindamycin",
-    "u": "/drugs/clindamycin/",
-    "l": "L5",
-    "i": "Punktformet epitelial keratokonjunktivitis",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "Fjernet: \"da det eneste registrerede produkt er et veterinært oralt præparat\"",
     "x": 0
    },
    {
@@ -1642,17 +1543,6 @@
     "x": 0
    },
    {
-    "t": "Diclofenac",
-    "u": "/drugs/diclofenac/",
-    "l": "L5",
-    "i": "hypotrichosis simplex of the scalp",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Dorzolamide",
     "u": "/drugs/dorzolamide/",
     "l": "L5",
@@ -1704,17 +1594,6 @@
     "lt": 0,
     "lv": 20,
     "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Epinephrine",
-    "u": "/drugs/epinephrine/",
-    "l": "L5",
-    "i": "obstructive lung disease",
-    "lt": 0,
-    "lv": 20,
-    "r": 3,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
@@ -1774,28 +1653,6 @@
     "x": 0
    },
    {
-    "t": "Fluconazole",
-    "u": "/drugs/fluconazole/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Glimepiride",
-    "u": "/drugs/glimepiride/",
-    "l": "L5",
-    "i": "classic stiff person syndrome",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Glycine",
     "u": "/drugs/glycine/",
     "l": "L5",
@@ -1818,17 +1675,6 @@
     "x": 0
    },
    {
-    "t": "Ibuprofen",
-    "u": "/drugs/ibuprofen/",
-    "l": "L5",
-    "i": "Akromesomel dysplasi af Hunter-Thompson-typen",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Insulin Aspart",
     "u": "/drugs/insulin-aspart/",
     "l": "L5",
@@ -1848,17 +1694,6 @@
     "lv": 20,
     "r": 3,
     "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
-    "x": 0
-   },
-   {
-    "t": "Ipratropium",
-    "u": "/drugs/ipratropium/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "Enkeltstof/kombination rettet",
     "x": 0
    },
    {
@@ -1906,17 +1741,6 @@
     "x": 0
    },
    {
-    "t": "Latanoprost",
-    "u": "/drugs/latanoprost/",
-    "l": "L5",
-    "i": "visceral calciphylaxis",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "„Tilladelsen er national og gyldig“ → enkeltstofpræparater (øjendråber); antal og status i overblik og tabel",
-    "x": 0
-   },
-   {
     "t": "Levetiracetam",
     "u": "/drugs/levetiracetam/",
     "l": "L5",
@@ -1961,17 +1785,6 @@
     "x": 0
    },
    {
-    "t": "Lisinopril",
-    "u": "/drugs/lisinopril/",
-    "l": "L5",
-    "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Memantine",
     "u": "/drugs/memantine/",
     "l": "L5",
@@ -1983,28 +1796,6 @@
     "x": 0
    },
    {
-    "t": "Mesalazine",
-    "u": "/drugs/mesalazine/",
-    "l": "L5",
-    "i": "congenital hypotrichosis with juvenile macular dystrophy",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Metformin",
-    "u": "/drugs/metformin/",
-    "l": "L5",
-    "i": "focal stiff limb syndrome",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Methionine",
     "u": "/drugs/methionine/",
     "l": "L5",
@@ -2013,39 +1804,6 @@
     "lv": 20,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Methotrexate",
-    "u": "/drugs/methotrexate/",
-    "l": "L5",
-    "i": "pulmonary blastoma",
-    "lt": 0,
-    "lv": 20,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Methylphenidate",
-    "u": "/drugs/methylphenidate/",
-    "l": "L5",
-    "i": "faciodigitogenital syndrome",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Metronidazole",
-    "u": "/drugs/metronidazole/",
-    "l": "L5",
-    "i": "Pneumocystose",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "Fjernet: \"Produktnavnene tyder på, at begge er dyrelægemidler (veterinære); de data, der er indsamlet til…",
     "x": 0
    },
    {
@@ -2071,28 +1829,6 @@
     "x": 0
    },
    {
-    "t": "Olanzapine",
-    "u": "/drugs/olanzapine/",
-    "l": "L5",
-    "i": "Godartet paroksysmal torticollis hos spædbørn",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Omeprazole",
-    "u": "/drugs/omeprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Paliperidone",
     "u": "/drugs/paliperidone/",
     "l": "L5",
@@ -2100,17 +1836,6 @@
     "lt": 0,
     "lv": 20,
     "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Phenoxymethylpenicillin",
-    "u": "/drugs/phenoxymethylpenicillin/",
-    "l": "L5",
-    "i": "epiglottitis",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
@@ -2192,17 +1917,6 @@
     "x": 0
    },
    {
-    "t": "Rosuvastatin",
-    "u": "/drugs/rosuvastatin/",
-    "l": "L5",
-    "i": "cholesterol-ester transfer protein deficiency",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Ruxolitinib",
     "u": "/drugs/ruxolitinib/",
     "l": "L5",
@@ -2225,17 +1939,6 @@
     "x": 0
    },
    {
-    "t": "Salbutamol",
-    "u": "/drugs/salbutamol/",
-    "l": "L5",
-    "i": "papillary conjunctivitis",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Serine",
     "u": "/drugs/serine/",
     "l": "L5",
@@ -2244,28 +1947,6 @@
     "lv": 20,
     "r": 2,
     "rs": "Enkeltstof/kombination rettet",
-    "x": 0
-   },
-   {
-    "t": "Sertraline",
-    "u": "/drugs/sertraline/",
-    "l": "L5",
-    "i": "Skizoid personlighedsforstyrrelse",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Simvastatin",
-    "u": "/drugs/simvastatin/",
-    "l": "L5",
-    "i": "Hjernestammeinfarkt",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "„Tilladelsen er gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel",
     "x": 0
    },
    {
@@ -2324,17 +2005,6 @@
     "x": 0
    },
    {
-    "t": "Topiramate",
-    "u": "/drugs/topiramate/",
-    "l": "L5",
-    "i": "trigeminal nerve neoplasm",
-    "lt": 0,
-    "lv": 20,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Trastuzumab",
     "u": "/drugs/trastuzumab/",
     "l": "L5",
@@ -2354,17 +2024,6 @@
     "lv": 20,
     "r": 2,
     "rs": "Enkeltstof/kombination rettet",
-    "x": 0
-   },
-   {
-    "t": "Valsartan",
-    "u": "/drugs/valsartan/",
-    "l": "L5",
-    "i": "malignant hypertensive renal disease",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "„én gyldig national enkeltstoftilladelse (2care4)“ → enkeltstof- og kombinationspræparater; antal og status i…",
     "x": 0
    },
    {
@@ -2401,13 +2060,46 @@
     "x": 0
    },
    {
-    "t": "Dexamethasone",
-    "u": "/drugs/dexamethasone/",
+    "t": "Acyclovir",
+    "u": "/drugs/acyclovir/",
     "l": "L5",
-    "i": "alopecia mucinosa",
+    "i": "Punktformet epitelial keratokonjunktivitis",
     "lt": 0,
     "lv": 19,
-    "r": 2,
+    "r": 1,
+    "rs": "„godkendelserne omfatter kun creme“ → dataene omfatter bl.a. en øjensalve",
+    "x": 0
+   },
+   {
+    "t": "Baclofen",
+    "u": "/drugs/baclofen/",
+    "l": "L5",
+    "i": "attention deficit-hyperactivity disorder",
+    "lt": 0,
+    "lv": 19,
+    "r": 3,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Bimatoprost",
+    "u": "/drugs/bimatoprost/",
+    "l": "L5",
+    "i": "malformation syndrome with odontal and/or periodontal component",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Carvedilol",
+    "u": "/drugs/carvedilol/",
+    "l": "L5",
+    "i": "malign hypertensiv nyresygdom",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
@@ -2434,14 +2126,14 @@
     "x": 0
    },
    {
-    "t": "Esomeprazole",
-    "u": "/drugs/esomeprazole/",
+    "t": "Epinephrine",
+    "u": "/drugs/epinephrine/",
     "l": "L5",
-    "i": "duodenal obstruction",
+    "i": "obstructive lung disease",
     "lt": 0,
     "lv": 19,
-    "r": 2,
-    "rs": "",
+    "r": 3,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -2456,6 +2148,50 @@
     "x": 0
    },
    {
+    "t": "Fluconazole",
+    "u": "/drugs/fluconazole/",
+    "l": "L5",
+    "i": "punctate epithelial keratoconjunctivitis",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Ibuprofen",
+    "u": "/drugs/ibuprofen/",
+    "l": "L5",
+    "i": "Akromesomel dysplasi af Hunter-Thompson-typen",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Latanoprost",
+    "u": "/drugs/latanoprost/",
+    "l": "L5",
+    "i": "visceral calciphylaxis",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "„Tilladelsen er national og gyldig“ → enkeltstofpræparater (øjendråber); antal og status i overblik og tabel",
+    "x": 0
+   },
+   {
+    "t": "Lisinopril",
+    "u": "/drugs/lisinopril/",
+    "l": "L5",
+    "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Meropenem",
     "u": "/drugs/meropenem/",
     "l": "L5",
@@ -2464,6 +2200,39 @@
     "lv": 19,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Metformin",
+    "u": "/drugs/metformin/",
+    "l": "L5",
+    "i": "focal stiff limb syndrome",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Methotrexate",
+    "u": "/drugs/methotrexate/",
+    "l": "L5",
+    "i": "pulmonary blastoma",
+    "lt": 0,
+    "lv": 19,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Metronidazole",
+    "u": "/drugs/metronidazole/",
+    "l": "L5",
+    "i": "Pneumocystose",
+    "lt": 0,
+    "lv": 19,
+    "r": 2,
+    "rs": "Fjernet: \"Produktnavnene tyder på, at begge er dyrelægemidler (veterinære); de data, der er indsamlet til…",
     "x": 0
    },
    {
@@ -2489,10 +2258,54 @@
     "x": 0
    },
    {
+    "t": "Rosuvastatin",
+    "u": "/drugs/rosuvastatin/",
+    "l": "L5",
+    "i": "cholesterol-ester transfer protein deficiency",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Sertraline",
+    "u": "/drugs/sertraline/",
+    "l": "L5",
+    "i": "Skizoid personlighedsforstyrrelse",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Simvastatin",
+    "u": "/drugs/simvastatin/",
+    "l": "L5",
+    "i": "Hjernestammeinfarkt",
+    "lt": 0,
+    "lv": 19,
+    "r": 2,
+    "rs": "„Tilladelsen er gyldig“ → orale enkeltstofpræparater; antal og status i overblik og tabel",
+    "x": 0
+   },
+   {
     "t": "Telmisartan",
     "u": "/drugs/telmisartan/",
     "l": "L5",
     "i": "Prinzmetal angina",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Topiramate",
+    "u": "/drugs/topiramate/",
+    "l": "L5",
+    "i": "trigeminal nerve neoplasm",
     "lt": 0,
     "lv": 19,
     "r": 1,
@@ -2511,6 +2324,28 @@
     "x": 0
    },
    {
+    "t": "Valsartan",
+    "u": "/drugs/valsartan/",
+    "l": "L5",
+    "i": "malignant hypertensive renal disease",
+    "lt": 0,
+    "lv": 19,
+    "r": 2,
+    "rs": "„én gyldig national enkeltstoftilladelse (2care4)“ → enkeltstof- og kombinationspræparater; antal og status i…",
+    "x": 0
+   },
+   {
+    "t": "Alfacalcidol",
+    "u": "/drugs/alfacalcidol/",
+    "l": "L5",
+    "i": "Kraniofacial konodysplasi",
+    "lt": 0,
+    "lv": 18,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Azithromycin",
     "u": "/drugs/azithromycin/",
     "l": "L5",
@@ -2522,10 +2357,98 @@
     "x": 0
    },
    {
+    "t": "Brivaracetam",
+    "u": "/drugs/brivaracetam/",
+    "l": "L5",
+    "i": "beta-ketothiolase deficiency",
+    "lt": 0,
+    "lv": 18,
+    "r": 3,
+    "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
+    "x": 0
+   },
+   {
+    "t": "Budesonide",
+    "u": "/drugs/budesonide/",
+    "l": "L5",
+    "i": "atopic eczema",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Clarithromycin",
+    "u": "/drugs/clarithromycin/",
+    "l": "L5",
+    "i": "hyperamylasæmi",
+    "lt": 0,
+    "lv": 18,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Clindamycin",
+    "u": "/drugs/clindamycin/",
+    "l": "L5",
+    "i": "Punktformet epitelial keratokonjunktivitis",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "Fjernet: \"da det eneste registrerede produkt er et veterinært oralt præparat\"",
+    "x": 0
+   },
+   {
+    "t": "Esomeprazole",
+    "u": "/drugs/esomeprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Glimepiride",
+    "u": "/drugs/glimepiride/",
+    "l": "L5",
+    "i": "classic stiff person syndrome",
+    "lt": 0,
+    "lv": 18,
+    "r": 1,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Ipratropium",
+    "u": "/drugs/ipratropium/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "Enkeltstof/kombination rettet",
+    "x": 0
+   },
+   {
     "t": "Irbesartan",
     "u": "/drugs/irbesartan/",
     "l": "L5",
     "i": "Malign hypertensiv nyresygdom",
+    "lt": 0,
+    "lv": 18,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Methylphenidate",
+    "u": "/drugs/methylphenidate/",
+    "l": "L5",
+    "i": "faciodigitogenital syndrome",
     "lt": 0,
     "lv": 18,
     "r": 1,
@@ -2544,11 +2467,33 @@
     "x": 0
    },
    {
+    "t": "Omeprazole",
+    "u": "/drugs/omeprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 0,
+    "lv": 18,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Palbociclib",
     "u": "/drugs/palbociclib/",
     "l": "L5",
     "i": "Hyperthyroidisme",
     "lt": 18,
+    "lv": 18,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Phenoxymethylpenicillin",
+    "u": "/drugs/phenoxymethylpenicillin/",
+    "l": "L5",
+    "i": "epiglottitis",
+    "lt": 0,
     "lv": 18,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
@@ -2566,6 +2511,17 @@
     "x": 0
    },
    {
+    "t": "Salbutamol",
+    "u": "/drugs/salbutamol/",
+    "l": "L5",
+    "i": "papillary conjunctivitis",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Ticagrelor",
     "u": "/drugs/ticagrelor/",
     "l": "L5",
@@ -2574,28 +2530,6 @@
     "lv": 18,
     "r": 3,
     "rs": "Ekstra række „Antal godkendelser“ i Hurtigt overblik fjernet (antal vedligeholdes af programmet)",
-    "x": 0
-   },
-   {
-    "t": "Trandolapril",
-    "u": "/drugs/trandolapril/",
-    "l": "L5",
-    "i": "malignant hypertensive renal disease",
-    "lt": 18,
-    "lv": 18,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Bumetanide",
-    "u": "/drugs/bumetanide/",
-    "l": "L5",
-    "i": "Akut pulmonal hjertesygdom",
-    "lt": 17,
-    "lv": 17,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -2621,6 +2555,17 @@
     "x": 0
    },
    {
+    "t": "Diclofenac",
+    "u": "/drugs/diclofenac/",
+    "l": "L5",
+    "i": "hypotrichosis simplex of the scalp",
+    "lt": 0,
+    "lv": 17,
+    "r": 1,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Entecavir",
     "u": "/drugs/entecavir/",
     "l": "L5",
@@ -2632,22 +2577,22 @@
     "x": 0
    },
    {
-    "t": "Ivermectin",
-    "u": "/drugs/ivermectin/",
-    "l": "L5",
-    "i": "vulvovaginal candidiasis",
-    "lt": 18,
-    "lv": 17,
-    "r": 2,
-    "rs": "Fjernet: \"Den eneste godkendelse er et veterinærlægemiddel (Bimeda Animal Health Limited). Listen er…",
-    "x": 0
-   },
-   {
     "t": "Leflunomide",
     "u": "/drugs/leflunomide/",
     "l": "L5",
     "i": "Brachydaktyli-syndaktyli-syndrom",
     "lt": 17,
+    "lv": 17,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Mesalazine",
+    "u": "/drugs/mesalazine/",
+    "l": "L5",
+    "i": "congenital hypotrichosis with juvenile macular dystrophy",
+    "lt": 0,
     "lv": 17,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
@@ -2709,28 +2654,6 @@
     "x": 0
    },
    {
-    "t": "Ziprasidone",
-    "u": "/drugs/ziprasidone/",
-    "l": "L5",
-    "i": "Trikotillomani",
-    "lt": 18,
-    "lv": 17,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Atenolol",
-    "u": "/drugs/atenolol/",
-    "l": "L5",
-    "i": "malign hypertensiv nyresygdom",
-    "lt": 16,
-    "lv": 16,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Axitinib",
     "u": "/drugs/axitinib/",
     "l": "L5",
@@ -2738,6 +2661,17 @@
     "lt": 16,
     "lv": 16,
     "r": 2,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Bumetanide",
+    "u": "/drugs/bumetanide/",
+    "l": "L5",
+    "i": "Akut pulmonal hjertesygdom",
+    "lt": 17,
+    "lv": 16,
+    "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
@@ -2753,10 +2687,10 @@
     "x": 0
    },
    {
-    "t": "Cefuroxime",
-    "u": "/drugs/cefuroxime/",
+    "t": "Daptomycin",
+    "u": "/drugs/daptomycin/",
     "l": "L5",
-    "i": "hyperamylasæmi",
+    "i": "Slidgigt",
     "lt": 16,
     "lv": 16,
     "r": 2,
@@ -2764,11 +2698,11 @@
     "x": 0
    },
    {
-    "t": "Daptomycin",
-    "u": "/drugs/daptomycin/",
+    "t": "Dexamethasone",
+    "u": "/drugs/dexamethasone/",
     "l": "L5",
-    "i": "Slidgigt",
-    "lt": 16,
+    "i": "alopecia mucinosa",
+    "lt": 0,
     "lv": 16,
     "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
@@ -2786,14 +2720,14 @@
     "x": 0
    },
    {
-    "t": "Tobramycin",
-    "u": "/drugs/tobramycin/",
+    "t": "Ivermectin",
+    "u": "/drugs/ivermectin/",
     "l": "L5",
-    "i": "exposure keratitis",
-    "lt": 16,
+    "i": "vulvovaginal candidiasis",
+    "lt": 18,
     "lv": 16,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "r": 2,
+    "rs": "Fjernet: \"Den eneste godkendelse er et veterinærlægemiddel (Bimeda Animal Health Limited). Listen er…",
     "x": 0
    },
    {
@@ -2802,6 +2736,17 @@
     "l": "L5",
     "i": "pulmonary arteriovenous malformation (disease)",
     "lt": 16,
+    "lv": 16,
+    "r": 2,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Ziprasidone",
+    "u": "/drugs/ziprasidone/",
+    "l": "L5",
+    "i": "Trikotillomani",
+    "lt": 18,
     "lv": 16,
     "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
@@ -2819,14 +2764,14 @@
     "x": 0
    },
    {
-    "t": "Adapalene",
-    "u": "/drugs/adapalene/",
+    "t": "Cefuroxime",
+    "u": "/drugs/cefuroxime/",
     "l": "L5",
-    "i": "forhøjet i plasma",
-    "lt": 15,
+    "i": "hyperamylasæmi",
+    "lt": 16,
     "lv": 15,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -2849,17 +2794,6 @@
     "lv": 15,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Galantamine",
-    "u": "/drugs/galantamine/",
-    "l": "L5",
-    "i": "psychogenic movement disorders",
-    "lt": 15,
-    "lv": 15,
-    "r": 2,
-    "rs": "„ingen annullerede tilladelser“ → fjernet",
     "x": 0
    },
    {
@@ -2907,6 +2841,28 @@
     "x": 0
    },
    {
+    "t": "Tobramycin",
+    "u": "/drugs/tobramycin/",
+    "l": "L5",
+    "i": "exposure keratitis",
+    "lt": 16,
+    "lv": 15,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Adapalene",
+    "u": "/drugs/adapalene/",
+    "l": "L5",
+    "i": "forhøjet i plasma",
+    "lt": 15,
+    "lv": 14,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Clotrimazole",
     "u": "/drugs/clotrimazole/",
     "l": "L5",
@@ -2926,6 +2882,17 @@
     "lv": 14,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Galantamine",
+    "u": "/drugs/galantamine/",
+    "l": "L5",
+    "i": "psychogenic movement disorders",
+    "lt": 15,
+    "lv": 14,
+    "r": 2,
+    "rs": "„ingen annullerede tilladelser“ → fjernet",
     "x": 0
    },
    {
@@ -2995,12 +2962,12 @@
     "x": 0
    },
    {
-    "t": "Alprostadil",
-    "u": "/drugs/alprostadil/",
+    "t": "Trandolapril",
+    "u": "/drugs/trandolapril/",
     "l": "L5",
-    "i": "Aortamisdannelse",
-    "lt": 13,
-    "lv": 13,
+    "i": "malignant hypertensive renal disease",
+    "lt": 18,
+    "lv": 14,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
@@ -3014,17 +2981,6 @@
     "lv": 13,
     "r": 1,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Ciclesonide",
-    "u": "/drugs/ciclesonide/",
-    "l": "L5",
-    "i": "Atopisk eksem",
-    "lt": 13,
-    "lv": 13,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -3050,28 +3006,6 @@
     "x": 0
    },
    {
-    "t": "Flurbiprofen",
-    "u": "/drugs/flurbiprofen/",
-    "l": "L5",
-    "i": "Hunter-Thompson-type",
-    "lt": 13,
-    "lv": 13,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Loperamide",
-    "u": "/drugs/loperamide/",
-    "l": "L5",
-    "i": "Akut smitsom konjunktivitis",
-    "lt": 13,
-    "lv": 13,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Moroctocog Alfa",
     "u": "/drugs/moroctocog-alfa/",
     "l": "L5",
@@ -3080,17 +3014,6 @@
     "lv": 13,
     "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
-    "x": 0
-   },
-   {
-    "t": "Moxifloxacin",
-    "u": "/drugs/moxifloxacin/",
-    "l": "L5",
-    "i": "polyclonal hyperviscosity syndrome",
-    "lt": 14,
-    "lv": 13,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -3127,17 +3050,6 @@
     "x": 0
    },
    {
-    "t": "Apomorphine",
-    "u": "/drugs/apomorphine/",
-    "l": "L5",
-    "i": "med cerebellær hypoplasi og artrogrypose",
-    "lt": 12,
-    "lv": 12,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Bevacizumab",
     "u": "/drugs/bevacizumab/",
     "l": "L5",
@@ -3168,17 +3080,6 @@
     "lv": 12,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Dalteparin",
-    "u": "/drugs/dalteparin/",
-    "l": "L5",
-    "i": "thrombophilia due to protein C deficiency, autosomal recessive",
-    "lt": 13,
-    "lv": 12,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -3215,17 +3116,6 @@
     "x": 0
    },
    {
-    "t": "Felodipine",
-    "u": "/drugs/felodipine/",
-    "l": "L5",
-    "i": "pulmonary hypertension with unclear multifactorial mechanism",
-    "lt": 12,
-    "lv": 12,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Finasteride",
     "u": "/drugs/finasteride/",
     "l": "L5",
@@ -3237,14 +3127,36 @@
     "x": 0
    },
    {
-    "t": "Moxonidine",
-    "u": "/drugs/moxonidine/",
+    "t": "Flurbiprofen",
+    "u": "/drugs/flurbiprofen/",
     "l": "L5",
-    "i": "Hypotrichosis simplex i hovedbunden",
-    "lt": 12,
+    "i": "Hunter-Thompson-type",
+    "lt": 13,
+    "lv": 12,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Loperamide",
+    "u": "/drugs/loperamide/",
+    "l": "L5",
+    "i": "Akut smitsom konjunktivitis",
+    "lt": 13,
+    "lv": 12,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Moxifloxacin",
+    "u": "/drugs/moxifloxacin/",
+    "l": "L5",
+    "i": "polyclonal hyperviscosity syndrome",
+    "lt": 14,
     "lv": 12,
     "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -3259,14 +3171,14 @@
     "x": 0
    },
    {
-    "t": "Olopatadine",
-    "u": "/drugs/olopatadine/",
+    "t": "Olanzapine",
+    "u": "/drugs/olanzapine/",
     "l": "L5",
-    "i": "Rosacea-konjunktivitis",
-    "lt": 12,
+    "i": "Godartet paroksysmal torticollis hos spædbørn",
+    "lt": 0,
     "lv": 12,
-    "r": 4,
-    "rs": "Enkeltstof/kombination rettet",
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -3292,17 +3204,6 @@
     "x": 0
    },
    {
-    "t": "Tiotropium",
-    "u": "/drugs/tiotropium/",
-    "l": "L5",
-    "i": "Respiratorisk misdannelse",
-    "lt": 12,
-    "lv": 12,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Abacavir",
     "u": "/drugs/abacavir/",
     "l": "L5",
@@ -3314,14 +3215,25 @@
     "x": 0
    },
    {
-    "t": "Benzydamine",
-    "u": "/drugs/benzydamine/",
+    "t": "Alprostadil",
+    "u": "/drugs/alprostadil/",
     "l": "L5",
-    "i": "benign prostatic hyperplasia (disease)",
-    "lt": 11,
+    "i": "Aortamisdannelse",
+    "lt": 13,
     "lv": 11,
     "r": 1,
-    "rs": "Enkeltstof/kombination rettet",
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Atenolol",
+    "u": "/drugs/atenolol/",
+    "l": "L5",
+    "i": "malign hypertensiv nyresygdom",
+    "lt": 16,
+    "lv": 11,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -3358,6 +3270,28 @@
     "x": 0
    },
    {
+    "t": "Ciclesonide",
+    "u": "/drugs/ciclesonide/",
+    "l": "L5",
+    "i": "Atopisk eksem",
+    "lt": 13,
+    "lv": 11,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Dalteparin",
+    "u": "/drugs/dalteparin/",
+    "l": "L5",
+    "i": "thrombophilia due to protein C deficiency, autosomal recessive",
+    "lt": 13,
+    "lv": 11,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Dexmedetomidine",
     "u": "/drugs/dexmedetomidine/",
     "l": "L5",
@@ -3377,17 +3311,6 @@
     "lv": 11,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Fenoterol",
-    "u": "/drugs/fenoterol/",
-    "l": "L5",
-    "i": "multiple system atrophy",
-    "lt": 11,
-    "lv": 11,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -3424,17 +3347,6 @@
     "x": 0
    },
    {
-    "t": "Metoclopramide",
-    "u": "/drugs/metoclopramide/",
-    "l": "L5",
-    "i": "gastroduodenitis",
-    "lt": 11,
-    "lv": 11,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Midodrine",
     "u": "/drugs/midodrine/",
     "l": "L5",
@@ -3443,6 +3355,17 @@
     "lv": 11,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Olopatadine",
+    "u": "/drugs/olopatadine/",
+    "l": "L5",
+    "i": "Rosacea-konjunktivitis",
+    "lt": 12,
+    "lv": 11,
+    "r": 4,
+    "rs": "Enkeltstof/kombination rettet",
     "x": 0
    },
    {
@@ -3479,6 +3402,17 @@
     "x": 0
    },
    {
+    "t": "Tiotropium",
+    "u": "/drugs/tiotropium/",
+    "l": "L5",
+    "i": "Respiratorisk misdannelse",
+    "lt": 12,
+    "lv": 11,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Tolvaptan",
     "u": "/drugs/tolvaptan/",
     "l": "L5",
@@ -3498,17 +3432,6 @@
     "lv": 11,
     "r": 1,
     "rs": "Ekstra række „Antal godkendelser: 1 markedsføringstilladelse“ i Hurtigt overblik fjernet (antal vedligeholdes…",
-    "x": 0
-   },
-   {
-    "t": "Zuclopenthixol",
-    "u": "/drugs/zuclopenthixol/",
-    "l": "L5",
-    "i": "retinal dystrophy with or without extraocular anomalies",
-    "lt": 11,
-    "lv": 11,
-    "r": 1,
-    "rs": "",
     "x": 0
    },
    {
@@ -3542,6 +3465,17 @@
     "lv": 10,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Benzydamine",
+    "u": "/drugs/benzydamine/",
+    "l": "L5",
+    "i": "benign prostatic hyperplasia (disease)",
+    "lt": 11,
+    "lv": 10,
+    "r": 1,
+    "rs": "Enkeltstof/kombination rettet",
     "x": 0
    },
    {
@@ -3600,6 +3534,28 @@
     "x": 0
    },
    {
+    "t": "Felodipine",
+    "u": "/drugs/felodipine/",
+    "l": "L5",
+    "i": "pulmonary hypertension with unclear multifactorial mechanism",
+    "lt": 12,
+    "lv": 10,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Fenoterol",
+    "u": "/drugs/fenoterol/",
+    "l": "L5",
+    "i": "multiple system atrophy",
+    "lt": 11,
+    "lv": 10,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
+    "x": 0
+   },
+   {
     "t": "Fulvestrant",
     "u": "/drugs/fulvestrant/",
     "l": "L5",
@@ -3619,6 +3575,28 @@
     "lv": 10,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Metoclopramide",
+    "u": "/drugs/metoclopramide/",
+    "l": "L5",
+    "i": "gastroduodenitis",
+    "lt": 11,
+    "lv": 10,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Moxonidine",
+    "u": "/drugs/moxonidine/",
+    "l": "L5",
+    "i": "Hypotrichosis simplex i hovedbunden",
+    "lt": 12,
+    "lv": 10,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -3666,17 +3644,6 @@
     "x": 0
    },
    {
-    "t": "Zolmitriptan",
-    "u": "/drugs/zolmitriptan/",
-    "l": "L5",
-    "i": "atrophoderma vermiculata",
-    "lt": 10,
-    "lv": 10,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Cobicistat",
     "u": "/drugs/cobicistat/",
     "l": "L5",
@@ -3685,17 +3652,6 @@
     "lv": 9,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Cyclophosphamide",
-    "u": "/drugs/cyclophosphamide/",
-    "l": "L5",
-    "i": "Hvirvelanomalier med variabel endokrin og T-celledysfunktion",
-    "lt": 9,
-    "lv": 9,
-    "r": 1,
-    "rs": "",
     "x": 0
    },
    {
@@ -3721,43 +3677,10 @@
     "x": 0
    },
    {
-    "t": "Mebendazole",
-    "u": "/drugs/mebendazole/",
-    "l": "L5",
-    "i": "acne (disease)",
-    "lt": 9,
-    "lv": 9,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Mianserin",
-    "u": "/drugs/mianserin/",
-    "l": "L5",
-    "i": "Godartet paroksysmal torticollis hos spædbørn",
-    "lt": 9,
-    "lv": 9,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Misoprostol",
     "u": "/drugs/misoprostol/",
     "l": "L5",
     "i": "amenorrhea (disease)",
-    "lt": 9,
-    "lv": 9,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Mupirocin",
-    "u": "/drugs/mupirocin/",
-    "l": "L5",
-    "i": "Pleural empyem",
     "lt": 9,
     "lv": 9,
     "r": 1,
@@ -3776,17 +3699,6 @@
     "x": 0
    },
    {
-    "t": "Sevoflurane",
-    "u": "/drugs/sevoflurane/",
-    "l": "L5",
-    "i": "Prinzmetal angina",
-    "lt": 9,
-    "lv": 9,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Topotecan",
     "u": "/drugs/topotecan/",
     "l": "L5",
@@ -3798,14 +3710,14 @@
     "x": 0
    },
    {
-    "t": "Alitretinoin",
-    "u": "/drugs/alitretinoin/",
+    "t": "Zuclopenthixol",
+    "u": "/drugs/zuclopenthixol/",
     "l": "L5",
-    "i": "amenorrhea (disease)",
-    "lt": 8,
-    "lv": 8,
-    "r": 2,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "i": "retinal dystrophy with or without extraocular anomalies",
+    "lt": 11,
+    "lv": 9,
+    "r": 1,
+    "rs": "",
     "x": 0
    },
    {
@@ -3814,6 +3726,17 @@
     "l": "L5",
     "i": "pulmonary hypertension",
     "lt": 8,
+    "lv": 8,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Apomorphine",
+    "u": "/drugs/apomorphine/",
+    "l": "L5",
+    "i": "med cerebellær hypoplasi og artrogrypose",
+    "lt": 12,
     "lv": 8,
     "r": 0,
     "rs": "",
@@ -3864,17 +3787,6 @@
     "x": 0
    },
    {
-    "t": "Eletriptan",
-    "u": "/drugs/eletriptan/",
-    "l": "L5",
-    "i": "atrophoderma vermiculata",
-    "lt": 8,
-    "lv": 8,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Fluorouracil",
     "u": "/drugs/fluorouracil/",
     "l": "L5",
@@ -3883,17 +3795,6 @@
     "lv": 8,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Glucagon",
-    "u": "/drugs/glucagon/",
-    "l": "L5",
-    "i": "Irritabel tyktarm",
-    "lt": 8,
-    "lv": 8,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -3908,24 +3809,24 @@
     "x": 0
    },
    {
-    "t": "Nicorandil",
-    "u": "/drugs/nicorandil/",
+    "t": "Mianserin",
+    "u": "/drugs/mianserin/",
     "l": "L5",
-    "i": "benign prostatic hyperplasia (disease)",
-    "lt": 8,
+    "i": "Godartet paroksysmal torticollis hos spædbørn",
+    "lt": 9,
     "lv": 8,
     "r": 0,
     "rs": "",
     "x": 0
    },
    {
-    "t": "Oxytetracycline",
-    "u": "/drugs/oxytetracycline/",
+    "t": "Sevoflurane",
+    "u": "/drugs/sevoflurane/",
     "l": "L5",
-    "i": "chronic rhinosinusitis",
-    "lt": 8,
+    "i": "Prinzmetal angina",
+    "lt": 9,
     "lv": 8,
-    "r": 1,
+    "r": 0,
     "rs": "",
     "x": 0
    },
@@ -3996,11 +3897,33 @@
     "x": 0
    },
    {
+    "t": "Cyclophosphamide",
+    "u": "/drugs/cyclophosphamide/",
+    "l": "L5",
+    "i": "Hvirvelanomalier med variabel endokrin og T-celledysfunktion",
+    "lt": 9,
+    "lv": 7,
+    "r": 1,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Dalbavancin",
     "u": "/drugs/dalbavancin/",
     "l": "L5",
     "i": "Postinfektiøs vaskulitis",
     "lt": 7,
+    "lv": 7,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Eletriptan",
+    "u": "/drugs/eletriptan/",
+    "l": "L5",
+    "i": "atrophoderma vermiculata",
+    "lt": 8,
     "lv": 7,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
@@ -4015,6 +3938,17 @@
     "lv": 7,
     "r": 2,
     "rs": "Ekstra række „Antal godkendelser: 1 national godkendelse“ i Hurtigt overblik fjernet (antal vedligeholdes af…",
+    "x": 0
+   },
+   {
+    "t": "Glucagon",
+    "u": "/drugs/glucagon/",
+    "l": "L5",
+    "i": "Irritabel tyktarm",
+    "lt": 8,
+    "lv": 7,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -4062,6 +3996,17 @@
     "x": 0
    },
    {
+    "t": "Mebendazole",
+    "u": "/drugs/mebendazole/",
+    "l": "L5",
+    "i": "acne (disease)",
+    "lt": 9,
+    "lv": 7,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Mepivacaine",
     "u": "/drugs/mepivacaine/",
     "l": "L5",
@@ -4092,6 +4037,17 @@
     "lv": 7,
     "r": 2,
     "rs": "Rettet: “Begge tilladelser er gyldige nationale tilladelser for monopræparater.” → “Begge er nationale…",
+    "x": 0
+   },
+   {
+    "t": "Nicorandil",
+    "u": "/drugs/nicorandil/",
+    "l": "L5",
+    "i": "benign prostatic hyperplasia (disease)",
+    "lt": 8,
+    "lv": 7,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -4146,6 +4102,17 @@
     "lt": 7,
     "lv": 7,
     "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Alitretinoin",
+    "u": "/drugs/alitretinoin/",
+    "l": "L5",
+    "i": "amenorrhea (disease)",
+    "lt": 8,
+    "lv": 6,
+    "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
@@ -4260,6 +4227,17 @@
     "x": 0
    },
    {
+    "t": "Mupirocin",
+    "u": "/drugs/mupirocin/",
+    "l": "L5",
+    "i": "Pleural empyem",
+    "lt": 9,
+    "lv": 6,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Nimodipine",
     "u": "/drugs/nimodipine/",
     "l": "L5",
@@ -4279,6 +4257,17 @@
     "lv": 6,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Oxytetracycline",
+    "u": "/drugs/oxytetracycline/",
+    "l": "L5",
+    "i": "chronic rhinosinusitis",
+    "lt": 8,
+    "lv": 6,
+    "r": 1,
+    "rs": "",
     "x": 0
    },
    {
@@ -4365,17 +4354,6 @@
     "i": "Hypertrichose",
     "lt": 6,
     "lv": 6,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Adenosine",
-    "u": "/drugs/adenosine/",
-    "l": "L5",
-    "i": "Obsolet grenblok",
-    "lt": 6,
-    "lv": 5,
     "r": 0,
     "rs": "",
     "x": 0
@@ -4473,17 +4451,6 @@
     "u": "/drugs/cladribine/",
     "l": "L5",
     "i": "Parameningeal embryonal rhabdomyosarkom",
-    "lt": 5,
-    "lv": 5,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Clonidine",
-    "u": "/drugs/clonidine/",
-    "l": "L5",
-    "i": "Faciodigitogenitalt syndrom",
     "lt": 5,
     "lv": 5,
     "r": 1,
@@ -4711,17 +4678,6 @@
     "x": 0
    },
    {
-    "t": "Orlistat",
-    "u": "/drugs/orlistat/",
-    "l": "L5",
-    "i": "hypervitaminosis",
-    "lt": 7,
-    "lv": 5,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Pertuzumab",
     "u": "/drugs/pertuzumab/",
     "l": "L5",
@@ -4737,17 +4693,6 @@
     "u": "/drugs/primidone/",
     "l": "L5",
     "i": "Trigeminusnervetumor",
-    "lt": 5,
-    "lv": 5,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Rifaximin",
-    "u": "/drugs/rifaximin/",
-    "l": "L5",
-    "i": "oral candidiasis",
     "lt": 5,
     "lv": 5,
     "r": 1,
@@ -4832,6 +4777,28 @@
     "x": 0
    },
    {
+    "t": "Zolmitriptan",
+    "u": "/drugs/zolmitriptan/",
+    "l": "L5",
+    "i": "atrophoderma vermiculata",
+    "lt": 10,
+    "lv": 5,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Adenosine",
+    "u": "/drugs/adenosine/",
+    "l": "L5",
+    "i": "Obsolet grenblok",
+    "lt": 6,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Belimumab",
     "u": "/drugs/belimumab/",
     "l": "L5",
@@ -4851,28 +4818,6 @@
     "lv": 4,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
-    "x": 0
-   },
-   {
-    "t": "Biperiden",
-    "u": "/drugs/biperiden/",
-    "l": "L5",
-    "i": "Rasmussen subacute encephalitis",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Bleomycin",
-    "u": "/drugs/bleomycin/",
-    "l": "L5",
-    "i": "cauda equina neoplasm",
-    "lt": 4,
-    "lv": 4,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -4917,6 +4862,17 @@
     "lv": 4,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Clonidine",
+    "u": "/drugs/clonidine/",
+    "l": "L5",
+    "i": "Faciodigitogenitalt syndrom",
+    "lt": 5,
+    "lv": 4,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -5005,28 +4961,6 @@
     "lv": 4,
     "r": 2,
     "rs": "Enkeltstof/kombination rettet",
-    "x": 0
-   },
-   {
-    "t": "Fluorescein",
-    "u": "/drugs/fluorescein/",
-    "l": "L5",
-    "i": "Prinzmetal angina",
-    "lt": 4,
-    "lv": 4,
-    "r": 1,
-    "rs": "Enkeltstof/kombination rettet",
-    "x": 0
-   },
-   {
-    "t": "Flupentixol",
-    "u": "/drugs/flupentixol/",
-    "l": "L5",
-    "i": "retinal dystrophy with or without extraocular anomalies",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -5151,6 +5085,17 @@
     "x": 0
    },
    {
+    "t": "Orlistat",
+    "u": "/drugs/orlistat/",
+    "l": "L5",
+    "i": "hypervitaminosis",
+    "lt": 7,
+    "lv": 4,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Peginterferon Alfa-2A",
     "u": "/drugs/peginterferon-alfa-2a/",
     "l": "L5",
@@ -5192,6 +5137,17 @@
     "lv": 4,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Rifaximin",
+    "u": "/drugs/rifaximin/",
+    "l": "L5",
+    "i": "oral candidiasis",
+    "lt": 5,
+    "lv": 4,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -5437,6 +5393,17 @@
     "x": 0
    },
    {
+    "t": "Biperiden",
+    "u": "/drugs/biperiden/",
+    "l": "L5",
+    "i": "Rasmussen subacute encephalitis",
+    "lt": 4,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Canakinumab",
     "u": "/drugs/canakinumab/",
     "l": "L5",
@@ -5618,6 +5585,28 @@
     "l": "L5",
     "i": "antithrombin deficiency type 2",
     "lt": 3,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Fluorescein",
+    "u": "/drugs/fluorescein/",
+    "l": "L5",
+    "i": "Prinzmetal angina",
+    "lt": 4,
+    "lv": 3,
+    "r": 1,
+    "rs": "Enkeltstof/kombination rettet",
+    "x": 0
+   },
+   {
+    "t": "Flupentixol",
+    "u": "/drugs/flupentixol/",
+    "l": "L5",
+    "i": "retinal dystrophy with or without extraocular anomalies",
+    "lt": 4,
     "lv": 3,
     "r": 0,
     "rs": "",
@@ -5998,6 +5987,17 @@
     "x": 0
    },
    {
+    "t": "Bleomycin",
+    "u": "/drugs/bleomycin/",
+    "l": "L5",
+    "i": "cauda equina neoplasm",
+    "lt": 4,
+    "lv": 2,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Brolucizumab",
     "u": "/drugs/brolucizumab/",
     "l": "L5",
@@ -6072,17 +6072,6 @@
     "lv": 2,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Cidofovir",
-    "u": "/drugs/cidofovir/",
-    "l": "L5",
-    "i": "sclerosing cholangitis",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
     "x": 0
    },
    {
@@ -6757,17 +6746,6 @@
     "x": 0
    },
    {
-    "t": "Tretinoin",
-    "u": "/drugs/tretinoin/",
-    "l": "L5",
-    "i": "Reumatoid nodulose",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Turoctocog Alfa Pegol",
     "u": "/drugs/turoctocog-alfa-pegol/",
     "l": "L5",
@@ -7015,6 +6993,17 @@
     "l": "L5",
     "i": "Ikke-seminomatøs læsion",
     "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Cidofovir",
+    "u": "/drugs/cidofovir/",
+    "l": "L5",
+    "i": "sclerosing cholangitis",
+    "lt": 2,
     "lv": 1,
     "r": 0,
     "rs": "",
@@ -7777,6 +7766,17 @@
     "lv": 1,
     "r": 2,
     "rs": "„Tilladelsen er gyldig …“ → „Enhertu er et enkeltstofpræparat …“",
+    "x": 0
+   },
+   {
+    "t": "Tretinoin",
+    "u": "/drugs/tretinoin/",
+    "l": "L5",
+    "i": "Reumatoid nodulose",
+    "lt": 2,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {

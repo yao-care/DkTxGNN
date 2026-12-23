@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 906
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "ZOLMITRIPTAN"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis"]
-description: "Zolmitriptan: forudsagt ny indikation Atrophoderma vermiculata (evidensniveau L5). I Danmark, markedsføringstilladelser: 10 (gyldige: 10)"
+description: "Zolmitriptan: forudsagt ny indikation Atrophoderma vermiculata (evidensniveau L5). I Danmark, markedsføringstilladelser: 10 (gyldige: 5)"
 ---
 
 # Zolmitriptan
@@ -51,8 +51,8 @@ men der er **ingen registrerede kliniske forsøg** og kun **generel litteratur o
 | Forudsagt ny indikation | Atrophoderma vermiculata |
 | TxGNN-prædiktionsscore | 0.9990 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 10 af 10) |
-| Antal markedsføringstilladelser | 10 (gyldige: 10) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 5 af 10) |
+| Antal markedsføringstilladelser | 10 (gyldige: 5) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -99,10 +99,10 @@ Ingen af publikationerne undersøger zolmitriptan specifikt ved migræne med hje
 | Markedsføringstilladelsesnummer | Produktnavn | Lægemiddelform | Aktive stoffer | Status |
 |---------|------|------|------|------|
 | 28106741122 | Zolmitriptan "2care4" | tabletter | ZOLMITRIPTAN | Gyldig |
-| 28104275708 | Zolmitriptan "Holsten" | filmovertrukne tabletter | ZOLMITRIPTAN | Gyldig |
-| 28104275808 | Zolmitriptan "Holsten" | filmovertrukne tabletter | ZOLMITRIPTAN | Gyldig |
-| 28104276308 | Zolmitriptan "Holsten" | smeltetabletter | ZOLMITRIPTAN | Gyldig |
-| 28104276408 | Zolmitriptan "Holsten" | smeltetabletter | ZOLMITRIPTAN | Gyldig |
+| 28104524809 | Zolmitriptan "Stada" | smeltetabletter | ZOLMITRIPTAN | Gyldig |
+| 28104495309 | Zolmitriptan "Stada" | tabletter | ZOLMITRIPTAN | Gyldig |
+| 28103364602 | Zomig Nasal | næsespray, opløsning | ZOLMITRIPTAN | Gyldig |
+| 28103364702 | Zomig Nasal | næsespray, opløsning | ZOLMITRIPTAN | Gyldig |
 
 Tabellen viser 5 af 10 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

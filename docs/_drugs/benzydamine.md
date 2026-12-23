@@ -5,7 +5,7 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 106
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Benzydamine: forudsagt ny indikation Benign prostatahyperplasi (evidensniveau L5). Oprindelig indikation: Ikke angivet i de indsamlede data (godkendelsernes indikationstekst e…"
 monitor_inn: "benzydamine"
 predicted_indications: ["benign prostatic hyperplasia (disease)"]
@@ -51,8 +51,8 @@ TxGNN-modellen forudsiger, at stoffet kan have effekt ved **benign prostatahyper
 | Forudsagt ny indikation | Benign prostatahyperplasi |
 | TxGNN-forudsigelsesscore | 0.9926 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 11 af 11) |
-| Antal markedsføringstilladelser | 11 (gyldige: 11) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 10 af 11) |
+| Antal markedsføringstilladelser | 11 (gyldige: 10) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -89,7 +89,7 @@ Der foreligger i øjeblikket ingen relateret litteratur.
 | 28105631815 | Bertolix | mundhulespray, opløsning | Benzydaminhydrochlorid | Gyldig |
 | 28105631315 | Coldyx Citron | sugetabletter | Benzydaminhydrochlorid | Gyldig |
 | 28105631415 | Coldyx Honning-Appelsin | sugetabletter | Benzydaminhydrochlorid | Gyldig |
-| 28106270619 | Tantum Verde | mundskyllevæske | Benzydaminhydrochlorid | Gyldig |
+| 28104596509 | Zyx appelsin & honning | sugetabletter | Benzydaminhydrochlorid | Gyldig |
 
 Tabellen viser 5 af 11 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 

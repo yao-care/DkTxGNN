@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 832
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "tiotropium"
 predicted_indications: ["respiratory malformation", "Rienhoff syndrome", "hyperlucent lung", "tracheal stenosis"]
-description: "Tiotropium: forudsagt ny indikation Respiratorisk misdannelse (respiratory malformation) (evidensniveau L5). I Danmark, markedsføringstilladelser: 12 (gyldige: 12)"
+description: "Tiotropium: forudsagt ny indikation Respiratorisk misdannelse (respiratory malformation) (evidensniveau L5). I Danmark, markedsføringstilladelser: 12 (gyldige: 11)"
 ---
 
 # Tiotropium
@@ -48,8 +48,8 @@ Tiotropium er en langtidsvirkende antikolinergisk luftvejsmedicin givet som inha
 | Forudsagt ny indikation | Respiratorisk misdannelse (respiratory malformation) |
 | TxGNN-forudsigelsesscore | 0.9995 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 12 af 12) |
-| Antal markedsføringstilladelser | 12 (gyldige: 12) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 11 af 12) |
+| Antal markedsføringstilladelser | 12 (gyldige: 11) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen rimelig?
