@@ -1,6 +1,6 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-23T14:14:51.772131+00:00",
+  "fetched_at": "2026-12-23T14:25:11.232030+00:00",
   "count": 4,
   "queries": [
     "blæreekstrofi",
@@ -64,7 +64,7 @@
     "endemisk struma",
     "endetarmsbetændelse"
   ],
-  "failed": 5,
+  "failed": 0,
   "news": [
     {
       "id": "f2050fbb690f",
