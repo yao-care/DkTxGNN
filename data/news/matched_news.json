@@ -1,43 +1,56 @@
 {
-  "last_updated": "2026-12-23T06:37:11.837504+00:00",
-  "total_count": 53,
+  "last_updated": "2026-12-23T14:15:46.520419+00:00",
+  "total_count": 54,
   "matched_count": 50,
   "news": [
     {
-      "id": "a02d70e724d6",
-      "title": "En lege, som diagnostiserer nyreskade, peker på synderen på kjøkkenet.",
-      "published": "2026-12-23T03:35:21+00:00",
-      "summary": "En lege, som diagnostiserer nyreskade, peker på synderen på kjøkkenet.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7799b1e931e9",
+      "title": "Nye funn om matallergi hos barn",
+      "published": "2026-12-22T23:01:36+00:00",
+      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaTBuSUxqdlA4TTRnRzh4T3ptN3pfdGdBVGNFTkxQR0JOY04wQVZDS3JyRzN3WHJMZWk4MmhqcFg0YV95cFFaR1FJOS1RN2ZWWXFMaV9aRG5kbjZNcDJtb3VEeXlkUTRMaTFwa0phMnVkMTJ1WU04YmltTnRveDVkanRIaHNfTkJhSjFDTG8xN1FmVHc?oc=5"
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ced3b5930df9",
-      "title": "Slaktegjengen slaktet motstanden i Counter-Strike-finalen",
-      "published": "2026-12-18T12:14:59+00:00",
-      "summary": "Slaktegjengen slaktet motstanden i Counter-Strike-finalen&nbsp;&nbsp;Gamer.no",
+      "id": "32051cbdcf6f",
+      "title": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres.",
+      "published": "2026-12-22T14:03:17+00:00",
+      "summary": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Gamer.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdTFDNnhsM2d6RHlqMXdLX1gxdkQ2T2FuZGxMUXpnYWpEdmdJS1VDakFCU252R2pXVzBlMXJRaWhCMkJlbmtLOUNYdlN0VV9vQTVUVmwzZi1OcktiUE9aYmdxN1dXYXpFaXBYQ29WR0NCNE91blYyYlVJbjN2bzZGa3JJMXpPQi1tUjk4S2pGeVRaSWozZnpSbDJR?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWlzNnR1REprVlc3UkRzQVdpM3NxTElPaUlObFVxQnBwSFJXQVc2MFE4bjlrTUE0bGp4S3ZybkIzMUxWdmFULVFHdmJJbnhieFZOTjVHcC1wUTUtMXdYUzdqeDdreEluekh6eEZaM3pXTVlkNmliNXg3WEtyeVJja08zZXFGOTFhc0U0eU5jS09INUh0RVdYRVFzNzVzRDFYckE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "3fdfc9deb948",
-      "title": "Dødstallet etter gruveeksplosjonen i Øst-India har steget til 18.",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Dødstallet etter gruveeksplosjonen i Øst-India har steget til 18.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f2050fbb690f",
+      "title": "Bør folk med nyresykdom konsumere honning?",
+      "published": "2026-12-21T18:16:31+00:00",
+      "summary": "Bør folk med nyresykdom konsumere honning?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDg2aTJDODQyYTBmOC1ObW8xVnRzMlRmeTBkeEJmUEllOU5ZZFZXdnhQNDM3eWtaN0hzVGRZM3RNZl9nVWJJSkc4UjdkUmdvMDhvWjFMdVc0cVE0LVVFM3VWZkN4ZzBzWUE3YTRkN3MyV0tEQ1FRN3VmT0RCNk5lVEZSWVMzNDJsc09KTEllSUdTT2Vhb2lvcTFB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44Wmd0NUJQNzdyZGVFTlU2Q09zbDRWclZQNWhpRmxiNFpSWVhvM2RSa21DQWxHdDNrZWdjcVBWWHkxTS11ZFJkRndFTDVDUEVEY01UbjdLUDVRSUlEZlJiSmVKZ1d3QkgwN0ZBVEt2bWJpZWpNVG5lRXdLUEJSZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8e51e09761a0",
+      "title": "Tobakksrøyk påvirker øynene.",
+      "published": "2026-12-18T00:37:24+00:00",
+      "summary": "Tobakksrøyk påvirker øynene.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrel9lM0pwTUhSTjRtc0Rwa2dsT0tRSHdua1FOZHRrczRIODJJWUlOcU91clNxQng5czdhUnFhMFVyTU5SdWV1Zm8zcnZ4VnVDakZFWWwtQkQ0MkpLTDZMMW1ESTdvUmxPWlE?oc=5"
         }
       ],
       "matched_keywords": []
