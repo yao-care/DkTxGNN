@@ -1,71 +1,97 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-24T15:57:46.641915+00:00",
-  "count": 8,
+  "fetched_at": "2026-12-24T21:37:31.189227+00:00",
+  "count": 3,
   "queries": [
-    "Gauchers sygdom",
-    "Gigt",
-    "Gingival fibromatose",
-    "Glanzmanns trombasteni",
-    "Glaukom",
-    "Godartet tumor i tungen",
-    "Griscellis syndrom",
-    "HBOC",
-    "HER2-positiv brystcancer",
-    "HER2-positiv brystkarcinom",
-    "HER2-positiv brystkræft",
-    "HIV-infektion",
-    "Heparin-cofaktor-2-mangel",
-    "Hepatisk porfyri",
-    "Hepatitis E-virusinfektion",
-    "Hjernestammeinfarkt",
-    "Hjertesygdom",
-    "Hjertetumor",
-    "Hodgkin lymfom",
-    "Hodgkins lymfom",
-    "Homozygot familiær hyperkolesterolæmi",
-    "Hovedpine",
-    "Humant herpesvirus 8-relateret tumor",
-    "Hurlers syndrom",
-    "Hvirvelanomalier med variabel endokrin og T-celledysfunktion",
-    "Hyperamylasæmi",
-    "Hyperfosfatæmi",
-    "Hypermobilitet af coccyx",
-    "Hyperthyroidisme",
-    "Hypertrikose",
-    "Hypervitaminose",
-    "Hypofysecancer",
-    "Hypotrichosis simplex i hovedbunden",
-    "IPMN",
-    "Ikke-seminomatøs læsion",
-    "Infektiøs otitis media",
-    "Interventrikulært septumaneurisme",
-    "Intrakraniel arteriosklerose",
-    "Irritabel tarm-syndrom",
-    "Iskæmisk sygdom",
-    "Isotretinoin-lignende syndrom",
-    "K-vitaminmangelblødning",
-    "Kaliummangelsygdom",
-    "Kallmanns syndrom",
-    "Kaposis sarkom",
-    "Kolesterolester-transferprotein-mangel",
-    "Kolobomatøs mikroftalmi-rhizomel dysplasi-syndrom",
-    "Kongenit ichthyosiform erytrodermi",
-    "Konjunktivitis",
-    "Koronararteriesygdom",
-    "Korsakoffs syndrom",
-    "Krabbes sygdom",
-    "Kraniofacial konodysplasi",
-    "Kronisk hepatitis B-virusinfektion",
-    "Kronisk hepatitis C-virusinfektion",
-    "Kuldeurticaria",
-    "Kvindelig brystkræft",
-    "LAL-D",
-    "Langerhanscellehistiocytose",
-    "Laubry-Pezzi syndrom"
+    "faktor XI-mangel",
+    "faktor XIII-mangel",
+    "falciparum malaria",
+    "falsk strubehoste",
+    "familiær kombineret hyperlipidæmi",
+    "familiær middelhavsfeber",
+    "fasciolose",
+    "febril infektionsrelateret epilepsisyndrom",
+    "fedtnekrose i brystet",
+    "felint ervervet immundefektsyndrom",
+    "fibrocystisk brystsygdom",
+    "fibrocystisk mastopati",
+    "fibroepitelial polyp",
+    "fibromyalgi",
+    "fingervorter",
+    "fobi",
+    "folliculitis decalvans",
+    "follikulær mucinose",
+    "for højt stofskifte",
+    "for tidlig overgangsalder",
+    "fordøjelsesbesvær",
+    "forhøjet blodtryk i lungerne",
+    "forhøjet plasmazink",
+    "forhøjet stofskifte",
+    "forkalkning af kranspulsårerne",
+    "forkølelse",
+    "forsnævrede kranspulsårer",
+    "forsnævring af kranspulsårerne",
+    "forsnævring af luftrøret",
+    "forstørret prostata",
+    "fortykket hjertemuskel",
+    "funktionelle bevægelsesforstyrrelser",
+    "galaktosæmi",
+    "galdegangskræft",
+    "galdereflux",
+    "galdevejskræft",
+    "glaslegemeafløsning",
+    "glaslegemeløsning",
+    "glossodyni",
+    "glykogenoplagringssygdom",
+    "glykogenose",
+    "godartet binyretumor",
+    "godartet prostataforstørrelse",
+    "graviditet uden for livmoderen",
+    "graviditetsassocieret osteoporose",
+    "grenblok",
+    "grøn stær",
+    "gule stafylokokker",
+    "haleben smerter",
+    "halsbetændelse",
+    "hantavirus",
+    "helvedesild i øjet",
+    "hepatisk infarkt",
+    "hepatitis A",
+    "hepatitis B",
+    "hepatitis B-virusinfektion",
+    "hepatitis C",
+    "hepatitis E",
+    "hepatopulmonalt syndrom",
+    "herpes zoster ophthalmicus"
   ],
-  "failed": 0,
+  "failed": 3,
   "news": [
+    {
+      "id": "0460359daf3a",
+      "title": "Caroline (45) endte opp i campingvogn i sprengkulda: – Kjentes ut som en ferie i starten - Avisa Gaula",
+      "published": "2026-12-18T13:01:03+00:00",
+      "summary": "Caroline (45) endte opp i campingvogn i sprengkulda: – Kjentes ut som en ferie i starten&nbsp;&nbsp;Avisa Gaula",
+      "sources": [
+        {
+          "name": "Avisa Gaula",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1l6MUk4SkxzSU1MY0w1WmFhQUN0UHZ3S01uOFR1NFV2NGpSSUtWZzl2WV94NjlyQ3AtVTRydDgwem5VcjlwMzY2LUIxcEFLcmV0NkQ4c1JRSHJxUEZ4TGhTUnVJbWpvUHhjUFBidDAtd0JTdURjR3lnTnM2dk9hZzBXNE5XclZHWXYya211WFRPQQ?oc=5"
+        }
+      ],
+      "query": "fibromyalgi"
+    },
+    {
+      "id": "0e5fd5e77a96",
+      "title": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn. - Vietnam.vn",
+      "published": "2026-12-23T11:29:39+00:00",
+      "summary": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1JwQzZpcVFqeFdDNlJGTjY3dGpydllLTE5GZXM4S0FLLV83VUlBREJzM041NHd2b3dOckNjS3FNajVHMlFIOW1kQWJjTWZYZC1sS2k0eVFPb05ORzZpS3Uzd3puOXZtUF9FUUV1dkNMUXdYYXRrTkJFS1lsT256WS0wNklvX3AwZmxOdllOY3I5SzdVa1VsR21PU1BCMHVOMXA0?oc=5"
+        }
+      ],
+      "query": "forstørret prostata"
+    },
     {
       "id": "32051cbdcf6f",
       "title": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres. - Vietnam.vn",
@@ -77,98 +103,7 @@
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWlzNnR1REprVlc3UkRzQVdpM3NxTElPaUlObFVxQnBwSFJXQVc2MFE4bjlrTUE0bGp4S3ZybkIzMUxWdmFULVFHdmJJbnhieFZOTjVHcC1wUTUtMXdYUzdqeDdreEluekh6eEZaM3pXTVlkNmliNXg3WEtyeVJja08zZXFGOTFhc0U0eU5jS09INUh0RVdYRVFzNzVzRDFYckE?oc=5"
         }
       ],
-      "query": "Glaukom"
-    },
-    {
-      "id": "381d72d0b594",
-      "title": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk - Drangedalsposten",
-      "published": "2026-12-24T06:00:00+00:00",
-      "summary": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk&nbsp;&nbsp;Drangedalsposten",
-      "sources": [
-        {
-          "name": "Drangedalsposten",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05LZDljTUhhRnE2TExNeFYtcFlRWW1vN3p2Y2tMQ25QYUl1bGx4VmVWYS12VTFxUjZkY0RfTlV5cDJMc2ZhTktPTGtjTkpTTlBJQ3dwaHBLN1VTcnBSbVlQdi1GSEdUb2JWMHgyaE0wZlkyclJHMEhXMVRSSDJQZXNMNUhiS1RwaG1mMkNvMnllSi1KWGVvVGlCWkZEVnlFeDh3U29zRllKUUEw?oc=5"
-        }
-      ],
-      "query": "Hodgkin lymfom"
-    },
-    {
-      "id": "6c134132c3ae",
-      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår - Fagbladet",
-      "published": "2026-12-22T12:51:52+00:00",
-      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
-      "sources": [
-        {
-          "name": "Fagbladet",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
-        }
-      ],
-      "query": "Hodgkin lymfom"
-    },
-    {
-      "id": "2f7a869a25a5",
-      "title": "Sju nye krefttyper oppføres på yrkessykdomslista - Aftenposten",
-      "published": "2026-12-21T14:43:38+00:00",
-      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk5HdktKU3FuRmp0NlMtTjdOemJuTXZEeUV6ckZwbjJTOXZYczd2OXYtZlhKdEtnQnB1VG8xRTRHNmlQcnNHNHlYbU9URGw5b29ZUzVpNVlMdWxjUnB2T0dKUGJ6Njhoc1c4MnMtc0lKaGgwa21yTlAzWTN2VEhhb0g1LWpiQmtsX3ZlNDZFdjlobUwyODRZ?oc=5"
-        }
-      ],
-      "query": "Hodgkin lymfom"
-    },
-    {
-      "id": "5e2d65e40390",
-      "title": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år. - Vietnam.vn",
-      "published": "2026-12-23T03:48:46+00:00",
-      "summary": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnJJcnFTNXpzeGNfWnBhb0RXT2ZoVDQ1RnZ5RTNyaXYtQmUwdG90T2U4YzNGemlycHVWN3dYZXVaNEdLVjVjSi1QRExxOHI1ZmtUeERxVXdYcWZGZGROMDZnUGp6cGlyQTROZHlGaEpoVWlKaHRRaXZ3MS1aS0lhaklDS1B5S2dsMkZXZWlB?oc=5"
-        }
-      ],
-      "query": "Hodgkins lymfom"
-    },
-    {
-      "id": "b5b3070a54da",
-      "title": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten - Bergensavisen",
-      "published": "2026-12-21T19:24:06+00:00",
-      "summary": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten&nbsp;&nbsp;Bergensavisen",
-      "sources": [
-        {
-          "name": "Bergensavisen",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjV2UjJqV291d3ZuSy03eHllN21RRlBoU1FGbWp5VzlVUngtV3pTWlpfQTRINGZZWV9yNDRxLWFYTlhSS0doQVJ2T01BVXduakRRZFRSa1l0c1NoMFJmMXlPZGFiQmdkc0llcU5mczFjY0VrVDBEYmFCcWNLQnVRVGF2amxrR3p0OXE2eDFyT0dMRHhnYjZVOG1fRnlqRTU5aXc?oc=5"
-        }
-      ],
-      "query": "Hodgkins lymfom"
-    },
-    {
-      "id": "3b6badf474c0",
-      "title": "Smertefrie hovne lymfeknuter: Når bør du sjekkes for kreftrisiko? - Vietnam.vn",
-      "published": "2026-12-21T19:07:49+00:00",
-      "summary": "Smertefrie hovne lymfeknuter: Når bør du sjekkes for kreftrisiko?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM3JycS1xejZlWUZ1ejVUdi1STzE4ZVBuUU9OT0FwNXdzaTVEdi1IM0xyLU9ubG5ZMi1PeC02N0JhSDdIYWdBN0hiaHo1VjZKcHF3Qk51Q3hCbGFLWlBRaGJuNl9fYU12aWlENGxqR3NaZkNNeGQzeFNOTXdxQjdRaG1MU2FiVlRk?oc=5"
-        }
-      ],
-      "query": "Hodgkins lymfom"
-    },
-    {
-      "id": "a0975a69b76a",
-      "title": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet. - Vietnam.vn",
-      "published": "2026-12-24T04:49:14+00:00",
-      "summary": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR3NpRDk5Zmh1RC12RGUta3ZHdmNDQzhqWm15Y21vTTRRVjRDcFlDNGNZMEZRZFFLbWlDcEdDclRPU19LREJpUVQybTRtZmdLU1FIakJGNGpwMVZoQkZuRFdSdTM4d1ZSdnZyLXN0MVNDUGlhOTdhX1I4enVzZXZBc3lR?oc=5"
-        }
-      ],
-      "query": "Irritabel tarm-syndrom"
+      "query": "grøn stær"
     }
   ]
 }

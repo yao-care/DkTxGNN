@@ -23,6 +23,18 @@
       "count": 1
     }
   ],
+  "/drugs/alfuzosin/": [
+    {
+      "url": "/news/alfuzosin/",
+      "title": "Nyheder om Alfuzosin",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Nyheder om prostataforstørrelse (benign prostatic hyperplasia)",
+      "count": 1
+    }
+  ],
   "/drugs/alitretinoin/": [
     {
       "url": "/news/alitretinoin/",
@@ -69,6 +81,13 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
       "count": 6
+    }
+  ],
+  "/drugs/benzydamine/": [
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Nyheder om prostataforstørrelse (benign prostatic hyperplasia)",
+      "count": 1
     }
   ],
   "/drugs/benzylpenicillin/": [
@@ -263,6 +282,18 @@
       "count": 6
     }
   ],
+  "/drugs/dutasteride/": [
+    {
+      "url": "/news/dutasteride/",
+      "title": "Nyheder om Dutasteride",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Nyheder om prostataforstørrelse (benign prostatic hyperplasia)",
+      "count": 1
+    }
+  ],
   "/drugs/ethambutol/": [
     {
       "url": "/news/ethambutol/",
@@ -272,6 +303,13 @@
     {
       "url": "/news/meningococcal-infection/",
       "title": "Nyheder om meningokokker (meningococcal infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/etoricoxib/": [
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Nyheder om prostataforstørrelse (benign prostatic hyperplasia)",
       "count": 1
     }
   ],
@@ -308,6 +346,18 @@
     {
       "url": "/news/urinary-bladder-neoplasm/",
       "title": "Nyheder om blæresvulst (urinary bladder neoplasm)",
+      "count": 1
+    }
+  ],
+  "/drugs/finasteride/": [
+    {
+      "url": "/news/finasteride/",
+      "title": "Nyheder om Finasteride",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Nyheder om prostataforstørrelse (benign prostatic hyperplasia)",
       "count": 1
     }
   ],
@@ -539,6 +589,13 @@
       "count": 6
     }
   ],
+  "/drugs/nicorandil/": [
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Nyheder om prostataforstørrelse (benign prostatic hyperplasia)",
+      "count": 1
+    }
+  ],
   "/drugs/nortriptyline/": [
     {
       "url": "/news/nortriptyline/",
@@ -714,6 +771,18 @@
       "count": 6
     }
   ],
+  "/drugs/silodosin/": [
+    {
+      "url": "/news/silodosin/",
+      "title": "Nyheder om Silodosin",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Nyheder om prostataforstørrelse (benign prostatic hyperplasia)",
+      "count": 1
+    }
+  ],
   "/drugs/solriamfetol/": [
     {
       "url": "/news/solriamfetol/",
@@ -735,6 +804,18 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/tamsulosin/": [
+    {
+      "url": "/news/tamsulosin/",
+      "title": "Nyheder om Tamsulosin",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "Nyheder om prostataforstørrelse (benign prostatic hyperplasia)",
       "count": 1
     }
   ],

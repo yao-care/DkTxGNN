@@ -1,7 +1,26 @@
 {
-  "generated": "2026-12-24T15:58:38.476440+00:00",
-  "count": 51,
+  "generated": "2026-12-24T21:38:21.232206+00:00",
+  "count": 52,
   "news": [
+    {
+      "id": "0e5fd5e77a96",
+      "title": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn.",
+      "published": "2026-12-23T11:29:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1JwQzZpcVFqeFdDNlJGTjY3dGpydllLTE5GZXM4S0FLLV83VUlBREJzM041NHd2b3dOckNjS3FNajVHMlFIOW1kQWJjTWZYZC1sS2k0eVFPb05ORzZpS3Uzd3puOXZtUF9FUUV1dkNMUXdYYXRrTkJFS1lsT256WS0wNklvX3AwZmxOdllOY3I5SzdVa1VsR21PU1BCMHVOMXA0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "benign prostatic hyperplasia",
+          "keyword": "prostataforstørrelse",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "10f8d76aeec9",
       "title": "Vi må snakke mer om overvekt og fedme, ikke mindre",
