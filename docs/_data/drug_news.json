@@ -162,6 +162,18 @@
       "count": 6
     }
   ],
+  "/drugs/clonidine/": [
+    {
+      "url": "/news/clonidine/",
+      "title": "Nyheder om Clonidine",
+      "count": 1
+    },
+    {
+      "url": "/news/obesity-disorder/",
+      "title": "Nyheder om Fedme (obesity disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/clotrimazole/": [
     {
       "url": "/news/clotrimazole/",
@@ -539,6 +551,18 @@
       "count": 6
     }
   ],
+  "/drugs/orlistat/": [
+    {
+      "url": "/news/orlistat/",
+      "title": "Nyheder om Orlistat",
+      "count": 1
+    },
+    {
+      "url": "/news/obesity-disorder/",
+      "title": "Nyheder om Fedme (obesity disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/pegfilgrastim/": [
     {
       "url": "/news/pegfilgrastim/",
@@ -567,6 +591,18 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Nyheder om Pembrolizumab",
+      "count": 1
+    }
+  ],
+  "/drugs/pentobarbital/": [
+    {
+      "url": "/news/pentobarbital/",
+      "title": "Nyheder om Pentobarbital",
+      "count": 1
+    },
+    {
+      "url": "/news/obesity-disorder/",
+      "title": "Nyheder om Fedme (obesity disorder)",
       "count": 1
     }
   ],
@@ -747,6 +783,18 @@
     {
       "url": "/news/meningococcal-infection/",
       "title": "Nyheder om meningokokker (meningococcal infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/ziconotide/": [
+    {
+      "url": "/news/ziconotide/",
+      "title": "Nyheder om Ziconotide",
+      "count": 1
+    },
+    {
+      "url": "/news/obesity-disorder/",
+      "title": "Nyheder om Fedme (obesity disorder)",
       "count": 1
     }
   ]
