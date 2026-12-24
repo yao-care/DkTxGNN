@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "cladribine"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "liver sarcoma"]
-last_modified_at: 2026-11-24
-description: "Cladribine: forudsagt ny indikation Parameningeal embryonal rhabdomyosarkom (parameningeal embryonal rhabdomyosarcoma) (evidensniveau L5). I Danmark, markedsføringstilladelser: 5 (gyldige: 5)"
+last_modified_at: 2026-12-24
+description: "Cladribine: forudsagt ny indikation Parameningeal embryonal rhabdomyosarkom (parameningeal embryonal rhabdomyosarcoma) (evidensniveau L5). I Danmark, markedsføringstilladelser: 7 (gyldige: 7)"
 ---
 
 # Cladribine
@@ -50,8 +50,8 @@ Der er dog **ingen kliniske forsøg** og **ingen publikationer** i de indsamlede
 | Forudsagt ny indikation | Parameningeal embryonal rhabdomyosarkom (parameningeal embryonal rhabdomyosarcoma) |
 | TxGNN-forudsigelsesscore | 0,9977 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 5 af 5) |
-| Antal markedsføringstilladelser | 5 (gyldige: 5) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 7) |
+| Antal markedsføringstilladelser | 7 (gyldige: 7) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor kan forudsigelsen være rimelig?
@@ -80,7 +80,7 @@ Der er aktuelt ingen relateret litteratur tilgængelig for den forudsagte sygdom
 | 28103401202 | Litak | injektionsvæske, opløsning | CLADRIBIN | Gyldig |
 | 28105807316 | Mavenclad | tabletter | CLADRIBIN | Gyldig |
 
-Tabellen viser alle 5 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 7 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

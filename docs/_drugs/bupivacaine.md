@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "bupivacaine"
 predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "amyopathic dermatomyositis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-24
 description: "Bupivacaine: forudsagt ny indikation akrodermatitis chronica atrophicans (acrodermatitis chronica atrophicans) (evidensniveau L5). I Danmark, markedsføringstilladelser: mindst 20"
 ---
 
@@ -80,6 +80,8 @@ Der er i øjeblikket ingen relevant litteratur tilgængelig.
 | 28105477214 | Bupivacaine "Baxter" | injektionsvæske, opløsning | Bupivacainhydrochlorid monohydrat | Gyldig |
 
 Tabellen viser 5 af mindst 20 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først. Dataene i denne rapport omfatter kun en del af tilladelserne.
+
+Dataene indeholder desuden 1 tilladelse til et veterinærlægemiddel (ATC-kode Q eller »Vet.« i navnet), som ikke er medtaget i tabellen eller i antallet ovenfor.
 
 <!-- licenses:end -->
 

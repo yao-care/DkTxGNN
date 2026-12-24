@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "PLERIXAFOR"
 predicted_indications: ["CMM7", "pediatric leptomeningeal melanoma", "epithelioid cell uveal melanoma", "bronchitis", "vulvar melanoma (disease)", "myeloid leukemia"]
-last_modified_at: 2026-11-24
-description: "Plerixafor: forudsagt ny indikation CMM7 (evidensniveau L5). I Danmark, markedsføringstilladelser: 6 (gyldige: 6)"
+last_modified_at: 2026-12-24
+description: "Plerixafor: forudsagt ny indikation CMM7 (evidensniveau L5). I Danmark, markedsføringstilladelser: 7 (gyldige: 7)"
 ---
 
 # Plerixafor
@@ -50,8 +50,8 @@ Plerixafor er en CXCR4-hæmmer. I videnbasen er stoffet knyttet til plasmacellem
 | Forudsagt ny indikation | CMM7 |
 | TxGNN-forudsigelsesscore | 0.9934 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 6 af 6) |
-| Antal markedsføringstilladelser | 6 (gyldige: 6) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 7) |
+| Antal markedsføringstilladelser | 7 (gyldige: 7) |
 | Anbefalet beslutning | Hold |
 
 ---
@@ -125,7 +125,7 @@ Evidensen er udelukkende fase 1/2-studier uden randomiseret fase 3-forsøg. Fler
 | 28106854722 | Plerixafor "Viatris" | injektionsvæske, opløsning | Plerixafor | Gyldig |
 | 28106657221 | Plerixafor "Vivanta" | injektionsvæske, opløsning | Plerixafor | Gyldig |
 
-Tabellen viser 5 af 6 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 7 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "CHLORAMPHENICOL"
 predicted_indications: ["diffuse scleroderma", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "punctate epithelial keratoconjunctivitis"]
-last_modified_at: 2026-11-24
-description: "Chloramphenicol: forudsagt ny indikation Diffus sklerodermi (diffuse scleroderma) (evidensniveau L5). I Danmark, markedsføringstilladelser: 17 (gyldige: 17)"
+last_modified_at: 2026-12-24
+description: "Chloramphenicol: forudsagt ny indikation Diffus sklerodermi (diffuse scleroderma) (evidensniveau L5). I Danmark, markedsføringstilladelser: 18 (gyldige: 18)"
 ---
 
 # Chloramphenicol
@@ -48,8 +48,8 @@ Chloramphenicol er et bredspektret antibiotikum. TxGNN-modellen forudsiger, at d
 | Forudsagt ny indikation | Diffus sklerodermi (diffuse scleroderma) |
 | TxGNN-forudsigelsesscore | 0.9965 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 17 af 17) |
-| Antal markedsføringstilladelser | 17 (gyldige: 17) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 18 af 18) |
+| Antal markedsføringstilladelser | 18 (gyldige: 18) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er forudsigelsen (ikke) rimelig?
@@ -85,7 +85,7 @@ Ingen af publikationerne undersøger chloramphenicol som behandling.
 | 28100724276 | Kloramfenikol "DAK" | øjensalve | CHLORAMPHENICOL | Gyldig |
 | 28106156418 | Kloramfenikol "Orifarm" | øjensalve | CHLORAMPHENICOL | Gyldig |
 
-Tabellen viser 5 af 17 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 18 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 Dataene indeholder desuden 3 tilladelser til veterinærlægemidler (ATC-kode Q eller »Vet.« i navnet), som ikke er medtaget i tabellen eller i antallet ovenfor.
 

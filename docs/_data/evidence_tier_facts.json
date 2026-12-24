@@ -2379,6 +2379,17 @@
     "x": 0
    },
    {
+    "t": "Chloramphenicol",
+    "u": "/drugs/chloramphenicol/",
+    "l": "L5",
+    "i": "Diffus sklerodermi",
+    "lt": 18,
+    "lv": 18,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Clarithromycin",
     "u": "/drugs/clarithromycin/",
     "l": "L5",
@@ -2537,17 +2548,6 @@
     "u": "/drugs/carbamazepine/",
     "l": "L5",
     "i": "trigeminusnerve-tumor",
-    "lt": 17,
-    "lv": 17,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Chloramphenicol",
-    "u": "/drugs/chloramphenicol/",
-    "l": "L5",
-    "i": "Diffus sklerodermi",
     "lt": 17,
     "lv": 17,
     "r": 1,
@@ -2995,10 +2995,32 @@
     "x": 0
    },
    {
+    "t": "Cyanocobalamin",
+    "u": "/drugs/cyanocobalamin/",
+    "l": "L5",
+    "i": "Biotinstofskiftesygdom",
+    "lt": 13,
+    "lv": 13,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Dipyridamole",
     "u": "/drugs/dipyridamole/",
     "l": "L5",
     "i": "sick sinus syndrome 2, autosomal dominant",
+    "lt": 13,
+    "lv": 13,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Finasteride",
+    "u": "/drugs/finasteride/",
+    "l": "L5",
+    "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 13,
     "lv": 13,
     "r": 1,
@@ -3072,17 +3094,6 @@
     "x": 0
    },
    {
-    "t": "Cyanocobalamin",
-    "u": "/drugs/cyanocobalamin/",
-    "l": "L5",
-    "i": "Biotinstofskiftesygdom",
-    "lt": 12,
-    "lv": 12,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Donepezil",
     "u": "/drugs/donepezil/",
     "l": "L5",
@@ -3116,11 +3127,11 @@
     "x": 0
    },
    {
-    "t": "Finasteride",
-    "u": "/drugs/finasteride/",
+    "t": "Felodipine",
+    "u": "/drugs/felodipine/",
     "l": "L5",
-    "i": "Ambras type hypertrichosis universalis congenita",
-    "lt": 12,
+    "i": "pulmonary hypertension with unclear multifactorial mechanism",
+    "lt": 14,
     "lv": 12,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
@@ -3534,17 +3545,6 @@
     "x": 0
    },
    {
-    "t": "Felodipine",
-    "u": "/drugs/felodipine/",
-    "l": "L5",
-    "i": "pulmonary hypertension with unclear multifactorial mechanism",
-    "lt": 12,
-    "lv": 10,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Fenoterol",
     "u": "/drugs/fenoterol/",
     "l": "L5",
@@ -3575,6 +3575,17 @@
     "lv": 10,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Levocetirizine",
+    "u": "/drugs/levocetirizine/",
+    "l": "L5",
+    "i": "Reumatoid arthritis",
+    "lt": 11,
+    "lv": 10,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -3666,17 +3677,6 @@
     "x": 0
    },
    {
-    "t": "Levocetirizine",
-    "u": "/drugs/levocetirizine/",
-    "l": "L5",
-    "i": "Reumatoid arthritis",
-    "lt": 10,
-    "lv": 9,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
     "t": "Misoprostol",
     "u": "/drugs/misoprostol/",
     "l": "L5",
@@ -3758,6 +3758,17 @@
     "u": "/drugs/clobazam/",
     "l": "L5",
     "i": "Febril infektionsrelateret epilepsisyndrom",
+    "lt": 8,
+    "lv": 8,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Dalbavancin",
+    "u": "/drugs/dalbavancin/",
+    "l": "L5",
+    "i": "Postinfektiøs vaskulitis",
     "lt": 8,
     "lv": 8,
     "r": 1,
@@ -3897,6 +3908,17 @@
     "x": 0
    },
    {
+    "t": "Cladribine",
+    "u": "/drugs/cladribine/",
+    "l": "L5",
+    "i": "Parameningeal embryonal rhabdomyosarkom",
+    "lt": 7,
+    "lv": 7,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
     "t": "Cyclophosphamide",
     "u": "/drugs/cyclophosphamide/",
     "l": "L5",
@@ -3905,17 +3927,6 @@
     "lv": 7,
     "r": 1,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Dalbavancin",
-    "u": "/drugs/dalbavancin/",
-    "l": "L5",
-    "i": "Postinfektiøs vaskulitis",
-    "lt": 7,
-    "lv": 7,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -4081,6 +4092,17 @@
     "lv": 7,
     "r": 2,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
+    "x": 0
+   },
+   {
+    "t": "Plerixafor",
+    "u": "/drugs/plerixafor/",
+    "l": "L5",
+    "i": "CMM7",
+    "lt": 7,
+    "lv": 7,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -4271,17 +4293,6 @@
     "x": 0
    },
    {
-    "t": "Plerixafor",
-    "u": "/drugs/plerixafor/",
-    "l": "L5",
-    "i": "CMM7",
-    "lt": 6,
-    "lv": 6,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Pyridostigmine",
     "u": "/drugs/pyridostigmine/",
     "l": "L5",
@@ -4440,17 +4451,6 @@
     "u": "/drugs/cisatracurium/",
     "l": "L5",
     "i": "cauda equina syndrome",
-    "lt": 5,
-    "lv": 5,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
-    "x": 0
-   },
-   {
-    "t": "Cladribine",
-    "u": "/drugs/cladribine/",
-    "l": "L5",
-    "i": "Parameningeal embryonal rhabdomyosarkom",
     "lt": 5,
     "lv": 5,
     "r": 1,
@@ -4796,6 +4796,17 @@
     "lv": 4,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Amantadine",
+    "u": "/drugs/amantadine/",
+    "l": "L5",
+    "i": "Rasmussen subakut encephalitis",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -5313,17 +5324,6 @@
     "lv": 3,
     "r": 1,
     "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra databasen ChEMBL",
-    "x": 0
-   },
-   {
-    "t": "Amantadine",
-    "u": "/drugs/amantadine/",
-    "l": "L5",
-    "i": "Rasmussen subakut encephalitis",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -5863,6 +5863,17 @@
     "lv": 3,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Tetrabenazine",
+    "u": "/drugs/tetrabenazine/",
+    "l": "L5",
+    "i": "polycystic kidney disease 3 with or without polycystic liver disease",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {
@@ -6710,17 +6721,6 @@
     "lv": 2,
     "r": 2,
     "rs": "Enkeltstof/kombination rettet",
-    "x": 0
-   },
-   {
-    "t": "Tetrabenazine",
-    "u": "/drugs/tetrabenazine/",
-    "l": "L5",
-    "i": "polycystic kidney disease 3 with or without polycystic liver disease",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske…",
     "x": 0
    },
    {

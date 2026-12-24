@@ -5,10 +5,10 @@ parent: Kun modelforudsigelse (L5)
 nav_order: 815
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-24
 monitor_inn: "tetrabenazine"
 predicted_indications: ["polycystic kidney disease 3 with or without polycystic liver disease", "renal-hepatic-pancreatic dysplasia", "Joubert syndrome with renal defect", "karyomegalic interstitial nephritis", "thoracic malformation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "acute intermittent porphyria", "adult familial nephronophthisis-spastic quadriparesia syndrome", "atypical glycine encephalopathy", "congenital disorder of glycosylation with defective fucosylation"]
-description: "Tetrabenazine: forudsagt ny indikation Polycystic kidney disease 3 with or without polycystic liver disease (evidensniveau L5). I Danmark, markedsføringstilladelser: 2 (gyldige: 2)"
+description: "Tetrabenazine: forudsagt ny indikation Polycystic kidney disease 3 with or without polycystic liver disease (evidensniveau L5). I Danmark, markedsføringstilladelser: 3 (gyldige: 3)"
 ---
 
 # Tetrabenazine
@@ -50,8 +50,8 @@ Tetrabenazin er oprindeligt anvendt ved Huntingtons sygdom og beslægtede bevæg
 | Foreslået ny indikation | Polycystic kidney disease 3 with or without polycystic liver disease |
 | TxGNN-forudsigelsesscore | 0.9990 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 2 af 2) |
-| Antal markedsføringstilladelser | 2 (gyldige: 2) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 3) |
+| Antal markedsføringstilladelser | 3 (gyldige: 3) |
 | Anbefalet beslutning | Hold (afvent) |
 
 ---
@@ -93,7 +93,7 @@ For fuldstændighedens skyld: Under den femte forudsigelse (thorakal malformatio
 | 28100631773 | Nitoman | tabletter | TETRABENAZIN | Gyldig |
 | 28104320708 | Tetmodis | tabletter | TETRABENAZIN | Gyldig |
 
-Tabellen viser alle 2 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 2 af 3 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 
