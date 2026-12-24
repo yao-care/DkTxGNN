@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-24T07:56:01.268960+00:00",
-  "total_count": 60,
+  "last_updated": "2026-12-24T15:58:38.433567+00:00",
+  "total_count": 59,
   "matched_count": 51,
   "news": [
+    {
+      "id": "381d72d0b594",
+      "title": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk&nbsp;&nbsp;Drangedalsposten",
+      "sources": [
+        {
+          "name": "Drangedalsposten",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05LZDljTUhhRnE2TExNeFYtcFlRWW1vN3p2Y2tMQ25QYUl1bGx4VmVWYS12VTFxUjZkY0RfTlV5cDJMc2ZhTktPTGtjTkpTTlBJQ3dwaHBLN1VTcnBSbVlQdi1GSEdUb2JWMHgyaE0wZlkyclJHMEhXMVRSSDJQZXNMNUhiS1RwaG1mMkNvMnllSi1KWGVvVGlCWkZEVnlFeDh3U29zRllKUUEw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "a0975a69b76a",
       "title": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet.",
@@ -17,105 +30,79 @@
       "matched_keywords": []
     },
     {
-      "id": "09ad1b3bbd19",
-      "title": "Første vellykkede cerebrale trombektomi ved Vinh Long General Hospital.",
-      "published": "2026-12-23T11:03:25+00:00",
-      "summary": "Første vellykkede cerebrale trombektomi ved Vinh Long General Hospital.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5e2d65e40390",
+      "title": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år.",
+      "published": "2026-12-23T03:48:46+00:00",
+      "summary": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUxwVmIwWk8waVZ2Ui00UTN0NUEtLUd2UUhQSzAwODhNbGx5cUxZSTAydVZEUXFzVGJpdUtBY1ltXzBMM3hld3VEcTJVaEtValhHcEFMbDhkbmpET0VrRk93dUt5ZjVJamJTVkZiTE9sZC04Q0xHVmxCU0U4XzRQU1VmX0RTSXhSeXJSSWJ2R08tRjNuVkJIQkEyNjcwOEhhUVE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnJJcnFTNXpzeGNfWnBhb0RXT2ZoVDQ1RnZ5RTNyaXYtQmUwdG90T2U4YzNGemlycHVWN3dYZXVaNEdLVjVjSi1QRExxOHI1ZmtUeERxVXdYcWZGZGROMDZnUGp6cGlyQTROZHlGaEpoVWlKaHRRaXZ3MS1aS0lhaklDS1B5S2dsMkZXZWlB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d25cff9dbb9b",
-      "title": "Vinh Long General Hospital har behandlet sitt første akutte iskemiske hjerneslag forårsaket av en større blokkering av blodårer.",
-      "published": "2026-12-23T10:01:23+00:00",
-      "summary": "Vinh Long General Hospital har behandlet sitt første akutte iskemiske hjerneslag forårsaket av en større blokkering av blodårer.&nbsp;&nbsp;Vietnam.vn",
+      "id": "32051cbdcf6f",
+      "title": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres.",
+      "published": "2026-12-22T14:03:17+00:00",
+      "summary": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY1ZFU0swb1RfTmpzODRtbTV0aUphVEVqNVc1ZE91RHhCekpSUlBWMDd6VktMS3dJN19ueWpWTGlJZGMyT0xOeDA0eHBubW9sUUZMNU1zRWNNNlE1U1Jxc0JYczN3ZVlzTUR1SjJzRGp5WE9yc3hWZzBkdG5SbEIyNFF4YXU0WWQ4Q0wtZ1RuaEtfaUVEcjdHem1LR3BnWnlzS2RTLXptMWFiQlVpbWpQaFByaWRVeG5jcHNMb2R2Y1E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWlzNnR1REprVlc3UkRzQVdpM3NxTElPaUlObFVxQnBwSFJXQVc2MFE4bjlrTUE0bGp4S3ZybkIzMUxWdmFULVFHdmJJbnhieFZOTjVHcC1wUTUtMXdYUzdqeDdreEluekh6eEZaM3pXTVlkNmliNXg3WEtyeVJja08zZXFGOTFhc0U0eU5jS09INUh0RVdYRVFzNzVzRDFYckE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "339f7bf4cd63",
-      "title": "Helt tomme for viktig medisin: – Måttet sende kunder videre",
-      "published": "2026-12-22T17:03:26+00:00",
-      "summary": "Helt tomme for viktig medisin: – Måttet sende kunder videre&nbsp;&nbsp;Nettavisen",
+      "id": "6c134132c3ae",
+      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår",
+      "published": "2026-12-22T12:51:52+00:00",
+      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSGxDTVQ4VzE3R1lyS0RHTkQ4S0JGbkFaQnBYeTljSVl6dmtqMDBzTHBaRWJGVFdkU19RZkxuZmFWYU9qakpxVHVNa1VwQVJiRzFJa0N0ODh6UEJ5WkxPUVQ0QVhENlZHd09BMzUxeFFBRFp3TXZKQWl2YlE4aFlrQTc3cEVUQk1ONmctUTYwcWcxMFhfMVZIdm5MRTlmLVNxTjY5MmozaDA?oc=5"
+          "name": "Fagbladet",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "0a3333c19c2b",
-      "title": "United er sist i Premier League – igjen",
-      "published": "2026-12-20T14:54:04+00:00",
-      "summary": "United er sist i Premier League – igjen&nbsp;&nbsp;Nettavisen",
+      "id": "b5b3070a54da",
+      "title": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten",
+      "published": "2026-12-21T19:24:06+00:00",
+      "summary": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten&nbsp;&nbsp;Bergensavisen",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NQ2JWNnlrWDJIOGhzSjJRTkc4MElyMzJJNlUyYXpRWlhicGpJU2lzaDJ3OEdBTUJYNTRDTWRmWjQzVUVOdVZoNV9WenV0V0U?oc=5"
+          "name": "Bergensavisen",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjV2UjJqV291d3ZuSy03eHllN21RRlBoU1FGbWp5VzlVUngtV3pTWlpfQTRINGZZWV9yNDRxLWFYTlhSS0doQVJ2T01BVXduakRRZFRSa1l0c1NoMFJmMXlPZGFiQmdkc0llcU5mczFjY0VrVDBEYmFCcWNLQnVRVGF2amxrR3p0OXE2eDFyT0dMRHhnYjZVOG1fRnlqRTU5aXc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "60c6b04b984d",
-      "title": "Russland trapper opp angrepene i Øst-Ukraina",
-      "published": "2026-12-19T10:32:07+00:00",
-      "summary": "Russland trapper opp angrepene i Øst-Ukraina&nbsp;&nbsp;Nettavisen",
+      "id": "3b6badf474c0",
+      "title": "Smertefrie hovne lymfeknuter: Når bør du sjekkes for kreftrisiko?",
+      "published": "2026-12-21T19:07:49+00:00",
+      "summary": "Smertefrie hovne lymfeknuter: Når bør du sjekkes for kreftrisiko?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2ZCeV95aUVQZEsxY2pfOHlxTTRibTZVVHoxQTZkVWFwVjJyZExaOUJ4ZE5FWU1pelhhYmF6WmVsdk9nZVdScXdKVDMwZG81Z0k0TERpejR0QkE4MTBlNUJDQ2FCT0JTMnJvWmtsTmFZZmR0OU1JLThyZnV1aDJqZkRYN29IVUVXb0ZPQmlSbVhkNjBE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM3JycS1xejZlWUZ1ejVUdi1STzE4ZVBuUU9OT0FwNXdzaTVEdi1IM0xyLU9ubG5ZMi1PeC02N0JhSDdIYWdBN0hiaHo1VjZKcHF3Qk51Q3hCbGFLWlBRaGJuNl9fYU12aWlENGxqR3NaZkNNeGQzeFNOTXdxQjdRaG1MU2FiVlRk?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a09932f31282",
-      "title": "Koster 5000 kroner timen: – Villsnøen kallar me for pynt",
-      "published": "2026-12-19T09:52:24+00:00",
-      "summary": "Koster 5000 kroner timen: – Villsnøen kallar me for pynt&nbsp;&nbsp;Nettavisen",
+      "id": "2f7a869a25a5",
+      "title": "Sju nye krefttyper oppføres på yrkessykdomslista",
+      "published": "2026-12-21T14:43:38+00:00",
+      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Aftenposten",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcm4tZDFfc2ljMXZsektmX09tcmQ2dFVEUjU0dW02QXlxUHJLZnpOeWZjZHkyTGgyZmNNbm8xUnNBNjlmZW9XT0xKdmlYbk5BODJtaUxwa3VjYmhiX0RoSkd6eFVISGQxdVpLZy1iNVQzd21SNlhmekJrODgzRHpHb2tNRzRydDg3WHFtYXJwUHRCdnh5NExrQUR2UUpXa0hJZUs1Vw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0d05556c2b16",
-      "title": "Kryptisk Mehl-melding: – Dyktig dame",
-      "published": "2026-12-18T12:57:51+00:00",
-      "summary": "Kryptisk Mehl-melding: – Dyktig dame&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1lndExmekc3SThHRHRTRUlVMlBpSmdpZzJ3OFp4QWpEanhUV2hKTXhDd04tTjJ0bkxSVjZjRG5WcXFoLVNXMDNhQ0o4TEFrdkhDb2Iwck91aUJyNzlyZ2dfVU44dWQzT1ZmX2IxTzc2RWJzbmlDT0lkVFg3eUNJTzFrYktOX25sT1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c07a28b4148b",
-      "title": "Tarmkreft øker blant unge: Dette sier forskerne",
-      "published": "2026-12-17T15:32:44+00:00",
-      "summary": "Tarmkreft øker blant unge: Dette sier forskerne&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUNWa1RqcHNOYjRGdVozWkliVmJrMXY1ZldsM1lfc0x3eG9nOHRyUGpYNlN3ZkdVQUdURnA5S1Joa0lPYmt5bmoyZ3NZMG5UMjNNZUxRdXJFZkNXdVNXREVvTWdRdXZBVlUzcC0xd3FaYW0yUVhubDN1N3lUMXloa1JNWXVfRmNDRXkyLWs0TWtDaERUXzN5SWUxaEEtUjFDVExyMkQ5ZGNBa21BN2Vr?oc=5"
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk5HdktKU3FuRmp0NlMtTjdOemJuTXZEeUV6ckZwbjJTOXZYczd2OXYtZlhKdEtnQnB1VG8xRTRHNmlQcnNHNHlYbU9URGw5b29ZUzVpNVlMdWxjUnB2T0dKUGJ6Njhoc1c4MnMtc0lKaGgwa21yTlAzWTN2VEhhb0g1LWpiQmtsX3ZlNDZFdjlobUwyODRZ?oc=5"
         }
       ],
       "matched_keywords": []
