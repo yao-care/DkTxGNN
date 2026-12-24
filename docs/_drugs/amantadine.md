@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "amantadine"
 predicted_indications: ["Rasmussen subacute encephalitis", "transaldolase deficiency", "myelitis", "PLA2G6-associated neurodegeneration"]
-last_modified_at: 2026-11-24
-description: "Amantadine: forudsagt ny indikation Rasmussen subakut encephalitis (Rasmussen subacute encephalitis) (evidensniveau L5). I Danmark, markedsføringstilladelser: 3 (gyldige: 3)"
+last_modified_at: 2026-12-24
+description: "Amantadine: forudsagt ny indikation Rasmussen subakut encephalitis (Rasmussen subacute encephalitis) (evidensniveau L5). I Danmark, markedsføringstilladelser: 4 (gyldige: 4)"
 ---
 
 # Amantadine
@@ -48,8 +48,8 @@ Amantadin er et lægemiddel, der er markedsført i Danmark som hårde kapsler. D
 | Forudsagt ny indikation | Rasmussen subakut encephalitis (Rasmussen subacute encephalitis) |
 | TxGNN-forudsigelsesscore | 0,9948 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 3) |
-| Antal markedsføringstilladelser | 3 (gyldige: 3) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 4 af 4) |
+| Antal markedsføringstilladelser | 4 (gyldige: 4) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor kan forudsigelsen være rimelig?
@@ -76,7 +76,7 @@ Der er på nuværende tidspunkt ingen relateret litteratur tilgængelig for Rasm
 | 28106284419 | Dinetrel | kapsler, hårde | AMANTADINHYDROCHLORID | Gyldig |
 | 28107193024 | Parkadin | kapsler, hårde | AMANTADINHYDROCHLORID | Gyldig |
 
-Tabellen viser alle 3 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 3 af 4 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

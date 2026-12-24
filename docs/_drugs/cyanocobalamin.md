@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "CYANOCOBALAMIN"
 predicted_indications: ["biotin metabolic disease"]
-last_modified_at: 2026-11-24
-description: "Cyanocobalamin: forudsagt ny indikation Biotinstofskiftesygdom (biotin metabolic disease) (evidensniveau L5). I Danmark, markedsføringstilladelser: 12 (gyldige: 12)"
+last_modified_at: 2026-12-24
+description: "Cyanocobalamin: forudsagt ny indikation Biotinstofskiftesygdom (biotin metabolic disease) (evidensniveau L5). I Danmark, markedsføringstilladelser: 13 (gyldige: 13)"
 ---
 
 # Cyanocobalamin
@@ -48,8 +48,8 @@ Cyanocobalamin er en syntetisk form af vitamin B12. TxGNN-modellen forudsiger, a
 | Forudsagt ny indikation | Biotinstofskiftesygdom (biotin metabolic disease) |
 | TxGNN-forudsigelsesscore | 0,9960 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 12 af 12) |
-| Antal markedsføringstilladelser | 12 (gyldige: 12) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 13 af 13) |
+| Antal markedsføringstilladelser | 13 (gyldige: 13) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor er denne forudsigelse rimelig?
@@ -82,7 +82,7 @@ Der er for øjeblikket ingen relaterede kliniske forsøg registreret.
 | 28106547120 | Cyanocobalamin "Glenmark" | filmovertrukne tabletter | CYANOCOBALAMIN | Gyldig |
 | 28106557020 | Cyanocobalamin "Orifarm" | filmovertrukne tabletter | CYANOCOBALAMIN | Gyldig |
 
-Tabellen viser 5 af 12 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 13 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 Dataene indeholder desuden 4 tilladelser til veterinærlægemidler (ATC-kode Q eller »Vet.« i navnet), som ikke er medtaget i tabellen eller i antallet ovenfor.
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "dalbavancin"
 predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "otitis externa", "ophthalmic herpes zoster", "infectious mononucleosis", "orbital cellulitis"]
-last_modified_at: 2026-11-24
-description: "Dalbavancin: forudsagt ny indikation Postinfektiøs vaskulitis (postinfectious vasculitis) (evidensniveau L5). I Danmark, markedsføringstilladelser: 7 (gyldige: 7)"
+last_modified_at: 2026-12-24
+description: "Dalbavancin: forudsagt ny indikation Postinfektiøs vaskulitis (postinfectious vasculitis) (evidensniveau L5). I Danmark, markedsføringstilladelser: 8 (gyldige: 8)"
 ---
 
 # Dalbavancin
@@ -48,8 +48,8 @@ Dalbavancin er et lipoglykopeptid-antibiotikum med virkning mod grampositive bak
 | Forudsagt ny indikation | Postinfektiøs vaskulitis (postinfectious vasculitis) |
 | TxGNN-forudsigelsesscore | 0,9976 |
 | Evidensniveau | L5 |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 7 af 7) |
-| Antal markedsføringstilladelser | 7 (gyldige: 7) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 8 af 8) |
+| Antal markedsføringstilladelser | 8 (gyldige: 8) |
 | Anbefalet beslutning | Hold |
 
 ## Hvorfor kan forudsigelsen være rimelig?
@@ -78,7 +78,7 @@ Der er for øjeblikket ingen relateret litteratur tilgængelig.
 | 28107200224 | Dalbavancin "Tillomed" | pulver til koncentrat til infusionsvæske, opløsning | Dalbavancinhydrochlorid | Gyldig |
 | 28106925823 | Deirate | pulver til koncentrat til infusionsvæske, opløsning | Dalbavancinhydrochlorid | Gyldig |
 
-Tabellen viser 5 af 7 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 8 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

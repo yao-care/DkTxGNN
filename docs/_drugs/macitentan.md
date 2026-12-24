@@ -5,7 +5,7 @@ parent: Kun kendte anvendelser (ingen nye forudsigelser)
 nav_order: 518
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-24
 description: "Macitentan: kendte anvendelser og markedsstatus i Danmark; aktuelt ingen ny kandidatindikation"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ TxGNN-modellen har ingen kandidat med en score på 0,99 eller højere for Macite
 | Nye forudsagte indikationer | Ingen (ingen modelkandidat opnåede en score på 0,99 eller højere) |
 | Registrerede anvendelser for dette lægemiddel | 2 |
 | Evidensniveau | Ikke relevant |
-| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 16 af 16) |
-| Antal markedsføringstilladelser | 16 (gyldige: 16) |
+| Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 17 af 17) |
+| Antal markedsføringstilladelser | 17 (gyldige: 17) |
 
 ## Registrerede anvendelser for dette lægemiddel
 
@@ -83,7 +83,7 @@ TxGNN-modellen har ingen kandidat med en score på 0,99 eller højere for Macite
 | 28107174924 | Macitentan "Sandoz" | filmovertrukne tabletter | Macitentan | Gyldig |
 | 28107101824 | Macitentan "Stada" | filmovertrukne tabletter | Macitentan | Gyldig |
 
-Tabellen viser 5 af 16 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
+Tabellen viser 5 af 17 markedsføringstilladelser til humane lægemidler med dette aktive stof i Lægemiddelstyrelsens lister over godkendte og afregistrerede lægemidler; gyldige tilladelser står først.
 
 <!-- licenses:end -->
 

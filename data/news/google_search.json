@@ -1,148 +1,174 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-23T20:15:09.251516+00:00",
-  "count": 6,
+  "fetched_at": "2026-12-24T15:57:46.641915+00:00",
+  "count": 8,
   "queries": [
-    "primært kutant B-celle-lymfom",
-    "progesteronreceptor-negativ brystkræft",
-    "progesteronreceptor-positiv brystkræft",
-    "proktitis",
-    "prostataforstørrelse",
-    "protesestomatitis",
-    "protrombinmangel",
-    "præeklampsi",
-    "pseudoachondroplasi",
-    "pseudoallergi",
-    "pseudocroup",
-    "psoriasisgigt",
-    "pulsåreudvidelse i hjernen",
-    "pyruvatkinasemangel",
-    "rastløse ben",
-    "regnbuehindebetændelse",
-    "renal hypodysplasi",
-    "renal osteodystrofi",
-    "respirationsinsufficiens",
-    "respirationssvigt",
-    "restless legs",
-    "reumatoid artritis",
-    "reumatoid vaskulitis",
-    "rhesus-immunisering",
-    "rhesusuforlighed",
-    "ringorm",
-    "rygmarvsbetændelse",
-    "rygmarvskræft",
-    "salmonella",
-    "salmonellainfektion",
-    "salmonellose",
-    "schwannom",
-    "seboroisk dermatitis",
-    "seborrhoisk dermatitis",
-    "seborrhoisk eksem",
-    "seborrhoisk keratose",
-    "seglcelleanæmi",
-    "seglcellesygdom",
-    "sekretorisk otitis media",
-    "senfølger efter covid-19",
-    "septikæmisk pest",
-    "septisk artritis",
-    "septumdefekt",
-    "sick sinus syndrom",
-    "simian immundefektvirusinfektion",
-    "simpel grøn stær",
-    "sinoatrialt blok",
-    "sinuitis",
-    "sinus cavernosus trombose",
-    "sinusoidalt obstruktionssyndrom",
-    "skaldethed",
-    "skedesvamp",
-    "skin condition",
-    "skizofreni",
-    "skizofreniform psykose",
-    "skizotypi",
-    "skizotypisk personlighedsforstyrrelse",
-    "skoldkopper",
-    "slagtilfælde",
-    "slidgigt i nakken"
+    "Gauchers sygdom",
+    "Gigt",
+    "Gingival fibromatose",
+    "Glanzmanns trombasteni",
+    "Glaukom",
+    "Godartet tumor i tungen",
+    "Griscellis syndrom",
+    "HBOC",
+    "HER2-positiv brystcancer",
+    "HER2-positiv brystkarcinom",
+    "HER2-positiv brystkræft",
+    "HIV-infektion",
+    "Heparin-cofaktor-2-mangel",
+    "Hepatisk porfyri",
+    "Hepatitis E-virusinfektion",
+    "Hjernestammeinfarkt",
+    "Hjertesygdom",
+    "Hjertetumor",
+    "Hodgkin lymfom",
+    "Hodgkins lymfom",
+    "Homozygot familiær hyperkolesterolæmi",
+    "Hovedpine",
+    "Humant herpesvirus 8-relateret tumor",
+    "Hurlers syndrom",
+    "Hvirvelanomalier med variabel endokrin og T-celledysfunktion",
+    "Hyperamylasæmi",
+    "Hyperfosfatæmi",
+    "Hypermobilitet af coccyx",
+    "Hyperthyroidisme",
+    "Hypertrikose",
+    "Hypervitaminose",
+    "Hypofysecancer",
+    "Hypotrichosis simplex i hovedbunden",
+    "IPMN",
+    "Ikke-seminomatøs læsion",
+    "Infektiøs otitis media",
+    "Interventrikulært septumaneurisme",
+    "Intrakraniel arteriosklerose",
+    "Irritabel tarm-syndrom",
+    "Iskæmisk sygdom",
+    "Isotretinoin-lignende syndrom",
+    "K-vitaminmangelblødning",
+    "Kaliummangelsygdom",
+    "Kallmanns syndrom",
+    "Kaposis sarkom",
+    "Kolesterolester-transferprotein-mangel",
+    "Kolobomatøs mikroftalmi-rhizomel dysplasi-syndrom",
+    "Kongenit ichthyosiform erytrodermi",
+    "Konjunktivitis",
+    "Koronararteriesygdom",
+    "Korsakoffs syndrom",
+    "Krabbes sygdom",
+    "Kraniofacial konodysplasi",
+    "Kronisk hepatitis B-virusinfektion",
+    "Kronisk hepatitis C-virusinfektion",
+    "Kuldeurticaria",
+    "Kvindelig brystkræft",
+    "LAL-D",
+    "Langerhanscellehistiocytose",
+    "Laubry-Pezzi syndrom"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "4e3deb3ed17d",
-      "title": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis",
-      "published": "2026-12-18T15:55:32+00:00",
-      "summary": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn&nbsp;&nbsp;Moss Avis",
+      "id": "32051cbdcf6f",
+      "title": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres. - Vietnam.vn",
+      "published": "2026-12-22T14:03:17+00:00",
+      "summary": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Moss Avis",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWlzNnR1REprVlc3UkRzQVdpM3NxTElPaUlObFVxQnBwSFJXQVc2MFE4bjlrTUE0bGp4S3ZybkIzMUxWdmFULVFHdmJJbnhieFZOTjVHcC1wUTUtMXdYUzdqeDdreEluekh6eEZaM3pXTVlkNmliNXg3WEtyeVJja08zZXFGOTFhc0U0eU5jS09INUh0RVdYRVFzNzVzRDFYckE?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "Glaukom"
     },
     {
-      "id": "8ebf25ba6a70",
-      "title": "Funn av salmonella i kebab: Nå reagerer Mattilsynet - Dagens.no",
-      "published": "2026-12-18T15:29:22+00:00",
-      "summary": "Funn av salmonella i kebab: Nå reagerer Mattilsynet&nbsp;&nbsp;Dagens.no",
+      "id": "381d72d0b594",
+      "title": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk - Drangedalsposten",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk&nbsp;&nbsp;Drangedalsposten",
       "sources": [
         {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5"
+          "name": "Drangedalsposten",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05LZDljTUhhRnE2TExNeFYtcFlRWW1vN3p2Y2tMQ25QYUl1bGx4VmVWYS12VTFxUjZkY0RfTlV5cDJMc2ZhTktPTGtjTkpTTlBJQ3dwaHBLN1VTcnBSbVlQdi1GSEdUb2JWMHgyaE0wZlkyclJHMEhXMVRSSDJQZXNMNUhiS1RwaG1mMkNvMnllSi1KWGVvVGlCWkZEVnlFeDh3U29zRllKUUEw?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "Hodgkin lymfom"
     },
     {
-      "id": "c50c83561297",
-      "title": "Måtte avlive 38.000 kyllinger på grunn av salmonella - Nationen",
-      "published": "2026-12-18T03:30:00+00:00",
-      "summary": "Måtte avlive 38.000 kyllinger på grunn av salmonella&nbsp;&nbsp;Nationen",
+      "id": "6c134132c3ae",
+      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår - Fagbladet",
+      "published": "2026-12-22T12:51:52+00:00",
+      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
       "sources": [
         {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5"
+          "name": "Fagbladet",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "Hodgkin lymfom"
     },
     {
-      "id": "3a2681e9e735",
-      "title": "Måtte destruere over 5,5 tonn kebabkjøtt etter salmonellafunn - VG",
-      "published": "2026-12-18T00:25:07+00:00",
-      "summary": "Måtte destruere over 5,5 tonn kebabkjøtt etter salmonellafunn&nbsp;&nbsp;VG",
+      "id": "2f7a869a25a5",
+      "title": "Sju nye krefttyper oppføres på yrkessykdomslista - Aftenposten",
+      "published": "2026-12-21T14:43:38+00:00",
+      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Aftenposten",
       "sources": [
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1FVSWJJTHF1cWlMZ29vdVBBWVp0elVybm8zdmV5djc5T1k1WXFxRXh2bE8zVWdDVG1oTlJ1MHBBSm1uYThNdTREbG90Y1R0RW1mV2I4MHFMZENvMXNaaGNXOXNtNFk2U09CSE9BYXBLVVZITi1fY2paUWVYWEtURWp2SXJGMnJrQWxQbndadzh5dTd6NVhqaEVSaURvUzA?oc=5"
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk5HdktKU3FuRmp0NlMtTjdOemJuTXZEeUV6ckZwbjJTOXZYczd2OXYtZlhKdEtnQnB1VG8xRTRHNmlQcnNHNHlYbU9URGw5b29ZUzVpNVlMdWxjUnB2T0dKUGJ6Njhoc1c4MnMtc0lKaGgwa21yTlAzWTN2VEhhb0g1LWpiQmtsX3ZlNDZFdjlobUwyODRZ?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "Hodgkin lymfom"
     },
     {
-      "id": "67a243c8aaa7",
-      "title": "Måtte kaste 5,5 tonn kebabkjøtt etter salmonella-funn - Nationen",
-      "published": "2026-12-17T10:05:11+00:00",
-      "summary": "Måtte kaste 5,5 tonn kebabkjøtt etter salmonella-funn&nbsp;&nbsp;Nationen",
+      "id": "5e2d65e40390",
+      "title": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år. - Vietnam.vn",
+      "published": "2026-12-23T03:48:46+00:00",
+      "summary": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWt0c0M4c1lic29XVUNVNzNMZVZ4Z3lOVGJfdEV0S3N0U1RBUnZFa1o5ekNwUDVZUEQxMld5QUZjcTZGeDd6Wm1VRXlzMkpQNlRvdmc0WXBZeXVidzFTTkZIdENSSU9hNzkyY00xVGkyX01YbDhmZklCRzFUOWg3QVdaME0wZVAwLXJwcE5ENF9LZGRSOTdB?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnJJcnFTNXpzeGNfWnBhb0RXT2ZoVDQ1RnZ5RTNyaXYtQmUwdG90T2U4YzNGemlycHVWN3dYZXVaNEdLVjVjSi1QRExxOHI1ZmtUeERxVXdYcWZGZGROMDZnUGp6cGlyQTROZHlGaEpoVWlKaHRRaXZ3MS1aS0lhaklDS1B5S2dsMkZXZWlB?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "Hodgkins lymfom"
     },
     {
-      "id": "9600ac58143b",
-      "title": "University of Florida tester KI for å gjøre terapeutisk mat tryggere - Unite.AI",
-      "published": "2026-12-16T23:16:37+00:00",
-      "summary": "University of Florida tester KI for å gjøre terapeutisk mat tryggere&nbsp;&nbsp;Unite.AI",
+      "id": "b5b3070a54da",
+      "title": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten - Bergensavisen",
+      "published": "2026-12-21T19:24:06+00:00",
+      "summary": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten&nbsp;&nbsp;Bergensavisen",
       "sources": [
         {
-          "name": "Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ka2VfeWYyeGlsVFA3TWVreklPMGdYVDRWcWw4Z3V2MmMweUswX3U2N0N3SFRVWWNWZ0pPVUFnLXdMajhiSDJrWDFwekZnc01QUm9RMzZtd0FXYzFiRDE4YXBqSkJVWjJ3VzFCeUVJSjNpTFVjd05hblJDZXM0UQ?oc=5"
+          "name": "Bergensavisen",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjV2UjJqV291d3ZuSy03eHllN21RRlBoU1FGbWp5VzlVUngtV3pTWlpfQTRINGZZWV9yNDRxLWFYTlhSS0doQVJ2T01BVXduakRRZFRSa1l0c1NoMFJmMXlPZGFiQmdkc0llcU5mczFjY0VrVDBEYmFCcWNLQnVRVGF2amxrR3p0OXE2eDFyT0dMRHhnYjZVOG1fRnlqRTU5aXc?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "Hodgkins lymfom"
+    },
+    {
+      "id": "3b6badf474c0",
+      "title": "Smertefrie hovne lymfeknuter: Når bør du sjekkes for kreftrisiko? - Vietnam.vn",
+      "published": "2026-12-21T19:07:49+00:00",
+      "summary": "Smertefrie hovne lymfeknuter: Når bør du sjekkes for kreftrisiko?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM3JycS1xejZlWUZ1ejVUdi1STzE4ZVBuUU9OT0FwNXdzaTVEdi1IM0xyLU9ubG5ZMi1PeC02N0JhSDdIYWdBN0hiaHo1VjZKcHF3Qk51Q3hCbGFLWlBRaGJuNl9fYU12aWlENGxqR3NaZkNNeGQzeFNOTXdxQjdRaG1MU2FiVlRk?oc=5"
+        }
+      ],
+      "query": "Hodgkins lymfom"
+    },
+    {
+      "id": "a0975a69b76a",
+      "title": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet. - Vietnam.vn",
+      "published": "2026-12-24T04:49:14+00:00",
+      "summary": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR3NpRDk5Zmh1RC12RGUta3ZHdmNDQzhqWm15Y21vTTRRVjRDcFlDNGNZMEZRZFFLbWlDcEdDclRPU19LREJpUVQybTRtZmdLU1FIakJGNGpwMVZoQkZuRFdSdTM4d1ZSdnZyLXN0MVNDUGlhOTdhX1I4enVzZXZBc3lR?oc=5"
+        }
+      ],
+      "query": "Irritabel tarm-syndrom"
     }
   ]
 }
