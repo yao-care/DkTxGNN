@@ -1,291 +1,187 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-24T00:54:57.240781+00:00",
-  "count": 17,
+  "fetched_at": "2026-12-24T07:54:58.052579+00:00",
+  "count": 9,
   "queries": [
-    "Fedme",
-    "Follikulært lymfom",
-    "Forstyrrelse af tyrosinmetabolismen",
-    "GAPPS",
-    "Galdeblære-adenoskvamøst karcinom",
-    "Gastroparese",
-    "Gauchers sygdom",
-    "Gigt",
-    "Gingival fibromatose",
-    "Glanzmanns trombasteni",
-    "Glaukom",
-    "Godartet tumor i tungen",
-    "Griscellis syndrom",
-    "HBOC",
-    "HER2-positiv brystcancer",
-    "HER2-positiv brystkarcinom",
-    "HER2-positiv brystkræft",
-    "HIV-infektion",
-    "Heparin-cofaktor-2-mangel",
-    "Hepatisk porfyri",
-    "Hepatitis E-virusinfektion",
-    "Hjernestammeinfarkt",
-    "Hjertesygdom",
-    "Hjertetumor",
-    "Hodgkin lymfom",
-    "Hodgkins lymfom",
-    "Homozygot familiær hyperkolesterolæmi",
-    "Hovedpine",
-    "Humant herpesvirus 8-relateret tumor",
-    "Hurlers syndrom",
-    "Hvirvelanomalier med variabel endokrin og T-celledysfunktion",
-    "Hyperamylasæmi",
-    "Hyperfosfatæmi",
-    "Hypermobilitet af coccyx",
-    "Hyperthyroidisme",
-    "Hypertrikose",
-    "Hypervitaminose",
-    "Hypofysecancer",
-    "Hypotrichosis simplex i hovedbunden",
-    "IPMN",
-    "Ikke-seminomatøs læsion",
-    "Infektiøs otitis media",
-    "Interventrikulært septumaneurisme",
-    "Intrakraniel arteriosklerose",
-    "Irritabel tarm-syndrom",
-    "Iskæmisk sygdom",
-    "Isotretinoin-lignende syndrom",
-    "K-vitaminmangelblødning",
-    "Kaliummangelsygdom",
-    "Kallmanns syndrom",
-    "Kaposis sarkom",
-    "Kolesterolester-transferprotein-mangel",
-    "Kolobomatøs mikroftalmi-rhizomel dysplasi-syndrom",
-    "Kongenit ichthyosiform erytrodermi",
-    "Konjunktivitis",
-    "Koronararteriesygdom",
-    "Korsakoffs syndrom",
-    "Krabbes sygdom",
-    "Kraniofacial konodysplasi",
-    "Kronisk hepatitis B-virusinfektion"
+    "hepatitis B",
+    "hepatitis B-virusinfektion",
+    "hepatitis C",
+    "hepatitis E",
+    "hepatopulmonalt syndrom",
+    "herpes zoster ophthalmicus",
+    "hjerneaneurisme",
+    "hjerneinfarkt",
+    "hjernestammeblødning",
+    "hjerteinsufficiens",
+    "hjertekarsygdom",
+    "hjerteklapbetændelse",
+    "hjerteklapsygdom",
+    "hjertekrampe",
+    "hjertemuskelsygdom",
+    "hjertesvigt",
+    "hoved og halskræft",
+    "hoved-halskræft",
+    "hovedpinesygdom",
+    "hudlymfom",
+    "hul i hjerteskillevæggen",
+    "hul i hjertet",
+    "hundebændelorm",
+    "hvide fingre",
+    "hydatidecyste",
+    "hyperthyreose",
+    "hypertrofisk kardiomyopati",
+    "hypofysekræft",
+    "hypokaliæmi",
+    "hypokaliæmisk periodisk paralyse",
+    "hårcelleleukæmi",
+    "hårtab",
+    "hårtrækningssyge",
+    "hæmofili",
+    "hæmofili C",
+    "hæmoglobinopati",
+    "ikke-invasiv blærekræft",
+    "ileus",
+    "immunmedieret nekrotiserende myopati",
+    "indadskelen",
+    "infektiøs anæmi hos heste",
+    "inklusionslegeme myositis",
+    "inklusionslegememyositis",
+    "intracerebral blødning",
+    "invasiv candidiasis",
+    "invasiv svampeinfektion",
+    "invert papillom",
+    "irritabel tarm",
+    "irritabel tyktarm",
+    "iskias",
+    "iskiasnerveskade",
+    "iskæmisk apopleksi",
+    "iskæmisk hjertesygdom",
+    "joint inflammation",
+    "juvenil idiopatisk artritis",
+    "kaliummangel",
+    "kandidiasis",
+    "kardiomyopati",
+    "katekolaminerg polymorf ventrikulær takykardi",
+    "katte-aids"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "8ebb691dc53c",
-      "title": "Ba Be fokuserer på ernæringsomsorg i lokalsamfunnet. - Vietnam.vn",
-      "published": "2026-12-23T09:38:34+00:00",
-      "summary": "Ba Be fokuserer på ernæringsomsorg i lokalsamfunnet.&nbsp;&nbsp;Vietnam.vn",
+      "id": "09ad1b3bbd19",
+      "title": "Første vellykkede cerebrale trombektomi ved Vinh Long General Hospital. - Vietnam.vn",
+      "published": "2026-12-23T11:03:25+00:00",
+      "summary": "Første vellykkede cerebrale trombektomi ved Vinh Long General Hospital.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Ndy1DTGxXanFwZ3ZkUHJtelZHVzRXMHJPM1B2ODVZZ1RBb21MT240b0lLMlBsV1RfZXpfS1ZXdjZBeldUSy01Sy1kUGV3R3FkMW00V2pRSG16a3gyczl6d3lXTUhBQ2tqT2Npc25QR1M1bFRxb2loSjZJbw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUxwVmIwWk8waVZ2Ui00UTN0NUEtLUd2UUhQSzAwODhNbGx5cUxZSTAydVZEUXFzVGJpdUtBY1ltXzBMM3hld3VEcTJVaEtValhHcEFMbDhkbmpET0VrRk93dUt5ZjVJamJTVkZiTE9sZC04Q0xHVmxCU0U4XzRQU1VmX0RTSXhSeXJSSWJ2R08tRjNuVkJIQkEyNjcwOEhhUVE?oc=5"
         }
       ],
-      "query": "Fedme"
+      "query": "hjerneinfarkt"
     },
     {
-      "id": "10f8d76aeec9",
-      "title": "Vi må snakke mer om overvekt og fedme, ikke mindre - Aftenposten",
-      "published": "2026-12-21T17:00:00+00:00",
-      "summary": "Vi må snakke mer om overvekt og fedme, ikke mindre&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ1hFcHBEQnNlenMwcjYxUWprZFBNT09nRVRNUFdmVGVtbWZ6cENTQWRlcWpRTzZvem5ZZ00ybmRrQUlYVmplNmJsRjY3dnNhaHJ1WnBfZGVxWC1Nc1h0aTI0MnVGdGhEOTY1SmtoamNvLV9JOTBPdHNZYjVfNmxkd0gxMXRkTWVCcHFEbkFDMVZnd1M1ODhLQmhYTEdBMXdIOEdVOQ?oc=5"
-        }
-      ],
-      "query": "Fedme"
-    },
-    {
-      "id": "04bf6a4b07ee",
-      "title": "(+) Spisevanen som kan gjøre hjernen skarpere - VG",
-      "published": "2026-12-21T16:24:05+00:00",
-      "summary": "(+) Spisevanen som kan gjøre hjernen skarpere&nbsp;&nbsp;VG",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZi1oN2VBRkQtUTFQQkZXZ2pqcF9RMURsQmVzYS04aS1Ia3RMTmhORGVFdU9Lbno5YU5xTXBobmdDYm00ZS1IUm9FNlN3em1fc0lVWHNaM2JsRjB2b0R4anRVYmYtT2JNOTlOWU5RNGhXREdpbkdWb1hCa2JZWVluR2J5WFgwQQ?oc=5"
-        }
-      ],
-      "query": "Fedme"
-    },
-    {
-      "id": "eeecde2b0aa9",
-      "title": "FDA godkjenner Novo Nordisks neste generasjons fedmemedisin. - Vietnam.vn",
-      "published": "2026-12-21T13:28:14+00:00",
-      "summary": "FDA godkjenner Novo Nordisks neste generasjons fedmemedisin.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d25cff9dbb9b",
+      "title": "Vinh Long General Hospital har behandlet sitt første akutte iskemiske hjerneslag forårsaket av en større blokkering av blodårer. - Vietnam.vn",
+      "published": "2026-12-23T10:01:23+00:00",
+      "summary": "Vinh Long General Hospital har behandlet sitt første akutte iskemiske hjerneslag forårsaket av en større blokkering av blodårer.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0p4T2ZDZnJRaWNpOTNKWU1uMHJLLWlnb1kweVEwdG96blF0X2Y1bVlDYXFkZkFoTnBUQlpFdlIxNS15N1MyZFdPNTdOLTlkN29aYTZoNDJMZ3Z6SHpfdEFHSzk0XzBpUlpmZEVuNGhjWG92SVQ0aHJOa3RyTS1SckZBcDBOdUpMSzdlc3dKbm5KTGdP?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY1ZFU0swb1RfTmpzODRtbTV0aUphVEVqNVc1ZE91RHhCekpSUlBWMDd6VktMS3dJN19ueWpWTGlJZGMyT0xOeDA0eHBubW9sUUZMNU1zRWNNNlE1U1Jxc0JYczN3ZVlzTUR1SjJzRGp5WE9yc3hWZzBkdG5SbEIyNFF4YXU0WWQ4Q0wtZ1RuaEtfaUVEcjdHem1LR3BnWnlzS2RTLXptMWFiQlVpbWpQaFByaWRVeG5jcHNMb2R2Y1E?oc=5"
         }
       ],
-      "query": "Fedme"
+      "query": "hjerneinfarkt"
     },
     {
-      "id": "0bca46476936",
-      "title": "Ny fedmesprøyte godkjent – over halvparten gikk ned minst 20 prosent - HealthTalk",
-      "published": "2026-12-21T10:12:53+00:00",
-      "summary": "Ny fedmesprøyte godkjent – over halvparten gikk ned minst 20 prosent&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOWJ5NkpZYm13NDJGREhrUnBGWjdSdC1DSXQyT2YyMEJvTVpoNk5JRnRmdmJCem5IQU91WWxtYVk2cks4bHpjRlRGMVo5QmxjdWtGbmUzRURZdUVaXzA1VkhfZHFPdlBXczhiUEtGTVo4Z3EzUDZWRUgwVEdYZm5lWEV2ZkV3OXAyUUhiekNuVUp2NFdSV1ZwZVEzTXZfRDFUc1Eybm4zaGpiRkhsTzFzTFlkbThpUXEtTXlzbEl0UEhBMDA?oc=5"
-        }
-      ],
-      "query": "Fedme"
-    },
-    {
-      "id": "7bf6da81e85b",
-      "title": "Boehringers viktigste legemiddel går mot patentutløp – forbereder nye lanseringer i Norge - MEDWATCH.no",
-      "published": "2026-12-21T07:37:15+00:00",
-      "summary": "Boehringers viktigste legemiddel går mot patentutløp – forbereder nye lanseringer i Norge&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SdEwySjBKeUFlYlNHSXNxcGhvN21FMnNfZXdZSkZ5Ukt4SFRlVXo4VGRzdjdwcl9fbndMNTNOeFYtT1VzWVQ1UHo1N1g0bzJLcVpqMGZESE55UkpCYm9ORlJYNUdQY1V0YTkyRnNTS3J2MVU?oc=5"
-        }
-      ],
-      "query": "Fedme"
-    },
-    {
-      "id": "79465ac12cdd",
-      "title": "Novo får fedmelegemiddel godkjent i USA - MEDWATCH.no",
-      "published": "2026-12-18T05:38:08+00:00",
-      "summary": "Novo får fedmelegemiddel godkjent i USA&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jdWZEbkdlZE9hUTljdjEtUDNxU1hVYTlVcjlpVnlYTEU1TGN3WjZLWXVObGJPY3RXbzA4NEp5R2p3RmkySTlMM1BjcWRJVm9hZHhOMzRtZTBXcVBIejRta29FWW5lLTRIZUpVOWRfeFZQdXc?oc=5"
-        }
-      ],
-      "query": "Fedme"
-    },
-    {
-      "id": "4bd3751cb8d1",
-      "title": "Novo får grønt lys i USA for nytt slankemiddel - Nettavisen",
-      "published": "2026-12-18T01:59:52+00:00",
-      "summary": "Novo får grønt lys i USA for nytt slankemiddel&nbsp;&nbsp;Nettavisen",
+      "id": "339f7bf4cd63",
+      "title": "Helt tomme for viktig medisin: – Måttet sende kunder videre - Nettavisen",
+      "published": "2026-12-22T17:03:26+00:00",
+      "summary": "Helt tomme for viktig medisin: – Måttet sende kunder videre&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
           "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDlDN1RFUzZPWUFDcVBKOGoyRl94dGlucmlyMUVtdVZhc0REZTR3WTYtblE4STR5bDZLNWhHSkpZSk5qdjFkOWdMMmRDZlI5RmxGd1dJU3AwbnR3QVJuUUFvZG5CeTlCTUhBR2NzMmViSkJqMTlDN0UxSHk2MG1vVWtOMXdxWmRnNG5QOV9Uem9TNDZ2Y3VHdEpwOA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSGxDTVQ4VzE3R1lyS0RHTkQ4S0JGbkFaQnBYeTljSVl6dmtqMDBzTHBaRWJGVFdkU19RZkxuZmFWYU9qakpxVHVNa1VwQVJiRzFJa0N0ODh6UEJ5WkxPUVQ0QVhENlZHd09BMzUxeFFBRFp3TXZKQWl2YlE4aFlrQTc3cEVUQk1ONmctUTYwcWcxMFhfMVZIdm5MRTlmLVNxTjY5MmozaDA?oc=5"
         }
       ],
-      "query": "Fedme"
+      "query": "hjertekrampe"
     },
     {
-      "id": "f09c5d7556b2",
-      "title": "(+) EU godkjenner ny slankepille fra Lilly - Dagens Medisin",
-      "published": "2026-12-17T09:17:05+00:00",
-      "summary": "(+) EU godkjenner ny slankepille fra Lilly&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU1dmUnV6NjZ2cC00eFBpNEpvQV9kVkhGY3dhRTBxb05SOVhYdFk2OFVBVGpUTlVsdnpxUXRJdi11UWVSXzl0WUFhN0tiQWZmcDQ3NHVmM0ZWQ3lraHlraTEzNjl1ZTZjX2c0NjA3M1N4TmV4dDBmdmxsMFRiQlBpTnFHcEQ2T2dud3JBblpNYjNQZk4wVldZdmtqcHZUaUdrNzc3VVBuOA?oc=5"
-        }
-      ],
-      "query": "Fedme"
-    },
-    {
-      "id": "32051cbdcf6f",
-      "title": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres. - Vietnam.vn",
-      "published": "2026-12-22T14:03:17+00:00",
-      "summary": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a0975a69b76a",
+      "title": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet. - Vietnam.vn",
+      "published": "2026-12-24T04:49:14+00:00",
+      "summary": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWlzNnR1REprVlc3UkRzQVdpM3NxTElPaUlObFVxQnBwSFJXQVc2MFE4bjlrTUE0bGp4S3ZybkIzMUxWdmFULVFHdmJJbnhieFZOTjVHcC1wUTUtMXdYUzdqeDdreEluekh6eEZaM3pXTVlkNmliNXg3WEtyeVJja08zZXFGOTFhc0U0eU5jS09INUh0RVdYRVFzNzVzRDFYckE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR3NpRDk5Zmh1RC12RGUta3ZHdmNDQzhqWm15Y21vTTRRVjRDcFlDNGNZMEZRZFFLbWlDcEdDclRPU19LREJpUVQybTRtZmdLU1FIakJGNGpwMVZoQkZuRFdSdTM4d1ZSdnZyLXN0MVNDUGlhOTdhX1I4enVzZXZBc3lR?oc=5"
         }
       ],
-      "query": "Glaukom"
+      "query": "irritabel tarm"
     },
     {
-      "id": "6c134132c3ae",
-      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår - Fagbladet",
-      "published": "2026-12-22T12:51:52+00:00",
-      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
+      "id": "0a3333c19c2b",
+      "title": "United er sist i Premier League – igjen - Nettavisen",
+      "published": "2026-12-20T14:54:04+00:00",
+      "summary": "United er sist i Premier League – igjen&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Fagbladet",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NQ2JWNnlrWDJIOGhzSjJRTkc4MElyMzJJNlUyYXpRWlhicGpJU2lzaDJ3OEdBTUJYNTRDTWRmWjQzVUVOdVZoNV9WenV0V0U?oc=5"
         }
       ],
-      "query": "Hodgkin lymfom"
+      "query": "irritabel tarm"
     },
     {
-      "id": "2f7a869a25a5",
-      "title": "Sju nye krefttyper oppføres på yrkessykdomslista - Aftenposten",
-      "published": "2026-12-21T14:43:38+00:00",
-      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Aftenposten",
+      "id": "60c6b04b984d",
+      "title": "Russland trapper opp angrepene i Øst-Ukraina - Nettavisen",
+      "published": "2026-12-19T10:32:07+00:00",
+      "summary": "Russland trapper opp angrepene i Øst-Ukraina&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk5HdktKU3FuRmp0NlMtTjdOemJuTXZEeUV6ckZwbjJTOXZYczd2OXYtZlhKdEtnQnB1VG8xRTRHNmlQcnNHNHlYbU9URGw5b29ZUzVpNVlMdWxjUnB2T0dKUGJ6Njhoc1c4MnMtc0lKaGgwa21yTlAzWTN2VEhhb0g1LWpiQmtsX3ZlNDZFdjlobUwyODRZ?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2ZCeV95aUVQZEsxY2pfOHlxTTRibTZVVHoxQTZkVWFwVjJyZExaOUJ4ZE5FWU1pelhhYmF6WmVsdk9nZVdScXdKVDMwZG81Z0k0TERpejR0QkE4MTBlNUJDQ2FCT0JTMnJvWmtsTmFZZmR0OU1JLThyZnV1aDJqZkRYN29IVUVXb0ZPQmlSbVhkNjBE?oc=5"
         }
       ],
-      "query": "Hodgkin lymfom"
+      "query": "irritabel tarm"
     },
     {
-      "id": "5e2d65e40390",
-      "title": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år. - Vietnam.vn",
-      "published": "2026-12-23T03:48:46+00:00",
-      "summary": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a09932f31282",
+      "title": "Koster 5000 kroner timen: – Villsnøen kallar me for pynt - Nettavisen",
+      "published": "2026-12-19T09:52:24+00:00",
+      "summary": "Koster 5000 kroner timen: – Villsnøen kallar me for pynt&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnJJcnFTNXpzeGNfWnBhb0RXT2ZoVDQ1RnZ5RTNyaXYtQmUwdG90T2U4YzNGemlycHVWN3dYZXVaNEdLVjVjSi1QRExxOHI1ZmtUeERxVXdYcWZGZGROMDZnUGp6cGlyQTROZHlGaEpoVWlKaHRRaXZ3MS1aS0lhaklDS1B5S2dsMkZXZWlB?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcm4tZDFfc2ljMXZsektmX09tcmQ2dFVEUjU0dW02QXlxUHJLZnpOeWZjZHkyTGgyZmNNbm8xUnNBNjlmZW9XT0xKdmlYbk5BODJtaUxwa3VjYmhiX0RoSkd6eFVISGQxdVpLZy1iNVQzd21SNlhmekJrODgzRHpHb2tNRzRydDg3WHFtYXJwUHRCdnh5NExrQUR2UUpXa0hJZUs1Vw?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "irritabel tarm"
     },
     {
-      "id": "b5b3070a54da",
-      "title": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten - Bergensavisen",
-      "published": "2026-12-21T19:24:06+00:00",
-      "summary": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten&nbsp;&nbsp;Bergensavisen",
+      "id": "0d05556c2b16",
+      "title": "Kryptisk Mehl-melding: – Dyktig dame - Nettavisen",
+      "published": "2026-12-18T12:57:51+00:00",
+      "summary": "Kryptisk Mehl-melding: – Dyktig dame&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Bergensavisen",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjV2UjJqV291d3ZuSy03eHllN21RRlBoU1FGbWp5VzlVUngtV3pTWlpfQTRINGZZWV9yNDRxLWFYTlhSS0doQVJ2T01BVXduakRRZFRSa1l0c1NoMFJmMXlPZGFiQmdkc0llcU5mczFjY0VrVDBEYmFCcWNLQnVRVGF2amxrR3p0OXE2eDFyT0dMRHhnYjZVOG1fRnlqRTU5aXc?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1lndExmekc3SThHRHRTRUlVMlBpSmdpZzJ3OFp4QWpEanhUV2hKTXhDd04tTjJ0bkxSVjZjRG5WcXFoLVNXMDNhQ0o4TEFrdkhDb2Iwck91aUJyNzlyZ2dfVU44dWQzT1ZmX2IxTzc2RWJzbmlDT0lkVFg3eUNJTzFrYktOX25sT1E?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "irritabel tarm"
     },
     {
-      "id": "3b6badf474c0",
-      "title": "Smertefrie hovne lymfeknuter: Når bør du sjekkes for kreftrisiko? - Vietnam.vn",
-      "published": "2026-12-21T19:07:49+00:00",
-      "summary": "Smertefrie hovne lymfeknuter: Når bør du sjekkes for kreftrisiko?&nbsp;&nbsp;Vietnam.vn",
+      "id": "c07a28b4148b",
+      "title": "Tarmkreft øker blant unge: Dette sier forskerne - Nettavisen",
+      "published": "2026-12-17T15:32:44+00:00",
+      "summary": "Tarmkreft øker blant unge: Dette sier forskerne&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM3JycS1xejZlWUZ1ejVUdi1STzE4ZVBuUU9OT0FwNXdzaTVEdi1IM0xyLU9ubG5ZMi1PeC02N0JhSDdIYWdBN0hiaHo1VjZKcHF3Qk51Q3hCbGFLWlBRaGJuNl9fYU12aWlENGxqR3NaZkNNeGQzeFNOTXdxQjdRaG1MU2FiVlRk?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUNWa1RqcHNOYjRGdVozWkliVmJrMXY1ZldsM1lfc0x3eG9nOHRyUGpYNlN3ZkdVQUdURnA5S1Joa0lPYmt5bmoyZ3NZMG5UMjNNZUxRdXJFZkNXdVNXREVvTWdRdXZBVlUzcC0xd3FaYW0yUVhubDN1N3lUMXloa1JNWXVfRmNDRXkyLWs0TWtDaERUXzN5SWUxaEEtUjFDVExyMkQ5ZGNBa21BN2Vr?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
-    },
-    {
-      "id": "ae16e2e5d4a0",
-      "title": "Må betale flere millioner i erstatning - 730.no",
-      "published": "2026-12-17T10:29:20+00:00",
-      "summary": "Må betale flere millioner i erstatning&nbsp;&nbsp;730.no",
-      "sources": [
-        {
-          "name": "730.no",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54MnZ1eUZmLW5CTkw4eHh1S0hwOUVyajR0R2JFUmJhVngwLXZwbDBJY2xkejV1dE1mdTVwb3RWLUx5OXhxLXhJS2JNdEp5N05MV1VCMkJSNDdZY2NLX2ZTVm1NQQ?oc=5"
-        }
-      ],
-      "query": "Hodgkins lymfom"
-    },
-    {
-      "id": "6ed9123c2916",
-      "title": "Khloé Kardashians selskap må betale 9 millioner dollar - VG",
-      "published": "2026-12-17T06:55:12+00:00",
-      "summary": "Khloé Kardashians selskap må betale 9 millioner dollar&nbsp;&nbsp;VG",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUxLWkpTNFFTQlZZaTdMS0pURkEtSVpncGFZSnlyVGVYWXoyZTcyeEdiQXh2VmNnemY5UkJabVpqVjI1SGxwZ2M0N1gwc01QQklfeDdLX0xqSFVubGh3c0NsM2pjT1FLb0hWdTIwaXNnZVAtYkpZelRHdnFkMnhOcTAtbVZQY3Y5bzV2aWxHd1ZhcENHeVE?oc=5"
-        }
-      ],
-      "query": "Hodgkins lymfom"
+      "query": "irritabel tarm"
     }
   ]
 }
