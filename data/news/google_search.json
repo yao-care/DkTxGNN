@@ -1,161 +1,278 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T01:54:06.679062+00:00",
-  "count": 7,
+  "fetched_at": "2026-12-25T09:33:38.388402+00:00",
+  "count": 16,
   "queries": [
-    "næsekatar",
-    "obsessiv-kompulsiv lidelse",
-    "obstruktiv gulsot",
-    "okulær rosacea",
-    "opticusneuritis",
-    "orbitacellulitis",
-    "ortostatisk tremor",
-    "osteitis deformans",
-    "osteoartrose",
-    "osteoradionekrose",
-    "overfladisk blærekræft",
-    "panic disorder",
-    "pankreatitis",
-    "papillitis",
-    "papillær konjunktivitis",
-    "parameningeal embryonal rhabdomyosarkom",
-    "paranoid personlighedsforstyrrelse",
-    "paratyfus",
-    "paroksysmal natlig hæmoglobinuri",
-    "perforeret mavesår",
-    "perikoronitis",
-    "periodisk paralyse",
-    "pityriasis lichenoides et varioliformis acuta",
-    "pladecellekræft",
-    "pladsangst",
-    "planocellulært karcinom",
-    "plaque psoriasis",
-    "pletskaldethed",
-    "pletvis skaldethed",
-    "pleura mesotheliom",
-    "pleuraempyem",
-    "pleuralt mesoteliom",
-    "pneumocystis lungebetændelse",
-    "pneumokoklungebetændelse",
-    "podagra",
-    "polyartikulær børnegigt",
-    "polyklonalt hyperviskositetssyndrom",
-    "polyp i livmoderen",
-    "postcovid",
-    "postmenopausal osteoporose",
-    "posttraumatisk belastningsreaktion",
-    "posttraumatisk stresslidelse",
-    "priapisme",
-    "primær arvelig glaukom",
-    "primær frigivelsesforstyrrelse i blodplader",
-    "primær hyperoxaluri",
-    "primær ovarieinsufficiens",
-    "primær skleroserende kolangitis",
-    "primært kutant B-celle-lymfom",
-    "progesteronreceptor-negativ brystkræft",
-    "progesteronreceptor-positiv brystkræft",
-    "proktitis",
-    "prostataforstørrelse",
-    "protesestomatitis",
-    "protrombinmangel",
-    "præeklampsi",
-    "pseudoachondroplasi",
-    "pseudoallergi",
-    "pseudocroup",
-    "psoriasisgigt"
+    "Sygdom i orbitalregionen",
+    "Symptomatisk hæmofili hos kvindelige bærere",
+    "TRAPS",
+    "Tay-Sachs",
+    "Tourette",
+    "Tourettes syndrom",
+    "Trigeminusnervetumor",
+    "Trikotillomani",
+    "Trombocytlagerpuljesygdom",
+    "Turners syndrom",
+    "Udøvelsesudløst malign hypertermi",
+    "Ureaplasma-urethritis",
+    "Ureter-tuberkulose",
+    "Urinblærekarcinom",
+    "Urinvejsinfektion",
+    "Uroligt bensyndrom",
+    "Urotelcarcinom i urethra prostatica",
+    "Variabelt proteasefølsom prionopati",
+    "Vulvær inverteret follikulær keratose",
+    "WHIM-syndrom",
+    "Wernicke-Korsakoffs syndrom",
+    "Wernickes encefalopati",
+    "Wildervancks syndrom",
+    "X-bundet ichthyosis uden steroidsulfatase-mangel",
+    "X-bundet iktyose",
+    "abdominal graviditet",
+    "abstinensdelirium",
+    "acne keloidalis",
+    "acne vulgaris",
+    "adenosarkom",
+    "adenosindeaminase-mangel",
+    "afhængig personlighedsforstyrrelse",
+    "afhængighed",
+    "after",
+    "aggressiv systemisk mastocytose",
+    "aklorhydri",
+    "akne",
+    "aksial spondylometafyseal dysplasi",
+    "akut cor pulmonale",
+    "akut monocytleukæmi",
+    "akut myeloid leukæmi",
+    "akut uratnefropati",
+    "alderdomsvorter",
+    "aldersbetinget grå stær",
+    "allergisk astma",
+    "allergisk chok",
+    "allergisk nældefeber",
+    "allergisk urticaria",
+    "allergisk øjenbetændelse",
+    "almindelig forkølelse",
+    "amyotrofisk lateral sklerose",
+    "amøbedysenteri",
+    "amøbedysenteri infektion",
+    "anafylaktisk chok",
+    "analatresi",
+    "analpolyp",
+    "aneurisme i hjernen",
+    "angiodysplasi",
+    "angiolipom",
+    "angioødem"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "d47b47b35cf6",
-      "title": "Sannheten om påstanden om at IVF-babyer er mer utsatt for autisme: Ikke bare se på hvordan babyen ble unnfanget. - Vietnam.vn",
-      "published": "2026-12-22T06:33:50+00:00",
-      "summary": "Sannheten om påstanden om at IVF-babyer er mer utsatt for autisme: Ikke bare se på hvordan babyen ble unnfanget.&nbsp;&nbsp;Vietnam.vn",
+      "id": "163d6c570bf0",
+      "title": "Flexotrap får nordisk ordre på mobile kulefangere - Nordic Defence Sector",
+      "published": "2026-12-23T18:51:13+00:00",
+      "summary": "Flexotrap får nordisk ordre på mobile kulefangere&nbsp;&nbsp;Nordic Defence Sector",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmEtRkxnWUZ6WmljQTlZaGtreHhRNXg5R19vNzk4SnNMcHBmVzA5eElRbU1KLUhDUHVjb0U1RG84QXBLQkkxeHdJWFh4VU8zREwxRVV2eTZQTGQ4VlB4dUVBU1pqa3hHdFhmR1l2d0tKNkg5VUUxVzhERXg5VDhaYmJVa0l0a0swRzBCVjhwb1dacjg0NGNrUW81ekdyYURoaHBXb3FZRWs?oc=5"
+          "name": "Nordic Defence Sector",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTjVENV9PamxIQUlER0xNT1N6REhVNVoxNnB3UElkUktFeDlWN2I4U1BaUGpyR2Rab1piQUZ3RDVWOWpCdXYwQV8wWHY5NU5wQlAxejVNMDVfWEs0U3pCZVdkOHUzYjZiTjM3QmZ4SEprSkVkbjFYLU5MWmQ1eG9OeTBhZFNFb2diS0g5Mmk1ZkJJQmo1UGplcUYxWVo4aVU?oc=5"
         }
       ],
-      "query": "obsessiv-kompulsiv lidelse"
+      "query": "TRAPS"
     },
     {
-      "id": "4ec140312eba",
-      "title": "(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem - Psykologisk.no",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnloY1lKaEYzb3VESDZieTY2Y0xUUXNKR1JCWjdQMGxRZWUzLVF0dVN0RDlzMFhIMDRkTDYzb241SHFRcF92emVaZVFib05RT3VWZTNIelBKVDZxSkpVSjJQVEVnUmhDcW9DNlo5eXJ3UTNpOTRWUE5wbjVBUmNibWd4U2lHOHhId3NyX2NySGVWS2NWMG5wUmhiMm9KQ1NmNEhrTw?oc=5"
-        }
-      ],
-      "query": "posttraumatisk stresslidelse"
-    },
-    {
-      "id": "d904b543cfd5",
-      "title": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning - Trønder-Avisa",
-      "published": "2026-12-22T16:36:14+00:00",
-      "summary": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning&nbsp;&nbsp;Trønder-Avisa",
-      "sources": [
-        {
-          "name": "Trønder-Avisa",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkZUVXhSWjgzeW9qQkdIZUk2UVJCbVc3WGk0Y2c2aENBUExibng0VnFyOWk4RThOaVNDS2ZfeXNvNFFjVVdrZnhkc3I4YjQwTmJROVR2ckJRa2stWWp1TEVQeVFHa2YwaWRUZzRoc2VDTG80eVFGa2twOFZPa1lFSVVZTHh2ME5FbmZSS0k5NXVfZ0VMS2l1dGUwNVhBQTFy?oc=5"
-        }
-      ],
-      "query": "posttraumatisk stresslidelse"
-    },
-    {
-      "id": "3b560186c52a",
-      "title": "Lene-Marie (34) fikk fem hjernerystelser på jobb. På det sykeste kjente hun ikke igjen sine egne venner - Namdalsavisa",
-      "published": "2026-12-21T03:00:00+00:00",
-      "summary": "Lene-Marie (34) fikk fem hjernerystelser på jobb. På det sykeste kjente hun ikke igjen sine egne venner&nbsp;&nbsp;Namdalsavisa",
+      "id": "070fc6359fd0",
+      "title": "Kultur, Film | Fra feelgood til isende grøss – dette kan du kose deg med i jula - Namdalsavisa",
+      "published": "2026-12-23T15:05:17+00:00",
+      "summary": "Kultur, Film | Fra feelgood til isende grøss – dette kan du kose deg med i jula&nbsp;&nbsp;Namdalsavisa",
       "sources": [
         {
           "name": "Namdalsavisa",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0hvSWVTQ0VXNnZqSU1SMjlyZHdDUEpQTkdhMkdEbG1CUHIxSENhU2tIemRqZ0V0WFllekFyRGx1Tk9LZ1FfM2NzalpudWFoSVVodUpNaHdpMXVCM1RIYkRldkJQeDl1OVFkMUpaWWNGYTF3eUI2WFdpSlkyb1hUSzVvanpKVm5NZzB0UWR6enA4WGg3SzQ0MnJmdEhUc0dRQ3pROTVPSXlBRDUxc2t4Skl4MWtPUE1ZTFNUWXJwOTBKNFBLRFoydUFRajlWSGViajBlNlVpQ1RZWDg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2daM3BsQ0FYaWNXQW1LQ0RlZmpWVHM5cFNmQjBZZzFTRmtpX0EyVExnTHZoXzdidURkOFdQTW5qV3plblJ2VTF4czdHS2FnXzdUczBMSU9HM1lidjQwV1E5cFRvaWdqS2pQZm54ZlNjYTFxV3JFUTdlSzNQZ3RJYmoxRmM1NXhnN2g1Nm5HbkRnMm5raUtUMy04dWM3V3pJa01QaWVrRmE?oc=5"
         }
       ],
-      "query": "posttraumatisk stresslidelse"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "0f001678fce6",
-      "title": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent - inyheter.no",
-      "published": "2026-12-20T19:36:41+00:00",
-      "summary": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent&nbsp;&nbsp;inyheter.no",
+      "id": "49774a30058e",
+      "title": "Ikke lov å le på julaften: Julegudstjeneste - VGTV",
+      "published": "2026-12-22T23:05:00+00:00",
+      "summary": "Ikke lov å le på julaften: Julegudstjeneste&nbsp;&nbsp;VGTV",
       "sources": [
         {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5"
+          "name": "VGTV",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTnBsU0UxNTh2aC1IMGJ1SF8ycUdpWmdPbkN5MFJ4S05GRkhfRzJSdHkybnZub29KVVIwNGRYbVFXM3NzZ0FENEhiU0JwSnFkLXF3eDhVWEhZTlZORkVlNkRVQi1XR3g0ZFpLWWhZX2hDblh3SHd4WmJ4Q2JFQQ?oc=5"
         }
       ],
-      "query": "posttraumatisk stresslidelse"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "85163f49558f",
-      "title": "Trine tapte kampen om erstatning. Nå vil Høyre endre loven - Stavanger Aftenblad",
-      "published": "2026-12-20T16:58:47+00:00",
-      "summary": "Trine tapte kampen om erstatning. Nå vil Høyre endre loven&nbsp;&nbsp;Stavanger Aftenblad",
+      "id": "4df161cb85b3",
+      "title": "Snorre spiser ultraprosessert - VGTV",
+      "published": "2026-12-18T12:16:42+00:00",
+      "summary": "Snorre spiser ultraprosessert&nbsp;&nbsp;VGTV",
       "sources": [
         {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWFrZjhlQkxmVzh1UjFYcnlZdy1ZMFZxTU9ETlpIbDZheW1hSkpKZl82b1MxTGZMa2VYOVNIbFc5LUtoMThQU19QanU5X3Q3ZnhJU3dmVDZoUFJkZG9FT3h6cy1kVkRGU1dPX1RTNFJzYm9QdEtKR2s1endRTDRYM092UDJ1NmhMeU5LRHR0R1lINTdBckh4Sk1WamdTcUNVYURnbw?oc=5"
+          "name": "VGTV",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zb1ExWFpWT0FrNkJyamZKd2pSQ2JRQm5MZEI3Q3pXeGdBSjRzVkUxeVQ3YU9CY0tGWExFX1lnMHJmRktKcnlPSG5kTzBBc2RHQnY2ZmVGdmdaSFF0NGt1VkhrRHl4Zw?oc=5"
         }
       ],
-      "query": "posttraumatisk stresslidelse"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "0e5fd5e77a96",
-      "title": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn. - Vietnam.vn",
-      "published": "2026-12-23T11:29:39+00:00",
-      "summary": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn.&nbsp;&nbsp;Vietnam.vn",
+      "id": "34d57477d444",
+      "title": "Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK - NTNU",
+      "published": "2026-12-23T16:11:40+00:00",
+      "summary": "Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK&nbsp;&nbsp;NTNU",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0Y2TnhDclFjbmJ2X0FwNXpFRVZsU3FqcE5rRUFMSkhGbGlHbUhaX2VTWjdOanl4bG82VjdaSW5MMzNfelIyNXE3RDNOTW1zLTBFTTNTVE9uWjZFbFVROXRSWmxFRGRQVFUtVDZ0T29iOTNNdDc4RE9maWZyWFpSZVlHY1Z2cnJSVTJyOHFvbHYzMHY2Q25j?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "c6d4c5598857",
+      "title": "Walmart Vitamins for Men: Walmart Reviews 2026 - View CKzkVwfmd - NTNU",
+      "published": "2026-12-23T13:58:33+00:00",
+      "summary": "Walmart Vitamins for Men: Walmart Reviews 2026 - View CKzkVwfmd&nbsp;&nbsp;NTNU",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbm9sNmVHMGxUd3ZjTkdzQW53VzBsaWtqc3J3NldIeDVXakw3SW9DdHlFWWJIaXNCMXZ6dGNNZm9GajBpNHFuUU9ZNUo3WGZqalhDQjhtRElnN0ZzQ0hPQTlLcno1ZDhhMU1HSmdEWmFXdVhxTWhZQU1GUW41bFFTSEhIRWF6dU9xVWsyU3h4eG43QWJKUjBr?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "fa0fdd172338",
+      "title": "Merz avviser AfD-utredning – får kritikk - Nettavisen",
+      "published": "2026-12-22T15:39:01+00:00",
+      "summary": "Merz avviser AfD-utredning – får kritikk&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMEp5R0N4VmpWODZsYUVaZ3Q1ZDJWVTlBVzJfR0xEMGY4UXlWQUxoY1ZlZXNvRHRUYVdFNEpnb21qUHliS0txNkN2N3BxTVkzOHVUdXZMRXJGNk15cnl1SGNnZjVJejFKUEtCbldCUUVRbW9zQmpMX2tfWDM3dFVncV9vQU1JRUdjUURBa0U3ZjdTeDVJbGpySURRVXlLeFRwSDhMNVIyQWpYUUt0Q2dFMl9MUXQ?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "c400a82b657e",
+      "title": "After Death - Heavymetal.no",
+      "published": "2026-12-22T11:00:00+00:00",
+      "summary": "After Death&nbsp;&nbsp;Heavymetal.no",
+      "sources": [
+        {
+          "name": "Heavymetal.no",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfd1F6dW9DMzJydDZyLWRXSjR6M2xVVGlRdVZzc1NCQXp3SmxYWTNlWkdVcXRRSHB6UjBvX0tZRWFWNE54ejg2RzVVQjdhRkpPdkRxZDVRVnQ?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "d6219406144e",
+      "title": "Disneyland Paris: Frost-attraksjonen stenger i 12 dager i september 2027 - Sortir à Paris",
+      "published": "2026-12-21T19:13:24+00:00",
+      "summary": "Disneyland Paris: Frost-attraksjonen stenger i 12 dager i september 2027&nbsp;&nbsp;Sortir à Paris",
+      "sources": [
+        {
+          "name": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTFcwZFQ0bFQxak41ZmdUdTlLd2RJeGpQR1QxVXhzVHB2TjZRWjEwMU96MVFxVldvYVA4OU9XRUxFeEdIZExROHZwenRrVzZ1UXV0aUJwRndfT0tXZDhnRm92Q2xWUWNxYV9GRXF4cWlId2Y2LV9uckZ2YUdBaFd2ODhwNl9FdzV2UGJyRFE4d1BZV2dQYVpKZ1k2Tm1kNjdkYkJZMXlhZHJVOElJelNQdmwzYWgweE5kUFdZdHhfZGJrWnRRSXFkRzZ4TjlYY1dLWkROSVhWMk1jQ29G?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "ff8b20dd98da",
+      "title": "Veidekke: Mandatory notification of trade - Finansavisen",
+      "published": "2026-12-21T13:41:41+00:00",
+      "summary": "Veidekke: Mandatory notification of trade&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeUlubWZOQjNlMS10WmphX2xtaDl6OTRpVG9ueFRMV3pjVDlNVzZ0YXV4Z3REZW0yakRnVXVaeEZiM3dQd0FoNmxXdS1wT25rZVJQQjFwTkZsMk5UR0ZsejMzbXEzb2FlcEJrSlZLRW5GN1kxZ0p2VDhlTmRHYmI1dS0zdUFTa1hkZG8xc3RoNUhWMXhVNE9ta0RDMmpKWENxbE5IcUt5Qk9RMjU5dG51bDk0b0pDNWlUanRyNnVRWTRJdTZqbjV5bmh3?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "1c7d02a3ff01",
+      "title": "Terje Rypdal - STAGE+",
+      "published": "2026-12-21T10:22:42+00:00",
+      "summary": "Terje Rypdal&nbsp;&nbsp;STAGE+",
+      "sources": [
+        {
+          "name": "STAGE+",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUzRsb1FSWm9kOUx0UjJVLUVDOXBsTUVlc2piYm1NeVlRNHdmMDVaTkNtWGF3OU5aZ2J1anF2ai1idmRjRDJPR1Y3RHN1dkxNQ0xNcHJLY2stajNDYlJ1OHF5Z0R2NWxuQzBVaXMyRmNmWHdFcnlpaUtOaU5BWk8yeEI4a2JUUDVlWWhBMmFGNHhIeElqRlZhUnd1by1JeE9CMUI1dVhnN0YyVFQzLWlhUVZZcHljd19QNFBVRDlnNWQ3X19JcjV2UEd3NVpGZkNyUEx0TXpjYkNWUlQ5QnRn?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "75c6784cff57",
+      "title": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag? - NHI.no",
+      "published": "2026-12-21T06:39:07+00:00",
+      "summary": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag?&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXRKNG5ReGIyUk95Qk05LTFnM1BHaC11Rkp6WTZ6U1JuT2xpM2w5WVBfVDdWallFWTAyaG9zS0FrSVZadlYweUhYdGNLNnBZZmlkSHF3VjFBSXcwYVZJWExPNV8zSExYbXE0cVk4WUFyTy1IdFI5NU5CdTBNRFJpdjFaOXlneTQ1d2locVVZYzJqOUxadnI0TzZjQTgzejBqMW51WlQ2dmFreGx3?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "a9307eb89504",
+      "title": "Dong Nai: Politiet i An Phuoc kommune vinner andrepremien i konkurransen om å lage video om trafikksikkerhet i 2026. - Vietnam.vn",
+      "published": "2026-12-21T03:40:14+00:00",
+      "summary": "Dong Nai: Politiet i An Phuoc kommune vinner andrepremien i konkurransen om å lage video om trafikksikkerhet i 2026.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1JwQzZpcVFqeFdDNlJGTjY3dGpydllLTE5GZXM4S0FLLV83VUlBREJzM041NHd2b3dOckNjS3FNajVHMlFIOW1kQWJjTWZYZC1sS2k0eVFPb05ORzZpS3Uzd3puOXZtUF9FUUV1dkNMUXdYYXRrTkJFS1lsT256WS0wNklvX3AwZmxOdllOY3I5SzdVa1VsR21PU1BCMHVOMXA0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeU4yMTJkRHVLcEJOemdHYVk4NXBfOTF4NzBqeEZqM2gyS1JWSWJDaWVHa2dldUFrYTR5T0tDMzBDemg5VkM0LXdSSjV6MW02MjYtaFJCTC1WdVNtZ1lNVldWN0VHdUZfUTJPbDhtczhhWGJPMXFmcms1ZjJvWEF2dTBjam5KWHdqTkVCVG5xeXJtWWgtaHE3bmZaalBYNjgzdGc0LWdxdTNPTnpvdGszT3N2My1DMld5aUZXSVdqWHlaZmRqa1lHUzRXNC1YZmY2?oc=5"
         }
       ],
-      "query": "prostataforstørrelse"
+      "query": "after"
+    },
+    {
+      "id": "3ad948925ed3",
+      "title": "Hunter Group ASA - Grant of share options to primary insiders - Finansavisen",
+      "published": "2026-12-20T22:28:44+00:00",
+      "summary": "Hunter Group ASA - Grant of share options to primary insiders&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTDM0VkdkYjdHWlNoTE9naFF2SFFvSXFRV1A3NDRWLVk2dmVCM1JrM2ZsMEFjR2FvYlJXT0FRTHRSdVlvRFY5OWUwWlRwakJtS2hJT25UVktpclQtYUgtQW5odU5KSm84bG0tWm9KNjZ0d085c05jU3RWci1DYVFkWkkxdFM4X01NbmpJQXV3c21vUlBSMVZHWmdQRnhraTRLZnVwcmR5UTJGUG9SZFdScXpMZi1lTHE0TEdTUnpycEVzWUw4bTY5WDZIOGRqX0xnMnc3YU5iX1puZHE2YmQzN3lVRQ?oc=5"
+        }
+      ],
+      "query": "after"
+    },
+    {
+      "id": "64c4dc7b0198",
+      "title": "Total IgE under Xolair: Hvorfor det øker og hva som bør kontrolleres - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-22T09:58:09+00:00",
+      "summary": "Total IgE under Xolair: Hvorfor det øker og hva som bør kontrolleres&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzE4eW9qNUZOT2ZqNkhPWVFWTG5BdEhOVlZHSFJxZ09uS2ZITjM2SVdlRHgtcGZDcFZGQU5UTlpTZ2VrcEV0bnNNS2tyMDdsN3FQTlA5SXNWY3BOMk5HUU1UNHB3WUd4bGZCaGU5ZFBBaW9rNDhwVTduemRlYjZGYmZvWjhYTkdIOGNoMWpxX1lZamlMTHVMYVdZcjJ6OTIwN1FnSTNB?oc=5"
+        }
+      ],
+      "query": "allergisk astma"
+    },
+    {
+      "id": "d231bb6c21bd",
+      "title": "Skuespilleren Bruce Willis mister gradvis evnen til å snakke. - Vietnam.vn",
+      "published": "2026-12-25T02:26:07+00:00",
+      "summary": "Skuespilleren Bruce Willis mister gradvis evnen til å snakke.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5veFBjR0FXVHU3dlRUQmJNdlRCU1Q4X0RVSUY1QVB3VGJ5OUpWeTRNV3NYTVp0Tnl2NG91dHp6bk94NEp5Z1UtMnRWZ3BQQXFDRG5ETzE3b1ZBVnJWTmtPVU0zd3JJRGlYal9LTTRnNUtUUUJW?oc=5"
+        }
+      ],
+      "query": "amyotrofisk lateral sklerose"
     }
   ]
 }

@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Benzylpenicillin. 7 forudsagte indikationer."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # Nyheder om Benzylpenicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> har i øjeblikket <strong>8 nyhedsartikler</strong> og 7 forudsagte indikationer.
+<strong>Benzylpenicillin</strong> har i øjeblikket <strong>10 nyhedsartikler</strong> og 7 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Denne side kombinerer de AI-forudsagte indikationer for Benzylpenicillin med de 
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (8)
+## Relaterede nyheder (10)
+
+### [Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK](https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0Y2TnhDclFjbmJ2X0FwNXpFRVZsU3FqcE5rRUFMSkhGbGlHbUhaX2VTWjdOanl4bG82VjdaSW5MMzNfelIyNXE3RDNOTW1zLTBFTTNTVE9uWjZFbFVROXRSWmxFRGRQVFUtVDZ0T29iOTNNdDc4RE9maWZyWFpSZVlHY1Z2cnJSVTJyOHFvbHYzMHY2Q25j?oc=5)
+
+2026-12-23 <span class="news-indication-tag">after</span>
+
+<span class="news-basis">Sammenhæng: “after” → forudsagt indikation “Aftøs stomatitis (canker sore)” (L5)</span>
+
+Kilde: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0Y2TnhDclFjbmJ2X0FwNXpFRVZsU3FqcE5rRUFMSkhGbGlHbUhaX2VTWjdOanl4bG82VjdaSW5MMzNfelIyNXE3RDNOTW1zLTBFTTNTVE9uWjZFbFVROXRSWmxFRGRQVFUtVDZ0T29iOTNNdDc4RE9maWZyWFpSZVlHY1Z2cnJSVTJyOHFvbHYzMHY2Q25j?oc=5)
+
+---
+
+### [After Death](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfd1F6dW9DMzJydDZyLWRXSjR6M2xVVGlRdVZzc1NCQXp3SmxYWTNlWkdVcXRRSHB6UjBvX0tZRWFWNE54ejg2RzVVQjdhRkpPdkRxZDVRVnQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">after</span>
+
+<span class="news-basis">Sammenhæng: “after” → forudsagt indikation “Aftøs stomatitis (canker sore)” (L5)</span>
+
+Kilde: [Heavymetal.no](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfd1F6dW9DMzJydDZyLWRXSjR6M2xVVGlRdVZzc1NCQXp3SmxYWTNlWkdVcXRRSHB6UjBvX0tZRWFWNE54ejg2RzVVQjdhRkpPdkRxZDVRVnQ?oc=5)
+
+---
 
 ### [After O’Clock på Glazart i Paris: kommende afterfester fra desember og fram til nyttår - Sortir à Paris](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnRxM3lSdVZSalZ2dkx1bmxhbm96Ym52THhmU1E4aGR4WFVoa2JkNEgzUUwzcmlOQTVjWEtyS1NFdGF3NVNxRFltZkdhX0k1WnBqTkJIbk9ubWx2aHg1NVNZWG4wb0lUQ05XaUpzdDRzdWd4eVMwQWIwSkJfWk1PWEJ0ZVEyM0tFMm8tWDBEd014RURUQWY1ZlZOOWZlRkxCVFQ0TW8xcjdvZXZIUnZ5MW0wdlpYUDVCYkpkUG8zc25UdmxyYlljOEV4Uzc3Sy11UTdjUjNSSlhNZ0x3dkdNejg2QnFuZng4?oc=5)
 
