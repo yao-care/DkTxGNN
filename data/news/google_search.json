@@ -1,122 +1,148 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T15:57:41.241553+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-25T16:53:05.995536+00:00",
+  "count": 6,
   "queries": [
-    "meningokokinfektion",
-    "meningokokker",
-    "meningokoksepsis",
-    "meningokoksygdom",
-    "metakromatisk leukodystrofi",
-    "metastaser",
-    "metastatisk kræft",
-    "migræne",
-    "migræne med hjernestammeaura",
-    "mild præeklampsi",
-    "mild svangerskabsforgiftning",
-    "misbrug",
-    "misbrug af hallucinogener",
-    "mitralklapsygdom",
-    "modermærkekræft",
-    "monocytleukæmi",
-    "monogen fedme",
-    "monoklonal gammopati",
-    "mononucleose",
-    "mononukleose",
-    "multifokal choroiditis",
-    "multipelt myelom",
-    "mundsvamp",
-    "mundsår",
-    "musefeber",
-    "muskelinvasiv blærekræft",
-    "mycetom",
-    "myelomatose",
-    "myofasciel smerte",
-    "myokardieiskæmi",
-    "mælk-alkali-syndrom",
-    "narcissisme",
-    "narcissistisk personlighedsforstyrrelse",
-    "nefrogen diabetes insipidus",
-    "nefrolitiasis",
-    "nefrotisk syndrom",
-    "neovaskulært glaukom",
-    "nephropathia epidemica",
-    "nervesmerter",
-    "neuroblastom",
-    "neurose",
-    "nikotinafhængig",
-    "nikotinafhængighed",
-    "nokardiose",
-    "nonseminom",
-    "normal brystlignende subtype af brystkarcinom",
-    "nukleær katarakt",
-    "nyreaplasi",
-    "nyrebækkenbetændelse",
-    "nyrebækkenkræft",
-    "nyrecancer",
-    "nyrecellecarcinom",
-    "nyresten",
-    "næsehulesygdom",
-    "næsekatar",
-    "obsessiv-kompulsiv lidelse",
-    "obstruktiv gulsot",
-    "okulær rosacea",
-    "opticusneuritis",
-    "orbitacellulitis"
+    "ortostatisk tremor",
+    "osteitis deformans",
+    "osteoartrose",
+    "osteoradionekrose",
+    "overfladisk blærekræft",
+    "panic disorder",
+    "pankreatitis",
+    "papillitis",
+    "papillær konjunktivitis",
+    "parameningeal embryonal rhabdomyosarkom",
+    "paranoid personlighedsforstyrrelse",
+    "paratyfus",
+    "paroksysmal natlig hæmoglobinuri",
+    "perforeret mavesår",
+    "perikoronitis",
+    "periodisk paralyse",
+    "pityriasis lichenoides et varioliformis acuta",
+    "pladecellekræft",
+    "pladsangst",
+    "planocellulært karcinom",
+    "plaque psoriasis",
+    "pletskaldethed",
+    "pletvis skaldethed",
+    "pleura mesotheliom",
+    "pleuraempyem",
+    "pleuralt mesoteliom",
+    "pneumocystis lungebetændelse",
+    "pneumokoklungebetændelse",
+    "podagra",
+    "polyartikulær børnegigt",
+    "polyklonalt hyperviskositetssyndrom",
+    "polyp i livmoderen",
+    "postcovid",
+    "postmenopausal osteoporose",
+    "posttraumatisk belastningsreaktion",
+    "posttraumatisk stresslidelse",
+    "priapisme",
+    "primær arvelig glaukom",
+    "primær frigivelsesforstyrrelse i blodplader",
+    "primær hyperoxaluri",
+    "primær ovarieinsufficiens",
+    "primær skleroserende kolangitis",
+    "primært kutant B-celle-lymfom",
+    "progesteronreceptor-negativ brystkræft",
+    "progesteronreceptor-positiv brystkræft",
+    "proktitis",
+    "prostataforstørrelse",
+    "protesestomatitis",
+    "protrombinmangel",
+    "præeklampsi",
+    "pseudoachondroplasi",
+    "pseudoallergi",
+    "pseudocroup",
+    "psoriasisgigt",
+    "pulsåreudvidelse i hjernen",
+    "pyruvatkinasemangel",
+    "rastløse ben",
+    "regnbuehindebetændelse",
+    "renal hypodysplasi",
+    "renal osteodystrofi"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "213236e6b9e9",
-      "title": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft. - Vietnam.vn",
-      "published": "2026-12-22T07:47:17+00:00",
-      "summary": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4ec140312eba",
+      "title": "(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem - Psykologisk.no",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnloY1lKaEYzb3VESDZieTY2Y0xUUXNKR1JCWjdQMGxRZWUzLVF0dVN0RDlzMFhIMDRkTDYzb241SHFRcF92emVaZVFib05RT3VWZTNIelBKVDZxSkpVSjJQVEVnUmhDcW9DNlo5eXJ3UTNpOTRWUE5wbjVBUmNibWd4U2lHOHhId3NyX2NySGVWS2NWMG5wUmhiMm9KQ1NmNEhrTw?oc=5"
+        }
+      ],
+      "query": "posttraumatisk stresslidelse"
+    },
+    {
+      "id": "d904b543cfd5",
+      "title": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning - Trønder-Avisa",
+      "published": "2026-12-22T16:36:14+00:00",
+      "summary": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning&nbsp;&nbsp;Trønder-Avisa",
+      "sources": [
+        {
+          "name": "Trønder-Avisa",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkZUVXhSWjgzeW9qQkdIZUk2UVJCbVc3WGk0Y2c2aENBUExibng0VnFyOWk4RThOaVNDS2ZfeXNvNFFjVVdrZnhkc3I4YjQwTmJROVR2ckJRa2stWWp1TEVQeVFHa2YwaWRUZzRoc2VDTG80eVFGa2twOFZPa1lFSVVZTHh2ME5FbmZSS0k5NXVfZ0VMS2l1dGUwNVhBQTFy?oc=5"
+        }
+      ],
+      "query": "posttraumatisk stresslidelse"
+    },
+    {
+      "id": "3b560186c52a",
+      "title": "Lene-Marie (34) fikk fem hjernerystelser på jobb. På det sykeste kjente hun ikke igjen sine egne venner - Namdalsavisa",
+      "published": "2026-12-21T03:00:00+00:00",
+      "summary": "Lene-Marie (34) fikk fem hjernerystelser på jobb. På det sykeste kjente hun ikke igjen sine egne venner&nbsp;&nbsp;Namdalsavisa",
+      "sources": [
+        {
+          "name": "Namdalsavisa",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0hvSWVTQ0VXNnZqSU1SMjlyZHdDUEpQTkdhMkdEbG1CUHIxSENhU2tIemRqZ0V0WFllekFyRGx1Tk9LZ1FfM2NzalpudWFoSVVodUpNaHdpMXVCM1RIYkRldkJQeDl1OVFkMUpaWWNGYTF3eUI2WFdpSlkyb1hUSzVvanpKVm5NZzB0UWR6enA4WGg3SzQ0MnJmdEhUc0dRQ3pROTVPSXlBRDUxc2t4Skl4MWtPUE1ZTFNUWXJwOTBKNFBLRFoydUFRajlWSGViajBlNlVpQ1RZWDg?oc=5"
+        }
+      ],
+      "query": "posttraumatisk stresslidelse"
+    },
+    {
+      "id": "0f001678fce6",
+      "title": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent - inyheter.no",
+      "published": "2026-12-20T19:36:41+00:00",
+      "summary": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5"
+        }
+      ],
+      "query": "posttraumatisk stresslidelse"
+    },
+    {
+      "id": "85163f49558f",
+      "title": "Trine tapte kampen om erstatning. Nå vil Høyre endre loven - Stavanger Aftenblad",
+      "published": "2026-12-20T16:58:47+00:00",
+      "summary": "Trine tapte kampen om erstatning. Nå vil Høyre endre loven&nbsp;&nbsp;Stavanger Aftenblad",
+      "sources": [
+        {
+          "name": "Stavanger Aftenblad",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWFrZjhlQkxmVzh1UjFYcnlZdy1ZMFZxTU9ETlpIbDZheW1hSkpKZl82b1MxTGZMa2VYOVNIbFc5LUtoMThQU19QanU5X3Q3ZnhJU3dmVDZoUFJkZG9FT3h6cy1kVkRGU1dPX1RTNFJzYm9QdEtKR2s1endRTDRYM092UDJ1NmhMeU5LRHR0R1lINTdBckh4Sk1WamdTcUNVYURnbw?oc=5"
+        }
+      ],
+      "query": "posttraumatisk stresslidelse"
+    },
+    {
+      "id": "0e5fd5e77a96",
+      "title": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn. - Vietnam.vn",
+      "published": "2026-12-23T11:29:39+00:00",
+      "summary": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMWJBWWlBbHNTeFdaNjh0Zkg1RVdKQU5mTmJCQXRXc0Jjb2tzLTEyczF1NG9Sb2ZDcE5ZMTNzOU11MUc5ZXBDQl9tVVZjdy01dDM5MjUwSWNUQlkybE9IYUlQdE8wMUR2b3JxUXp0b0R0Z05wLUtNS2lqSUlURGJtUmVWM2V6bDBqamQ3Uw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1JwQzZpcVFqeFdDNlJGTjY3dGpydllLTE5GZXM4S0FLLV83VUlBREJzM041NHd2b3dOckNjS3FNajVHMlFIOW1kQWJjTWZYZC1sS2k0eVFPb05ORzZpS3Uzd3puOXZtUF9FUUV1dkNMUXdYYXRrTkJFS1lsT256WS0wNklvX3AwZmxOdllOY3I5SzdVa1VsR21PU1BCMHVOMXA0?oc=5"
         }
       ],
-      "query": "metastaser"
-    },
-    {
-      "id": "eae8018e5272",
-      "title": "Kan man fortsatt få CAR-T etter Blenrep? - HealthTalk",
-      "published": "2026-12-21T07:18:15+00:00",
-      "summary": "Kan man fortsatt få CAR-T etter Blenrep?&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVBlQWZJalhFTFc0Q2U4YkVfODc0eGpPWThfVUJXZ052NVRMWE1MODhoOTNQcWJtYkczR1pkREdkbnBYU1l5MldrRnBfSlpnZnpiSjlkZlR5YUhSb3dKZVB3blZPWlVLSFY1N3FLZkExVE5rQ1ZEbkM3WEx5d1VMazFOX25JUlBEMGZqWjE3cDYwdw?oc=5"
-        }
-      ],
-      "query": "myelomatose"
-    },
-    {
-      "id": "6bb7d34ee68b",
-      "title": "Ei tydeleg stemme: – Eg har aldri tenkt å halde kjeft - nyss.no",
-      "published": "2026-12-20T14:00:00+00:00",
-      "summary": "Ei tydeleg stemme: – Eg har aldri tenkt å halde kjeft&nbsp;&nbsp;nyss.no",
-      "sources": [
-        {
-          "name": "nyss.no",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXFPSFFLdUdZTGJweFB1eUpFWDFDSzB1UzVJM0xWOVFHbmxrWEZ5ZXpkMElnZE9YNFNHVjhNUklpZ2p6RkV6bXhtSjMtSWxoM19YREY3VXZ3TTlYYUhCNUFhUmUyT1hDaHBBUm9SUklxb2tlQlpxbGljMGwyTkNNZWItVUdYSGJlSjl4dTYyTjRKQk4xVlNfNEZzSjItWnduLThtcg?oc=5"
-        }
-      ],
-      "query": "nefrotisk syndrom"
-    },
-    {
-      "id": "07298d0afda0",
-      "title": "Ryggmargsstimulering – sammen med fysisk trening og psykologiske tilnærminger - Oslo Universitetssykehus",
-      "published": "2026-12-22T13:44:14+00:00",
-      "summary": "Ryggmargsstimulering – sammen med fysisk trening og psykologiske tilnærminger&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQaEdwZDNvYjdoZkxleG54QjVhNVJINzRvS2k1Vm1rOWVXMFlmUEE4MGd6STFuVk9DSllXdnpVdm1fYUN3OXBlSHZJNzhRZk83VnRYUFNVd1RteXdweC1LV2lQenNGYVVXdlE3eGE5WXJtekY2NmI1aE9ybjZobHlWbElyYWRCcmh5VVdlODVZWHJsbnBwNURuS3BQbE5HdTd1d2EwVTNkY1ZlVTBhN2pqNVpVbWZRM2cwN1lnX09mdVNTdG90OTRRMldtb1J4UVRZTENDUDI1TFMyTXJjWGppSWViSVpYSE82MDN5c1RVaE1HVjM5WUk5OERSaTc5YUMxQlJJbUZYb0RFM2VyTE5EOUJnU3NWZ2lORFU2WTNIRTlhdGxjSUdhV19pTllFNzU4Yll2WS10bmVUbTVhdjF0VQ?oc=5"
-        }
-      ],
-      "query": "nervesmerter"
+      "query": "prostataforstørrelse"
     }
   ]
 }

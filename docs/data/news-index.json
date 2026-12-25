@@ -1,57 +1,7 @@
 {
-  "generated": "2026-12-25T15:58:34.533531+00:00",
+  "generated": "2026-12-25T16:54:06.524961+00:00",
   "count": 55,
   "news": [
-    {
-      "id": "34d57477d444",
-      "title": "Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK",
-      "published": "2026-12-23T16:11:40+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0Y2TnhDclFjbmJ2X0FwNXpFRVZsU3FqcE5rRUFMSkhGbGlHbUhaX2VTWjdOanl4bG82VjdaSW5MMzNfelIyNXE3RDNOTW1zLTBFTTNTVE9uWjZFbFVROXRSWmxFRGRQVFUtVDZ0T29iOTNNdDc4RE9maWZyWFpSZVlHY1Z2cnJSVTJyOHFvbHYzMHY2Q25j?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "canker sore",
-          "keyword": "after",
-          "related_drugs": [
-            {
-              "slug": "benzylpenicillin",
-              "name": "Benzylpenicillin",
-              "url": "/drugs/benzylpenicillin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c400a82b657e",
-      "title": "After Death",
-      "published": "2026-12-22T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Heavymetal.no",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfd1F6dW9DMzJydDZyLWRXSjR6M2xVVGlRdVZzc1NCQXp3SmxYWTNlWkdVcXRRSHB6UjBvX0tZRWFWNE54ejg2RzVVQjdhRkpPdkRxZDVRVnQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "canker sore",
-          "keyword": "after",
-          "related_drugs": [
-            {
-              "slug": "benzylpenicillin",
-              "name": "Benzylpenicillin",
-              "url": "/drugs/benzylpenicillin/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "0e5fd5e77a96",
       "title": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn.",
@@ -116,6 +66,56 @@
               "slug": "isocarboxazid",
               "name": "Isocarboxazid",
               "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34d57477d444",
+      "title": "Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK",
+      "published": "2026-12-23T16:11:40+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0Y2TnhDclFjbmJ2X0FwNXpFRVZsU3FqcE5rRUFMSkhGbGlHbUhaX2VTWjdOanl4bG82VjdaSW5MMzNfelIyNXE3RDNOTW1zLTBFTTNTVE9uWjZFbFVROXRSWmxFRGRQVFUtVDZ0T29iOTNNdDc4RE9maWZyWFpSZVlHY1Z2cnJSVTJyOHFvbHYzMHY2Q25j?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "canker sore",
+          "keyword": "after",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c400a82b657e",
+      "title": "After Death",
+      "published": "2026-12-22T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Heavymetal.no",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfd1F6dW9DMzJydDZyLWRXSjR6M2xVVGlRdVZzc1NCQXp3SmxYWTNlWkdVcXRRSHB6UjBvX0tZRWFWNE54ejg2RzVVQjdhRkpPdkRxZDVRVnQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "canker sore",
+          "keyword": "after",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
             }
           ]
         }
