@@ -1,26 +1,20 @@
 {
-  "last_updated": "2026-12-25T16:54:06.379057+00:00",
-  "total_count": 58,
+  "last_updated": "2026-12-25T22:13:43.434404+00:00",
+  "total_count": 66,
   "matched_count": 55,
   "news": [
     {
-      "id": "0e5fd5e77a96",
-      "title": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn.",
-      "published": "2026-12-23T11:29:39+00:00",
-      "summary": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2772e0bc8979",
+      "title": "Ondartet kreft oppdaget fra uvanlige tegn på foten.",
+      "published": "2026-12-24T10:38:20+00:00",
+      "summary": "Ondartet kreft oppdaget fra uvanlige tegn på foten.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1JwQzZpcVFqeFdDNlJGTjY3dGpydllLTE5GZXM4S0FLLV83VUlBREJzM041NHd2b3dOckNjS3FNajVHMlFIOW1kQWJjTWZYZC1sS2k0eVFPb05ORzZpS3Uzd3puOXZtUF9FUUV1dkNMUXdYYXRrTkJFS1lsT256WS0wNklvX3AwZmxOdllOY3I5SzdVa1VsR21PU1BCMHVOMXA0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "benign prostatic hyperplasia",
-          "keyword": "prostataforstørrelse"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "4ec140312eba",
@@ -55,14 +49,149 @@
       "matched_keywords": []
     },
     {
-      "id": "3b560186c52a",
-      "title": "Lene-Marie (34) fikk fem hjernerystelser på jobb. På det sykeste kjente hun ikke igjen sine egne venner",
-      "published": "2026-12-21T03:00:00+00:00",
-      "summary": "Lene-Marie (34) fikk fem hjernerystelser på jobb. På det sykeste kjente hun ikke igjen sine egne venner&nbsp;&nbsp;Namdalsavisa",
+      "id": "701636d68032",
+      "title": "14 måneder gammel gutt svelger batteri, leger utfører akutt endoskopi.",
+      "published": "2026-12-22T09:25:38+00:00",
+      "summary": "14 måneder gammel gutt svelger batteri, leger utfører akutt endoskopi.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Namdalsavisa",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0hvSWVTQ0VXNnZqSU1SMjlyZHdDUEpQTkdhMkdEbG1CUHIxSENhU2tIemRqZ0V0WFllekFyRGx1Tk9LZ1FfM2NzalpudWFoSVVodUpNaHdpMXVCM1RIYkRldkJQeDl1OVFkMUpaWWNGYTF3eUI2WFdpSlkyb1hUSzVvanpKVm5NZzB0UWR6enA4WGg3SzQ0MnJmdEhUc0dRQ3pROTVPSXlBRDUxc2t4Skl4MWtPUE1ZTFNUWXJwOTBKNFBLRFoydUFRajlWSGViajBlNlVpQ1RZWDg?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmtVTjdLYUpMbHItUHlJSzQxcXlVUkNITmM1STlQWHlMVThmYkdCdUZ0U2lNaUVsYmMyLWRvRDlod2E0bmxjUnJJLThYZGpGZVN4aHNuSC1aaWtvYlJzQk1GemR5M01JLXh4OWZ6Z0FRaW4wLTBveV91RHlTSXFUamJja2JqUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e03b1f30dfb3",
+      "title": "Melanom påvist fra en mørk lesjon på høyre tå.",
+      "published": "2026-12-22T04:45:09+00:00",
+      "summary": "Melanom påvist fra en mørk lesjon på høyre tå.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom"
+        }
+      ]
+    },
+    {
+      "id": "6e18b005bd06",
+      "title": "Ble syk dager etter covid-vaksinen: – Jeg har hatt maks uflaks - Oppland Arbeiderblad",
+      "published": "2026-12-22T03:03:00+00:00",
+      "summary": "Ble syk dager etter covid-vaksinen: – Jeg har hatt maks uflaks&nbsp;&nbsp;Oppland Arbeiderblad",
+      "sources": [
+        {
+          "name": "Oppland Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMk5SakpXLTlxX3RzN1NRTDFDR0t0RVg4UXJweTE2Y281YWRURENIX1ktWER3VDFaN3VuMTlWa2FoWDV6YmVWNWR0U0YzNlJvZHVIdlIwY1JLd2J4dHp4enJFYmNpbVJZSjF6TGVvNmd3UnpBRGdxX3YzWVBoOWZtZHdYRkV2bHZtQUxSLXgtSDRSUllXSXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8caf98f69593",
+      "title": "Tegn på kreft fra mørke striper på hender og tånegler.",
+      "published": "2026-12-22T01:37:12+00:00",
+      "summary": "Tegn på kreft fra mørke striper på hender og tånegler.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc25Bdy1vTklHOGJ2Q3VxX2sxWGVVM0ZxMkFUcEdzUkNFU2hOVjhPYmdmZkFrZnI3Mm1ZWURHSXNKNkxuVUR6UTRuMGNDU0ZDQ1ozZ0FpRDJneHJleDdjWEh6R2hDQTdUODBqOVNXQ2hFVkNEQTlBQXV2WDJka0wtazlPOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2f7a869a25a5",
+      "title": "Sju nye krefttyper oppføres på yrkessykdomslista",
+      "published": "2026-12-21T14:43:38+00:00",
+      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk5HdktKU3FuRmp0NlMtTjdOemJuTXZEeUV6ckZwbjJTOXZYczd2OXYtZlhKdEtnQnB1VG8xRTRHNmlQcnNHNHlYbU9URGw5b29ZUzVpNVlMdWxjUnB2T0dKUGJ6Njhoc1c4MnMtc0lKaGgwa21yTlAzWTN2VEhhb0g1LWpiQmtsX3ZlNDZFdjlobUwyODRZ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a4421333a586",
+      "title": "Merkbare fremskritt innen kreftbehandling innen 2026",
+      "published": "2026-12-21T10:34:23+00:00",
+      "summary": "Merkbare fremskritt innen kreftbehandling innen 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXFoN3dxdVphVTVqc2JBTXdBejh0c1JMbzJRN3I1VEZmdW5vMUdLQnZYaldHNkoxZFpuQk8yYlc1c01zRHdxQjVPVGhFSW83WWpZWG03ODhfZzFpSWdNMk95b0cyRVM4cmR3d3BwdEhjUlhaUWxYNmtiUTZ5OEVkX0FXa1o5NFVLdnc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e108d30f7f4f",
+      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.",
+      "published": "2026-12-21T09:45:35+00:00",
+      "summary": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom"
+        }
+      ]
+    },
+    {
+      "id": "f3dc4de3033a",
+      "title": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.",
+      "published": "2026-12-21T07:02:21+00:00",
+      "summary": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c38b33c54cbb",
+      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
+      "published": "2026-12-21T07:00:32+00:00",
+      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom"
+        }
+      ]
+    },
+    {
+      "id": "4e106c13ff88",
+      "title": "Financial Times om vinneren i S&P 500: – Aksjen har gått 700 prosent i år",
+      "published": "2026-12-21T06:49:07+00:00",
+      "summary": "Financial Times om vinneren i S&amp;P 500: – Aksjen har gått 700 prosent i år&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTJvTXF2c2RLRGF4SF9oUGlBZzhOcW1tcU0yM0lPSDItVlFLRmVtbUFvUzFNQ3lUTzZYU2o5MEZfYnNKX2hFRkN5Y2wtaU94SnRDZDgya0pYWlFkLUFGOF9yNl9sYmVQMENzdGNObWRGUk1VSVc4VnF0VjRLZVM5a2tsVWhTbVdWOWlWMHl1R3FaVjA5LVBNck9FcE1tbUtmNTJHTHZsZmtxUnEtREVmNm1HcGJVdGJBMmhfRUpXZGNhLV9uQVNleg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -98,6 +227,38 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "1977aaff3588",
+      "title": "Fjerner to kandidater fra nominasjonslisten etter opplysninger om nynazistisk fortid",
+      "published": "2026-12-20T14:13:26+00:00",
+      "summary": "Fjerner to kandidater fra nominasjonslisten etter opplysninger om nynazistisk fortid&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1N5cWx5RlRoZERVb3F5YTFfNGsyTDNuQ3pITzdrd2ZVY25LNnQwX3ExYkU1d0xvbThRb3NORnZsZ2hTRGx3ZE53eVhveFRQX3BKdFR6dVJ5MHlkUjNUUHhlSTVEOWM5ZEQ4YTk0ZUE0NjY4NmhCMGJMaVpESEFXcDhQV0JUMW9ydmFIZjdFdnp5cVBGVmlEMkJpbUpTVWtYWDVCeEJDVks0MnhmSVJCZFd3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0e5fd5e77a96",
+      "title": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn.",
+      "published": "2026-12-23T11:29:39+00:00",
+      "summary": "Hematuri på grunn av prostataforstørrelse (5–6 ganger normal størrelse) krever embolisering hos menn.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1JwQzZpcVFqeFdDNlJGTjY3dGpydllLTE5GZXM4S0FLLV83VUlBREJzM041NHd2b3dOckNjS3FNajVHMlFIOW1kQWJjTWZYZC1sS2k0eVFPb05ORzZpS3Uzd3puOXZtUF9FUUV1dkNMUXdYYXRrTkJFS1lsT256WS0wNklvX3AwZmxOdllOY3I5SzdVa1VsR21PU1BCMHVOMXA0?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "benign prostatic hyperplasia",
+          "keyword": "prostataforstørrelse"
+        }
+      ]
     },
     {
       "id": "34d57477d444",
@@ -210,63 +371,6 @@
           "type": "indication",
           "name": "salmonellosis",
           "keyword": "salmonella"
-        }
-      ]
-    },
-    {
-      "id": "e03b1f30dfb3",
-      "title": "Melanom påvist fra en mørk lesjon på høyre tå.",
-      "published": "2026-12-22T04:45:09+00:00",
-      "summary": "Melanom påvist fra en mørk lesjon på høyre tå.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "Melanom"
-        }
-      ]
-    },
-    {
-      "id": "e108d30f7f4f",
-      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.",
-      "published": "2026-12-21T09:45:35+00:00",
-      "summary": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "Melanom"
-        }
-      ]
-    },
-    {
-      "id": "c38b33c54cbb",
-      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
-      "published": "2026-12-21T07:00:32+00:00",
-      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "Melanom"
         }
       ]
     },
