@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om PTSD (post-traumatic stress disorder)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om PTSD (post-traumatic stress disorder). 2 artikler, 1 relaterede lægemidler."
+description: "Sundhedsnyheder om PTSD (post-traumatic stress disorder). 3 artikler, 1 relaterede lægemidler."
 permalink: /news/post-traumatic-stress-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Nyheder om PTSD (post-traumatic stress disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om PTSD (post-traumatic stress disorder)?">
-<strong>PTSD (post-traumatic stress disorder)</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 1 relaterede lægemidler.
+<strong>PTSD (post-traumatic stress disorder)</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 1 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne side samler de seneste sundhedsnyheder om “PTSD” og viser særskilt de
 </ul>
 </div>
 
-## Relaterede nyheder (2)
+## Relaterede nyheder (3)
+
+### [(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnloY1lKaEYzb3VESDZieTY2Y0xUUXNKR1JCWjdQMGxRZWUzLVF0dVN0RDlzMFhIMDRkTDYzb241SHFRcF92emVaZVFib05RT3VWZTNIelBKVDZxSkpVSjJQVEVnUmhDcW9DNlo5eXJ3UTNpOTRWUE5wbjVBUmNibWd4U2lHOHhId3NyX2NySGVWS2NWMG5wUmhiMm9KQ1NmNEhrTw?oc=5)
+
+2026-12-23
+
+Kilde: [Psykologisk.no](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnloY1lKaEYzb3VESDZieTY2Y0xUUXNKR1JCWjdQMGxRZWUzLVF0dVN0RDlzMFhIMDRkTDYzb241SHFRcF92emVaZVFib05RT3VWZTNIelBKVDZxSkpVSjJQVEVnUmhDcW9DNlo5eXJ3UTNpOTRWUE5wbjVBUmNibWd4U2lHOHhId3NyX2NySGVWS2NWMG5wUmhiMm9KQ1NmNEhrTw?oc=5)
+
+---
 
 ### [Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent](https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5)
 

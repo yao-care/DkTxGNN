@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Isocarboxazid. 7 forudsagte indikationer."
 permalink: /news/isocarboxazid/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Nyheder om Isocarboxazid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Isocarboxazid?">
-<strong>Isocarboxazid</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 7 forudsagte indikationer.
+<strong>Isocarboxazid</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 7 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Isocarboxazid med de sen
 <p><a href="{{ '/drugs/isocarboxazid/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (2)
+## Relaterede nyheder (3)
+
+### [(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnloY1lKaEYzb3VESDZieTY2Y0xUUXNKR1JCWjdQMGxRZWUzLVF0dVN0RDlzMFhIMDRkTDYzb241SHFRcF92emVaZVFib05RT3VWZTNIelBKVDZxSkpVSjJQVEVnUmhDcW9DNlo5eXJ3UTNpOTRWUE5wbjVBUmNibWd4U2lHOHhId3NyX2NySGVWS2NWMG5wUmhiMm9KQ1NmNEhrTw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PTSD</span>
+
+<span class="news-basis">Sammenhæng: “PTSD” → forudsagt indikation “post-traumatic stress disorder” (L5)</span>
+
+Kilde: [Psykologisk.no](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnloY1lKaEYzb3VESDZieTY2Y0xUUXNKR1JCWjdQMGxRZWUzLVF0dVN0RDlzMFhIMDRkTDYzb241SHFRcF92emVaZVFib05RT3VWZTNIelBKVDZxSkpVSjJQVEVnUmhDcW9DNlo5eXJ3UTNpOTRWUE5wbjVBUmNibWd4U2lHOHhId3NyX2NySGVWS2NWMG5wUmhiMm9KQ1NmNEhrTw?oc=5)
+
+---
 
 ### [Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent](https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5)
 

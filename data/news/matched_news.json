@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-24T21:38:21.188909+00:00",
-  "total_count": 54,
-  "matched_count": 52,
+  "last_updated": "2026-12-25T01:54:56.669238+00:00",
+  "total_count": 57,
+  "matched_count": 53,
   "news": [
     {
       "id": "0e5fd5e77a96",
@@ -23,27 +23,91 @@
       ]
     },
     {
-      "id": "32051cbdcf6f",
-      "title": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres.",
-      "published": "2026-12-22T14:03:17+00:00",
-      "summary": "Teknologi bidrar til å oppdage øyesykdommer tidlig, selv før synet forverres.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4ec140312eba",
+      "title": "(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWlzNnR1REprVlc3UkRzQVdpM3NxTElPaUlObFVxQnBwSFJXQVc2MFE4bjlrTUE0bGp4S3ZybkIzMUxWdmFULVFHdmJJbnhieFZOTjVHcC1wUTUtMXdYUzdqeDdreEluekh6eEZaM3pXTVlkNmliNXg3WEtyeVJja08zZXFGOTFhc0U0eU5jS09INUh0RVdYRVFzNzVzRDFYckE?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnloY1lKaEYzb3VESDZieTY2Y0xUUXNKR1JCWjdQMGxRZWUzLVF0dVN0RDlzMFhIMDRkTDYzb241SHFRcF92emVaZVFib05RT3VWZTNIelBKVDZxSkpVSjJQVEVnUmhDcW9DNlo5eXJ3UTNpOTRWUE5wbjVBUmNibWd4U2lHOHhId3NyX2NySGVWS2NWMG5wUmhiMm9KQ1NmNEhrTw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD"
+        }
+      ]
+    },
+    {
+      "id": "d904b543cfd5",
+      "title": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning",
+      "published": "2026-12-22T16:36:14+00:00",
+      "summary": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning&nbsp;&nbsp;Trønder-Avisa",
+      "sources": [
+        {
+          "name": "Trønder-Avisa",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkZUVXhSWjgzeW9qQkdIZUk2UVJCbVc3WGk0Y2c2aENBUExibng0VnFyOWk4RThOaVNDS2ZfeXNvNFFjVVdrZnhkc3I4YjQwTmJROVR2ckJRa2stWWp1TEVQeVFHa2YwaWRUZzRoc2VDTG80eVFGa2twOFZPa1lFSVVZTHh2ME5FbmZSS0k5NXVfZ0VMS2l1dGUwNVhBQTFy?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "0460359daf3a",
-      "title": "Caroline (45) endte opp i campingvogn i sprengkulda: – Kjentes ut som en ferie i starten - Avisa Gaula",
-      "published": "2026-12-18T13:01:03+00:00",
-      "summary": "Caroline (45) endte opp i campingvogn i sprengkulda: – Kjentes ut som en ferie i starten&nbsp;&nbsp;Avisa Gaula",
+      "id": "d47b47b35cf6",
+      "title": "Sannheten om påstanden om at IVF-babyer er mer utsatt for autisme: Ikke bare se på hvordan babyen ble unnfanget.",
+      "published": "2026-12-22T06:33:50+00:00",
+      "summary": "Sannheten om påstanden om at IVF-babyer er mer utsatt for autisme: Ikke bare se på hvordan babyen ble unnfanget.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Avisa Gaula",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1l6MUk4SkxzSU1MY0w1WmFhQUN0UHZ3S01uOFR1NFV2NGpSSUtWZzl2WV94NjlyQ3AtVTRydDgwem5VcjlwMzY2LUIxcEFLcmV0NkQ4c1JRSHJxUEZ4TGhTUnVJbWpvUHhjUFBidDAtd0JTdURjR3lnTnM2dk9hZzBXNE5XclZHWXYya211WFRPQQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmEtRkxnWUZ6WmljQTlZaGtreHhRNXg5R19vNzk4SnNMcHBmVzA5eElRbU1KLUhDUHVjb0U1RG84QXBLQkkxeHdJWFh4VU8zREwxRVV2eTZQTGQ4VlB4dUVBU1pqa3hHdFhmR1l2d0tKNkg5VUUxVzhERXg5VDhaYmJVa0l0a0swRzBCVjhwb1dacjg0NGNrUW81ekdyYURoaHBXb3FZRWs?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3b560186c52a",
+      "title": "Lene-Marie (34) fikk fem hjernerystelser på jobb. På det sykeste kjente hun ikke igjen sine egne venner",
+      "published": "2026-12-21T03:00:00+00:00",
+      "summary": "Lene-Marie (34) fikk fem hjernerystelser på jobb. På det sykeste kjente hun ikke igjen sine egne venner&nbsp;&nbsp;Namdalsavisa",
+      "sources": [
+        {
+          "name": "Namdalsavisa",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0hvSWVTQ0VXNnZqSU1SMjlyZHdDUEpQTkdhMkdEbG1CUHIxSENhU2tIemRqZ0V0WFllekFyRGx1Tk9LZ1FfM2NzalpudWFoSVVodUpNaHdpMXVCM1RIYkRldkJQeDl1OVFkMUpaWWNGYTF3eUI2WFdpSlkyb1hUSzVvanpKVm5NZzB0UWR6enA4WGg3SzQ0MnJmdEhUc0dRQ3pROTVPSXlBRDUxc2t4Skl4MWtPUE1ZTFNUWXJwOTBKNFBLRFoydUFRajlWSGViajBlNlVpQ1RZWDg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0f001678fce6",
+      "title": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent",
+      "published": "2026-12-20T19:36:41+00:00",
+      "summary": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD"
+        }
+      ]
+    },
+    {
+      "id": "85163f49558f",
+      "title": "Trine tapte kampen om erstatning. Nå vil Høyre endre loven - Stavanger Aftenblad",
+      "published": "2026-12-20T16:58:47+00:00",
+      "summary": "Trine tapte kampen om erstatning. Nå vil Høyre endre loven&nbsp;&nbsp;Stavanger Aftenblad",
+      "sources": [
+        {
+          "name": "Stavanger Aftenblad",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWFrZjhlQkxmVzh1UjFYcnlZdy1ZMFZxTU9ETlpIbDZheW1hSkpKZl82b1MxTGZMa2VYOVNIbFc5LUtoMThQU19QanU5X3Q3ZnhJU3dmVDZoUFJkZG9FT3h6cy1kVkRGU1dPX1RTNFJzYm9QdEtKR2s1endRTDRYM092UDJ1NmhMeU5LRHR0R1lINTdBckh4Sk1WamdTcUNVYURnbw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -216,25 +280,6 @@
           "type": "indication",
           "name": "sequela of covid-19",
           "keyword": "long covid"
-        }
-      ]
-    },
-    {
-      "id": "0f001678fce6",
-      "title": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent",
-      "published": "2026-12-20T19:36:41+00:00",
-      "summary": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "post-traumatic stress disorder",
-          "keyword": "PTSD"
         }
       ]
     },
