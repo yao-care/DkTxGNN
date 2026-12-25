@@ -1,278 +1,122 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T09:33:38.388402+00:00",
-  "count": 16,
+  "fetched_at": "2026-12-25T15:57:41.241553+00:00",
+  "count": 4,
   "queries": [
-    "Sygdom i orbitalregionen",
-    "Symptomatisk hæmofili hos kvindelige bærere",
-    "TRAPS",
-    "Tay-Sachs",
-    "Tourette",
-    "Tourettes syndrom",
-    "Trigeminusnervetumor",
-    "Trikotillomani",
-    "Trombocytlagerpuljesygdom",
-    "Turners syndrom",
-    "Udøvelsesudløst malign hypertermi",
-    "Ureaplasma-urethritis",
-    "Ureter-tuberkulose",
-    "Urinblærekarcinom",
-    "Urinvejsinfektion",
-    "Uroligt bensyndrom",
-    "Urotelcarcinom i urethra prostatica",
-    "Variabelt proteasefølsom prionopati",
-    "Vulvær inverteret follikulær keratose",
-    "WHIM-syndrom",
-    "Wernicke-Korsakoffs syndrom",
-    "Wernickes encefalopati",
-    "Wildervancks syndrom",
-    "X-bundet ichthyosis uden steroidsulfatase-mangel",
-    "X-bundet iktyose",
-    "abdominal graviditet",
-    "abstinensdelirium",
-    "acne keloidalis",
-    "acne vulgaris",
-    "adenosarkom",
-    "adenosindeaminase-mangel",
-    "afhængig personlighedsforstyrrelse",
-    "afhængighed",
-    "after",
-    "aggressiv systemisk mastocytose",
-    "aklorhydri",
-    "akne",
-    "aksial spondylometafyseal dysplasi",
-    "akut cor pulmonale",
-    "akut monocytleukæmi",
-    "akut myeloid leukæmi",
-    "akut uratnefropati",
-    "alderdomsvorter",
-    "aldersbetinget grå stær",
-    "allergisk astma",
-    "allergisk chok",
-    "allergisk nældefeber",
-    "allergisk urticaria",
-    "allergisk øjenbetændelse",
-    "almindelig forkølelse",
-    "amyotrofisk lateral sklerose",
-    "amøbedysenteri",
-    "amøbedysenteri infektion",
-    "anafylaktisk chok",
-    "analatresi",
-    "analpolyp",
-    "aneurisme i hjernen",
-    "angiodysplasi",
-    "angiolipom",
-    "angioødem"
+    "meningokokinfektion",
+    "meningokokker",
+    "meningokoksepsis",
+    "meningokoksygdom",
+    "metakromatisk leukodystrofi",
+    "metastaser",
+    "metastatisk kræft",
+    "migræne",
+    "migræne med hjernestammeaura",
+    "mild præeklampsi",
+    "mild svangerskabsforgiftning",
+    "misbrug",
+    "misbrug af hallucinogener",
+    "mitralklapsygdom",
+    "modermærkekræft",
+    "monocytleukæmi",
+    "monogen fedme",
+    "monoklonal gammopati",
+    "mononucleose",
+    "mononukleose",
+    "multifokal choroiditis",
+    "multipelt myelom",
+    "mundsvamp",
+    "mundsår",
+    "musefeber",
+    "muskelinvasiv blærekræft",
+    "mycetom",
+    "myelomatose",
+    "myofasciel smerte",
+    "myokardieiskæmi",
+    "mælk-alkali-syndrom",
+    "narcissisme",
+    "narcissistisk personlighedsforstyrrelse",
+    "nefrogen diabetes insipidus",
+    "nefrolitiasis",
+    "nefrotisk syndrom",
+    "neovaskulært glaukom",
+    "nephropathia epidemica",
+    "nervesmerter",
+    "neuroblastom",
+    "neurose",
+    "nikotinafhængig",
+    "nikotinafhængighed",
+    "nokardiose",
+    "nonseminom",
+    "normal brystlignende subtype af brystkarcinom",
+    "nukleær katarakt",
+    "nyreaplasi",
+    "nyrebækkenbetændelse",
+    "nyrebækkenkræft",
+    "nyrecancer",
+    "nyrecellecarcinom",
+    "nyresten",
+    "næsehulesygdom",
+    "næsekatar",
+    "obsessiv-kompulsiv lidelse",
+    "obstruktiv gulsot",
+    "okulær rosacea",
+    "opticusneuritis",
+    "orbitacellulitis"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "163d6c570bf0",
-      "title": "Flexotrap får nordisk ordre på mobile kulefangere - Nordic Defence Sector",
-      "published": "2026-12-23T18:51:13+00:00",
-      "summary": "Flexotrap får nordisk ordre på mobile kulefangere&nbsp;&nbsp;Nordic Defence Sector",
-      "sources": [
-        {
-          "name": "Nordic Defence Sector",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTjVENV9PamxIQUlER0xNT1N6REhVNVoxNnB3UElkUktFeDlWN2I4U1BaUGpyR2Rab1piQUZ3RDVWOWpCdXYwQV8wWHY5NU5wQlAxejVNMDVfWEs0U3pCZVdkOHUzYjZiTjM3QmZ4SEprSkVkbjFYLU5MWmQ1eG9OeTBhZFNFb2diS0g5Mmk1ZkJJQmo1UGplcUYxWVo4aVU?oc=5"
-        }
-      ],
-      "query": "TRAPS"
-    },
-    {
-      "id": "070fc6359fd0",
-      "title": "Kultur, Film | Fra feelgood til isende grøss – dette kan du kose deg med i jula - Namdalsavisa",
-      "published": "2026-12-23T15:05:17+00:00",
-      "summary": "Kultur, Film | Fra feelgood til isende grøss – dette kan du kose deg med i jula&nbsp;&nbsp;Namdalsavisa",
-      "sources": [
-        {
-          "name": "Namdalsavisa",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2daM3BsQ0FYaWNXQW1LQ0RlZmpWVHM5cFNmQjBZZzFTRmtpX0EyVExnTHZoXzdidURkOFdQTW5qV3plblJ2VTF4czdHS2FnXzdUczBMSU9HM1lidjQwV1E5cFRvaWdqS2pQZm54ZlNjYTFxV3JFUTdlSzNQZ3RJYmoxRmM1NXhnN2g1Nm5HbkRnMm5raUtUMy04dWM3V3pJa01QaWVrRmE?oc=5"
-        }
-      ],
-      "query": "Tourettes syndrom"
-    },
-    {
-      "id": "49774a30058e",
-      "title": "Ikke lov å le på julaften: Julegudstjeneste - VGTV",
-      "published": "2026-12-22T23:05:00+00:00",
-      "summary": "Ikke lov å le på julaften: Julegudstjeneste&nbsp;&nbsp;VGTV",
-      "sources": [
-        {
-          "name": "VGTV",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTnBsU0UxNTh2aC1IMGJ1SF8ycUdpWmdPbkN5MFJ4S05GRkhfRzJSdHkybnZub29KVVIwNGRYbVFXM3NzZ0FENEhiU0JwSnFkLXF3eDhVWEhZTlZORkVlNkRVQi1XR3g0ZFpLWWhZX2hDblh3SHd4WmJ4Q2JFQQ?oc=5"
-        }
-      ],
-      "query": "Tourettes syndrom"
-    },
-    {
-      "id": "4df161cb85b3",
-      "title": "Snorre spiser ultraprosessert - VGTV",
-      "published": "2026-12-18T12:16:42+00:00",
-      "summary": "Snorre spiser ultraprosessert&nbsp;&nbsp;VGTV",
-      "sources": [
-        {
-          "name": "VGTV",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zb1ExWFpWT0FrNkJyamZKd2pSQ2JRQm5MZEI3Q3pXeGdBSjRzVkUxeVQ3YU9CY0tGWExFX1lnMHJmRktKcnlPSG5kTzBBc2RHQnY2ZmVGdmdaSFF0NGt1VkhrRHl4Zw?oc=5"
-        }
-      ],
-      "query": "Tourettes syndrom"
-    },
-    {
-      "id": "34d57477d444",
-      "title": "Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK - NTNU",
-      "published": "2026-12-23T16:11:40+00:00",
-      "summary": "Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0Y2TnhDclFjbmJ2X0FwNXpFRVZsU3FqcE5rRUFMSkhGbGlHbUhaX2VTWjdOanl4bG82VjdaSW5MMzNfelIyNXE3RDNOTW1zLTBFTTNTVE9uWjZFbFVROXRSWmxFRGRQVFUtVDZ0T29iOTNNdDc4RE9maWZyWFpSZVlHY1Z2cnJSVTJyOHFvbHYzMHY2Q25j?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "c6d4c5598857",
-      "title": "Walmart Vitamins for Men: Walmart Reviews 2026 - View CKzkVwfmd - NTNU",
-      "published": "2026-12-23T13:58:33+00:00",
-      "summary": "Walmart Vitamins for Men: Walmart Reviews 2026 - View CKzkVwfmd&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbm9sNmVHMGxUd3ZjTkdzQW53VzBsaWtqc3J3NldIeDVXakw3SW9DdHlFWWJIaXNCMXZ6dGNNZm9GajBpNHFuUU9ZNUo3WGZqalhDQjhtRElnN0ZzQ0hPQTlLcno1ZDhhMU1HSmdEWmFXdVhxTWhZQU1GUW41bFFTSEhIRWF6dU9xVWsyU3h4eG43QWJKUjBr?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "fa0fdd172338",
-      "title": "Merz avviser AfD-utredning – får kritikk - Nettavisen",
-      "published": "2026-12-22T15:39:01+00:00",
-      "summary": "Merz avviser AfD-utredning – får kritikk&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMEp5R0N4VmpWODZsYUVaZ3Q1ZDJWVTlBVzJfR0xEMGY4UXlWQUxoY1ZlZXNvRHRUYVdFNEpnb21qUHliS0txNkN2N3BxTVkzOHVUdXZMRXJGNk15cnl1SGNnZjVJejFKUEtCbldCUUVRbW9zQmpMX2tfWDM3dFVncV9vQU1JRUdjUURBa0U3ZjdTeDVJbGpySURRVXlLeFRwSDhMNVIyQWpYUUt0Q2dFMl9MUXQ?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "c400a82b657e",
-      "title": "After Death - Heavymetal.no",
-      "published": "2026-12-22T11:00:00+00:00",
-      "summary": "After Death&nbsp;&nbsp;Heavymetal.no",
-      "sources": [
-        {
-          "name": "Heavymetal.no",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfd1F6dW9DMzJydDZyLWRXSjR6M2xVVGlRdVZzc1NCQXp3SmxYWTNlWkdVcXRRSHB6UjBvX0tZRWFWNE54ejg2RzVVQjdhRkpPdkRxZDVRVnQ?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "d6219406144e",
-      "title": "Disneyland Paris: Frost-attraksjonen stenger i 12 dager i september 2027 - Sortir à Paris",
-      "published": "2026-12-21T19:13:24+00:00",
-      "summary": "Disneyland Paris: Frost-attraksjonen stenger i 12 dager i september 2027&nbsp;&nbsp;Sortir à Paris",
-      "sources": [
-        {
-          "name": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTFcwZFQ0bFQxak41ZmdUdTlLd2RJeGpQR1QxVXhzVHB2TjZRWjEwMU96MVFxVldvYVA4OU9XRUxFeEdIZExROHZwenRrVzZ1UXV0aUJwRndfT0tXZDhnRm92Q2xWUWNxYV9GRXF4cWlId2Y2LV9uckZ2YUdBaFd2ODhwNl9FdzV2UGJyRFE4d1BZV2dQYVpKZ1k2Tm1kNjdkYkJZMXlhZHJVOElJelNQdmwzYWgweE5kUFdZdHhfZGJrWnRRSXFkRzZ4TjlYY1dLWkROSVhWMk1jQ29G?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "ff8b20dd98da",
-      "title": "Veidekke: Mandatory notification of trade - Finansavisen",
-      "published": "2026-12-21T13:41:41+00:00",
-      "summary": "Veidekke: Mandatory notification of trade&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeUlubWZOQjNlMS10WmphX2xtaDl6OTRpVG9ueFRMV3pjVDlNVzZ0YXV4Z3REZW0yakRnVXVaeEZiM3dQd0FoNmxXdS1wT25rZVJQQjFwTkZsMk5UR0ZsejMzbXEzb2FlcEJrSlZLRW5GN1kxZ0p2VDhlTmRHYmI1dS0zdUFTa1hkZG8xc3RoNUhWMXhVNE9ta0RDMmpKWENxbE5IcUt5Qk9RMjU5dG51bDk0b0pDNWlUanRyNnVRWTRJdTZqbjV5bmh3?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "1c7d02a3ff01",
-      "title": "Terje Rypdal - STAGE+",
-      "published": "2026-12-21T10:22:42+00:00",
-      "summary": "Terje Rypdal&nbsp;&nbsp;STAGE+",
-      "sources": [
-        {
-          "name": "STAGE+",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUzRsb1FSWm9kOUx0UjJVLUVDOXBsTUVlc2piYm1NeVlRNHdmMDVaTkNtWGF3OU5aZ2J1anF2ai1idmRjRDJPR1Y3RHN1dkxNQ0xNcHJLY2stajNDYlJ1OHF5Z0R2NWxuQzBVaXMyRmNmWHdFcnlpaUtOaU5BWk8yeEI4a2JUUDVlWWhBMmFGNHhIeElqRlZhUnd1by1JeE9CMUI1dVhnN0YyVFQzLWlhUVZZcHljd19QNFBVRDlnNWQ3X19JcjV2UEd3NVpGZkNyUEx0TXpjYkNWUlQ5QnRn?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "75c6784cff57",
-      "title": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag? - NHI.no",
-      "published": "2026-12-21T06:39:07+00:00",
-      "summary": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag?&nbsp;&nbsp;NHI.no",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXRKNG5ReGIyUk95Qk05LTFnM1BHaC11Rkp6WTZ6U1JuT2xpM2w5WVBfVDdWallFWTAyaG9zS0FrSVZadlYweUhYdGNLNnBZZmlkSHF3VjFBSXcwYVZJWExPNV8zSExYbXE0cVk4WUFyTy1IdFI5NU5CdTBNRFJpdjFaOXlneTQ1d2locVVZYzJqOUxadnI0TzZjQTgzejBqMW51WlQ2dmFreGx3?oc=5"
-        }
-      ],
-      "query": "after"
-    },
-    {
-      "id": "a9307eb89504",
-      "title": "Dong Nai: Politiet i An Phuoc kommune vinner andrepremien i konkurransen om å lage video om trafikksikkerhet i 2026. - Vietnam.vn",
-      "published": "2026-12-21T03:40:14+00:00",
-      "summary": "Dong Nai: Politiet i An Phuoc kommune vinner andrepremien i konkurransen om å lage video om trafikksikkerhet i 2026.&nbsp;&nbsp;Vietnam.vn",
+      "id": "213236e6b9e9",
+      "title": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft. - Vietnam.vn",
+      "published": "2026-12-22T07:47:17+00:00",
+      "summary": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeU4yMTJkRHVLcEJOemdHYVk4NXBfOTF4NzBqeEZqM2gyS1JWSWJDaWVHa2dldUFrYTR5T0tDMzBDemg5VkM0LXdSSjV6MW02MjYtaFJCTC1WdVNtZ1lNVldWN0VHdUZfUTJPbDhtczhhWGJPMXFmcms1ZjJvWEF2dTBjam5KWHdqTkVCVG5xeXJtWWgtaHE3bmZaalBYNjgzdGc0LWdxdTNPTnpvdGszT3N2My1DMld5aUZXSVdqWHlaZmRqa1lHUzRXNC1YZmY2?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMWJBWWlBbHNTeFdaNjh0Zkg1RVdKQU5mTmJCQXRXc0Jjb2tzLTEyczF1NG9Sb2ZDcE5ZMTNzOU11MUc5ZXBDQl9tVVZjdy01dDM5MjUwSWNUQlkybE9IYUlQdE8wMUR2b3JxUXp0b0R0Z05wLUtNS2lqSUlURGJtUmVWM2V6bDBqamQ3Uw?oc=5"
         }
       ],
-      "query": "after"
+      "query": "metastaser"
     },
     {
-      "id": "3ad948925ed3",
-      "title": "Hunter Group ASA - Grant of share options to primary insiders - Finansavisen",
-      "published": "2026-12-20T22:28:44+00:00",
-      "summary": "Hunter Group ASA - Grant of share options to primary insiders&nbsp;&nbsp;Finansavisen",
+      "id": "eae8018e5272",
+      "title": "Kan man fortsatt få CAR-T etter Blenrep? - HealthTalk",
+      "published": "2026-12-21T07:18:15+00:00",
+      "summary": "Kan man fortsatt få CAR-T etter Blenrep?&nbsp;&nbsp;HealthTalk",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTDM0VkdkYjdHWlNoTE9naFF2SFFvSXFRV1A3NDRWLVk2dmVCM1JrM2ZsMEFjR2FvYlJXT0FRTHRSdVlvRFY5OWUwWlRwakJtS2hJT25UVktpclQtYUgtQW5odU5KSm84bG0tWm9KNjZ0d085c05jU3RWci1DYVFkWkkxdFM4X01NbmpJQXV3c21vUlBSMVZHWmdQRnhraTRLZnVwcmR5UTJGUG9SZFdScXpMZi1lTHE0TEdTUnpycEVzWUw4bTY5WDZIOGRqX0xnMnc3YU5iX1puZHE2YmQzN3lVRQ?oc=5"
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVBlQWZJalhFTFc0Q2U4YkVfODc0eGpPWThfVUJXZ052NVRMWE1MODhoOTNQcWJtYkczR1pkREdkbnBYU1l5MldrRnBfSlpnZnpiSjlkZlR5YUhSb3dKZVB3blZPWlVLSFY1N3FLZkExVE5rQ1ZEbkM3WEx5d1VMazFOX25JUlBEMGZqWjE3cDYwdw?oc=5"
         }
       ],
-      "query": "after"
+      "query": "myelomatose"
     },
     {
-      "id": "64c4dc7b0198",
-      "title": "Total IgE under Xolair: Hvorfor det øker og hva som bør kontrolleres - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-22T09:58:09+00:00",
-      "summary": "Total IgE under Xolair: Hvorfor det øker og hva som bør kontrolleres&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "6bb7d34ee68b",
+      "title": "Ei tydeleg stemme: – Eg har aldri tenkt å halde kjeft - nyss.no",
+      "published": "2026-12-20T14:00:00+00:00",
+      "summary": "Ei tydeleg stemme: – Eg har aldri tenkt å halde kjeft&nbsp;&nbsp;nyss.no",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzE4eW9qNUZOT2ZqNkhPWVFWTG5BdEhOVlZHSFJxZ09uS2ZITjM2SVdlRHgtcGZDcFZGQU5UTlpTZ2VrcEV0bnNNS2tyMDdsN3FQTlA5SXNWY3BOMk5HUU1UNHB3WUd4bGZCaGU5ZFBBaW9rNDhwVTduemRlYjZGYmZvWjhYTkdIOGNoMWpxX1lZamlMTHVMYVdZcjJ6OTIwN1FnSTNB?oc=5"
+          "name": "nyss.no",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXFPSFFLdUdZTGJweFB1eUpFWDFDSzB1UzVJM0xWOVFHbmxrWEZ5ZXpkMElnZE9YNFNHVjhNUklpZ2p6RkV6bXhtSjMtSWxoM19YREY3VXZ3TTlYYUhCNUFhUmUyT1hDaHBBUm9SUklxb2tlQlpxbGljMGwyTkNNZWItVUdYSGJlSjl4dTYyTjRKQk4xVlNfNEZzSjItWnduLThtcg?oc=5"
         }
       ],
-      "query": "allergisk astma"
+      "query": "nefrotisk syndrom"
     },
     {
-      "id": "d231bb6c21bd",
-      "title": "Skuespilleren Bruce Willis mister gradvis evnen til å snakke. - Vietnam.vn",
-      "published": "2026-12-25T02:26:07+00:00",
-      "summary": "Skuespilleren Bruce Willis mister gradvis evnen til å snakke.&nbsp;&nbsp;Vietnam.vn",
+      "id": "07298d0afda0",
+      "title": "Ryggmargsstimulering – sammen med fysisk trening og psykologiske tilnærminger - Oslo Universitetssykehus",
+      "published": "2026-12-22T13:44:14+00:00",
+      "summary": "Ryggmargsstimulering – sammen med fysisk trening og psykologiske tilnærminger&nbsp;&nbsp;Oslo Universitetssykehus",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5veFBjR0FXVHU3dlRUQmJNdlRCU1Q4X0RVSUY1QVB3VGJ5OUpWeTRNV3NYTVp0Tnl2NG91dHp6bk94NEp5Z1UtMnRWZ3BQQXFDRG5ETzE3b1ZBVnJWTmtPVU0zd3JJRGlYal9LTTRnNUtUUUJW?oc=5"
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQaEdwZDNvYjdoZkxleG54QjVhNVJINzRvS2k1Vm1rOWVXMFlmUEE4MGd6STFuVk9DSllXdnpVdm1fYUN3OXBlSHZJNzhRZk83VnRYUFNVd1RteXdweC1LV2lQenNGYVVXdlE3eGE5WXJtekY2NmI1aE9ybjZobHlWbElyYWRCcmh5VVdlODVZWHJsbnBwNURuS3BQbE5HdTd1d2EwVTNkY1ZlVTBhN2pqNVpVbWZRM2cwN1lnX09mdVNTdG90OTRRMldtb1J4UVRZTENDUDI1TFMyTXJjWGppSWViSVpYSE82MDN5c1RVaE1HVjM5WUk5OERSaTc5YUMxQlJJbUZYb0RFM2VyTE5EOUJnU3NWZ2lORFU2WTNIRTlhdGxjSUdhV19pTllFNzU4Yll2WS10bmVUbTVhdjF0VQ?oc=5"
         }
       ],
-      "query": "amyotrofisk lateral sklerose"
+      "query": "nervesmerter"
     }
   ]
 }
