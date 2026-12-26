@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-26T02:40:58.127915+00:00",
-  "total_count": 59,
+  "last_updated": "2026-12-26T09:01:39.299655+00:00",
+  "total_count": 57,
   "matched_count": 56,
   "news": [
     {
-      "id": "a9505445df99",
-      "title": "Kjemikalierester fra sigarettrøyk kan absorberes gjennom huden til små barn.",
-      "published": "2026-12-24T01:54:47+00:00",
-      "summary": "Kjemikalierester fra sigarettrøyk kan absorberes gjennom huden til små barn.&nbsp;&nbsp;Vietnam.vn",
+      "id": "475fd7004dac",
+      "title": "Skrur ned vaksineprisen etter avsløring",
+      "published": "2026-12-19T13:45:05+00:00",
+      "summary": "Skrur ned vaksineprisen etter avsløring&nbsp;&nbsp;Universitas",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbjZsSFVKZWU0UDZxT2JLNGFiTFlZUERIeVdyS2ppWmszQXVCMy1JLVM4TTJxVGpJaWRuaGowVjN1RlVHcFhONWdHV2V1V2h6WW5RbG0zdm9EdW1iSFhHTGxlN1lncEtIWVZzWWZDMkFUMG9hODhrOVpReDByUkM5aklZYXhmZlF3d2c?oc=5"
+          "name": "Universitas",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzBnZUphd21WX3ltT01nWC1VRTJRT1M1Q0s5Szg5UDZOTTIzRGN0VmNpeGRfZlZaNTU1WGUyMk5NVHp3enJPM0x2clkwVDJieFBJeFBld2p4LUZTMmR3dDNfN2gxLVQ1LXRyZGp4MzNWWVVUZFRJdWhtakxOVXFuaWhpd2xycWpGbjlxa3VScnJpeEJHMV9NU1NfWldQaGo1MlFyOU4tNkE4enJlNzFycHN0ejF6TmRjOFE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -34,32 +34,6 @@
           "keyword": "diabetes"
         }
       ]
-    },
-    {
-      "id": "7799b1e931e9",
-      "title": "Nye funn om matallergi hos barn",
-      "published": "2026-12-22T23:01:36+00:00",
-      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f2050fbb690f",
-      "title": "Bør folk med nyresykdom konsumere honning?",
-      "published": "2026-12-21T18:16:31+00:00",
-      "summary": "Bør folk med nyresykdom konsumere honning?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44Wmd0NUJQNzdyZGVFTlU2Q09zbDRWclZQNWhpRmxiNFpSWVhvM2RSa21DQWxHdDNrZWdjcVBWWHkxTS11ZFJkRndFTDVDUEVEY01UbjdLUDVRSUlEZlJiSmVKZ1d3QkgwN0ZBVEt2bWJpZWpNVG5lRXdLUEJSZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "4ec140312eba",
