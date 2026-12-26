@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om ADHD (attention deficit-hyperactivity disorder)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om ADHD (attention deficit-hyperactivity disorder). 6 artikler, 17 relaterede lægemidler."
+description: "Sundhedsnyheder om ADHD (attention deficit-hyperactivity disorder). 7 artikler, 17 relaterede lægemidler."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Nyheder om ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har i øjeblikket <strong>6 nyhedsartikler</strong> og 17 relaterede lægemidler.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har i øjeblikket <strong>7 nyhedsartikler</strong> og 17 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ Denne side samler de seneste sundhedsnyheder om “ADHD” og viser særskilt de
 </ul>
 </div>
 
-## Relaterede nyheder (6)
+## Relaterede nyheder (7)
+
+### [Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet](https://news.google.com/rss/articles/CBMijAFBVV95cUxNODZHTEluakZOSjhIeWRYejNBMTJJOVJTcHZVczk2YUhKRjFBMzFGZS1nLWhYdGVkcFdMV0lrV2JGTkw0Ul9Xd3NqQlN3VUNaUVF3TG8xUllOR1ptbGdLZkFWS3Jza0hUODBwX1I0YjZheWRLZFNBQ0xqbGZwTTNoZmFCVFM1SmREbjRHRQ?oc=5)
+
+2026-12-26
+
+Kilde: [cedarnews.net](https://news.google.com/rss/articles/CBMijAFBVV95cUxNODZHTEluakZOSjhIeWRYejNBMTJJOVJTcHZVczk2YUhKRjFBMzFGZS1nLWhYdGVkcFdMV0lrV2JGTkw0Ul9Xd3NqQlN3VUNaUVF3TG8xUllOR1ptbGdLZkFWS3Jza0hUODBwX1I0YjZheWRLZFNBQ0xqbGZwTTNoZmFCVFM1SmREbjRHRQ?oc=5)
+
+---
 
 ### [Scoringsglede blir til støtte for ADHD Norge / Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
 

@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Clomipramine. 8 forudsagte indikationer."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Nyheder om Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Clomipramine?">
-<strong>Clomipramine</strong> har i øjeblikket <strong>6 nyhedsartikler</strong> og 8 forudsagte indikationer.
+<strong>Clomipramine</strong> har i øjeblikket <strong>8 nyhedsartikler</strong> og 8 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Denne side kombinerer de AI-forudsagte indikationer for Clomipramine med de sene
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (6)
+## Relaterede nyheder (8)
+
+### [Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet](https://news.google.com/rss/articles/CBMijAFBVV95cUxNODZHTEluakZOSjhIeWRYejNBMTJJOVJTcHZVczk2YUhKRjFBMzFGZS1nLWhYdGVkcFdMV0lrV2JGTkw0Ul9Xd3NqQlN3VUNaUVF3TG8xUllOR1ptbGdLZkFWS3Jza0hUODBwX1I0YjZheWRLZFNBQ0xqbGZwTTNoZmFCVFM1SmREbjRHRQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [cedarnews.net](https://news.google.com/rss/articles/CBMijAFBVV95cUxNODZHTEluakZOSjhIeWRYejNBMTJJOVJTcHZVczk2YUhKRjFBMzFGZS1nLWhYdGVkcFdMV0lrV2JGTkw0Ul9Xd3NqQlN3VUNaUVF3TG8xUllOR1ptbGdLZkFWS3Jza0hUODBwX1I0YjZheWRLZFNBQ0xqbGZwTTNoZmFCVFM1SmREbjRHRQ?oc=5)
+
+---
+
+### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">anxiety disorder</span>
+
+<span class="news-basis">Sammenhæng: “anxiety disorder” → forudsagt indikation “Angstlidelse (anxiety disorder)” (L1)</span>
+
+Kilde: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+---
 
 ### [Scoringsglede blir til støtte for ADHD Norge / Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
 

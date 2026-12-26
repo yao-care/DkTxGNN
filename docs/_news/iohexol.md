@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Iohexol. 2 forudsagte indikationer."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Nyheder om Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Iohexol?">
-<strong>Iohexol</strong> har i øjeblikket <strong>8 nyhedsartikler</strong> og 2 forudsagte indikationer.
+<strong>Iohexol</strong> har i øjeblikket <strong>9 nyhedsartikler</strong> og 2 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Iohexol med de seneste s
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (8)
+## Relaterede nyheder (9)
+
+### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">anxiety disorder</span>
+
+<span class="news-basis">Sammenhæng: “anxiety” → forudsagt indikation “angst (anxiety)” (L5); “anxiety disorder” → forudsagt indikation “angst (anxiety)” (L5)</span>
+
+Kilde: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+---
 
 ### [(+) Fastleger ber pasienter tenke seg om før de oppgir angst eller depresjon på jobb - Dagens Medisin](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQakhYek8xTC1TWlhxbEs1SldrTmtuNVB2WjFIbGFXM01JbS1wYUNyUzlseHZYdVZoQTdqajduYWRPUmlrUTJFbWljSkpxVndZSURucGdGbVYyZ21LeTQteVdScVZmN3A2SzFFQUhRbW1vMlA3NXk0eFJ1Y0Jfbk1uVUR4QndaWEZaMUJnZkVVc1JteEt1cENYVVZlbG0tWFAydVkwZVF2RzFPVFYwUXI4UVhtWlgyOUxZbTNacHJEdUh1SHVHX1lwd0dhcmJYV0JnUzBQeDJycVgtaUt1YXBCRFl3M1ljTnFDaVExYg?oc=5)
 

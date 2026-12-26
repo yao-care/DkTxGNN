@@ -1,7 +1,204 @@
 {
-  "generated": "2026-12-26T09:15:59.311044+00:00",
-  "count": 56,
+  "generated": "2026-12-26T15:56:47.469826+00:00",
+  "count": 58,
   "news": [
+    {
+      "id": "c2b7ce070c44",
+      "title": "Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet",
+      "published": "2026-12-26T08:14:55+00:00",
+      "sources": [
+        {
+          "name": "cedarnews.net",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNODZHTEluakZOSjhIeWRYejNBMTJJOVJTcHZVczk2YUhKRjFBMzFGZS1nLWhYdGVkcFdMV0lrV2JGTkw0Ul9Xd3NqQlN3VUNaUVF3TG8xUllOR1ptbGdLZkFWS3Jza0hUODBwX1I0YjZheWRLZFNBQ0xqbGZwTTNoZmFCVFM1SmREbjRHRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "602f3c2b2a13",
+      "title": "Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod",
+      "published": "2026-12-24T23:03:50+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety disorder",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34d57477d444",
+      "title": "Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK",
+      "published": "2026-12-23T16:11:40+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0Y2TnhDclFjbmJ2X0FwNXpFRVZsU3FqcE5rRUFMSkhGbGlHbUhaX2VTWjdOanl4bG82VjdaSW5MMzNfelIyNXE3RDNOTW1zLTBFTTNTVE9uWjZFbFVROXRSWmxFRGRQVFUtVDZ0T29iOTNNdDc4RE9maWZyWFpSZVlHY1Z2cnJSVTJyOHFvbHYzMHY2Q25j?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "canker sore",
+          "keyword": "after",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c400a82b657e",
+      "title": "After Death",
+      "published": "2026-12-22T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Heavymetal.no",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfd1F6dW9DMzJydDZyLWRXSjR6M2xVVGlRdVZzc1NCQXp3SmxYWTNlWkdVcXRRSHB6UjBvX0tZRWFWNE54ejg2RzVVQjdhRkpPdkRxZDVRVnQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "canker sore",
+          "keyword": "after",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9163b80caa67",
       "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
@@ -144,56 +341,6 @@
           "name": "benign prostatic hyperplasia",
           "keyword": "prostataforstørrelse",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "34d57477d444",
-      "title": "Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK",
-      "published": "2026-12-23T16:11:40+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0Y2TnhDclFjbmJ2X0FwNXpFRVZsU3FqcE5rRUFMSkhGbGlHbUhaX2VTWjdOanl4bG82VjdaSW5MMzNfelIyNXE3RDNOTW1zLTBFTTNTVE9uWjZFbFVROXRSWmxFRGRQVFUtVDZ0T29iOTNNdDc4RE9maWZyWFpSZVlHY1Z2cnJSVTJyOHFvbHYzMHY2Q25j?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "canker sore",
-          "keyword": "after",
-          "related_drugs": [
-            {
-              "slug": "benzylpenicillin",
-              "name": "Benzylpenicillin",
-              "url": "/drugs/benzylpenicillin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c400a82b657e",
-      "title": "After Death",
-      "published": "2026-12-22T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Heavymetal.no",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfd1F6dW9DMzJydDZyLWRXSjR6M2xVVGlRdVZzc1NCQXp3SmxYWTNlWkdVcXRRSHB6UjBvX0tZRWFWNE54ejg2RzVVQjdhRkpPdkRxZDVRVnQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "canker sore",
-          "keyword": "after",
-          "related_drugs": [
-            {
-              "slug": "benzylpenicillin",
-              "name": "Benzylpenicillin",
-              "url": "/drugs/benzylpenicillin/"
-            }
-          ]
         }
       ]
     },

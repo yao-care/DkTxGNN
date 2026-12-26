@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om angst (anxiety)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om angst (anxiety). 8 artikler, 2 relaterede lægemidler."
+description: "Sundhedsnyheder om angst (anxiety). 9 artikler, 2 relaterede lægemidler."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Nyheder om angst (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om angst (anxiety)?">
-<strong>angst (anxiety)</strong> har i øjeblikket <strong>8 nyhedsartikler</strong> og 2 relaterede lægemidler.
+<strong>angst (anxiety)</strong> har i øjeblikket <strong>9 nyhedsartikler</strong> og 2 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Denne side samler de seneste sundhedsnyheder om “angst” og viser særskilt d
 </ul>
 </div>
 
-## Relaterede nyheder (8)
+## Relaterede nyheder (9)
+
+### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+2026-12-24
+
+Kilde: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
+
+---
 
 ### [(+) Fastleger ber pasienter tenke seg om før de oppgir angst eller depresjon på jobb - Dagens Medisin](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQakhYek8xTC1TWlhxbEs1SldrTmtuNVB2WjFIbGFXM01JbS1wYUNyUzlseHZYdVZoQTdqajduYWRPUmlrUTJFbWljSkpxVndZSURucGdGbVYyZ21LeTQteVdScVZmN3A2SzFFQUhRbW1vMlA3NXk0eFJ1Y0Jfbk1uVUR4QndaWEZaMUJnZkVVc1JteEt1cENYVVZlbG0tWFAydVkwZVF2RzFPVFYwUXI4UVhtWlgyOUxZbTNacHJEdUh1SHVHX1lwd0dhcmJYV0JnUzBQeDJycVgtaUt1YXBCRFl3M1ljTnFDaVExYg?oc=5)
 
