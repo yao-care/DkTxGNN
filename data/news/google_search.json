@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-26T09:00:53.283710+00:00",
-  "count": 1,
+  "fetched_at": "2026-12-26T09:08:00.830576+00:00",
+  "count": 0,
   "queries": [
     "stiff person syndrome",
     "stofmisbrug",
@@ -64,20 +64,6 @@
     "urotelialt karcinom",
     "urotelkræft"
   ],
-  "failed": 29,
-  "news": [
-    {
-      "id": "475fd7004dac",
-      "title": "Skrur ned vaksineprisen etter avsløring - Universitas",
-      "published": "2026-12-19T13:45:05+00:00",
-      "summary": "Skrur ned vaksineprisen etter avsløring&nbsp;&nbsp;Universitas",
-      "sources": [
-        {
-          "name": "Universitas",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzBnZUphd21WX3ltT01nWC1VRTJRT1M1Q0s5Szg5UDZOTTIzRGN0VmNpeGRfZlZaNTU1WGUyMk5NVHp3enJPM0x2clkwVDJieFBJeFBld2p4LUZTMmR3dDNfN2gxLVQ1LXRyZGp4MzNWWVVUZFRJdWhtakxOVXFuaWhpd2xycWpGbjlxa3VScnJpeEJHMV9NU1NfWldQaGo1MlFyOU4tNkE4enJlNzFycHN0ejF6TmRjOFE?oc=5"
-        }
-      ],
-      "query": "tyfoidfeber"
-    }
-  ]
+  "failed": 60,
+  "news": []
 }
