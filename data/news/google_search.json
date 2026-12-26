@@ -1,278 +1,122 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T22:12:51.989300+00:00",
-  "count": 16,
+  "fetched_at": "2026-12-26T02:40:02.131599+00:00",
+  "count": 4,
   "queries": [
-    "Lægemiddelinduceret osteoporose",
-    "MALS",
-    "MALT lymfom",
-    "MALT-lymfom",
-    "MEN1",
-    "MEN2",
-    "MGUS",
-    "MPS I",
-    "Malign hypertensiv nyresygdom",
-    "Malign pleural mesotheliom",
-    "Manisk bipolar lidelse",
-    "May-Thurner syndrom",
-    "May-Thurners syndrom",
-    "Medfødt koronararterieanomali",
-    "Medulloblastom med udtalt nodularitet",
-    "Megaloblastær anæmi",
-    "Melanom",
-    "Methæmoglobinæmi",
-    "Monosomi X",
-    "Mucinøst adenokarcinom i rectum",
-    "Multipel endokrin neoplasi",
-    "Multipel systematrofi",
-    "Myelodysplastisk syndrom",
-    "Myeloid leukæmi",
-    "Myofascielt smertesyndrom",
-    "Mönckeberg arteriosklerose",
-    "Mönckebergs sklerose",
-    "Nasofaryngealt teratom",
-    "Nefrogent syndrom med uhensigtsmæssig antidiurese",
-    "Neoplasme i epiglottis",
-    "Nervøs lidelse",
-    "Neuralgi",
-    "Neurotrofisk keratopati",
-    "Non-syndromisk esofagusmisdannelse",
-    "Obsolet grenblok",
-    "Obstruktiv lungesygdom",
-    "Ohdo-syndrom",
-    "Ohdo-syndrom og varianter",
-    "Omsk hæmoragisk feber",
-    "Opmærksomhedsforstyrrelse med hyperaktivitet",
-    "Opsismodysplasi",
-    "Overgangscellekarcinom",
-    "PAPA syndrom",
-    "PLA2G6-associeret neurodegeneration",
-    "PLEVA",
-    "POTS",
-    "PPHN",
-    "PTSD",
-    "Paget-Schroetters syndrom",
-    "Pagets knoglesygdom",
-    "Pagets sygdom",
-    "Pagets sygdom i brystet",
-    "Pagets sygdom i brystvorten",
-    "Pancoast tumor",
-    "Perifert nerveskede-schwannom",
-    "Phelan-McDermid syndrom",
-    "Pladecellekarcinom",
-    "Plasmodium falciparum-malaria",
-    "Pleural empyem",
-    "Plummer-Vinson syndrom"
+    "børnelupus",
+    "børnesår",
+    "cauda equina syndrom",
+    "cauda equina-syndrom",
+    "central core myopati",
+    "centronukleær myopati",
+    "cerebellar ataksi",
+    "cervikal spondylose",
+    "cirrotisk kardiomyopati",
+    "coccygodyni",
+    "cor pulmonale",
+    "cyklisk neutropeni",
+    "cyster i brystet",
+    "cystinose",
+    "cystisk echinokokkose",
+    "cytomegalovirus",
+    "delirium tremens",
+    "demens med Lewy-legemer",
+    "dermatofibrosarkom",
+    "dermoidcyste",
+    "diabetisk nefropati",
+    "diabetisk nethindesygdom",
+    "diabetisk nyresygdom",
+    "diabetisk retinopati",
+    "diffus systemisk sklerose",
+    "dystymi",
+    "ekinokokkose",
+    "eksem",
+    "eksokrin bugspytkirtelinsufficiens",
+    "eksokrin pancreasinsufficiens",
+    "eksostose",
+    "ekstrakutan mastocytom",
+    "ekstrauterin graviditet",
+    "empyem",
+    "endemisk struma",
+    "endetarmsbetændelse",
+    "endogen depression",
+    "endokarditis",
+    "endometriepolyp",
+    "enkondrom",
+    "eosinofili-myalgi-syndrom",
+    "epidemisk keratokonjunktivitis",
+    "epiteloidt mesoteliom",
+    "epiteloidt mesotheliom",
+    "erythroblastosis fetalis",
+    "esotropi",
+    "faciodigitogenitalt syndrom",
+    "faktor V-mangel",
+    "faktor XI-mangel",
+    "faktor XIII-mangel",
+    "falciparum malaria",
+    "falsk strubehoste",
+    "familiær kombineret hyperlipidæmi",
+    "familiær middelhavsfeber",
+    "fasciolose",
+    "febril infektionsrelateret epilepsisyndrom",
+    "fedtnekrose i brystet",
+    "felint ervervet immundefektsyndrom",
+    "fibrocystisk brystsygdom",
+    "fibrocystisk mastopati"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "2772e0bc8979",
-      "title": "Ondartet kreft oppdaget fra uvanlige tegn på foten. - Vietnam.vn",
-      "published": "2026-12-24T10:38:20+00:00",
-      "summary": "Ondartet kreft oppdaget fra uvanlige tegn på foten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f2050fbb690f",
+      "title": "Bør folk med nyresykdom konsumere honning? - Vietnam.vn",
+      "published": "2026-12-21T18:16:31+00:00",
+      "summary": "Bør folk med nyresykdom konsumere honning?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44Wmd0NUJQNzdyZGVFTlU2Q09zbDRWclZQNWhpRmxiNFpSWVhvM2RSa21DQWxHdDNrZWdjcVBWWHkxTS11ZFJkRndFTDVDUEVEY01UbjdLUDVRSUlEZlJiSmVKZ1d3QkgwN0ZBVEt2bWJpZWpNVG5lRXdLUEJSZw?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "diabetisk nefropati"
     },
     {
-      "id": "701636d68032",
-      "title": "14 måneder gammel gutt svelger batteri, leger utfører akutt endoskopi. - Vietnam.vn",
-      "published": "2026-12-22T09:25:38+00:00",
-      "summary": "14 måneder gammel gutt svelger batteri, leger utfører akutt endoskopi.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9163b80caa67",
+      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet - Vietnam.vn",
+      "published": "2026-12-23T11:32:09+00:00",
+      "summary": "Ukontrollert diabetes: 5 organer som kan bli skadet&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmtVTjdLYUpMbHItUHlJSzQxcXlVUkNITmM1STlQWHlMVThmYkdCdUZ0U2lNaUVsYmMyLWRvRDlod2E0bmxjUnJJLThYZGpGZVN4aHNuSC1aaWtvYlJzQk1GemR5M01JLXh4OWZ6Z0FRaW4wLTBveV91RHlTSXFUamJja2JqUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "diabetisk retinopati"
     },
     {
-      "id": "e03b1f30dfb3",
-      "title": "Melanom påvist fra en mørk lesjon på høyre tå. - Vietnam.vn",
-      "published": "2026-12-22T04:45:09+00:00",
-      "summary": "Melanom påvist fra en mørk lesjon på høyre tå.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a9505445df99",
+      "title": "Kjemikalierester fra sigarettrøyk kan absorberes gjennom huden til små barn. - Vietnam.vn",
+      "published": "2026-12-24T01:54:47+00:00",
+      "summary": "Kjemikalierester fra sigarettrøyk kan absorberes gjennom huden til små barn.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbjZsSFVKZWU0UDZxT2JLNGFiTFlZUERIeVdyS2ppWmszQXVCMy1JLVM4TTJxVGpJaWRuaGowVjN1RlVHcFhONWdHV2V1V2h6WW5RbG0zdm9EdW1iSFhHTGxlN1lncEtIWVZzWWZDMkFUMG9hODhrOVpReDByUkM5aklZYXhmZlF3d2c?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "eksem"
     },
     {
-      "id": "8caf98f69593",
-      "title": "Tegn på kreft fra mørke striper på hender og tånegler. - Vietnam.vn",
-      "published": "2026-12-22T01:37:12+00:00",
-      "summary": "Tegn på kreft fra mørke striper på hender og tånegler.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7799b1e931e9",
+      "title": "Nye funn om matallergi hos barn - Forskning.no",
+      "published": "2026-12-22T23:01:36+00:00",
+      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc25Bdy1vTklHOGJ2Q3VxX2sxWGVVM0ZxMkFUcEdzUkNFU2hOVjhPYmdmZkFrZnI3Mm1ZWURHSXNKNkxuVUR6UTRuMGNDU0ZDQ1ozZ0FpRDJneHJleDdjWEh6R2hDQTdUODBqOVNXQ2hFVkNEQTlBQXV2WDJka0wtazlPOA?oc=5"
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
         }
       ],
-      "query": "Melanom"
-    },
-    {
-      "id": "2f7a869a25a5",
-      "title": "Sju nye krefttyper oppføres på yrkessykdomslista - Aftenposten",
-      "published": "2026-12-21T14:43:38+00:00",
-      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk5HdktKU3FuRmp0NlMtTjdOemJuTXZEeUV6ckZwbjJTOXZYczd2OXYtZlhKdEtnQnB1VG8xRTRHNmlQcnNHNHlYbU9URGw5b29ZUzVpNVlMdWxjUnB2T0dKUGJ6Njhoc1c4MnMtc0lKaGgwa21yTlAzWTN2VEhhb0g1LWpiQmtsX3ZlNDZFdjlobUwyODRZ?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "a4421333a586",
-      "title": "Merkbare fremskritt innen kreftbehandling innen 2026 - Vietnam.vn",
-      "published": "2026-12-21T10:34:23+00:00",
-      "summary": "Merkbare fremskritt innen kreftbehandling innen 2026&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXFoN3dxdVphVTVqc2JBTXdBejh0c1JMbzJRN3I1VEZmdW5vMUdLQnZYaldHNkoxZFpuQk8yYlc1c01zRHdxQjVPVGhFSW83WWpZWG03ODhfZzFpSWdNMk95b0cyRVM4cmR3d3BwdEhjUlhaUWxYNmtiUTZ5OEVkX0FXa1o5NFVLdnc?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "e108d30f7f4f",
-      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom. - Vietnam.vn",
-      "published": "2026-12-21T09:45:35+00:00",
-      "summary": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "f3dc4de3033a",
-      "title": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft. - Vietnam.vn",
-      "published": "2026-12-21T07:02:21+00:00",
-      "summary": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "c38b33c54cbb",
-      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
-      "published": "2026-12-21T07:00:32+00:00",
-      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "4e106c13ff88",
-      "title": "Financial Times om vinneren i S&P 500: – Aksjen har gått 700 prosent i år - Finansavisen",
-      "published": "2026-12-21T06:49:07+00:00",
-      "summary": "Financial Times om vinneren i S&amp;P 500: – Aksjen har gått 700 prosent i år&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTJvTXF2c2RLRGF4SF9oUGlBZzhOcW1tcU0yM0lPSDItVlFLRmVtbUFvUzFNQ3lUTzZYU2o5MEZfYnNKX2hFRkN5Y2wtaU94SnRDZDgya0pYWlFkLUFGOF9yNl9sYmVQMENzdGNObWRGUk1VSVc4VnF0VjRLZVM5a2tsVWhTbVdWOWlWMHl1R3FaVjA5LVBNck9FcE1tbUtmNTJHTHZsZmtxUnEtREVmNm1HcGJVdGJBMmhfRUpXZGNhLV9uQVNleg?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "6e18b005bd06",
-      "title": "Ble syk dager etter covid-vaksinen: – Jeg har hatt maks uflaks - Oppland Arbeiderblad",
-      "published": "2026-12-22T03:03:00+00:00",
-      "summary": "Ble syk dager etter covid-vaksinen: – Jeg har hatt maks uflaks&nbsp;&nbsp;Oppland Arbeiderblad",
-      "sources": [
-        {
-          "name": "Oppland Arbeiderblad",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMk5SakpXLTlxX3RzN1NRTDFDR0t0RVg4UXJweTE2Y281YWRURENIX1ktWER3VDFaN3VuMTlWa2FoWDV6YmVWNWR0U0YzNlJvZHVIdlIwY1JLd2J4dHp4enJFYmNpbVJZSjF6TGVvNmd3UnpBRGdxX3YzWVBoOWZtZHdYRkV2bHZtQUxSLXgtSDRSUllXSXc?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "4ec140312eba",
-      "title": "(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem - Psykologisk.no",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnloY1lKaEYzb3VESDZieTY2Y0xUUXNKR1JCWjdQMGxRZWUzLVF0dVN0RDlzMFhIMDRkTDYzb241SHFRcF92emVaZVFib05RT3VWZTNIelBKVDZxSkpVSjJQVEVnUmhDcW9DNlo5eXJ3UTNpOTRWUE5wbjVBUmNibWd4U2lHOHhId3NyX2NySGVWS2NWMG5wUmhiMm9KQ1NmNEhrTw?oc=5"
-        }
-      ],
-      "query": "PTSD"
-    },
-    {
-      "id": "d904b543cfd5",
-      "title": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning - Trønder-Avisa",
-      "published": "2026-12-22T16:36:14+00:00",
-      "summary": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning&nbsp;&nbsp;Trønder-Avisa",
-      "sources": [
-        {
-          "name": "Trønder-Avisa",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkZUVXhSWjgzeW9qQkdIZUk2UVJCbVc3WGk0Y2c2aENBUExibng0VnFyOWk4RThOaVNDS2ZfeXNvNFFjVVdrZnhkc3I4YjQwTmJROVR2ckJRa2stWWp1TEVQeVFHa2YwaWRUZzRoc2VDTG80eVFGa2twOFZPa1lFSVVZTHh2ME5FbmZSS0k5NXVfZ0VMS2l1dGUwNVhBQTFy?oc=5"
-        }
-      ],
-      "query": "PTSD"
-    },
-    {
-      "id": "0f001678fce6",
-      "title": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent - inyheter.no",
-      "published": "2026-12-20T19:36:41+00:00",
-      "summary": "Ny traumebehandling reduserte PTSD-symptomer med nær 50 prosent&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1J6dmRodC0zT3JNVm5tWFlJQ3Z1dm5BSTJDRWhVXzNtbFhvRm1naE11Um85YlpFWVo5cHFHWkIzVnpJeDl5ZVZzNXgwS3FMNThkM2ViLWNrcnpLdkZXTjBwTjljZE40OE5OeDhTa0tCSTl0ZVJmdmVzU2gwaWtXaUxSLXREU3hNbGhOUVhjLVdXUTFYbkc5TTV4Skc?oc=5"
-        }
-      ],
-      "query": "PTSD"
-    },
-    {
-      "id": "85163f49558f",
-      "title": "Trine tapte kampen om erstatning. Nå vil Høyre endre loven - Stavanger Aftenblad",
-      "published": "2026-12-20T16:58:47+00:00",
-      "summary": "Trine tapte kampen om erstatning. Nå vil Høyre endre loven&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWFrZjhlQkxmVzh1UjFYcnlZdy1ZMFZxTU9ETlpIbDZheW1hSkpKZl82b1MxTGZMa2VYOVNIbFc5LUtoMThQU19QanU5X3Q3ZnhJU3dmVDZoUFJkZG9FT3h6cy1kVkRGU1dPX1RTNFJzYm9QdEtKR2s1endRTDRYM092UDJ1NmhMeU5LRHR0R1lINTdBckh4Sk1WamdTcUNVYURnbw?oc=5"
-        }
-      ],
-      "query": "PTSD"
-    },
-    {
-      "id": "1977aaff3588",
-      "title": "Fjerner to kandidater fra nominasjonslisten etter opplysninger om nynazistisk fortid - inyheter.no",
-      "published": "2026-12-20T14:13:26+00:00",
-      "summary": "Fjerner to kandidater fra nominasjonslisten etter opplysninger om nynazistisk fortid&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1N5cWx5RlRoZERVb3F5YTFfNGsyTDNuQ3pITzdrd2ZVY25LNnQwX3ExYkU1d0xvbThRb3NORnZsZ2hTRGx3ZE53eVhveFRQX3BKdFR6dVJ5MHlkUjNUUHhlSTVEOWM5ZEQ4YTk0ZUE0NjY4NmhCMGJMaVpESEFXcDhQV0JUMW9ydmFIZjdFdnp5cVBGVmlEMkJpbUpTVWtYWDVCeEJDVks0MnhmSVJCZFd3?oc=5"
-        }
-      ],
-      "query": "PTSD"
+      "query": "eksem"
     }
   ]
 }

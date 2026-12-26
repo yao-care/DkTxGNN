@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om diabetes (diabetes mellitus)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om diabetes (diabetes mellitus). 3 artikler, 6 relaterede lægemidler."
+description: "Sundhedsnyheder om diabetes (diabetes mellitus). 4 artikler, 6 relaterede lægemidler."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # Nyheder om diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 6 relaterede lægemidler.
+<strong>diabetes (diabetes mellitus)</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 6 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne side samler de seneste sundhedsnyheder om “diabetes” og viser særskil
 </ul>
 </div>
 
-## Relaterede nyheder (3)
+## Relaterede nyheder (4)
+
+### [Ukontrollert diabetes: 5 organer som kan bli skadet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5)
+
+2026-12-23
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5)
+
+---
 
 ### [Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5)
 
