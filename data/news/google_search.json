@@ -1,252 +1,83 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-26T20:29:53.853422+00:00",
-  "count": 14,
+  "fetched_at": "2026-12-27T00:08:30.734568+00:00",
+  "count": 1,
   "queries": [
-    "kryptokokmeningitis",
-    "kræft i nyrebækkenet",
-    "kræft i rygmarven",
-    "kuldeallergi",
-    "kuldenældefeber",
-    "kutant B-celle-lymfom",
-    "kutant T-celle-lymfom",
-    "kyssesyge",
-    "kæbecyste",
-    "kønsvorter",
-    "langvarig covid",
-    "lavt antal blodplader",
-    "leverbetændelse type A",
-    "leverbetændelse type B",
-    "leverbetændelse type C",
-    "leverbetændelse type E",
-    "leverikte",
-    "leverinfarkt",
-    "liposarkom",
-    "livmoderpolyp",
-    "long covid",
-    "luftvejsmisdannelse",
-    "lumbal spinalstenose",
-    "lungehindekræft",
-    "lungehypertension",
-    "lungesvigt",
-    "lymfangioleiomyomatose",
-    "lysosomal syre lipase mangel",
-    "madurafod",
-    "malign hypertermi",
-    "malignt glaukom",
-    "malignt melanom",
-    "malignt pleuralt mesoteliom",
-    "mani",
-    "maniodepressiv",
-    "maniodepressivitet",
-    "manisk episode",
-    "mantelcellelymfom",
-    "mastopati",
-    "mavelammelse",
-    "mavesår",
-    "mavesår i tolvfingertarmen",
-    "mavesårssygdom",
-    "medial halscyste",
-    "median arcuate ligament syndrom",
-    "medicininduceret knogleskørhed",
-    "mekoniumaspiration",
-    "meningokokblodforgiftning",
-    "meningokokinfektion",
-    "meningokokker",
-    "meningokoksepsis",
-    "meningokoksygdom",
-    "metakromatisk leukodystrofi",
-    "metastaser",
-    "metastatisk kræft",
-    "migræne",
-    "migræne med hjernestammeaura",
-    "mild præeklampsi",
-    "mild svangerskabsforgiftning",
-    "misbrug"
+    "svamp i skeden",
+    "svampeinfektion i spiserøret",
+    "svangerskabsforgiftning",
+    "svær affektiv lidelse",
+    "svær medfødt neutropeni",
+    "svær overvægt",
+    "svær præeklampsi",
+    "svømmeøre",
+    "syg sinus syndrom",
+    "synsnervebetændelse",
+    "sår i spiserøret",
+    "tandkødsbetændelse",
+    "tandkødsretraktion",
+    "tarmobstruktion",
+    "tarmslyng",
+    "telogent effluvium",
+    "testotoksikose",
+    "thyroideahormonresistens",
+    "tilbagetrukket tandkød",
+    "torveskræk",
+    "trakealstenose",
+    "transversel myelitis",
+    "traumatisk glaukom",
+    "trigeminale autonome hovedpiner",
+    "trigeminusneuralgi",
+    "trigeminusschwannom",
+    "triggerpunkter",
+    "trombocytopeni",
+    "trombocytopeni på grund af immundestruktion",
+    "trombocytopenisk purpura",
+    "trombofili",
+    "trombotisk sygdom",
+    "trombotisk trombocytopenisk purpura",
+    "tropisk malaria",
+    "tvangslidelse",
+    "tvangstanker",
+    "tyfoidfeber",
+    "tyfus",
+    "tyføs feber",
+    "tørre øjne",
+    "tørøjesyndrom",
+    "udeblevet menstruation",
+    "ulcerøs proktosigmoiditis",
+    "ulcus",
+    "ulmende myelomatose",
+    "underlivsbetændelse",
+    "ureaplasma",
+    "urinblærekræft",
+    "urinsyregigt",
+    "uro i benene",
+    "urogenital schistosomiasis",
+    "urogenital tuberkulose",
+    "urotelialt karcinom",
+    "urotelkræft",
+    "uterint ligament-adenokarcinom",
+    "vaginal atrofi",
+    "vaginal svampeinfektion",
+    "varicella",
+    "varicer",
+    "varulvesyndrom"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "28de9f854b4d",
-      "title": "WHO: Covid-19-vaksiner er fortsatt effektive. - Vietnam.vn",
-      "published": "2026-12-24T13:22:39+00:00",
-      "summary": "WHO: Covid-19-vaksiner er fortsatt effektive.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4d20f9d321fc",
+      "title": "Kjære dagbok, i dag reiser jeg fra barna mine - NRK",
+      "published": "2026-12-21T14:32:12+00:00",
+      "summary": "Kjære dagbok, i dag reiser jeg fra barna mine&nbsp;&nbsp;NRK",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTHZrYWJUa1FBNjBlY1lzak5WR1VoNWx5d3FXX1g5elhEOHd0cUQ2UkplVllmWWZaYXlIbFhYd2l1d2J0bldQTlJEaEJoVUJGZDlmQ3oyV2NpbXZXX04zVGFSZzJWRGVUb2RiLU5pQQ?oc=5"
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUpWRVI3N1ZqeGcyeG5OVEhsdEItYmtxM0wyeGpIYXB6R1NiTzd6UkdjUm1WTGtoY2hZdFRKcHVHdHhUYzFsZGF4MkF6RnJ5WFFQYVVaVGs3VmZaX3dJdWZOZllDQ3JKNVA2TVoxcFBoRzFLdmdjcEhHT3RxNWFCajFWaXI2MFk?oc=5"
         }
       ],
-      "query": "langvarig covid"
-    },
-    {
-      "id": "dcd62c69e622",
-      "title": "Covid-19 og blodprøvesvarene dine - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-23T16:06:33+00:00",
-      "summary": "Covid-19 og blodprøvesvarene dine&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zbEQ5YXVQT09LWjk0WnJSSFdidDJqQkZZRWxpYjRsYkhEaFI3RXhtVFdVdWRUQ3VOeDhwZmtGdXlUUnh6UVB5TnI0M1RYQQ?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "4a1a528b2502",
-      "title": "Mystisk korona-utbrudd i Kina: Virolog advarer - Nettavisen",
-      "published": "2026-12-22T12:05:10+00:00",
-      "summary": "Mystisk korona-utbrudd i Kina: Virolog advarer&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3ZuOTBfdW16TGh1M2JpTjF3N1VyeWp1TWNCWnJGSUNOYjJkZ2xXWkFod01ZNkJ6OTZoX1hGcGhiU21XY3VyakI4LU5hbHJ0eGMzdk03UkZlS1BuSmxmNU1xb05wS2k1NTBFajFJdks5bndiN1RkT2pNWGpuRUFadVIwRHljOUgxVUNzYTJZV3pZanRzYVBRNFAyMDBXa28?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "bff7ced13f9c",
-      "title": "(+) Lovsangsteamene overtok i menighetene. Nå øyner han et comeback for korene - Dagen",
-      "published": "2026-12-21T18:00:00+00:00",
-      "summary": "(+) Lovsangsteamene overtok i menighetene. Nå øyner han et comeback for korene&nbsp;&nbsp;Dagen",
-      "sources": [
-        {
-          "name": "Dagen",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmpVb1lNMEl0VVY5MzhBd2ZtOVlBWC1jYm5IVmt5R1FXT0xpV1VXZE9JNU5HdnQ1bDcyZEJnMHp1U2JoaVRTLWFhYUJVSHhCLW5saW9xc3A1X29vVV81WHM0TFFWQmt2aUk2V05RZnpSRjduRmtsd0FrQ0ZEa1VVbGd5aVg4Vmh1b0N6ZDAxZUNlbUZXb1Z4MGMyRzBXT2ZtUXMxaFJmZm5ZZ01hdlE?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "d3c4d55e0150",
-      "title": "Syk? I Norge er rådet ikke lenger å bli hjemme. - Aftenposten",
-      "published": "2026-12-20T13:51:25+00:00",
-      "summary": "Syk? I Norge er rådet ikke lenger å bli hjemme.&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZW1mdEZ6WnczSlNJWVRTNEFIcGlGQXpVajI4RVhPNkhISE92c1JQWVJDaE9rNzB0cjZTa2ZWUHFodC1XVndTcXlzZ3VZazdNbGt3RTBhRC1uOVhyNWlRbkczN0pNbldYb1U1bGtLN1lxNDF1QTNjOWpEQ1dBa0xweDlvcENVMTVzMWxtZmVEUWQ2UHZrMUdwWU5MVlpVeEE3ZkE?oc=5"
-        }
-      ],
-      "query": "long covid"
-    },
-    {
-      "id": "c38b33c54cbb",
-      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
-      "published": "2026-12-21T07:00:32+00:00",
-      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
-        }
-      ],
-      "query": "malignt melanom"
-    },
-    {
-      "id": "a77b88c6397d",
-      "title": "BTS gjør comeback, «Under His Highness» setter rekorder: Hvordan blir koreansk underholdning i 2026? - Vietnam.vn",
-      "published": "2026-12-26T17:01:34+00:00",
-      "summary": "BTS gjør comeback, «Under His Highness» setter rekorder: Hvordan blir koreansk underholdning i 2026?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEV1SG1GamlSVHJ0U2k2emJpb2JLRzM3M3NSS2k3ZXZzeWdhZWFzaWl3TW5BR3Z4WnBSemlkR281dWRqSmk0YmplSzdEWTdwNnAtUTdlWldpMWw5cmJXdDlWcllsRFNYTkhUdnFYXzdwU2xKZXd1WnVQV3MzajVELUJnbU1lRmNSUG4yLTh2SFY5VjJvanJKVlgxdkVnOTJpMEE?oc=5"
-        }
-      ],
-      "query": "mani"
-    },
-    {
-      "id": "55ba95a60057",
-      "title": "6’ - Mål av Kristall Máni Ingason (1-0) - TV 2",
-      "published": "2026-12-24T10:45:33+00:00",
-      "summary": "6’ - Mål av Kristall Máni Ingason (1-0)&nbsp;&nbsp;TV 2",
-      "sources": [
-        {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSmNqTi0tbUdXb1g1U3RRWWdrd3VxYjlXQmNYbDM1WXhhTGEwb204TjNNQ3pqVDdiQVUzZmNjbVc2RUpzQnlUQWtVeGhTTTJlOXg4RTJOTTZDRmc2S2VQVG04aVFiZVh5UThSNVF3YkY2ZWdUNnlOUG96bnlrVDY3YXJnSjJ2ZTNqdmlZZDlQRnVjQjN4Y3NwM0FKSGd5VkZVd3dXZGI4c3dmMzlIc19HSkktbGczWFozZmRXM1Rtb0JhWTlZNlBjaGhCVUxOQzJ0WkhhMUZ3T1Qza3pOT1RMNGpOdXlGVkxk?oc=5"
-        }
-      ],
-      "query": "mani"
-    },
-    {
-      "id": "12bd466f6e7c",
-      "title": "Pepperdine 89 - 62 UNC Greensboro: Kamprapport, statistikk, lagoppstillinger og innbyrdes - 365Scores",
-      "published": "2026-12-24T03:31:31+00:00",
-      "summary": "Pepperdine 89 - 62 UNC Greensboro: Kamprapport, statistikk, lagoppstillinger og innbyrdes&nbsp;&nbsp;365Scores",
-      "sources": [
-        {
-          "name": "365Scores",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdktwc2QwT3B1UUE3WlYtT1ZCVmVQMjJLcDdEclhEZGw0bEctajVWYnpnWTZTVjdma01hQ0dqdUE2OFlmeUM0YUVsOUFObEFtdC0wdFhIQ1ZkWEFPSmJXVWU0RkxXdDZGb212NjB0UWlLb1JKbzV6UnN2Q2dxSGlIaVpNaWY5U19IS3VBalNfUnZtNHdORENOMThXVUV2VkE1eWQ0?oc=5"
-        }
-      ],
-      "query": "mani"
-    },
-    {
-      "id": "9bdc19b7b133",
-      "title": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk - Telemarksavisa",
-      "published": "2026-12-22T06:11:01+00:00",
-      "summary": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk&nbsp;&nbsp;Telemarksavisa",
-      "sources": [
-        {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWRZVWFGOGFSNHgyc3ExQ2NtUkhmcHNZMFd3YlMzWkstMXdDRHRwTGY3OXgtcWx6RUFiSE0tcUR0S182aUhqcnFMc2czbVVpYmJYYnFPdWw0bU9DTDNfSHcxLWR0X1I1blY1UUozOFBMMzc5NHd3RF9IVldaRmN1VVg2RFVSemJod0lnU3FJZlF4OFlIMWsyMThSTXp3NmRlbGljemZzWjVkUWc?oc=5"
-        }
-      ],
-      "query": "mani"
-    },
-    {
-      "id": "3352e4d4dd66",
-      "title": "Slutten på «Instagrammable»-kakene som folk sto i kø for å kjøpe i Sør-Korea. - Vietnam.vn",
-      "published": "2026-12-22T04:06:33+00:00",
-      "summary": "Slutten på «Instagrammable»-kakene som folk sto i kø for å kjøpe i Sør-Korea.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1JkaTY3MWRZbmlUMDlSU3dLOVA1akRoM3ZCMmJPZ3FhZC0wdzBVdG9HeTdpVFQ1QWZFU2p5c2VCemVkbk90dzFUNHVoLXlzczkzTWRmRXE0NnZ5X3l0ZE9IbUdSaDhuSUhQYnNDS3VQVjlIeGRWOXQ3eFkxM2lCTzZqS2RFbzY3c0d1Mm0weUNPc1U?oc=5"
-        }
-      ],
-      "query": "mani"
-    },
-    {
-      "id": "904ea96f061b",
-      "title": "70’ - Gult kort til Kristall Máni Ingason - TV 2",
-      "published": "2026-12-21T10:56:06+00:00",
-      "summary": "70’ - Gult kort til Kristall Máni Ingason&nbsp;&nbsp;TV 2",
-      "sources": [
-        {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSDlORzRnQktaZUpLcUllVE0taWRlV09kNE14b3B6WXpvNGY1YjhQMGxXaW5pel83ajR0RmdxZXowbEFEN0JPbFFVVndScVBia1Bub3ZnX3FONUJfZzBjUDNnTXAtNlV1WWNqZXljRVJfckRubjlMTlJnemktYWJhVnhOaWRmSWRFbV9MQ3hVUGc4R2wzNGJlT3BjMWI1bHVGX1h3VmhCMlpaQ3pHQ2Q4UXpjT3U5YUplNGNRWFBibC03ekgwWmpSX25XbkNsT1BnTFJ3SzYySW1tYlF6NTRMcXNNVlQ5MWVhVkNCbm54aDNCVWlFM0VqckZiVUlJNHpvQ3d4MWozazJLcUQxZkhsR3RYclpKRFdpbFg4anVrRWI1RFM2RFd6N3JvWHduWXNCZ0E?oc=5"
-        }
-      ],
-      "query": "mani"
-    },
-    {
-      "id": "e886e39a8b8d",
-      "title": "– Det føles feil å jobbe jul uten Rakel - Sykepleien",
-      "published": "2026-12-22T05:29:01+00:00",
-      "summary": "– Det føles feil å jobbe jul uten Rakel&nbsp;&nbsp;Sykepleien",
-      "sources": [
-        {
-          "name": "Sykepleien",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1teXhOQkNxZmRocHlTN1FBSmJwNzVWaFR4ZTk5T2dUOUJORnFmVUlQaWd3SHg4R2Z4a1pEdXl6dHk2Yk13RjlDVkVxYlBPTUtXZks3eU5rdENldFZhb2pNdzlVTWh3dWVv?oc=5"
-        }
-      ],
-      "query": "manisk episode"
-    },
-    {
-      "id": "213236e6b9e9",
-      "title": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft. - Vietnam.vn",
-      "published": "2026-12-22T07:47:17+00:00",
-      "summary": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMWJBWWlBbHNTeFdaNjh0Zkg1RVdKQU5mTmJCQXRXc0Jjb2tzLTEyczF1NG9Sb2ZDcE5ZMTNzOU11MUc5ZXBDQl9tVVZjdy01dDM5MjUwSWNUQlkybE9IYUlQdE8wMUR2b3JxUXp0b0R0Z05wLUtNS2lqSUlURGJtUmVWM2V6bDBqamQ3Uw?oc=5"
-        }
-      ],
-      "query": "metastaser"
+      "query": "tvangslidelse"
     }
   ]
 }
