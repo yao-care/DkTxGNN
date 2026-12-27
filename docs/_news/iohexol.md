@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Iohexol. 2 forudsagte indikationer."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nyheder om Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Iohexol?">
-<strong>Iohexol</strong> har i øjeblikket <strong>9 nyhedsartikler</strong> og 2 forudsagte indikationer.
+<strong>Iohexol</strong> har i øjeblikket <strong>10 nyhedsartikler</strong> og 2 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Iohexol med de seneste s
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (9)
+## Relaterede nyheder (10)
+
+### [– Mannfolka fikk nok litt angst da vi fortalte om det](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR1o4NjRqYV9yOWlKRjZzQW10WmtTVEdScDlXTDFCa1VjOFNVd1ZielJoQWJkMmlxTEZpS1ljSFJZMlBlemQ3M3hiWVdCeWdtbDFMSUhRN2V2aWpQQTNmUVVkZ2JfUHhCdEI2cTIxdWc0cDhUQTl0LVI4ZG1pV3Mwc0ZQWThhMU1MM0pwWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Sammenhæng: “angst” → forudsagt indikation “angst (anxiety)” (L5)</span>
+
+Kilde: [kk.no](https://news.google.com/rss/articles/CBMijAFBVV95cUxOR1o4NjRqYV9yOWlKRjZzQW10WmtTVEdScDlXTDFCa1VjOFNVd1ZielJoQWJkMmlxTEZpS1ljSFJZMlBlemQ3M3hiWVdCeWdtbDFMSUhRN2V2aWpQQTNmUVVkZ2JfUHhCdEI2cTIxdWc0cDhUQTl0LVI4ZG1pV3Mwc0ZQWThhMU1MM0pwWQ?oc=5)
+
+---
 
 ### [Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5)
 

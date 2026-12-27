@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om after (canker sore)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om after (canker sore). 10 artikler, 1 relaterede lægemidler."
+description: "Sundhedsnyheder om after (canker sore). 11 artikler, 1 relaterede lægemidler."
 permalink: /news/canker-sore/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Nyheder om after (canker sore)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om after (canker sore)?">
-<strong>after (canker sore)</strong> har i øjeblikket <strong>10 nyhedsartikler</strong> og 1 relaterede lægemidler.
+<strong>after (canker sore)</strong> har i øjeblikket <strong>11 nyhedsartikler</strong> og 1 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne side samler de seneste sundhedsnyheder om “after” og viser særskilt d
 </ul>
 </div>
 
-## Relaterede nyheder (10)
+## Relaterede nyheder (11)
+
+### [Anna Todd, forfatteren som skrev After på mobilen mellom legetimene - Martin Cid Magazine](https://news.google.com/rss/articles/CBMiowFBVV95cUxPY21jZzEzUEwzRnhQanFvOGNfZUkzQ2FkQ0NQUFE2WjJhOHduQlRCVWI2NHoxMHRUMUdLSTN2RDBVNVlJei00aXJVajJjZi1LYW44cDdhZVVJTVU3YzNObTRlakF4VFREc24tSG5WWEwyM1lBeWduUzc1UDlCMERkX2RtYmZpT09kSU94LXNFSWk5T2FOQWhuZ3JkdElVSXhTSExB?oc=5)
+
+2026-12-27
+
+Kilde: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiowFBVV95cUxPY21jZzEzUEwzRnhQanFvOGNfZUkzQ2FkQ0NQUFE2WjJhOHduQlRCVWI2NHoxMHRUMUdLSTN2RDBVNVlJei00aXJVajJjZi1LYW44cDdhZVVJTVU3YzNObTRlakF4VFREc24tSG5WWEwyM1lBeWduUzc1UDlCMERkX2RtYmZpT09kSU94LXNFSWk5T2FOQWhuZ3JkdElVSXhTSExB?oc=5)
+
+---
 
 ### [Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK](https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0Y2TnhDclFjbmJ2X0FwNXpFRVZsU3FqcE5rRUFMSkhGbGlHbUhaX2VTWjdOanl4bG82VjdaSW5MMzNfelIyNXE3RDNOTW1zLTBFTTNTVE9uWjZFbFVROXRSWmxFRGRQVFUtVDZ0T29iOTNNdDc4RE9maWZyWFpSZVlHY1Z2cnJSVTJyOHFvbHYzMHY2Q25j?oc=5)
 

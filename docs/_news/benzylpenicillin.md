@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Benzylpenicillin. 7 forudsagte indikationer."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Nyheder om Benzylpenicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> har i øjeblikket <strong>10 nyhedsartikler</strong> og 7 forudsagte indikationer.
+<strong>Benzylpenicillin</strong> har i øjeblikket <strong>11 nyhedsartikler</strong> og 7 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Benzylpenicillin med de 
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (10)
+## Relaterede nyheder (11)
+
+### [Anna Todd, forfatteren som skrev After på mobilen mellom legetimene - Martin Cid Magazine](https://news.google.com/rss/articles/CBMiowFBVV95cUxPY21jZzEzUEwzRnhQanFvOGNfZUkzQ2FkQ0NQUFE2WjJhOHduQlRCVWI2NHoxMHRUMUdLSTN2RDBVNVlJei00aXJVajJjZi1LYW44cDdhZVVJTVU3YzNObTRlakF4VFREc24tSG5WWEwyM1lBeWduUzc1UDlCMERkX2RtYmZpT09kSU94LXNFSWk5T2FOQWhuZ3JkdElVSXhTSExB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">after</span>
+
+<span class="news-basis">Sammenhæng: “after” → forudsagt indikation “Aftøs stomatitis (canker sore)” (L5)</span>
+
+Kilde: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMiowFBVV95cUxPY21jZzEzUEwzRnhQanFvOGNfZUkzQ2FkQ0NQUFE2WjJhOHduQlRCVWI2NHoxMHRUMUdLSTN2RDBVNVlJei00aXJVajJjZi1LYW44cDdhZVVJTVU3YzNObTRlakF4VFREc24tSG5WWEwyM1lBeWduUzc1UDlCMERkX2RtYmZpT09kSU94LXNFSWk5T2FOQWhuZ3JkdElVSXhTSExB?oc=5)
+
+---
 
 ### [Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK](https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0Y2TnhDclFjbmJ2X0FwNXpFRVZsU3FqcE5rRUFMSkhGbGlHbUhaX2VTWjdOanl4bG82VjdaSW5MMzNfelIyNXE3RDNOTW1zLTBFTTNTVE9uWjZFbFVROXRSWmxFRGRQVFUtVDZ0T29iOTNNdDc4RE9maWZyWFpSZVlHY1Z2cnJSVTJyOHFvbHYzMHY2Q25j?oc=5)
 
