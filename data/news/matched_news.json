@@ -1,69 +1,17 @@
 {
-  "last_updated": "2026-12-27T13:56:34.802671+00:00",
-  "total_count": 66,
+  "last_updated": "2026-12-27T14:02:37.231427+00:00",
+  "total_count": 62,
   "matched_count": 61,
   "news": [
     {
-      "id": "008acaa97350",
-      "title": "Resultater av tester offentliggjort angående mistenkt matforgiftning av nesten 200 personer etter å ha spist brød.",
-      "published": "2026-12-26T08:51:24+00:00",
-      "summary": "Resultater av tester offentliggjort angående mistenkt matforgiftning av nesten 200 personer etter å ha spist brød.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c558d9e2daab",
+      "title": "Skin Reader: How AI Skin Analysis Transforms Skincare for Businesses",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "Skin Reader: How AI Skin Analysis Transforms Skincare for Businesses&nbsp;&nbsp;www.perfectcorp.com",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEpqYjA2WG11bXMtT1NXcnZWOXNtSzBFWjFGZGNaeVJlQWJ4ZHV1ckVNTDFWR2ZDUU9pd1J3YkM5QS1NNHFfN3RNbG1WYmVMSnN0NEtUUDZ0cWJ4ckRYOG5uVmM5VlFpMC0yV25DaDdRZ3lGY0c5RHZKYmwzYXh1MkJFMXY4bVViZGFwUFM3UGxNMGRudExvR2xEX1BZZXYtLTV4cg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "280450c3a3c1",
-      "title": "Sorg, Hjerteproblemer | Anya (27) skulle leve ut drømmen – så fikk familien den verst tenkelige beskjeden",
-      "published": "2026-12-25T15:40:17+00:00",
-      "summary": "Sorg, Hjerteproblemer | Anya (27) skulle leve ut drømmen – så fikk familien den verst tenkelige beskjeden&nbsp;&nbsp;Nidaros",
-      "sources": [
-        {
-          "name": "Nidaros",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG5VTmRmNWRaSGxuMm40YjZpUW9SVTdfa2hyZXFoQjMyeUdUdkN1cWFNMTF0cmNsTVZ1RHp1WmZrZHlad3pIaWs4NHowT1NsT05YZVkzeml4STRMYWFxM3N1TGtkS2w2dFZlazFQZUdsMFk4d1JtS0RxRU9yU0IzSzBsaUhqRFl4UFBlZDNidExtV19vWUZCYXBQTlY3cFpveWlmNFJFSGE2ak4ydFZsbjk5RGJEQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "41b1506e1ec0",
-      "title": "Bakterier som forårsaker matforgiftning ble oppdaget i brød ved Phu Quy-bakeriet i Duc Minh kommune.",
-      "published": "2026-12-25T05:28:55+00:00",
-      "summary": "Bakterier som forårsaker matforgiftning ble oppdaget i brød ved Phu Quy-bakeriet i Duc Minh kommune.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGE5UFJ4Tk9QbjBadHFNZVd2T3gyUUJOY3I4LXJscUdLWUZfUS1DZzdDX0pHdF91Yjkwb0ZuekllWEpGbWlfZnBPWnlRc2RnUUNjX0piZ3ZGb3JFLXE1SFZ4eHpDX3BOYW1xRDJNbEcwS2otQ2FaYTlFZFZiN2h5U0hEMXZ5enhUb0l4NzNSWGxOb09EaHlrX3F0d0JJall0MHFv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "98b700815e69",
-      "title": "Telemarksdebatt, Jul | For helsas skyld, ikke spar på spriten!",
-      "published": "2026-12-22T12:22:28+00:00",
-      "summary": "Telemarksdebatt, Jul | For helsas skyld, ikke spar på spriten!&nbsp;&nbsp;Telemarksavisa",
-      "sources": [
-        {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CTVA4NXFKYmIxcW9DV1pPZWwyR3dvS0lwOHhsZTZsZXBXMGt5cEJfVjVaM2NnYXFrTW10ZUVRWTN3b1VRWHdMMVRrQUFvQ1BFYndsUlBRSWNESE8xWTBMNHFHZHpscmJSYllxTWlKeWJmUjZncGpOZnFB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e805053d35bb",
-      "title": "Fant smittevernbrudd midt i fugleinfluensa-sonen",
-      "published": "2026-12-21T03:30:00+00:00",
-      "summary": "Fant smittevernbrudd midt i fugleinfluensa-sonen&nbsp;&nbsp;Nationen",
-      "sources": [
-        {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1dkcnprRlJfSlVnQTFmeGZxcEMzUnNERkZpdE1GVG51VlROd0FlcVVuMFoxc0VzZXAxQmYwaHUyY0JNbXZUWTUxclJLWGxXZjlHZTdPTDZCb0hkZS1qVEtCMWpoVWZfRm5TN1BQWVp6TWE3S09XTjltVVhCZm9IQWVKTHROSnRMblMtZFVvUUp0Zw?oc=5"
+          "name": "www.perfectcorp.com",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MM2NyMHZGNkkyeDRkeV83aGxsU2kyaFhDcTFZazcwVV9zV3F5MzZWcklWTzZVeWwyd1ZDMUhyOUN2eWtoTlhzTHV3MXpSUGZvN1VnazduYS1HMlY5SHpVaGhYVzJ0UndtWFBleXFTM2twX00xQmJTbUNhcEJYSms?oc=5"
         }
       ],
       "matched_keywords": []
