@@ -1,8 +1,53 @@
 {
-  "last_updated": "2026-12-27T19:20:15.897089+00:00",
-  "total_count": 61,
+  "last_updated": "2026-12-27T23:19:39.100263+00:00",
+  "total_count": 63,
   "matched_count": 61,
   "news": [
+    {
+      "id": "140477d24111",
+      "title": "Morgennyhetene, 27. desember: Et eiendomsselskap bruker over 11 000 milliarder VND på å kjøpe tilbake obligasjoner før planen.",
+      "published": "2026-12-27T02:22:44+00:00",
+      "summary": "Morgennyhetene, 27. desember: Et eiendomsselskap bruker over 11 000 milliarder VND på å kjøpe tilbake obligasjoner før planen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSllKWkJLWDhXZUtpQ2pjcUlBYzVORUx4cXVjYXZZTWtFZGN6LXpqU2g1UjhEMzUxbFNUMEdZZFZCZW5Ybmt6OFBwelIyeElPUnNzWFkzSjhsQUlELVk4aFVVdl9GMzJDR1dNYzlkWlhaaGliNnNUMUZjajZfTkk1OC01emZrbHVHZW5BN3BYM1hVWG45bmhvRjk1cEhySG1scDRDYjFyaHRLdzVtRVh0cUtDS1NyQ1BjTndfU3UwVGVfQXZT?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9163b80caa67",
+      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
+      "published": "2026-12-23T11:32:09+00:00",
+      "summary": "Ukontrollert diabetes: 5 organer som kan bli skadet&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        }
+      ]
+    },
+    {
+      "id": "7799b1e931e9",
+      "title": "Nye funn om matallergi hos barn",
+      "published": "2026-12-22T23:01:36+00:00",
+      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "a226dc1e3fdb",
       "title": "– Mannfolka fikk nok litt angst da vi fortalte om det",
@@ -157,25 +202,6 @@
           "type": "indication",
           "name": "melanoma",
           "keyword": "Melanom"
-        }
-      ]
-    },
-    {
-      "id": "9163b80caa67",
-      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
-      "published": "2026-12-23T11:32:09+00:00",
-      "summary": "Ukontrollert diabetes: 5 organer som kan bli skadet&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes"
         }
       ]
     },
