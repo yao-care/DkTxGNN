@@ -1,17 +1,56 @@
 {
-  "last_updated": "2026-12-27T23:19:39.100263+00:00",
-  "total_count": 63,
+  "last_updated": "2026-12-28T03:24:37.326151+00:00",
+  "total_count": 65,
   "matched_count": 61,
   "news": [
     {
-      "id": "140477d24111",
-      "title": "Morgennyhetene, 27. desember: Et eiendomsselskap bruker over 11 000 milliarder VND på å kjøpe tilbake obligasjoner før planen.",
-      "published": "2026-12-27T02:22:44+00:00",
-      "summary": "Morgennyhetene, 27. desember: Et eiendomsselskap bruker over 11 000 milliarder VND på å kjøpe tilbake obligasjoner før planen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "67f330a539bd",
+      "title": "En reise der man deler smerten til Agent Orange-ofrene.",
+      "published": "2026-12-27T13:40:09+00:00",
+      "summary": "En reise der man deler smerten til Agent Orange-ofrene.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSllKWkJLWDhXZUtpQ2pjcUlBYzVORUx4cXVjYXZZTWtFZGN6LXpqU2g1UjhEMzUxbFNUMEdZZFZCZW5Ybmt6OFBwelIyeElPUnNzWFkzSjhsQUlELVk4aFVVdl9GMzJDR1dNYzlkWlhaaGliNnNUMUZjajZfTkk1OC01emZrbHVHZW5BN3BYM1hVWG45bmhvRjk1cEhySG1scDRDYjFyaHRLdzVtRVh0cUtDS1NyQ1BjTndfU3UwVGVfQXZT?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRTTBWdHZnSTVpeW55d3NiR0F0SkpnR0dheWhlaUlyLXNSTzR1Y0FFVHpPakV3R19aVHViZHB1VVRLcUt3d0dfN0xKdjhXSkxaaTRRWG1TRkFTRGZlUlNKWlRJNzlHeTVjOUMw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0d85d779f387",
+      "title": "På barneavdelingen er julen annerledes: – Vi vil litt ekstra for dem - Drammens Tidende",
+      "published": "2026-12-27T03:00:00+00:00",
+      "summary": "På barneavdelingen er julen annerledes: – Vi vil litt ekstra for dem&nbsp;&nbsp;Drammens Tidende",
+      "sources": [
+        {
+          "name": "Drammens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbk1mLUVTdWRDYmhIV085V0FEQzZsMzRmNnhJd0lHMWc1TlI2aWI2WDlZMW15bERRa05fejZHWmpHMGlGYVFuQTJpdDUwT3AxTVdBQS1NT1VIVHBLU3hNVjhFWXBvMUpxamo4RHBpa0VOaUI3cWFTTWlHeXFkV3RMRzRhcGt6ZTFqOWxCYnZaT29rU0lQYnprSGhBeG1CQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "07298d0afda0",
+      "title": "Ryggmargsstimulering – sammen med fysisk trening og psykologiske tilnærminger - Oslo Universitetssykehus",
+      "published": "2026-12-22T13:44:14+00:00",
+      "summary": "Ryggmargsstimulering – sammen med fysisk trening og psykologiske tilnærminger&nbsp;&nbsp;Oslo Universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQaEdwZDNvYjdoZkxleG54QjVhNVJINzRvS2k1Vm1rOWVXMFlmUEE4MGd6STFuVk9DSllXdnpVdm1fYUN3OXBlSHZJNzhRZk83VnRYUFNVd1RteXdweC1LV2lQenNGYVVXdlE3eGE5WXJtekY2NmI1aE9ybjZobHlWbElyYWRCcmh5VVdlODVZWHJsbnBwNURuS3BQbE5HdTd1d2EwVTNkY1ZlVTBhN2pqNVpVbWZRM2cwN1lnX09mdVNTdG90OTRRMldtb1J4UVRZTENDUDI1TFMyTXJjWGppSWViSVpYSE82MDN5c1RVaE1HVjM5WUk5OERSaTc5YUMxQlJJbUZYb0RFM2VyTE5EOUJnU3NWZ2lORFU2WTNIRTlhdGxjSUdhV19pTllFNzU4Yll2WS10bmVUbTVhdjF0VQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "eae8018e5272",
+      "title": "Kan man fortsatt få CAR-T etter Blenrep?",
+      "published": "2026-12-21T07:18:15+00:00",
+      "summary": "Kan man fortsatt få CAR-T etter Blenrep?&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVBlQWZJalhFTFc0Q2U4YkVfODc0eGpPWThfVUJXZ052NVRMWE1MODhoOTNQcWJtYkczR1pkREdkbnBYU1l5MldrRnBfSlpnZnpiSjlkZlR5YUhSb3dKZVB3blZPWlVLSFY1N3FLZkExVE5rQ1ZEbkM3WEx5d1VMazFOX25JUlBEMGZqWjE3cDYwdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -34,19 +73,6 @@
           "keyword": "diabetes"
         }
       ]
-    },
-    {
-      "id": "7799b1e931e9",
-      "title": "Nye funn om matallergi hos barn",
-      "published": "2026-12-22T23:01:36+00:00",
-      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "a226dc1e3fdb",
