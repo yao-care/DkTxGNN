@@ -1,109 +1,200 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-28T19:24:48.955453+00:00",
-  "count": 3,
+  "fetched_at": "2026-12-28T23:01:44.799198+00:00",
+  "count": 10,
   "queries": [
-    "polyklonalt hyperviskositetssyndrom",
-    "polyp i livmoderen",
-    "postcovid",
-    "postmenopausal osteoporose",
-    "posttraumatisk belastningsreaktion",
-    "posttraumatisk stresslidelse",
-    "priapisme",
-    "primær arvelig glaukom",
-    "primær frigivelsesforstyrrelse i blodplader",
-    "primær hyperoxaluri",
-    "primær ovarieinsufficiens",
-    "primær skleroserende kolangitis",
-    "primært kutant B-celle-lymfom",
-    "progesteronreceptor-negativ brystkræft",
-    "progesteronreceptor-positiv brystkræft",
-    "proktitis",
-    "prostataforstørrelse",
-    "protesestomatitis",
-    "protrombinmangel",
-    "præeklampsi",
-    "pseudoachondroplasi",
-    "pseudoallergi",
-    "pseudocroup",
-    "psoriasisgigt",
-    "pulsåreudvidelse i hjernen",
-    "pyruvatkinasemangel",
-    "rastløse ben",
-    "regnbuehindebetændelse",
-    "renal hypodysplasi",
-    "renal osteodystrofi",
-    "respirationsinsufficiens",
-    "respirationssvigt",
-    "restless legs",
-    "reumatoid artritis",
-    "reumatoid vaskulitis",
-    "rhesus-immunisering",
-    "rhesusuforlighed",
-    "ringorm",
-    "rygmarvsbetændelse",
-    "rygmarvskræft",
-    "salmonella",
-    "salmonellainfektion",
-    "salmonellose",
-    "schwannom",
-    "seboroisk dermatitis",
-    "seborrhoisk dermatitis",
-    "seborrhoisk eksem",
-    "seborrhoisk keratose",
-    "seglcelleanæmi",
-    "seglcellesygdom",
-    "sekretorisk otitis media",
-    "senfølger efter covid-19",
-    "septikæmisk pest",
-    "septisk artritis",
-    "septumdefekt",
-    "sick sinus syndrom",
-    "simian immundefektvirusinfektion",
-    "simpel grøn stær",
-    "sinoatrialt blok",
-    "sinuitis"
+    "Dyspepsi",
+    "Dysthymi",
+    "Eksponeringskeratitis",
+    "Ektotrix-infektionssygdom",
+    "Ewing-sarkom",
+    "Ewings sarkom",
+    "FIRES",
+    "FNAIT",
+    "Familiær generaliseret lentiginose",
+    "Familiær horisontal blikparese med progressiv skoliose",
+    "Familiær visceral myopati",
+    "Faryngitis",
+    "Fedme",
+    "Follikulært lymfom",
+    "Forstyrrelse af tyrosinmetabolismen",
+    "GAPPS",
+    "Galdeblære-adenoskvamøst karcinom",
+    "Gastroparese",
+    "Gauchers sygdom",
+    "Gigt",
+    "Gingival fibromatose",
+    "Glanzmanns trombasteni",
+    "Glaukom",
+    "Godartet tumor i tungen",
+    "Griscellis syndrom",
+    "HBOC",
+    "HER2-positiv brystcancer",
+    "HER2-positiv brystkarcinom",
+    "HER2-positiv brystkræft",
+    "HIV-infektion",
+    "Heparin-cofaktor-2-mangel",
+    "Hepatisk porfyri",
+    "Hepatitis E-virusinfektion",
+    "Hjernestammeinfarkt",
+    "Hjertesygdom",
+    "Hjertetumor",
+    "Hodgkin lymfom",
+    "Hodgkins lymfom",
+    "Homozygot familiær hyperkolesterolæmi",
+    "Hovedpine",
+    "Humant herpesvirus 8-relateret tumor",
+    "Hurlers syndrom",
+    "Hvirvelanomalier med variabel endokrin og T-celledysfunktion",
+    "Hyperamylasæmi",
+    "Hyperfosfatæmi",
+    "Hypermobilitet af coccyx",
+    "Hyperthyroidisme",
+    "Hypertrikose",
+    "Hypervitaminose",
+    "Hypofysecancer",
+    "Hypotrichosis simplex i hovedbunden",
+    "IPMN",
+    "Ikke-seminomatøs læsion",
+    "Infektiøs otitis media",
+    "Interventrikulært septumaneurisme",
+    "Intrakraniel arteriosklerose",
+    "Irritabel tarm-syndrom",
+    "Iskæmisk sygdom",
+    "Isotretinoin-lignende syndrom",
+    "K-vitaminmangelblødning"
   ],
-  "failed": 0,
+  "failed": 24,
   "news": [
     {
-      "id": "d904b543cfd5",
-      "title": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning - Trønder-Avisa",
-      "published": "2026-12-22T16:36:14+00:00",
-      "summary": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning&nbsp;&nbsp;Trønder-Avisa",
+      "id": "f2f3f26249d4",
+      "title": "– Ønsket om å være slank er en sterk drivkraft - itromso.no",
+      "published": "2026-12-28T15:50:00+00:00",
+      "summary": "– Ønsket om å være slank er en sterk drivkraft&nbsp;&nbsp;itromso.no",
       "sources": [
         {
-          "name": "Trønder-Avisa",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkZUVXhSWjgzeW9qQkdIZUk2UVJCbVc3WGk0Y2c2aENBUExibng0VnFyOWk4RThOaVNDS2ZfeXNvNFFjVVdrZnhkc3I4YjQwTmJROVR2ckJRa2stWWp1TEVQeVFHa2YwaWRUZzRoc2VDTG80eVFGa2twOFZPa1lFSVVZTHh2ME5FbmZSS0k5NXVfZ0VMS2l1dGUwNVhBQTFy?oc=5"
+          "name": "itromso.no",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zdFJ3ZDJ3UWpYbVI2OW9INUtQR3Vta3Jvbjh1bl9VbzVGbWlDeEIxUVo4QjhPR2F0VDFUWTJKTXNNSVlZVzl5X3JFTF9jNl9oWFhscDByWTVhU3VQVVlXYnMxS0NkYjJUYkVvbEEtdzlkXzBxOGc3emxSUQ?oc=5"
         }
       ],
-      "query": "posttraumatisk stresslidelse"
+      "query": "Fedme"
     },
     {
-      "id": "280450c3a3c1",
-      "title": "Sorg, Hjerteproblemer | Anya (27) skulle leve ut drømmen – så fikk familien den verst tenkelige beskjeden - Nidaros",
-      "published": "2026-12-25T15:40:17+00:00",
-      "summary": "Sorg, Hjerteproblemer | Anya (27) skulle leve ut drømmen – så fikk familien den verst tenkelige beskjeden&nbsp;&nbsp;Nidaros",
+      "id": "4a6f1728318b",
+      "title": "Å bruke telefonen i mer enn seks timer om dagen kan føre til dårlig kardiovaskulær helse. - Vietnam.vn",
+      "published": "2026-12-28T11:13:01+00:00",
+      "summary": "Å bruke telefonen i mer enn seks timer om dagen kan føre til dårlig kardiovaskulær helse.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Nidaros",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG5VTmRmNWRaSGxuMm40YjZpUW9SVTdfa2hyZXFoQjMyeUdUdkN1cWFNMTF0cmNsTVZ1RHp1WmZrZHlad3pIaWs4NHowT1NsT05YZVkzeml4STRMYWFxM3N1TGtkS2w2dFZlazFQZUdsMFk4d1JtS0RxRU9yU0IzSzBsaUhqRFl4UFBlZDNidExtV19vWUZCYXBQTlY3cFpveWlmNFJFSGE2ak4ydFZsbjk5RGJEQQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2NWWVRreHh2VWd0MzJPLXp2S25NYmJaTHRiaUp4ZmJ5b3dvWXl5cVY2ODR2eE5YMW9NdWM3Y2JsdDRiSTJhVDRRa0RPTXdCZjg0d21QMFh5Z3RsOHhwUF9sSFZRaFpwWHozVGtWVVdkZ0twbjBqRzdfVzg3bmZveW5waVJsZkZMQVBuYmNBcllHZWM?oc=5"
         }
       ],
-      "query": "restless legs"
+      "query": "Fedme"
     },
     {
-      "id": "98b700815e69",
-      "title": "Telemarksdebatt, Jul | For helsas skyld, ikke spar på spriten! - Telemarksavisa",
-      "published": "2026-12-22T12:22:28+00:00",
-      "summary": "Telemarksdebatt, Jul | For helsas skyld, ikke spar på spriten!&nbsp;&nbsp;Telemarksavisa",
+      "id": "f33a0346baff",
+      "title": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater - Nettavisen",
+      "published": "2026-12-28T04:56:15+00:00",
+      "summary": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CTVA4NXFKYmIxcW9DV1pPZWwyR3dvS0lwOHhsZTZsZXBXMGt5cEJfVjVaM2NnYXFrTW10ZUVRWTN3b1VRWHdMMVRrQUFvQ1BFYndsUlBRSWNESE8xWTBMNHFHZHpscmJSYllxTWlKeWJmUjZncGpOZnFB?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQXzlTVFE4R1l5ZEJoeXFRX05YYXVLdDVWSE1Sc2xZVU8tbmM5bXhoWDJrVUFvWm9jSjhFMWQ5S29jNkFZRDRFTUpmS1RBS0lLekt4cHR5TXJaTWdaODRNTENPU0FSaloybmJRaWx0VjNUamtyUjlEdFJwYmJYTU93ZXpEdUZCT0gxOXppcFV4amJiU1NrakItSTVpYmJrbnZRS0hYLXFJRFlkQ2JnZFVTUnFIMWdDMEk5MWdQRXFwTFhPNVBoMlFaSS1YQVhiRWxtMWZiRkRMU1A4alEzelI3Mg?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "Fedme"
+    },
+    {
+      "id": "92ff9c6d7c16",
+      "title": "Ikke forhast deg med å gi opp hvit ris av frykt for diabetes; eksperter påpeker det som er mer bekymringsfullt. - Vietnam.vn",
+      "published": "2026-12-27T04:02:06+00:00",
+      "summary": "Ikke forhast deg med å gi opp hvit ris av frykt for diabetes; eksperter påpeker det som er mer bekymringsfullt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDJlbUMxRnpEckFya1BaUFhoc05ockVxN2RtalFhbkMwNEJCR2xJMW1RMkstOEU4NmdXNlBYeXBldFJDbUVORU9PYlZseWxYb3hxN3VhRmJrRnVrbXJSWlRjMmtQMVg4RFRFWTJxcHJfa0tHUldVYXpxZmJqaW9sdWpTYk5BSVBpLTdVeXNrVzZEQkljTVJ6bzR3bVV6V2RDNVNtNmp3?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "1f680f2b485d",
+      "title": "Ribba står sterkt på Østlandet, men julemiddagen avgjør ikke helsa - Odalsportalen",
+      "published": "2026-12-26T13:02:41+00:00",
+      "summary": "Ribba står sterkt på Østlandet, men julemiddagen avgjør ikke helsa&nbsp;&nbsp;Odalsportalen",
+      "sources": [
+        {
+          "name": "Odalsportalen",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHF1TnVkUk9zalpTWG11cGlpZk82UlB3V28tWDNON1VLS1RCb1VtZmNhNWlvbHJ0WFU0azczS1AwYndiNFZnOUV1NWFkOERVOVRuY196elZBbUo4Rmh2VXIzUHVTWVg3cHhDVlVYOVJkcFc0NXc5eV9Xc1ZZX0VtMWdGcnFIbWhYLW9EZWg3QXFUdFI0bHVHbWxacF9iT0tsRVh4YVRVSQ?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "44ae51764cc2",
+      "title": "Fastlege Kaveh Rashidi er opptatt av å leve et sunt liv. Slik gjør han det i julen. - Bergens Tidende",
+      "published": "2026-12-25T07:08:02+00:00",
+      "summary": "Fastlege Kaveh Rashidi er opptatt av å leve et sunt liv. Slik gjør han det i julen.&nbsp;&nbsp;Bergens Tidende",
+      "sources": [
+        {
+          "name": "Bergens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XRHh4TWxuQm0xS2JQWkVCQ2w4U3ZDZmlad0dqYjczbTJ0RDZiR00zdFpiSC1xOU1GTWpZVVpYbFlxT1BwTDNvU1Bxb0hlUURDUGNzQ0VqdFVaaVk2WlhaTnAxeUs4SUM2Ymc?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "72f14d452487",
+      "title": "Hvorfor er så mange syke? - Dagsavisen",
+      "published": "2026-12-25T06:30:00+00:00",
+      "summary": "Hvorfor er så mange syke?&nbsp;&nbsp;Dagsavisen",
+      "sources": [
+        {
+          "name": "Dagsavisen",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMXR2TTB6YkFuak9VaUJzZlA2YWdEVXBrdFF2V0N3ZWNvZWdPVzBpYm9tbHNYY2ZrRE8wMl9GZ2FCcVcxdTA1ZDIzRG5ZZWhxUWZNQnhQYUJPc0pyZkFwdHNlSk8tbWp5aTVrOFRXSXJTMXA2?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "0d0780cb8b2d",
+      "title": "Et kunnskapshull med store konsekvenser for mange - Dagens Medisin",
+      "published": "2026-12-22T05:53:00+00:00",
+      "summary": "Et kunnskapshull med store konsekvenser for mange&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3pjanFiMWhiSF9sdl9Kb0dMNi1UNzVVUGkzbWE0eksydTZtbjh3WVVkVHBhM3BNdDVJUmtMMXZhNFVGbjBhWVNJdlZTU1lDTVVLWHdGYTZpcmtMU19tZDNoRFQ5MW9ab3FCWWZ0RHQ2UWFkSGd0bHljQkp6VE5ZM2IwVk51OVA4eWFES3YxN05ucWxZR2RISWZnUmZEeXVIZ1JZbER3dHo4Z1Y4cU5XWmpkSXV1WHBkY1dHVmYzemhoRWM?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "381d72d0b594",
+      "title": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk - Drangedalsposten",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk&nbsp;&nbsp;Drangedalsposten",
+      "sources": [
+        {
+          "name": "Drangedalsposten",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05LZDljTUhhRnE2TExNeFYtcFlRWW1vN3p2Y2tMQ25QYUl1bGx4VmVWYS12VTFxUjZkY0RfTlV5cDJMc2ZhTktPTGtjTkpTTlBJQ3dwaHBLN1VTcnBSbVlQdi1GSEdUb2JWMHgyaE0wZlkyclJHMEhXMVRSSDJQZXNMNUhiS1RwaG1mMkNvMnllSi1KWGVvVGlCWkZEVnlFeDh3U29zRllKUUEw?oc=5"
+        }
+      ],
+      "query": "Hodgkin lymfom"
+    },
+    {
+      "id": "6c134132c3ae",
+      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår - Fagbladet",
+      "published": "2026-12-22T12:51:52+00:00",
+      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
+      "sources": [
+        {
+          "name": "Fagbladet",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
+        }
+      ],
+      "query": "Hodgkin lymfom"
     }
   ]
 }

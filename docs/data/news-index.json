@@ -1,7 +1,26 @@
 {
-  "generated": "2026-12-28T19:25:47.406334+00:00",
-  "count": 62,
+  "generated": "2026-12-28T23:02:29.977794+00:00",
+  "count": 63,
   "news": [
+    {
+      "id": "92ff9c6d7c16",
+      "title": "Ikke forhast deg med å gi opp hvit ris av frykt for diabetes; eksperter påpeker det som er mer bekymringsfullt.",
+      "published": "2026-12-27T04:02:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDJlbUMxRnpEckFya1BaUFhoc05ockVxN2RtalFhbkMwNEJCR2xJMW1RMkstOEU4NmdXNlBYeXBldFJDbUVORU9PYlZseWxYb3hxN3VhRmJrRnVrbXJSWlRjMmtQMVg4RFRFWTJxcHJfa0tHUldVYXpxZmJqaW9sdWpTYk5BSVBpLTdVeXNrVzZEQkljTVJ6bzR3bVV6V2RDNVNtNmp3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "99bfb9af06c4",
       "title": "Helt siden kona mi sluttet i jobben for å bli sin egen sjef, har jeg levd i konstant angst.",

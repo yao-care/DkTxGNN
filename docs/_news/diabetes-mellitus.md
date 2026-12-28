@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om diabetes (diabetes mellitus)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om diabetes (diabetes mellitus). 4 artikler, 6 relaterede lægemidler."
+description: "Sundhedsnyheder om diabetes (diabetes mellitus). 5 artikler, 6 relaterede lægemidler."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Nyheder om diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 6 relaterede lægemidler.
+<strong>diabetes (diabetes mellitus)</strong> har i øjeblikket <strong>5 nyhedsartikler</strong> og 6 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne side samler de seneste sundhedsnyheder om “diabetes” og viser særskil
 </ul>
 </div>
 
-## Relaterede nyheder (4)
+## Relaterede nyheder (5)
+
+### [Ikke forhast deg med å gi opp hvit ris av frykt for diabetes; eksperter påpeker det som er mer bekymringsfullt.](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDJlbUMxRnpEckFya1BaUFhoc05ockVxN2RtalFhbkMwNEJCR2xJMW1RMkstOEU4NmdXNlBYeXBldFJDbUVORU9PYlZseWxYb3hxN3VhRmJrRnVrbXJSWlRjMmtQMVg4RFRFWTJxcHJfa0tHUldVYXpxZmJqaW9sdWpTYk5BSVBpLTdVeXNrVzZEQkljTVJ6bzR3bVV6V2RDNVNtNmp3?oc=5)
+
+2026-12-27
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDJlbUMxRnpEckFya1BaUFhoc05ockVxN2RtalFhbkMwNEJCR2xJMW1RMkstOEU4NmdXNlBYeXBldFJDbUVORU9PYlZseWxYb3hxN3VhRmJrRnVrbXJSWlRjMmtQMVg4RFRFWTJxcHJfa0tHUldVYXpxZmJqaW9sdWpTYk5BSVBpLTdVeXNrVzZEQkljTVJ6bzR3bVV6V2RDNVNtNmp3?oc=5)
+
+---
 
 ### [Ukontrollert diabetes: 5 organer som kan bli skadet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5)
 
