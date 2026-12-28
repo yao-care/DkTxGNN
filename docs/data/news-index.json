@@ -1,23 +1,29 @@
 {
-  "generated": "2026-12-28T03:24:37.507221+00:00",
-  "count": 61,
+  "generated": "2026-12-28T12:32:50.977866+00:00",
+  "count": 62,
   "news": [
     {
-      "id": "9163b80caa67",
-      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
-      "published": "2026-12-23T11:32:09+00:00",
+      "id": "99bfb9af06c4",
+      "title": "Helt siden kona mi sluttet i jobben for å bli sin egen sjef, har jeg levd i konstant angst.",
+      "published": "2026-12-27T13:17:32+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjZ0YXhlcnJYSnU4ZXF6X2dnOWI3TVlUaDFKZ3FTZnpJYy1NQk9yd0Y3bGlsc2tQUGl1ME8xRUh2VXRrOVIyeG9DQmdTRkF0WGxueW9WMWRrQUZRWUxYVjdfVjRZVmEzaDZ6SUMyRzAxb3ZUVTRqQzk5dUs4UG81Z3hKVVRGTXdYNHVnTGE2TkY?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
+          "name": "anxiety",
+          "keyword": "angst",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
         }
       ]
     },
@@ -240,6 +246,25 @@
               "url": "/drugs/benzylpenicillin/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "9163b80caa67",
+      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
+      "published": "2026-12-23T11:32:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
         }
       ]
     },
