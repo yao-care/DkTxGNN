@@ -1,121 +1,43 @@
 {
-  "last_updated": "2026-12-28T12:32:50.785209+00:00",
-  "total_count": 84,
+  "last_updated": "2026-12-28T19:25:47.230335+00:00",
+  "total_count": 65,
   "matched_count": 62,
   "news": [
     {
-      "id": "39428c5315a6",
-      "title": "En video viser røyk som stiger over Havanna",
-      "published": "2026-12-28T07:41:55+00:00",
-      "summary": "En video viser røyk som stiger over Havanna&nbsp;&nbsp;cedarnews.net",
+      "id": "280450c3a3c1",
+      "title": "Sorg, Hjerteproblemer | Anya (27) skulle leve ut drømmen – så fikk familien den verst tenkelige beskjeden",
+      "published": "2026-12-25T15:40:17+00:00",
+      "summary": "Sorg, Hjerteproblemer | Anya (27) skulle leve ut drømmen – så fikk familien den verst tenkelige beskjeden&nbsp;&nbsp;Nidaros",
       "sources": [
         {
-          "name": "cedarnews.net",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaaW1XbEloMVFpSGNqaHNqdjdLX2lzZjB5WTlpMm84VWRUM2hCREcxTHRXT1R6M20ycklHcmlpbXR6TU1PT0xoYlJQOHRvdWc3REM5eVNUcGVGN2hiNU5uM0dHT0h5TVE?oc=5"
+          "name": "Nidaros",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG5VTmRmNWRaSGxuMm40YjZpUW9SVTdfa2hyZXFoQjMyeUdUdkN1cWFNMTF0cmNsTVZ1RHp1WmZrZHlad3pIaWs4NHowT1NsT05YZVkzeml4STRMYWFxM3N1TGtkS2w2dFZlazFQZUdsMFk4d1JtS0RxRU9yU0IzSzBsaUhqRFl4UFBlZDNidExtV19vWUZCYXBQTlY3cFpveWlmNFJFSGE2ak4ydFZsbjk5RGJEQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "5abde5665f1a",
-      "title": "Fire sykehus vant førstepremien i konkurransen «Røykfritt helsesenter».",
-      "published": "2026-12-28T05:30:26+00:00",
-      "summary": "Fire sykehus vant førstepremien i konkurransen «Røykfritt helsesenter».&nbsp;&nbsp;Vietnam.vn",
+      "id": "d904b543cfd5",
+      "title": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning",
+      "published": "2026-12-22T16:36:14+00:00",
+      "summary": "Trafikk, Steinkjer | Kolliderte etter forbikjøring på E6 – slipper fengsel og erstatning&nbsp;&nbsp;Trønder-Avisa",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTl9Gbnd1cU1XeXBZZjhWREFKbmdPY1BvWVRXaDBieFF5Z0VCT1B0LUY0V0VaTklZR1ZXMHhHY0dERjM0WW9rdldrbFZuTzgydUJYQ21DT1RMTGU3SnU5T0ctT3Z0blFua0RFWFFYaUdTTWxwWDUyZXc3cjZoQUJ5WjVLUzZ4R1E4U2I3MVJ0N3ZKUjFkQXc?oc=5"
+          "name": "Trønder-Avisa",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkZUVXhSWjgzeW9qQkdIZUk2UVJCbVc3WGk0Y2c2aENBUExibng0VnFyOWk4RThOaVNDS2ZfeXNvNFFjVVdrZnhkc3I4YjQwTmJROVR2ckJRa2stWWp1TEVQeVFHa2YwaWRUZzRoc2VDTG80eVFGa2twOFZPa1lFSVVZTHh2ME5FbmZSS0k5NXVfZ0VMS2l1dGUwNVhBQTFy?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "9903ef0fb977",
-      "title": "Å røyke 15 sigaretter om dagen forårsaket at mannen led av nedsatt nyrefunksjon og osteoporose.",
-      "published": "2026-12-28T03:09:50+00:00",
-      "summary": "Å røyke 15 sigaretter om dagen forårsaket at mannen led av nedsatt nyrefunksjon og osteoporose.&nbsp;&nbsp;Vietnam.vn",
+      "id": "98b700815e69",
+      "title": "Telemarksdebatt, Jul | For helsas skyld, ikke spar på spriten!",
+      "published": "2026-12-22T12:22:28+00:00",
+      "summary": "Telemarksdebatt, Jul | For helsas skyld, ikke spar på spriten!&nbsp;&nbsp;Telemarksavisa",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclBEZ2U5T3d0dDJjOW9TTkhNTkhQUXhCQ09MX2JkOF9OZk9yS3pzTkNYZkt0V3FzWnN2TzFHMUVYX0txZDdkRzRQWlZXbDdsXzhiU0tHTE9MUUh3bmVvazA0SVpjamJZNXBuZ1pkX05LV0N5aE96d2dUUldqcS0yLUE3djhCSEUyQWI2QzMwVEVvWHkzSjJBR3dPN19DLVk1b21zYVA2bERvN294?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "17970b0810c5",
-      "title": "Kaldt vær kan lett øke appetitten og føre til vektøkning; hva bør personer med kroniske sykdommer være oppmerksomme på?",
-      "published": "2026-12-28T02:30:35+00:00",
-      "summary": "Kaldt vær kan lett øke appetitten og føre til vektøkning; hva bør personer med kroniske sykdommer være oppmerksomme på?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX3R1c2ZiSGZnWnJ0Z2xVMnhhVkxtNkZ6T1ktWWZwWm5XMXJEQk94dVFoSFZ1VG4wMFp4LWc1dmhoTEgxS05EUTN5ZUZoT0Q1NEZ6SkpaejRDY01DeURnOGQ2QmNtb0J1am1ncTVrZTg3RXNxZ2lVdkc0Z1VWVC05WlloUEJFZGhLdzA2cjhtQm8zajFob0lQUmROMko?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c93e42118dbe",
-      "title": "Acupressure Points for Erectile Dysfunction - View 2ekGv2deJ",
-      "published": "2026-12-28T02:18:17+00:00",
-      "summary": "Acupressure Points for Erectile Dysfunction - View 2ekGv2deJ&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTA5LVF1RkJzRDRIazJKZkJtZFBUaDdsX1lNZ280SnVBenhSdkJjLWg4b19hbjl4cHJCaWxBMUNBWmtEWXlHVVNhWm8zM21uMlYtV1VsNVkyam9nck5WVVoyWDBvQnFjSGtidDY0WkJ3MDZTd1BSdldTRmNwa183R1JOcmsxcE0weXBEYVBPNjUxejNUb1Zn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5c0a6032ce31",
-      "title": "Nå som året går mot slutten, må pasienter med helseforsikring søke om et henvisningsbrev på nytt én gang i året?",
-      "published": "2026-12-28T01:38:58+00:00",
-      "summary": "Nå som året går mot slutten, må pasienter med helseforsikring søke om et henvisningsbrev på nytt én gang i året?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFRnczBSUlNLT2t2ZEpRZHVnZnluMlZIZVVlbTFSWU1nQ3ZMZ1BDb0NQRG42cVNUZldUY0xpVzRab3VKYTdsY3AxNkQyV1FuQThYRm1PNDhzZ3M0a3BxM0ZxSFFMdWY2b2ZydGJYLUF6bjRKdk1GeExaUVlGNWhtNHhHckptRkZMWGk5Y1JEUHVwekxVLXppa1d2aWZ3Qi1Pal9BVkJXZ1I?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "867dabf5e52f",
-      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.",
-      "published": "2026-12-28T01:31:03+00:00",
-      "summary": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "991d9e38502d",
-      "title": "Nedtellingen til nyttårsaften: Hvordan unngå å bli syk midt i folkemengdene?",
-      "published": "2026-12-28T01:31:00+00:00",
-      "summary": "Nedtellingen til nyttårsaften: Hvordan unngå å bli syk midt i folkemengdene?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOREhjbm5iUFFUV19PRnVDUVRyMkVkYmVmTldneFFxMzRqQ3o4cFhnYXhQMV84S3Nna3NqN0hDUC0yd05iYWRtblNIcFZTNTktNDYwR2N0VkI0bHRJZjlZb2R5aWhvSG9OT29WRFFFTTYzd0pnaFM1SUdYelBtTEpMY2doVHlCdUlOQXI3WDY4eGhRbE1MeTVaTlZB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9b25948cc3d1",
-      "title": "FRO - Notification of trade",
-      "published": "2026-12-27T17:00:00+00:00",
-      "summary": "FRO - Notification of trade&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2phOHhyYUtvcWNSeXA3T21qZFEyUjFMY0lGRFBXdXVSSmUyUDlSMGxIRm9yM2ZuajhMZE43MThOSlZ4c2lyRDhmVGxKNjhYY0FGZUZlc0tYT1FnQTQ5WV9TTGNpeEEyTGZFSU5lUDFlaXdEV1lFRTNYTTVGMTZkNmFMaG02ellGRWFkZVRjVmtDa1I2TWx0WVBscG50SF9DUFkwUk9KUUVxdmoxMFEzbzI2cUFtdw?oc=5"
+          "name": "Telemarksavisa",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CTVA4NXFKYmIxcW9DV1pPZWwyR3dvS0lwOHhsZTZsZXBXMGt5cEJfVjVaM2NnYXFrTW10ZUVRWTN3b1VRWHdMMVRrQUFvQ1BFYndsUlBRSWNESE8xWTBMNHFHZHpscmJSYllxTWlKeWJmUjZncGpOZnFB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -138,19 +60,6 @@
           "keyword": "angst"
         }
       ]
-    },
-    {
-      "id": "1233f9ab210c",
-      "title": "Oppdatering om Casper Kjølmoens helsetilstand - Norges Ishockeyforbund",
-      "published": "2026-12-27T12:08:35+00:00",
-      "summary": "Oppdatering om Casper Kjølmoens helsetilstand&nbsp;&nbsp;Norges Ishockeyforbund",
-      "sources": [
-        {
-          "name": "Norges Ishockeyforbund",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmJkU1hDanpGUE8xTXBZaDJnUEJSR0lNV2JNQlJUOEUySnotVzMtYmdVUlhFRzVYOUdtQ0M3Nmd6RkRQSzByaTdYTTlua081QTN4Sk1QZUxFelZiQnI5anFzTW1IekgwYVpjTXpuVVE1cV9XZGREa1hwSXFSd1NGSVctcDJ4czFZ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "a226dc1e3fdb",
@@ -191,32 +100,6 @@
       ]
     },
     {
-      "id": "50dfe16fd36f",
-      "title": "– Utanforskap er eit aukande samfunnsproblem",
-      "published": "2026-12-26T15:05:00+00:00",
-      "summary": "– Utanforskap er eit aukande samfunnsproblem&nbsp;&nbsp;Møre",
-      "sources": [
-        {
-          "name": "Møre",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KaWo0aFZTWFVPaWhINGpBb0FMVE5DUDRaYUIzalZZT1lYNkR6aGI4WEZ2emVZZW5BTTBMNjRnU3ZBX3FuN1Z1dXNraUYtWlAwZ192Ql9qVlc5ZDVZU2s1U0l6TWJJdWRSb2wwRjB6RGVZUS1R?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ac8d2afc606e",
-      "title": "Etter å ha mistet all lønnen sin mens han jobbet langt hjemmefra, måtte den 15 år gamle gutten gå tilbake til hjembyen sin.",
-      "published": "2026-12-26T13:22:07+00:00",
-      "summary": "Etter å ha mistet all lønnen sin mens han jobbet langt hjemmefra, måtte den 15 år gamle gutten gå tilbake til hjembyen sin.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmgwZkNKekQ5bWZreEk4eG4yQXJjbWxTQ3hHRjZsVlMxaVB1eENBQzNub3BRX1U4NlFSaUNIXzRHS016WlVaZFE3Q0d4VV9QT0FHMU1XRUQxNENkLUpjT0NaWUt6TXk5SjB3X1lSQXZKdnI0Ymp6U0ZOOTQ3b1ZZaTFyQjEwZ09HOG1lbTVwV0JmZGNhSldEa213?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "c2b7ce070c44",
       "title": "Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet",
       "published": "2026-12-26T08:14:55+00:00",
@@ -234,97 +117,6 @@
           "keyword": "ADHD"
         }
       ]
-    },
-    {
-      "id": "88524239c098",
-      "title": "Bactrim and Erectile Dysfunction: What to Know - View WlTpXnScO",
-      "published": "2026-12-26T07:59:48+00:00",
-      "summary": "Bactrim and Erectile Dysfunction: What to Know - View WlTpXnScO&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1VmR0lQeGNnaVRqcVQ5aXN4UnJ3UldLUXRlaTBkaVkwMk0yTGJhdXhnQlR6TGJpT0tKZ2swTHlQWkNCVTUxN0VMckF6T0Z6MDYxOWJaS2stcmpHRTh6c2U1eGFfVC1ZY19XejZ4Qk9CQUt5YnNKQWIyYzI4Qmgzd2JfY25hSVpyaWRJY1VubWFFQ0s5dE0w?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "644302cdde23",
-      "title": "(+) Siw trodde Roy spøkte med henne. Så gikk alarmen: – Skjønte han ikke tullet",
-      "published": "2026-12-26T04:04:25+00:00",
-      "summary": "(+) Siw trodde Roy spøkte med henne. Så gikk alarmen: – Skjønte han ikke tullet&nbsp;&nbsp;bladet.no",
-      "sources": [
-        {
-          "name": "bladet.no",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1lrZHVlSjBJN2dONUFWeHNtcE1ET2ZSNFhKbGlyVHg0TXBIYUVUdjRaQ1NNTkZmV2p0UlRyUXUzYTU3b2NmUDZTWmxxWml3RlNWejZYeC0yNjlkVWZFeHNEc1FxdkgwYlh3Ql81Y19MeUpoRDcxTHZzT280TDh4VE83cGNfLVkySm41Yl9NdzJfdkhfdHlnWkJpNVpjS3haTDJVN2w1aUxMaWg5bzl0N2tGZ1otbDVtd2c2NzJiYmhFR1JSZVVsTERuSjRmQUNqMEE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d108e42cff38",
-      "title": "Top 5 Penis Enlargement: 2026 Consumer Guide - View Jt2a6MWn8",
-      "published": "2026-12-25T21:25:37+00:00",
-      "summary": "Top 5 Penis Enlargement: 2026 Consumer Guide - View Jt2a6MWn8&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMTBzMjd0Nk9Pc3QxV19uYUlYR3JTemx6c1BkTVBPaWJsbWZIUThGS2hUb0ZsM1ZOLUpoaEhPc1ozbmFmWC1FcWpEbjNCY0ZBYUd3Nzd5dFNnbFpscktHZ2RsTWtNWlk3NUt3eVFMeDZvVi1ZYTJXakx6N2tpV0xVRjQtcUhUY3hzdGF5VUd1YmQ5eUx6QXZN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "76387f467a63",
-      "title": "Helse Midt melder om dataangrep – pasientinfo kan være på avveie",
-      "published": "2026-12-25T17:31:54+00:00",
-      "summary": "Helse Midt melder om dataangrep – pasientinfo kan være på avveie&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdnk4MkItY3lDcERfVnZXN1dzd0o1R2VObUh2M1JleFQ1eUN2aE5URURxdTNmMEFlRFZmSHlGdGRYMWp3b1VfQXc5Tm9mdVlULTBCTlJFMlFMTGVwMDRFdkt0QVZGdkVOYXJacV82a25DcTFNSm9MVjF6bm5SdHU5U0p0QklXRW1jMDFOYWZXNklMSDVEcnMzX1lvc3lSV2xaQzdVbDBDVm1ydlB4RG5wRXQzZi1RRXY3X0FWdg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6deeec0f56a2",
-      "title": "Erectile Dysfunction Caused by COVID: Post Recovery Insights - View X0zkyjsvM",
-      "published": "2026-12-25T11:00:05+00:00",
-      "summary": "Erectile Dysfunction Caused by COVID: Post Recovery Insights - View X0zkyjsvM&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVVEVWlfdHVWNDZGTWIzT053X0RpQ2ZYWHRUOU1QVXdFbW4yUS1weElkZGtmdUdUUVZ5N21SSW1wNGxBSTZpUEY4di1pSTVxak5LV2IxT1QyOXlFNHFrelY1SGpSc3REOFhPVTBCMFZHY19PbUFHVi15YkF6UzlYY3lrYzhIempxblBhQWVhMVJvbFRDTlNV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5481e67bdf61",
-      "title": "– Det ligg mykje håp i resultata",
-      "published": "2026-12-25T07:00:28+00:00",
-      "summary": "– Det ligg mykje håp i resultata&nbsp;&nbsp;rbnett.no",
-      "sources": [
-        {
-          "name": "rbnett.no",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fbkZxT2ZoelFIZmFBVGR0SW43RU9aWEg0QVpCTXlXVjlhV3VGWU1iYU1UVzhGRzBXaGU2dWkwOFdZWGdyZ1MyOXZwSHgzYkxNaWtvdzBxODZOZjBYeHY2R1FuX1A1aFlGUVV2bUt1ODBHQ2d0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0126ed02619a",
-      "title": "I løpet av natten ble et hjerte sendt tusenvis av kilometer til Ho Chi Minh-byen for å redde livet til en 13 år gammel gutt.",
-      "published": "2026-12-25T05:42:39+00:00",
-      "summary": "I løpet av natten ble et hjerte sendt tusenvis av kilometer til Ho Chi Minh-byen for å redde livet til en 13 år gammel gutt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdzBjbWxEUzdDT0MtNmYwTU40OGhyVkktRXpKcU1FQWNlazFHX2Fia3RSWVg0cFZuZER1RlFfZWJkYm9FNllld0JYRDc0S3hnTGdVV2gzM20ydWF4VHRtWUM1RW4yV1hCVmRXbTk1MTNQaWdtOTdCMmNNbFhRS1RBd1ZKVFhHSS1zWVAxdHRiZU9wRm0yb2tXQlVkNUVWMXZpVnc?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "602f3c2b2a13",
@@ -351,32 +143,6 @@
       ]
     },
     {
-      "id": "e1afe98df6aa",
-      "title": "(+) Tre år og innlagt på sykehus: – Overlegen merket at noe var galt - Dagens Medisin",
-      "published": "2026-12-24T03:00:00+00:00",
-      "summary": "(+) Tre år og innlagt på sykehus: – Overlegen merket at noe var galt&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ0VIS0JPdFp2U1JLUi1oUTBBMnh0dlVZQW13NVlfNTBvdXpSNi1tcmlWVGJodTA5TU1ZaGdpcmlCRTZJRFV5UlBQeVhKalgwcXRMczhsTHpLY1NuMlQ4TUM4NHB6RTIyR2R3V0h6QS1yem93eWhRN0QyQm5pS2NqTThnQkQtblNmVDlEUzk2S2I5c0J2a29Ua0d6UHMxRzNOZnFCM0pMTmt5Tnp0dXE2aFhJS3hHcW03TVh5M21wZjZXSDY1TldDTg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7b2967e973e4",
-      "title": "Kan bli dyrt for norske arbeidsplasser",
-      "published": "2026-12-23T17:29:04+00:00",
-      "summary": "Kan bli dyrt for norske arbeidsplasser&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN29YZHlNSUEwNkdfSVZoWjFUREdFd19zdjBpV09JQW1rS2lCVzJmYkdvXy1xYTQydnpTLUJZUzJ1THNLQWUtQUNRMmhtUi1JODY5YVEtSWg5VE05X2NYOHJHOHFWcVZHOE50Q2IwZFlHbTByN0tBQ01YWWwxWmo1RFNUWnR4ODBrNnBMWUZDajdvODA3ZlNhT3cwUFZsY0ExWkZjRmo3dlRWYjZP?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "34d57477d444",
       "title": "Taking Viagra After a Heart Attack: What Happens - View ZcDOje7SK",
       "published": "2026-12-23T16:11:40+00:00",
@@ -394,19 +160,6 @@
           "keyword": "after"
         }
       ]
-    },
-    {
-      "id": "c6d4c5598857",
-      "title": "Walmart Vitamins for Men: Walmart Reviews 2026 - View CKzkVwfmd",
-      "published": "2026-12-23T13:58:33+00:00",
-      "summary": "Walmart Vitamins for Men: Walmart Reviews 2026 - View CKzkVwfmd&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbm9sNmVHMGxUd3ZjTkdzQW53VzBsaWtqc3J3NldIeDVXakw3SW9DdHlFWWJIaXNCMXZ6dGNNZm9GajBpNHFuUU9ZNUo3WGZqalhDQjhtRElnN0ZzQ0hPQTlLcno1ZDhhMU1HSmdEWmFXdVhxTWhZQU1GUW41bFFTSEhIRWF6dU9xVWsyU3h4eG43QWJKUjBr?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "9163b80caa67",
