@@ -1,46 +1,91 @@
 {
-  "last_updated": "2026-12-28T23:02:29.792114+00:00",
-  "total_count": 72,
+  "last_updated": "2026-12-29T04:59:49.916947+00:00",
+  "total_count": 68,
   "matched_count": 63,
   "news": [
     {
-      "id": "f2f3f26249d4",
-      "title": "– Ønsket om å være slank er en sterk drivkraft",
-      "published": "2026-12-28T15:50:00+00:00",
-      "summary": "– Ønsket om å være slank er en sterk drivkraft&nbsp;&nbsp;itromso.no",
-      "sources": [
-        {
-          "name": "itromso.no",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zdFJ3ZDJ3UWpYbVI2OW9INUtQR3Vta3Jvbjh1bl9VbzVGbWlDeEIxUVo4QjhPR2F0VDFUWTJKTXNNSVlZVzl5X3JFTF9jNl9oWFhscDByWTVhU3VQVVlXYnMxS0NkYjJUYkVvbEEtdzlkXzBxOGc3emxSUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4a6f1728318b",
-      "title": "Å bruke telefonen i mer enn seks timer om dagen kan føre til dårlig kardiovaskulær helse.",
-      "published": "2026-12-28T11:13:01+00:00",
-      "summary": "Å bruke telefonen i mer enn seks timer om dagen kan føre til dårlig kardiovaskulær helse.&nbsp;&nbsp;Vietnam.vn",
+      "id": "867dabf5e52f",
+      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.",
+      "published": "2026-12-28T01:31:03+00:00",
+      "summary": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2NWWVRreHh2VWd0MzJPLXp2S25NYmJaTHRiaUp4ZmJ5b3dvWXl5cVY2ODR2eE5YMW9NdWM3Y2JsdDRiSTJhVDRRa0RPTXdCZjg0d21QMFh5Z3RsOHhwUF9sSFZRaFpwWHozVGtWVVdkZ0twbjBqRzdfVzg3bmZveW5waVJsZkZMQVBuYmNBcllHZWM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f33a0346baff",
-      "title": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater",
-      "published": "2026-12-28T04:56:15+00:00",
-      "summary": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater&nbsp;&nbsp;Nettavisen",
+      "id": "37ed5116aa27",
+      "title": "– Jeg klarer ikke å fungere og har gjeld opp i ræva",
+      "published": "2026-12-27T20:05:46+00:00",
+      "summary": "– Jeg klarer ikke å fungere og har gjeld opp i ræva&nbsp;&nbsp;adressa.no",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQXzlTVFE4R1l5ZEJoeXFRX05YYXVLdDVWSE1Sc2xZVU8tbmM5bXhoWDJrVUFvWm9jSjhFMWQ5S29jNkFZRDRFTUpmS1RBS0lLekt4cHR5TXJaTWdaODRNTENPU0FSaloybmJRaWx0VjNUamtyUjlEdFJwYmJYTU93ZXpEdUZCT0gxOXppcFV4amJiU1NrakItSTVpYmJrbnZRS0hYLXFJRFlkQ2JnZFVTUnFIMWdDMEk5MWdQRXFwTFhPNVBoMlFaSS1YQVhiRWxtMWZiRkRMU1A4alEzelI3Mg?oc=5"
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5TVQ4cVI2em1KN3kzSjRmR3RwT01YUVBLNW5KOEpsOGtHN3ctQ3dQWGY4dXd2NHU4aGkxQ2p0aHd0Nlo5RUdmQWpIOG1DV0pEQmRJNHJVSFQ2aWZTMlhMT1FUMFVINjlkb2VQM28zbHp4N2ZERkVybmFBSQ?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "140477d24111",
+      "title": "Morgennyhetene, 27. desember: Et eiendomsselskap bruker over 11 000 milliarder VND på å kjøpe tilbake obligasjoner før planen.",
+      "published": "2026-12-27T02:22:44+00:00",
+      "summary": "Morgennyhetene, 27. desember: Et eiendomsselskap bruker over 11 000 milliarder VND på å kjøpe tilbake obligasjoner før planen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSllKWkJLWDhXZUtpQ2pjcUlBYzVORUx4cXVjYXZZTWtFZGN6LXpqU2g1UjhEMzUxbFNUMEdZZFZCZW5Ybmt6OFBwelIyeElPUnNzWFkzSjhsQUlELVk4aFVVdl9GMzJDR1dNYzlkWlhaaGliNnNUMUZjajZfTkk1OC01emZrbHVHZW5BN3BYM1hVWG45bmhvRjk1cEhySG1scDRDYjFyaHRLdzVtRVh0cUtDS1NyQ1BjTndfU3UwVGVfQXZT?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a5cf1dfd9472",
+      "title": "Advarer mot denne: - Ikke stellesalve",
+      "published": "2026-12-26T21:11:18+00:00",
+      "summary": "Advarer mot denne: - Ikke stellesalve&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSzBZMnVmVnI4WDA2amNtWGdLNE1ualFTQjFhMFhYNUVfUTZpbHhONnRjSC1DN0Fta3NNcTdQV09TVlFaTDJQVkdqX1o3SXlqZWlxbHlNaWJHWmpDbW9ibGl6SUpMS2FZRnZqRVRRQ1dLSzI5dTktYVJCUThVRHRSN3Z3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7799b1e931e9",
+      "title": "Nye funn om matallergi hos barn",
+      "published": "2026-12-22T23:01:36+00:00",
+      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9bdc19b7b133",
+      "title": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk",
+      "published": "2026-12-22T06:11:01+00:00",
+      "summary": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk&nbsp;&nbsp;Telemarksavisa",
+      "sources": [
+        {
+          "name": "Telemarksavisa",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWRZVWFGOGFSNHgyc3ExQ2NtUkhmcHNZMFd3YlMzWkstMXdDRHRwTGY3OXgtcWx6RUFiSE0tcUR0S182aUhqcnFMc2czbVVpYmJYYnFPdWw0bU9DTDNfSHcxLWR0X1I1blY1UUozOFBMMzc5NHd3RF9IVldaRmN1VVg2RFVSemJod0lnU3FJZlF4OFlIMWsyMThSTXp3NmRlbGljemZzWjVkUWc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar lidelse"
+        }
+      ]
     },
     {
       "id": "92ff9c6d7c16",
@@ -60,84 +105,6 @@
           "keyword": "diabetes"
         }
       ]
-    },
-    {
-      "id": "1f680f2b485d",
-      "title": "Ribba står sterkt på Østlandet, men julemiddagen avgjør ikke helsa",
-      "published": "2026-12-26T13:02:41+00:00",
-      "summary": "Ribba står sterkt på Østlandet, men julemiddagen avgjør ikke helsa&nbsp;&nbsp;Odalsportalen",
-      "sources": [
-        {
-          "name": "Odalsportalen",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHF1TnVkUk9zalpTWG11cGlpZk82UlB3V28tWDNON1VLS1RCb1VtZmNhNWlvbHJ0WFU0azczS1AwYndiNFZnOUV1NWFkOERVOVRuY196elZBbUo4Rmh2VXIzUHVTWVg3cHhDVlVYOVJkcFc0NXc5eV9Xc1ZZX0VtMWdGcnFIbWhYLW9EZWg3QXFUdFI0bHVHbWxacF9iT0tsRVh4YVRVSQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "44ae51764cc2",
-      "title": "Fastlege Kaveh Rashidi er opptatt av å leve et sunt liv. Slik gjør han det i julen. - Bergens Tidende",
-      "published": "2026-12-25T07:08:02+00:00",
-      "summary": "Fastlege Kaveh Rashidi er opptatt av å leve et sunt liv. Slik gjør han det i julen.&nbsp;&nbsp;Bergens Tidende",
-      "sources": [
-        {
-          "name": "Bergens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XRHh4TWxuQm0xS2JQWkVCQ2w4U3ZDZmlad0dqYjczbTJ0RDZiR00zdFpiSC1xOU1GTWpZVVpYbFlxT1BwTDNvU1Bxb0hlUURDUGNzQ0VqdFVaaVk2WlhaTnAxeUs4SUM2Ymc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "72f14d452487",
-      "title": "Hvorfor er så mange syke?",
-      "published": "2026-12-25T06:30:00+00:00",
-      "summary": "Hvorfor er så mange syke?&nbsp;&nbsp;Dagsavisen",
-      "sources": [
-        {
-          "name": "Dagsavisen",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMXR2TTB6YkFuak9VaUJzZlA2YWdEVXBrdFF2V0N3ZWNvZWdPVzBpYm9tbHNYY2ZrRE8wMl9GZ2FCcVcxdTA1ZDIzRG5ZZWhxUWZNQnhQYUJPc0pyZkFwdHNlSk8tbWp5aTVrOFRXSXJTMXA2?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "381d72d0b594",
-      "title": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk",
-      "published": "2026-12-24T06:00:00+00:00",
-      "summary": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk&nbsp;&nbsp;Drangedalsposten",
-      "sources": [
-        {
-          "name": "Drangedalsposten",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05LZDljTUhhRnE2TExNeFYtcFlRWW1vN3p2Y2tMQ25QYUl1bGx4VmVWYS12VTFxUjZkY0RfTlV5cDJMc2ZhTktPTGtjTkpTTlBJQ3dwaHBLN1VTcnBSbVlQdi1GSEdUb2JWMHgyaE0wZlkyclJHMEhXMVRSSDJQZXNMNUhiS1RwaG1mMkNvMnllSi1KWGVvVGlCWkZEVnlFeDh3U29zRllKUUEw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6c134132c3ae",
-      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår",
-      "published": "2026-12-22T12:51:52+00:00",
-      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
-      "sources": [
-        {
-          "name": "Fagbladet",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0d0780cb8b2d",
-      "title": "Et kunnskapshull med store konsekvenser for mange - Dagens Medisin",
-      "published": "2026-12-22T05:53:00+00:00",
-      "summary": "Et kunnskapshull med store konsekvenser for mange&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3pjanFiMWhiSF9sdl9Kb0dMNi1UNzVVUGkzbWE0eksydTZtbjh3WVVkVHBhM3BNdDVJUmtMMXZhNFVGbjBhWVNJdlZTU1lDTVVLWHdGYTZpcmtMU19tZDNoRFQ5MW9ab3FCWWZ0RHQ2UWFkSGd0bHljQkp6VE5ZM2IwVk51OVA4eWFES3YxN05ucWxZR2RISWZnUmZEeXVIZ1JZbER3dHo4Z1Y4cU5XWmpkSXV1WHBkY1dHVmYzemhoRWM?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "99bfb9af06c4",
@@ -293,25 +260,6 @@
           "type": "indication",
           "name": "canker sore",
           "keyword": "after"
-        }
-      ]
-    },
-    {
-      "id": "9bdc19b7b133",
-      "title": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk",
-      "published": "2026-12-22T06:11:01+00:00",
-      "summary": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk&nbsp;&nbsp;Telemarksavisa",
-      "sources": [
-        {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWRZVWFGOGFSNHgyc3ExQ2NtUkhmcHNZMFd3YlMzWkstMXdDRHRwTGY3OXgtcWx6RUFiSE0tcUR0S182aUhqcnFMc2czbVVpYmJYYnFPdWw0bU9DTDNfSHcxLWR0X1I1blY1UUozOFBMMzc5NHd3RF9IVldaRmN1VVg2RFVSemJod0lnU3FJZlF4OFlIMWsyMThSTXp3NmRlbGljemZzWjVkUWc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar lidelse"
         }
       ]
     },
