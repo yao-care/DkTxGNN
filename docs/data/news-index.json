@@ -1,7 +1,26 @@
 {
-  "generated": "2026-12-29T13:01:43.520948+00:00",
+  "generated": "2026-12-29T14:01:07.491259+00:00",
   "count": 63,
   "news": [
+    {
+      "id": "92ff9c6d7c16",
+      "title": "Ikke forhast deg med å gi opp hvit ris av frykt for diabetes; eksperter påpeker det som er mer bekymringsfullt.",
+      "published": "2026-12-27T04:02:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDJlbUMxRnpEckFya1BaUFhoc05ockVxN2RtalFhbkMwNEJCR2xJMW1RMkstOEU4NmdXNlBYeXBldFJDbUVORU9PYlZseWxYb3hxN3VhRmJrRnVrbXJSWlRjMmtQMVg4RFRFWTJxcHJfa0tHUldVYXpxZmJqaW9sdWpTYk5BSVBpLTdVeXNrVzZEQkljTVJ6bzR3bVV6V2RDNVNtNmp3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "9bdc19b7b133",
       "title": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk",
@@ -24,25 +43,6 @@
               "url": "/drugs/clozapine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "92ff9c6d7c16",
-      "title": "Ikke forhast deg med å gi opp hvit ris av frykt for diabetes; eksperter påpeker det som er mer bekymringsfullt.",
-      "published": "2026-12-27T04:02:06+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDJlbUMxRnpEckFya1BaUFhoc05ockVxN2RtalFhbkMwNEJCR2xJMW1RMkstOEU4NmdXNlBYeXBldFJDbUVORU9PYlZseWxYb3hxN3VhRmJrRnVrbXJSWlRjMmtQMVg4RFRFWTJxcHJfa0tHUldVYXpxZmJqaW9sdWpTYk5BSVBpLTdVeXNrVzZEQkljTVJ6bzR3bVV6V2RDNVNtNmp3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
