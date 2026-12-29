@@ -1,97 +1,71 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T04:58:56.598401+00:00",
-  "count": 6,
+  "fetched_at": "2026-12-29T13:01:01.507031+00:00",
+  "count": 1,
   "queries": [
-    "bipolar lidelse",
-    "blandet gonadal dysgenesi",
-    "blindtarmsbetændelse",
-    "blodtypeuforlighed",
-    "blærebilharziose",
-    "blærecancer",
-    "blæreekstrofi",
-    "blærekræft",
-    "blæresvulst",
-    "blæretumor",
-    "blødende mavesår",
-    "blødende øsofagusvaricer",
-    "blødersygdom",
-    "borreliose",
-    "botulisme",
-    "brystbyld",
-    "brystkarcinom i brystvorten",
-    "brysttumor luminal A eller B",
-    "brændende mund syndrom",
-    "brændende mundsyndrom",
-    "bughindebetændelse",
-    "bugspytkirtelbetændelse",
-    "bulbær polio",
-    "bulløs impetigo",
-    "bumser",
-    "burning mouth syndrom",
-    "bygkorn",
-    "byld i brystet",
-    "bækkenvaricer",
-    "børnegigt",
-    "børnelupus",
-    "børnesår",
-    "cauda equina syndrom",
-    "cauda equina-syndrom",
-    "central core myopati",
-    "centronukleær myopati",
-    "cerebellar ataksi",
-    "cervikal spondylose",
-    "cirrotisk kardiomyopati",
-    "coccygodyni",
-    "cor pulmonale",
-    "cyklisk neutropeni",
-    "cyster i brystet",
-    "cystinose",
-    "cystisk echinokokkose",
-    "cytomegalovirus",
-    "delirium tremens",
-    "demens med Lewy-legemer",
-    "dermatofibrosarkom",
-    "dermoidcyste",
-    "diabetisk nefropati",
-    "diabetisk nethindesygdom",
-    "diabetisk nyresygdom",
-    "diabetisk retinopati",
-    "diffus systemisk sklerose",
-    "dystymi",
-    "ekinokokkose",
-    "eksem",
-    "eksokrin bugspytkirtelinsufficiens",
-    "eksokrin pancreasinsufficiens"
+    "16p11.2-mikrodeletionssyndrom",
+    "ADA-mangel",
+    "ADHD",
+    "ALCAPA",
+    "APBD",
+    "ARVC",
+    "Aarskog-Scott syndrom",
+    "Aarskogs syndrom",
+    "Aftøs stomatitis",
+    "Agorafobi",
+    "Akrodermatitis chronica atrophicans",
+    "Akromesomel dysplasi af Hunter-Thompson-typen",
+    "Akut kvindelig bækkenperitonitis",
+    "Akut pulmonal hjertesygdom",
+    "Akut smitsom konjunktivitis",
+    "Almindelige vorter",
+    "Alopeci",
+    "Ambras-type hypertrichosis universalis congenita",
+    "Amenoré",
+    "Anafylaksi",
+    "Angstlidelse",
+    "Aortamisdannelse",
+    "Autoimmun oophoritis",
+    "Autosomal ichthyosis-syndrom med fatalt sygdomsforløb",
+    "Autosomal trombocytopeni med normale blodplader",
+    "B-celleneoplasi",
+    "BPES",
+    "Bechterew",
+    "Bechterews sygdom",
+    "Benign paroksystisk torticollis hos spædbørn",
+    "Benign prostatahyperplasi",
+    "Beta-ketothiolase-mangel",
+    "Bilateral parasagittal parieto-occipital polymikrogyri",
+    "Bilateral parasagittal parieto-okcipital polymikrogyri",
+    "Blau syndrom",
+    "Botryoid embryonal rhabdomyosarkom i vagina",
+    "Brachydactyly-syndactyly-syndrom",
+    "Brachydaktyli-syndaktyli-syndrom",
+    "Bronkitis",
+    "C1-hæmmermangel",
+    "CETP-mangel",
+    "CPVT",
+    "CRION",
+    "Carney kompleks",
+    "Cauda equina-neoplasme",
+    "Choroideremi",
+    "Crohns sygdom i tyndtarmen",
+    "Cyklisk hæmatopoese",
+    "Cøcal villøst adenom",
+    "Diabetisk katarakt",
+    "Diffus kutan leishmaniasis",
+    "Diffus sklerodermi",
+    "Duodenalsår",
+    "Duodenogastrisk refluks",
+    "Dyspepsi",
+    "Dysthymi",
+    "Eksponeringskeratitis",
+    "Ektotrix-infektionssygdom",
+    "Ewing-sarkom",
+    "Ewings sarkom"
   ],
-  "failed": 0,
+  "failed": 28,
   "news": [
-    {
-      "id": "37ed5116aa27",
-      "title": "– Jeg klarer ikke å fungere og har gjeld opp i ræva - adressa.no",
-      "published": "2026-12-27T20:05:46+00:00",
-      "summary": "– Jeg klarer ikke å fungere og har gjeld opp i ræva&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5TVQ4cVI2em1KN3kzSjRmR3RwT01YUVBLNW5KOEpsOGtHN3ctQ3dQWGY4dXd2NHU4aGkxQ2p0aHd0Nlo5RUdmQWpIOG1DV0pEQmRJNHJVSFQ2aWZTMlhMT1FUMFVINjlkb2VQM28zbHp4N2ZERkVybmFBSQ?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "9bdc19b7b133",
-      "title": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk - Telemarksavisa",
-      "published": "2026-12-22T06:11:01+00:00",
-      "summary": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk&nbsp;&nbsp;Telemarksavisa",
-      "sources": [
-        {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWRZVWFGOGFSNHgyc3ExQ2NtUkhmcHNZMFd3YlMzWkstMXdDRHRwTGY3OXgtcWx6RUFiSE0tcUR0S182aUhqcnFMc2czbVVpYmJYYnFPdWw0bU9DTDNfSHcxLWR0X1I1blY1UUozOFBMMzc5NHd3RF9IVldaRmN1VVg2RFVSemJod0lnU3FJZlF4OFlIMWsyMThSTXp3NmRlbGljemZzWjVkUWc?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
     {
       "id": "867dabf5e52f",
       "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft. - Vietnam.vn",
@@ -103,46 +77,7 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
         }
       ],
-      "query": "blæresvulst"
-    },
-    {
-      "id": "140477d24111",
-      "title": "Morgennyhetene, 27. desember: Et eiendomsselskap bruker over 11 000 milliarder VND på å kjøpe tilbake obligasjoner før planen. - Vietnam.vn",
-      "published": "2026-12-27T02:22:44+00:00",
-      "summary": "Morgennyhetene, 27. desember: Et eiendomsselskap bruker over 11 000 milliarder VND på å kjøpe tilbake obligasjoner før planen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSllKWkJLWDhXZUtpQ2pjcUlBYzVORUx4cXVjYXZZTWtFZGN6LXpqU2g1UjhEMzUxbFNUMEdZZFZCZW5Ybmt6OFBwelIyeElPUnNzWFkzSjhsQUlELVk4aFVVdl9GMzJDR1dNYzlkWlhaaGliNnNUMUZjajZfTkk1OC01emZrbHVHZW5BN3BYM1hVWG45bmhvRjk1cEhySG1scDRDYjFyaHRLdzVtRVh0cUtDS1NyQ1BjTndfU3UwVGVfQXZT?oc=5"
-        }
-      ],
-      "query": "diabetisk retinopati"
-    },
-    {
-      "id": "a5cf1dfd9472",
-      "title": "Advarer mot denne: - Ikke stellesalve - Dagbladet",
-      "published": "2026-12-26T21:11:18+00:00",
-      "summary": "Advarer mot denne: - Ikke stellesalve&nbsp;&nbsp;Dagbladet",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSzBZMnVmVnI4WDA2amNtWGdLNE1ualFTQjFhMFhYNUVfUTZpbHhONnRjSC1DN0Fta3NNcTdQV09TVlFaTDJQVkdqX1o3SXlqZWlxbHlNaWJHWmpDbW9ibGl6SUpMS2FZRnZqRVRRQ1dLSzI5dTktYVJCUThVRHRSN3Z3?oc=5"
-        }
-      ],
-      "query": "eksem"
-    },
-    {
-      "id": "7799b1e931e9",
-      "title": "Nye funn om matallergi hos barn - Forskning.no",
-      "published": "2026-12-22T23:01:36+00:00",
-      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
-        }
-      ],
-      "query": "eksem"
+      "query": "Benign prostatahyperplasi"
     }
   ]
 }
