@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T21:30:37.601671+00:00",
-  "count": 1,
+  "fetched_at": "2026-12-29T21:36:55.094730+00:00",
+  "count": 3,
   "queries": [
     "haleben smerter",
     "halsbetændelse",
@@ -64,7 +64,7 @@
     "iskæmisk hjertesygdom",
     "joint inflammation"
   ],
-  "failed": 16,
+  "failed": 2,
   "news": [
     {
       "id": "981628075abb",
@@ -78,6 +78,32 @@
         }
       ],
       "query": "hjerneinfarkt"
+    },
+    {
+      "id": "dbc22aeade3b",
+      "title": "Hvor lenge avfallsstoffer forblir i tarmene påvirker helsen i stor grad. - Vietnam.vn",
+      "published": "2026-12-25T01:30:58+00:00",
+      "summary": "Hvor lenge avfallsstoffer forblir i tarmene påvirker helsen i stor grad.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUpSWm5KNDZvYmUyUGhrbXdzcHhKaWdHb3ZNRkU4dTRxVEZQOF9rT3hMYTJKbi1rZFQ0U3NXUVVxTGlURlMzMU5PQ2FhbzhIb3ZGa2luVDZPcVN2Wm9GTmZxcjR6QTVmT0hzdkJVbVdDc0FQNmM0aGFwQzR0UG9IcVMxVmlqWlhFdjBrN210eTlsMlRkNUE?oc=5"
+        }
+      ],
+      "query": "irritabel tarm"
+    },
+    {
+      "id": "a0975a69b76a",
+      "title": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet. - Vietnam.vn",
+      "published": "2026-12-24T04:49:14+00:00",
+      "summary": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR3NpRDk5Zmh1RC12RGUta3ZHdmNDQzhqWm15Y21vTTRRVjRDcFlDNGNZMEZRZFFLbWlDcEdDclRPU19LREJpUVQybTRtZmdLU1FIakJGNGpwMVZoQkZuRFdSdTM4d1ZSdnZyLXN0MVNDUGlhOTdhX1I4enVzZXZBc3lR?oc=5"
+        }
+      ],
+      "query": "irritabel tarm"
     }
   ]
 }
