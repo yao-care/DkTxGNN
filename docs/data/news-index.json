@@ -1,46 +1,27 @@
 {
-  "generated": "2026-12-30T02:18:18.436919+00:00",
-  "count": 63,
+  "generated": "2026-12-30T09:57:20.057307+00:00",
+  "count": 64,
   "news": [
     {
-      "id": "92ff9c6d7c16",
-      "title": "Ikke forhast deg med å gi opp hvit ris av frykt for diabetes; eksperter påpeker det som er mer bekymringsfullt.",
-      "published": "2026-12-27T04:02:06+00:00",
+      "id": "36deb3a37082",
+      "title": "5. Angst - NRK TV",
+      "published": "2026-12-30T02:41:04+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDJlbUMxRnpEckFya1BaUFhoc05ockVxN2RtalFhbkMwNEJCR2xJMW1RMkstOEU4NmdXNlBYeXBldFJDbUVORU9PYlZseWxYb3hxN3VhRmJrRnVrbXJSWlRjMmtQMVg4RFRFWTJxcHJfa0tHUldVYXpxZmJqaW9sdWpTYk5BSVBpLTdVeXNrVzZEQkljTVJ6bzR3bVV6V2RDNVNtNmp3?oc=5"
+          "name": "NRK TV",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zek4zckhpTU9jTU5BME9MLVNuZll6ZS15NURPUmdtVi1DbzdXa3dMRlRHYXR4eS1vbENXS2lWZGxodXR0WHlsTjFiTWMwYXFPa0c5a050OXZOSWJ3dTRfTnJ2NHVtZ3ZUOHc?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "9bdc19b7b133",
-      "title": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk",
-      "published": "2026-12-22T06:11:01+00:00",
-      "sources": [
-        {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWRZVWFGOGFSNHgyc3ExQ2NtUkhmcHNZMFd3YlMzWkstMXdDRHRwTGY3OXgtcWx6RUFiSE0tcUR0S182aUhqcnFMc2czbVVpYmJYYnFPdWw0bU9DTDNfSHcxLWR0X1I1blY1UUozOFBMMzc5NHd3RF9IVldaRmN1VVg2RFVSemJod0lnU3FJZlF4OFlIMWsyMThSTXp3NmRlbGljemZzWjVkUWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar lidelse",
+          "name": "anxiety",
+          "keyword": "angst",
           "related_drugs": [
             {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
             }
           ]
         }
@@ -91,6 +72,92 @@
               "slug": "iohexol",
               "name": "Iohexol",
               "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "602f3c2b2a13",
+      "title": "Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod",
+      "published": "2026-12-24T23:03:50+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety disorder",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92ff9c6d7c16",
+      "title": "Ikke forhast deg med å gi opp hvit ris av frykt for diabetes; eksperter påpeker det som er mer bekymringsfullt.",
+      "published": "2026-12-27T04:02:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDJlbUMxRnpEckFya1BaUFhoc05ockVxN2RtalFhbkMwNEJCR2xJMW1RMkstOEU4NmdXNlBYeXBldFJDbUVORU9PYlZseWxYb3hxN3VhRmJrRnVrbXJSWlRjMmtQMVg4RFRFWTJxcHJfa0tHUldVYXpxZmJqaW9sdWpTYk5BSVBpLTdVeXNrVzZEQkljTVJ6bzR3bVV6V2RDNVNtNmp3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9bdc19b7b133",
+      "title": "Helse, Bipolar lidelse | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk",
+      "published": "2026-12-22T06:11:01+00:00",
+      "sources": [
+        {
+          "name": "Telemarksavisa",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWRZVWFGOGFSNHgyc3ExQ2NtUkhmcHNZMFd3YlMzWkstMXdDRHRwTGY3OXgtcWx6RUFiSE0tcUR0S182aUhqcnFMc2czbVVpYmJYYnFPdWw0bU9DTDNfSHcxLWR0X1I1blY1UUozOFBMMzc5NHd3RF9IVldaRmN1VVg2RFVSemJod0lnU3FJZlF4OFlIMWsyMThSTXp3NmRlbGljemZzWjVkUWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar lidelse",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
             }
           ]
         }
@@ -221,48 +288,6 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "602f3c2b2a13",
-      "title": "Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod",
-      "published": "2026-12-24T23:03:50+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety disorder",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
             }
           ]
         }

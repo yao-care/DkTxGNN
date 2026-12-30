@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Midazolam. 1 forudsagte indikationer."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nyheder om Midazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Midazolam?">
-<strong>Midazolam</strong> har i øjeblikket <strong>11 nyhedsartikler</strong> og 1 forudsagte indikationer.
+<strong>Midazolam</strong> har i øjeblikket <strong>12 nyhedsartikler</strong> og 1 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Midazolam med de seneste
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (11)
+## Relaterede nyheder (12)
+
+### [5. Angst - NRK TV](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zek4zckhpTU9jTU5BME9MLVNuZll6ZS15NURPUmdtVi1DbzdXa3dMRlRHYXR4eS1vbENXS2lWZGxodXR0WHlsTjFiTWMwYXFPa0c5a050OXZOSWJ3dTRfTnJ2NHVtZ3ZUOHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Sammenhæng: “angst” → oprindelig indikation</span>
+
+Kilde: [NRK TV](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zek4zckhpTU9jTU5BME9MLVNuZll6ZS15NURPUmdtVi1DbzdXa3dMRlRHYXR4eS1vbENXS2lWZGxodXR0WHlsTjFiTWMwYXFPa0c5a050OXZOSWJ3dTRfTnJ2NHVtZ3ZUOHc?oc=5)
+
+---
 
 ### [Helt siden kona mi sluttet i jobben for å bli sin egen sjef, har jeg levd i konstant angst.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjZ0YXhlcnJYSnU4ZXF6X2dnOWI3TVlUaDFKZ3FTZnpJYy1NQk9yd0Y3bGlsc2tQUGl1ME8xRUh2VXRrOVIyeG9DQmdTRkF0WGxueW9WMWRrQUZRWUxYVjdfVjRZVmEzaDZ6SUMyRzAxb3ZUVTRqQzk5dUs4UG81Z3hKVVRGTXdYNHVnTGE2TkY?oc=5)
 

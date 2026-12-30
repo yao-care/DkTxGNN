@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om angst (anxiety)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om angst (anxiety). 11 artikler, 2 relaterede lægemidler."
+description: "Sundhedsnyheder om angst (anxiety). 12 artikler, 2 relaterede lægemidler."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nyheder om angst (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om angst (anxiety)?">
-<strong>angst (anxiety)</strong> har i øjeblikket <strong>11 nyhedsartikler</strong> og 2 relaterede lægemidler.
+<strong>angst (anxiety)</strong> har i øjeblikket <strong>12 nyhedsartikler</strong> og 2 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Denne side samler de seneste sundhedsnyheder om “angst” og viser særskilt d
 </ul>
 </div>
 
-## Relaterede nyheder (11)
+## Relaterede nyheder (12)
+
+### [5. Angst - NRK TV](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zek4zckhpTU9jTU5BME9MLVNuZll6ZS15NURPUmdtVi1DbzdXa3dMRlRHYXR4eS1vbENXS2lWZGxodXR0WHlsTjFiTWMwYXFPa0c5a050OXZOSWJ3dTRfTnJ2NHVtZ3ZUOHc?oc=5)
+
+2026-12-30
+
+Kilde: [NRK TV](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zek4zckhpTU9jTU5BME9MLVNuZll6ZS15NURPUmdtVi1DbzdXa3dMRlRHYXR4eS1vbENXS2lWZGxodXR0WHlsTjFiTWMwYXFPa0c5a050OXZOSWJ3dTRfTnJ2NHVtZ3ZUOHc?oc=5)
+
+---
 
 ### [Helt siden kona mi sluttet i jobben for å bli sin egen sjef, har jeg levd i konstant angst.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjZ0YXhlcnJYSnU4ZXF6X2dnOWI3TVlUaDFKZ3FTZnpJYy1NQk9yd0Y3bGlsc2tQUGl1ME8xRUh2VXRrOVIyeG9DQmdTRkF0WGxueW9WMWRrQUZRWUxYVjdfVjRZVmEzaDZ6SUMyRzAxb3ZUVTRqQzk5dUs4UG81Z3hKVVRGTXdYNHVnTGE2TkY?oc=5)
 

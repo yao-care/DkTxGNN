@@ -1,69 +1,226 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-30T02:17:14.338011+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-30T09:56:28.861598+00:00",
+  "count": 12,
   "queries": [
-    "smertefuld neuropati",
-    "smitsom blodmangel hos heste",
-    "smitsom leverbetændelse",
-    "smitsom øjenbetændelse",
-    "småcellet lungecancer",
-    "småcellet lungekræft",
-    "snue",
-    "snævervinkelglaukom",
-    "snævervinklet glaukom",
-    "snævervinklet grøn stær",
-    "spastisk tetraplegi",
-    "specifik udviklingsforstyrrelse",
-    "spedalskhed",
-    "spinalstenose i lænden",
-    "spinocerebellar ataksi",
-    "spontan koronar arteriedissektion",
-    "sportshjerte",
-    "spredning af kræft",
-    "spytkirtelkræft",
-    "stafylokok-skoldet-hud-syndrom",
-    "stafylokokinfektion",
-    "stankelbenvorter",
-    "stemmebåndspolyp",
-    "stiff person syndrom",
-    "stiff person syndrome",
-    "stofmisbrug",
-    "stofskiftehormonresistens",
-    "strubekatar",
-    "strubelågsbetændelse",
-    "svamp",
-    "svamp i skeden",
-    "svampeinfektion i spiserøret",
-    "svangerskabsforgiftning",
-    "svær affektiv lidelse",
-    "svær medfødt neutropeni",
-    "svær overvægt",
-    "svær præeklampsi",
-    "svømmeøre",
-    "syg sinus syndrom",
-    "synsnervebetændelse",
-    "sår i spiserøret",
-    "tandkødsbetændelse",
-    "tandkødsretraktion",
-    "tarmobstruktion",
-    "tarmslyng",
-    "telogent effluvium",
-    "testotoksikose",
-    "thyroideahormonresistens",
-    "tilbagetrukket tandkød",
-    "torveskræk",
-    "trakealstenose",
-    "transversel myelitis",
-    "traumatisk glaukom",
-    "trigeminale autonome hovedpiner",
-    "trigeminusneuralgi",
-    "trigeminusschwannom",
-    "triggerpunkter",
-    "trombocytopeni",
-    "trombocytopeni på grund af immundestruktion",
-    "trombocytopenisk purpura"
+    "allergisk øjenbetændelse",
+    "almindelig forkølelse",
+    "amyotrofisk lateral sklerose",
+    "amøbedysenteri",
+    "amøbedysenteri infektion",
+    "anafylaktisk chok",
+    "analatresi",
+    "analpolyp",
+    "aneurisme i hjernen",
+    "angiodysplasi",
+    "angiolipom",
+    "angioødem",
+    "angst",
+    "angstfobi",
+    "angsttilstand",
+    "ankyloserende spondylitis",
+    "ansigtsneuralgi",
+    "anstrengelsesudløst anafylaksi",
+    "antisyntetasesyndrom",
+    "anxiety disorder",
+    "apopleksi",
+    "aregenerativ anæmi",
+    "arthritis",
+    "artrose",
+    "arvelig bryst- og æggestokkræft",
+    "arvelig hårtab",
+    "arvelig tendens til blodpropper",
+    "arvelig trombofili",
+    "arveligt angioødem",
+    "arytmogen højre ventrikel kardiomyopati",
+    "arytmogen kardiomyopati",
+    "astrovirus",
+    "atlethjerte",
+    "atopisk konjunktivitis",
+    "atrofisk vaginitis",
+    "attakvis multipel sklerose",
+    "attakvis sklerose",
+    "autoimmun trombocytopeni",
+    "bakteriel artritis",
+    "bakteriel ledbetændelse",
+    "barbituratmisbrug",
+    "basilarismigræne",
+    "betændelse i hjertets inderhinde",
+    "bihulebetændelse",
+    "bindehindebetændelse",
+    "binyreadenom",
+    "biotinstofskiftesygdom",
+    "bipolar affektiv sindslidelse",
+    "bipolar lidelse",
+    "blandet gonadal dysgenesi",
+    "blindtarmsbetændelse",
+    "blodtypeuforlighed",
+    "blærebilharziose",
+    "blærecancer",
+    "blæreekstrofi",
+    "blærekræft",
+    "blæresvulst",
+    "blæretumor",
+    "blødende mavesår",
+    "blødende øsofagusvaricer"
   ],
   "failed": 1,
-  "news": []
+  "news": [
+    {
+      "id": "b62067a54e0a",
+      "title": "Nå er badesesongen i gang - VG",
+      "published": "2026-12-30T08:22:28+00:00",
+      "summary": "Nå er badesesongen i gang&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFJ1YmN6bGh4S3pFQ05Qaml1SG5OY0N0cUM4Sm8xYWZmT09Vb1RPanNuZ085bWtZMzlyd0dQMmkxT2lsalEwc0NCcXFvYjZLSUR5bi1scXBlbWhUNmt2NW5jaFhtXzczM0FvSTN2c2hlUlFqT3QxRTZnNzg1bHp6ckZGbDBsM2NaUUVCVWkySW5GR2VxLWxUUm5nVQ?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "10c933ad8317",
+      "title": "Psykisk helsevern: Å forstå det riktig for å unngå stigma og fordømmelse. - Vietnam.vn",
+      "published": "2026-12-30T07:40:50+00:00",
+      "summary": "Psykisk helsevern: Å forstå det riktig for å unngå stigma og fordømmelse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHRZMkdGZFJEdkpxNkE2eVBlQnhhNk9Vcks0enpwQ3NaRXFHZl9xTmF4VG5TYWFyV0MxaVBJdk9PR3J1U29KNHZZdU5nRzhRLTh4aHBiaVpBaEdIQjF0aTc2Q1hJX3NMa0RjRS1udm5HM0FBV0kzcTJuM3pyNE9BaTJxSGlvM3RzdGs2eWNabFhyQQ?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "25941fbb6578",
+      "title": "Nyheter, Helse | Johannes deler historien om helseangst: – Det føltes ut som om jeg skulle dø - Aura Avis",
+      "published": "2026-12-30T04:01:00+00:00",
+      "summary": "Nyheter, Helse | Johannes deler historien om helseangst: – Det føltes ut som om jeg skulle dø&nbsp;&nbsp;Aura Avis",
+      "sources": [
+        {
+          "name": "Aura Avis",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVi1SSGJnVlpDOU1iX0UwX29kSVpVS3V4dV84akUyOEVCSHpiT3FfY2VFcFhiMlZfbmhfR0huckZuZEp0Y0tEZEpER3JyUXd5R0ZsckpCclVYeHhHQklEelZUcmV6SkV1VGJjdHVjNGo4WExPaUxnNHVMVG9iNHJKclcwOTRXQ2pmZmlPZl9ZYldMMVpZRXVib2J0bEk5MS1rd3Z4LTZCa3REN0JpNkZF?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "36deb3a37082",
+      "title": "5. Angst - NRK TV",
+      "published": "2026-12-30T02:41:04+00:00",
+      "summary": "5. Angst&nbsp;&nbsp;NRK TV",
+      "sources": [
+        {
+          "name": "NRK TV",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zek4zckhpTU9jTU5BME9MLVNuZll6ZS15NURPUmdtVi1DbzdXa3dMRlRHYXR4eS1vbENXS2lWZGxodXR0WHlsTjFiTWMwYXFPa0c5a050OXZOSWJ3dTRfTnJ2NHVtZ3ZUOHc?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "cade0e0bfd56",
+      "title": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet. - Aftenposten",
+      "published": "2026-12-29T18:36:10+00:00",
+      "summary": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet.&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3NXeUhGSVJuUmsyQVEyb0xqVE9OdmR4RFZKaW4xVTBHNEdTNS1ha1pIaVJ0T3JhdWxaYmU2MjFzNG5XT3lkUzh2SDJaclF1ZnJpajVGTXRrSHlvdzExWlBMOW9zVUZIVzVDbm9QRFIzZ0NpYjZsVXRzQ2R5bE9EUFg4NzFsazdsZGlUeHlfbS1xUW9iNm10U1g4RkhqOEk?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "620f031a11d4",
+      "title": "«Gjerningsmannen» som fikk kvinnen til gjentatte ganger å se slanger og reptiler krype rundt i huset hennes. - Vietnam.vn",
+      "published": "2026-12-29T16:08:55+00:00",
+      "summary": "«Gjerningsmannen» som fikk kvinnen til gjentatte ganger å se slanger og reptiler krype rundt i huset hennes.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZTlpLU16Wmozckg0MmVaY0NXQnFPSG9WcGhJeWlOQ3RYTkZOQ1FnbUtRMkMzVmY4YnQySzJ2UGNWTWVYQndHZ2h2UG96bjhITWc0ZlR4V3VhZ1pPWWVrWnVvNEZJSFAwUFZ6RGgwZ3AzWlN5QnlaRUdLSnFFdUtwYzIzY2dVdlRIY2lPOFlnUGFtUkhFeTB3cg?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "d9d9a872e774",
+      "title": "Strømbrudd i ni ukrainske regioner etter nattens russiske angrep - Aftenposten",
+      "published": "2026-12-29T09:07:38+00:00",
+      "summary": "Strømbrudd i ni ukrainske regioner etter nattens russiske angrep&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFpjWm52dzVzWEpjUDYtV1VQOVI1ZndkQWo4WkxqaE90enJyd05GNDlSZDVSSERqQmI3TWhmY1E5MEVCa1ZvWGttX2tqaXhBdF9OWnZSSzFuNUtlS0pBTUFzeHAxWGxqTGIxeE5abzhRV1hiSndlRTVjSVo2WU81cnJCRnA4N2cxY0drM3NIb1JSX1Yxc1RKQzBUX0xueEdfUWhiV3p0TUMzRWtN?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "2a773d62a8ee",
+      "title": "Presset om å være perfekt tynger unge koreanere tungt. - Vietnam.vn",
+      "published": "2026-12-29T00:38:07+00:00",
+      "summary": "Presset om å være perfekt tynger unge koreanere tungt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTTB1bnpIbTBYZS1td3JWNzBnY2U0cVVDQzFjX0g2WEMwb1BfZnBERkZNS1dJWmdhajZzckVHV1czTWtSYThDMm11SUdNRm1iV2N3TGVORTFvWHY3RDhOcnVDSlloNkpWN1lSZmtmdmhkTG96NWNGWnZfRUVTSDROQ1RZcWpuUQ?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "99bfb9af06c4",
+      "title": "Helt siden kona mi sluttet i jobben for å bli sin egen sjef, har jeg levd i konstant angst. - Vietnam.vn",
+      "published": "2026-12-27T13:17:32+00:00",
+      "summary": "Helt siden kona mi sluttet i jobben for å bli sin egen sjef, har jeg levd i konstant angst.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjZ0YXhlcnJYSnU4ZXF6X2dnOWI3TVlUaDFKZ3FTZnpJYy1NQk9yd0Y3bGlsc2tQUGl1ME8xRUh2VXRrOVIyeG9DQmdTRkF0WGxueW9WMWRrQUZRWUxYVjdfVjRZVmEzaDZ6SUMyRzAxb3ZUVTRqQzk5dUs4UG81Z3hKVVRGTXdYNHVnTGE2TkY?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "a226dc1e3fdb",
+      "title": "– Mannfolka fikk nok litt angst da vi fortalte om det - kk.no",
+      "published": "2026-12-27T06:00:00+00:00",
+      "summary": "– Mannfolka fikk nok litt angst da vi fortalte om det&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR1o4NjRqYV9yOWlKRjZzQW10WmtTVEdScDlXTDFCa1VjOFNVd1ZielJoQWJkMmlxTEZpS1ljSFJZMlBlemQ3M3hiWVdCeWdtbDFMSUhRN2V2aWpQQTNmUVVkZ2JfUHhCdEI2cTIxdWc0cDhUQTl0LVI4ZG1pV3Mwc0ZQWThhMU1MM0pwWQ?oc=5"
+        }
+      ],
+      "query": "angst"
+    },
+    {
+      "id": "602f3c2b2a13",
+      "title": "Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod - NTNU",
+      "published": "2026-12-24T23:03:50+00:00",
+      "summary": "Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod&nbsp;&nbsp;NTNU",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5"
+        }
+      ],
+      "query": "anxiety disorder"
+    },
+    {
+      "id": "867dabf5e52f",
+      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft. - Vietnam.vn",
+      "published": "2026-12-28T01:31:03+00:00",
+      "summary": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
+        }
+      ],
+      "query": "blæresvulst"
+    }
+  ]
 }
