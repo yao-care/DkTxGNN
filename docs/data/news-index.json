@@ -1,7 +1,347 @@
 {
-  "generated": "2026-12-30T09:57:20.057307+00:00",
-  "count": 64,
+  "generated": "2026-12-30T18:07:40.452859+00:00",
+  "count": 66,
   "news": [
+    {
+      "id": "e79ff7b8c15f",
+      "title": "ADHD er ikke lenger en barnetilstand - Dagens Medisin",
+      "published": "2026-12-30T05:04:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6f403853fbd",
+      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
+      "published": "2026-12-29T07:30:00+00:00",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "vitaminmangel",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3106a4cb77e2",
+      "title": "Smia ved Rødbrygga, Dugnad | Ungdom med ADHD går i smedlære - Bodø Nu",
+      "published": "2026-12-28T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "Bodø Nu",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xR0xGbE5IcmFidHlaLVk3VkhLYzlBZ0g2VmI2SWd0cFRlT3ZBeGs2amtOZ3lqdWtTQmZnWFcxLXZSWU9zSmhmUVZPdGNIZXFUb1dhOGJ1eWFKUWFoTW1BZE1UM1RLWml4SEVMZ0NEQm1yMFNfQ3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61dc4f4dd381",
+      "title": "ADHD-bølge forklares med for få diagnoser tidligere",
+      "published": "2026-12-27T15:10:11+00:00",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFB2bG1ibDAzSjlnaDlxelhPcVNmc2RUXzF2RVZ3cWdDdFNGS3JQZmo0NmlyQzZ2V0dQTllsWDhVd0NtVWp4b3RnYmhWOE9TU29sQ1JmUFFXWkJ2Qm8tUjh5MDdCUDFYa0tFQmlmYnpGRHI2NmF0WF9jRHh2WUM4aENyZGJkVnNoS1ZZdGUtb1BlNmtybVM5TEpRRWE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "36deb3a37082",
       "title": "5. Angst - NRK TV",
@@ -2157,31 +2497,6 @@
       ]
     },
     {
-      "id": "f6f403853fbd",
-      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
-      "published": "2026-12-02T21:30:00+00:00",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vitamin deficiency disorder",
-          "keyword": "vitaminmangel",
-          "related_drugs": [
-            {
-              "slug": "brodalumab",
-              "name": "Brodalumab",
-              "url": "/drugs/brodalumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "50ba0d25de82",
       "title": "SB1NO: Status of share buy-back programme after week 49",
       "published": "2026-12-07T07:30:00+00:00",
@@ -2226,31 +2541,6 @@
               "slug": "iohexol",
               "name": "Iohexol",
               "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3d0e960307d8",
-      "title": "Seafood People-partneren snudde bipolar lidelse til en styrke. Nå vil hun ha mer takhøyde i havbruk.",
-      "published": "2026-11-30T14:11:41+00:00",
-      "sources": [
-        {
-          "name": "iLaks",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWcyUzh6c0JRSDE5U1BzX3N2VHZrTENOVUxTdm9KMTY1eVNIQzBGZGRJZnNvRm9VWmR1VnMwYkxZYUVCcXY2Q214RnVlUGFfV1ZGc19kUHJGaHVuMmV1Sks2MFZfeld5WnJZd1VJdVNrZC1vTUJub1RnS2F2NkpFZkNSSTdUQmJ3TUxyZEUtdERITVktMFhJQlU3cWEtaUd3NG90Vk53RW5CQ3BXakdYSnVrYm5oS3M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar lidelse",
-          "related_drugs": [
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
             }
           ]
         }

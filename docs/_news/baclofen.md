@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Baclofen. 2 forudsagte indikationer."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Nyheder om Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Baclofen?">
-<strong>Baclofen</strong> har i øjeblikket <strong>7 nyhedsartikler</strong> og 2 forudsagte indikationer.
+<strong>Baclofen</strong> har i øjeblikket <strong>10 nyhedsartikler</strong> og 2 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ Denne side kombinerer de AI-forudsagte indikationer for Baclofen med de seneste 
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (7)
+## Relaterede nyheder (10)
+
+### [ADHD er ikke lenger en barnetilstand - Dagens Medisin](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [Dagens Medisin](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5)
+
+---
+
+### [Smia ved Rødbrygga, Dugnad | Ungdom med ADHD går i smedlære - Bodø Nu](https://news.google.com/rss/articles/CBMidkFVX3lxTE9xR0xGbE5IcmFidHlaLVk3VkhLYzlBZ0g2VmI2SWd0cFRlT3ZBeGs2amtOZ3lqdWtTQmZnWFcxLXZSWU9zSmhmUVZPdGNIZXFUb1dhOGJ1eWFKUWFoTW1BZE1UM1RLWml4SEVMZ0NEQm1yMFNfQ3c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [Bodø Nu](https://news.google.com/rss/articles/CBMidkFVX3lxTE9xR0xGbE5IcmFidHlaLVk3VkhLYzlBZ0g2VmI2SWd0cFRlT3ZBeGs2amtOZ3lqdWtTQmZnWFcxLXZSWU9zSmhmUVZPdGNIZXFUb1dhOGJ1eWFKUWFoTW1BZE1UM1RLWml4SEVMZ0NEQm1yMFNfQ3c?oc=5)
+
+---
+
+### [ADHD-bølge forklares med for få diagnoser tidligere](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFB2bG1ibDAzSjlnaDlxelhPcVNmc2RUXzF2RVZ3cWdDdFNGS3JQZmo0NmlyQzZ2V0dQTllsWDhVd0NtVWp4b3RnYmhWOE9TU29sQ1JmUFFXWkJ2Qm8tUjh5MDdCUDFYa0tFQmlmYnpGRHI2NmF0WF9jRHh2WUM4aENyZGJkVnNoS1ZZdGUtb1BlNmtybVM5TEpRRWE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Kilde: [VG](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFB2bG1ibDAzSjlnaDlxelhPcVNmc2RUXzF2RVZ3cWdDdFNGS3JQZmo0NmlyQzZ2V0dQTllsWDhVd0NtVWp4b3RnYmhWOE9TU29sQ1JmUFFXWkJ2Qm8tUjh5MDdCUDFYa0tFQmlmYnpGRHI2NmF0WF9jRHh2WUM4aENyZGJkVnNoS1ZZdGUtb1BlNmtybVM5TEpRRWE?oc=5)
+
+---
 
 ### [Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet](https://news.google.com/rss/articles/CBMijAFBVV95cUxNODZHTEluakZOSjhIeWRYejNBMTJJOVJTcHZVczk2YUhKRjFBMzFGZS1nLWhYdGVkcFdMV0lrV2JGTkw0Ul9Xd3NqQlN3VUNaUVF3TG8xUllOR1ptbGdLZkFWS3Jza0hUODBwX1I0YjZheWRLZFNBQ0xqbGZwTTNoZmFCVFM1SmREbjRHRQ?oc=5)
 

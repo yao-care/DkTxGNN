@@ -1,43 +1,197 @@
 {
-  "last_updated": "2026-12-30T09:57:19.870871+00:00",
-  "total_count": 72,
-  "matched_count": 64,
+  "last_updated": "2026-12-30T18:07:40.275269+00:00",
+  "total_count": 75,
+  "matched_count": 66,
   "news": [
     {
-      "id": "b62067a54e0a",
-      "title": "Nå er badesesongen i gang",
-      "published": "2026-12-30T08:22:28+00:00",
-      "summary": "Nå er badesesongen i gang&nbsp;&nbsp;VG",
+      "id": "c536060d0e9d",
+      "title": "– Enten lykkes vi, og da kan salget bli virkelig stort. Eller så mislykkes vi",
+      "published": "2026-12-30T15:41:12+00:00",
+      "summary": "– Enten lykkes vi, og da kan salget bli virkelig stort. Eller så mislykkes vi&nbsp;&nbsp;adressa.no",
       "sources": [
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFJ1YmN6bGh4S3pFQ05Qaml1SG5OY0N0cUM4Sm8xYWZmT09Vb1RPanNuZ085bWtZMzlyd0dQMmkxT2lsalEwc0NCcXFvYjZLSUR5bi1scXBlbWhUNmt2NW5jaFhtXzczM0FvSTN2c2hlUlFqT3QxRTZnNzg1bHp6ckZGbDBsM2NaUUVCVWkySW5GR2VxLWxUUm5nVQ?oc=5"
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVJiWG83Q0pEeEI4MGpNcE80dDF0ck5qcTNTbFBwNnE3cXZVekFld2xNX0s0SS1DcWRKMGtsOEpTdFRiMk1MREVnVmYxX01CWlBzQVBlRmZIVm5BRkNDZFhVN2V3RW9YZFZHaUdwaE5zT1AtaUNpcmNwcVppaGFTZ1Bkdw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "10c933ad8317",
-      "title": "Psykisk helsevern: Å forstå det riktig for å unngå stigma og fordømmelse.",
-      "published": "2026-12-30T07:40:50+00:00",
-      "summary": "Psykisk helsevern: Å forstå det riktig for å unngå stigma og fordømmelse.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3f88c4660b0e",
+      "title": "Dette er de mest leste artiklene om ledelse og arbeidsliv i 2026 - Dagens Perspektiv",
+      "published": "2026-12-30T11:51:28+00:00",
+      "summary": "Dette er de mest leste artiklene om ledelse og arbeidsliv i 2026&nbsp;&nbsp;Dagens Perspektiv",
+      "sources": [
+        {
+          "name": "Dagens Perspektiv",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdy1DQXNMbVlKeFd5dVBlWURTaElnUnZrd3VjOVp1ZWVLUUpzMGFNd1ZpQVZCbkp3VWNUdVRLTWFyeDVoaWpYa0RldnYzd3l4TDYzUW5HaHVjMmJhUGZFSmdEcUx6dlMzQXFRMWdIaU9DY3hZWFVxb1YyaGF6WmZsbDZnWGR2TXoxcFlSVEVGRFluRGlWZzI3RWxWTXdRYURZdk45RDZ1V1FkcEVldWhXNlBB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e79ff7b8c15f",
+      "title": "ADHD er ikke lenger en barnetilstand - Dagens Medisin",
+      "published": "2026-12-30T05:04:00+00:00",
+      "summary": "ADHD er ikke lenger en barnetilstand&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "f6f403853fbd",
+      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
+      "published": "2026-12-29T07:30:00+00:00",
+      "summary": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "vitaminmangel"
+        }
+      ]
+    },
+    {
+      "id": "130aa55ac59c",
+      "title": "Milliardær leter etter kvinnen som hjalp ham med å søke på Harvard University for nesten 50 år siden.",
+      "published": "2026-12-29T06:53:43+00:00",
+      "summary": "Milliardær leter etter kvinnen som hjalp ham med å søke på Harvard University for nesten 50 år siden.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHRZMkdGZFJEdkpxNkE2eVBlQnhhNk9Vcks0enpwQ3NaRXFHZl9xTmF4VG5TYWFyV0MxaVBJdk9PR3J1U29KNHZZdU5nRzhRLTh4aHBiaVpBaEdIQjF0aTc2Q1hJX3NMa0RjRS1udm5HM0FBV0kzcTJuM3pyNE9BaTJxSGlvM3RzdGs2eWNabFhyQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGhIU3R1SE41c2tzMjlyTWVHUDZqNktza014eFdyX2ZmdUdJTTBXaDBHUk8zX3p3ZFRuQTYtV3VuajZSYno3NkJJbFVYLTV1WG5CTE1qTDhrUHhzOHdaUDF5X1otWXZSRjdYalpNNmNma1o1V2dEV0FZZ2hWVkRQNWJCelNNRHZ4bEdGRkZSQWFleUNnRGwtOG5nQnJVX3R3SEdPbjlOUQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "25941fbb6578",
-      "title": "Nyheter, Helse | Johannes deler historien om helseangst: – Det føltes ut som om jeg skulle dø - Aura Avis",
-      "published": "2026-12-30T04:01:00+00:00",
-      "summary": "Nyheter, Helse | Johannes deler historien om helseangst: – Det føltes ut som om jeg skulle dø&nbsp;&nbsp;Aura Avis",
+      "id": "2a773d62a8ee",
+      "title": "Presset om å være perfekt tynger unge koreanere tungt.",
+      "published": "2026-12-29T00:38:07+00:00",
+      "summary": "Presset om å være perfekt tynger unge koreanere tungt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Aura Avis",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVi1SSGJnVlpDOU1iX0UwX29kSVpVS3V4dV84akUyOEVCSHpiT3FfY2VFcFhiMlZfbmhfR0huckZuZEp0Y0tEZEpER3JyUXd5R0ZsckpCclVYeHhHQklEelZUcmV6SkV1VGJjdHVjNGo4WExPaUxnNHVMVG9iNHJKclcwOTRXQ2pmZmlPZl9ZYldMMVpZRXVib2J0bEk5MS1rd3Z4LTZCa3REN0JpNkZF?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTTB1bnpIbTBYZS1td3JWNzBnY2U0cVVDQzFjX0g2WEMwb1BfZnBERkZNS1dJWmdhajZzckVHV1czTWtSYThDMm11SUdNRm1iV2N3TGVORTFvWHY3RDhOcnVDSlloNkpWN1lSZmtmdmhkTG96NWNGWnZfRUVTSDROQ1RZcWpuUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3106a4cb77e2",
+      "title": "Smia ved Rødbrygga, Dugnad | Ungdom med ADHD går i smedlære - Bodø Nu",
+      "published": "2026-12-28T19:00:00+00:00",
+      "summary": "Smia ved Rødbrygga, Dugnad | Ungdom med ADHD går i smedlære&nbsp;&nbsp;Bodø Nu",
+      "sources": [
+        {
+          "name": "Bodø Nu",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xR0xGbE5IcmFidHlaLVk3VkhLYzlBZ0g2VmI2SWd0cFRlT3ZBeGs2amtOZ3lqdWtTQmZnWFcxLXZSWU9zSmhmUVZPdGNIZXFUb1dhOGJ1eWFKUWFoTW1BZE1UM1RLWml4SEVMZ0NEQm1yMFNfQ3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "61dc4f4dd381",
+      "title": "ADHD-bølge forklares med for få diagnoser tidligere",
+      "published": "2026-12-27T15:10:11+00:00",
+      "summary": "ADHD-bølge forklares med for få diagnoser tidligere&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFB2bG1ibDAzSjlnaDlxelhPcVNmc2RUXzF2RVZ3cWdDdFNGS3JQZmo0NmlyQzZ2V0dQTllsWDhVd0NtVWp4b3RnYmhWOE9TU29sQ1JmUFFXWkJ2Qm8tUjh5MDdCUDFYa0tFQmlmYnpGRHI2NmF0WF9jRHh2WUM4aENyZGJkVnNoS1ZZdGUtb1BlNmtybVM5TEpRRWE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "e9fab63602f7",
+      "title": "Dette var de 10 mest leste ytringene i 2026",
+      "published": "2026-12-27T10:32:00+00:00",
+      "summary": "Dette var de 10 mest leste ytringene i 2026&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMlNCZ2o3ZEpTWXVQRlNGaVFUbkh1ajlIMHRJRWxVVzJleVBSbjFHRV8xVkxFTHdxMjZocGN4VE1LS05RSEF1WDZRUzN2dnVrOGF1WEotd2NudWR1SEtxbnpiTFdjN010alJ1bTZqTmlpTmVTS0FWbWs0Qll1TE9zT2VHZHlDX0w0MmhyR2RwU0FSc3hKdWpwSmlDRXdLeWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d73bb52bcbc",
+      "title": "Sukralfat i behandlingen av kronisk analfissur",
+      "published": "2026-12-27T09:25:01+00:00",
+      "summary": "Sukralfat i behandlingen av kronisk analfissur&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3BvX0xkOVVLcl9Qd21EWE0tVU1MV29wMDJlUVByTDNQcG9sUGdYb2dubE56OFZRdm1hVmRPUkxXa3d1Vm1wUUxoZHNQSFhEWTNVRUl2SDlDQi1CbFZYaHZLNFNST182eV9FaGJLSFpRSldJOTBaOEJOYW9LZ00wNnNCX2w3SWJzLUN1WVp4cGFXd041MzdBSmEzdlA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "80c533f6c279",
+      "title": "Fortsatt uten mål og meningSkolens tilbud til unge med nevrodiagnoser og ufrivillig skolefravær",
+      "published": "2026-12-26T10:25:12+00:00",
+      "summary": "Fortsatt uten mål og meningSkolens tilbud til unge med nevrodiagnoser og ufrivillig skolefravær&nbsp;&nbsp;Utdanningsnytt",
+      "sources": [
+        {
+          "name": "Utdanningsnytt",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUVN2RkoyTzAwaVRGMmM0V0VPdGlMRk9iRDl4Q0pMVTFadHdSUkhHdkpxZVkxa3o3cVpRSTJVb2Vfanh6UDNEWC1MMm9mMlgwNUNwUUpSSFZsZFREUTBIN3dBSzNlaktxcEplN0txMlI5RHBhYUNVQTV0YVFtQnEtU3c3RHRMMmFPOTZLN0V3TnhQbEFrZ3hIWUROWWVuTFhjMnJFZlBYblh6aXpIdmlLMjZUam56MW4zOXhuQ2dTUnFhNDFaVDFNUXFnejNMN2NRc21PSnlhX3dRZnhyTXBlTXU2ZTBGUVRKVFBxNnpaeDQ2NDQtSlhtem92TG1HTDBQNUU4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2a50807cee28",
+      "title": "– For meg har diagnosen alltid vært en styrke",
+      "published": "2026-12-25T20:00:00+00:00",
+      "summary": "– For meg har diagnosen alltid vært en styrke&nbsp;&nbsp;vaganavisa.no",
+      "sources": [
+        {
+          "name": "vaganavisa.no",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFU0cWVKdV8tc2tCWTc5eHctd0plc1hEbzcxVWp2UGc4d210WXlpY3kzSW5IeHVrSFhla2FpMHJyRzQtNEJfWDZmSjYyMVp4Z1VoYlM3Mld3S2FwZDhXZ042aTAzM3NILS15VVQ5MUU3WVFqOVRwZGtjZDdDSlRQQkFleVc0LXVzRVd2Zmo1TlRiQUJHNVVjUGtlZUE4RndIaTk3Zmx6ZHdTM2pEX1ZzNVZIaVVSOVVYNUNNZE9wWF9MUTZkdUZ3VkJSRUc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ebfa3a5d3a34",
+      "title": "Slik påvirket covid-perioden barn og unges mentale helse",
+      "published": "2026-12-24T23:02:39+00:00",
+      "summary": "Slik påvirket covid-perioden barn og unges mentale helse&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFhYNUlUT3dXeGpZM252S253LVVRUGJzRVR6Z2JvQU42V3ctMXhrMWIxQ1JtWmkyaUgyNkRVS1NKRURvUEhESVo3di1LTXRiOWRqYThob1JkbkJPSFlUbUNPdmlObnN1ck9sWjNiRkFKUE0xeFplamtGdHNaTTNROXBrUWh3bzVUSkpjOHQ2aHRNSkluT0M4cUstYmV5OEZ0S0RiQ3JSSkhOaXZRWk9jR3dGcVp1RnlF?oc=5"
         }
       ],
       "matched_keywords": []
@@ -60,71 +214,6 @@
           "keyword": "angst"
         }
       ]
-    },
-    {
-      "id": "cade0e0bfd56",
-      "title": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet.",
-      "published": "2026-12-29T18:36:10+00:00",
-      "summary": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet.&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3NXeUhGSVJuUmsyQVEyb0xqVE9OdmR4RFZKaW4xVTBHNEdTNS1ha1pIaVJ0T3JhdWxaYmU2MjFzNG5XT3lkUzh2SDJaclF1ZnJpajVGTXRrSHlvdzExWlBMOW9zVUZIVzVDbm9QRFIzZ0NpYjZsVXRzQ2R5bE9EUFg4NzFsazdsZGlUeHlfbS1xUW9iNm10U1g4RkhqOEk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "620f031a11d4",
-      "title": "«Gjerningsmannen» som fikk kvinnen til gjentatte ganger å se slanger og reptiler krype rundt i huset hennes.",
-      "published": "2026-12-29T16:08:55+00:00",
-      "summary": "«Gjerningsmannen» som fikk kvinnen til gjentatte ganger å se slanger og reptiler krype rundt i huset hennes.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZTlpLU16Wmozckg0MmVaY0NXQnFPSG9WcGhJeWlOQ3RYTkZOQ1FnbUtRMkMzVmY4YnQySzJ2UGNWTWVYQndHZ2h2UG96bjhITWc0ZlR4V3VhZ1pPWWVrWnVvNEZJSFAwUFZ6RGgwZ3AzWlN5QnlaRUdLSnFFdUtwYzIzY2dVdlRIY2lPOFlnUGFtUkhFeTB3cg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d9d9a872e774",
-      "title": "Strømbrudd i ni ukrainske regioner etter nattens russiske angrep",
-      "published": "2026-12-29T09:07:38+00:00",
-      "summary": "Strømbrudd i ni ukrainske regioner etter nattens russiske angrep&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFpjWm52dzVzWEpjUDYtV1VQOVI1ZndkQWo4WkxqaE90enJyd05GNDlSZDVSSERqQmI3TWhmY1E5MEVCa1ZvWGttX2tqaXhBdF9OWnZSSzFuNUtlS0pBTUFzeHAxWGxqTGIxeE5abzhRV1hiSndlRTVjSVo2WU81cnJCRnA4N2cxY0drM3NIb1JSX1Yxc1RKQzBUX0xueEdfUWhiV3p0TUMzRWtN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2a773d62a8ee",
-      "title": "Presset om å være perfekt tynger unge koreanere tungt.",
-      "published": "2026-12-29T00:38:07+00:00",
-      "summary": "Presset om å være perfekt tynger unge koreanere tungt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTTB1bnpIbTBYZS1td3JWNzBnY2U0cVVDQzFjX0g2WEMwb1BfZnBERkZNS1dJWmdhajZzckVHV1czTWtSYThDMm11SUdNRm1iV2N3TGVORTFvWHY3RDhOcnVDSlloNkpWN1lSZmtmdmhkTG96NWNGWnZfRUVTSDROQ1RZcWpuUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "867dabf5e52f",
-      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.",
-      "published": "2026-12-28T01:31:03+00:00",
-      "summary": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "99bfb9af06c4",
@@ -1184,25 +1273,6 @@
       ]
     },
     {
-      "id": "f6f403853fbd",
-      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
-      "published": "2026-12-02T21:30:00+00:00",
-      "summary": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak&nbsp;&nbsp;kk.no",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "vitamin deficiency disorder",
-          "keyword": "vitaminmangel"
-        }
-      ]
-    },
-    {
       "id": "50ba0d25de82",
       "title": "SB1NO: Status of share buy-back programme after week 49",
       "published": "2026-12-07T07:30:00+00:00",
@@ -1237,25 +1307,6 @@
           "type": "indication",
           "name": "anxiety",
           "keyword": "angst"
-        }
-      ]
-    },
-    {
-      "id": "3d0e960307d8",
-      "title": "Seafood People-partneren snudde bipolar lidelse til en styrke. Nå vil hun ha mer takhøyde i havbruk.",
-      "published": "2026-11-30T14:11:41+00:00",
-      "summary": "Seafood People-partneren snudde bipolar lidelse til en styrke. Nå vil hun ha mer takhøyde i havbruk.&nbsp;&nbsp;iLaks",
-      "sources": [
-        {
-          "name": "iLaks",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWcyUzh6c0JRSDE5U1BzX3N2VHZrTENOVUxTdm9KMTY1eVNIQzBGZGRJZnNvRm9VWmR1VnMwYkxZYUVCcXY2Q214RnVlUGFfV1ZGc19kUHJGaHVuMmV1Sks2MFZfeld5WnJZd1VJdVNrZC1vTUJub1RnS2F2NkpFZkNSSTdUQmJ3TUxyZEUtdERITVktMFhJQlU3cWEtaUd3NG90Vk53RW5CQ3BXakdYSnVrYm5oS3M?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar lidelse"
         }
       ]
     },

@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Brodalumab. 10 forudsagte indikationer."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-30
 ---
 
 # Nyheder om Brodalumab
@@ -44,6 +44,16 @@ Denne side kombinerer de AI-forudsagte indikationer for Brodalumab med de senest
 
 ## Relaterede nyheder (2)
 
+### [Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">vitaminmangel</span>
+
+<span class="news-basis">Sammenhæng: “vitaminmangel” → forudsagt indikation “vitamin deficiency disorder” (L5)</span>
+
+Kilde: [kk.no](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5)
+
+---
+
 ### [D-vitaminmangel kan gi dårligere søvn - Radio Haugaland](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91M1FwSXltdGR6YWh2WlFZMkVJMlNkU0JmSjRoVWRBc1VlWktqaDYydmd1SmJ6OUVocE1YS0NsS2ZqYkM3RHotcjA3Mmdidlk5V3N2ZnF0cmcwUmEzMHFZNlRId3FiR0U?oc=5)
 
 2026-12-03 <span class="news-indication-tag">vitaminmangel</span>
@@ -51,16 +61,6 @@ Denne side kombinerer de AI-forudsagte indikationer for Brodalumab med de senest
 <span class="news-basis">Sammenhæng: “vitaminmangel” → forudsagt indikation “vitamin deficiency disorder” (L5)</span>
 
 Kilde: [Radio Haugaland](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91M1FwSXltdGR6YWh2WlFZMkVJMlNkU0JmSjRoVWRBc1VlWktqaDYydmd1SmJ6OUVocE1YS0NsS2ZqYkM3RHotcjA3Mmdidlk5V3N2ZnF0cmcwUmEzMHFZNlRId3FiR0U?oc=5)
-
----
-
-### [Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">vitaminmangel</span>
-
-<span class="news-basis">Sammenhæng: “vitaminmangel” → forudsagt indikation “vitamin deficiency disorder” (L5)</span>
-
-Kilde: [kk.no](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5)
 
 ---
 
