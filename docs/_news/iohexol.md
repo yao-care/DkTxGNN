@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Iohexol. 2 forudsagte indikationer."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheder om Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Iohexol?">
-<strong>Iohexol</strong> har i øjeblikket <strong>12 nyhedsartikler</strong> og 2 forudsagte indikationer.
+<strong>Iohexol</strong> har i øjeblikket <strong>13 nyhedsartikler</strong> og 2 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Iohexol med de seneste s
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (12)
+## Relaterede nyheder (13)
+
+### [Hund, Dyr | Overveldes av angst – kan «dyrevennlig» fyrverkeri være løsningen?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2RZY0FvdzB6bHRMNTNIZ1Iyd2lZVnNfYzVZLVhFSXlVSHBtRnFQaFBoQjh4WWtibzNJU1ZuemNwQ2xlLVMtNmM0cEdKYjhzSDBmSnZZMy1QUTFPc2pEX3dGRDNWT05hLVBBZ2p3M3R1QUwtdmkzTjQxOWNoSENRQjZvTnRRSlJjakl2dElUVG1pZFlaNS1ZUVhB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">angst</span>
+
+<span class="news-basis">Sammenhæng: “angst” → forudsagt indikation “angst (anxiety)” (L5)</span>
+
+Kilde: [Telemarksavisa](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2RZY0FvdzB6bHRMNTNIZ1Iyd2lZVnNfYzVZLVhFSXlVSHBtRnFQaFBoQjh4WWtibzNJU1ZuemNwQ2xlLVMtNmM0cEdKYjhzSDBmSnZZMy1QUTFPc2pEX3dGRDNWT05hLVBBZ2p3M3R1QUwtdmkzTjQxOWNoSENRQjZvTnRRSlJjakl2dElUVG1pZFlaNS1ZUVhB?oc=5)
+
+---
 
 ### [5. Angst - NRK TV](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zek4zckhpTU9jTU5BME9MLVNuZll6ZS15NURPUmdtVi1DbzdXa3dMRlRHYXR4eS1vbENXS2lWZGxodXR0WHlsTjFiTWMwYXFPa0c5a050OXZOSWJ3dTRfTnJ2NHVtZ3ZUOHc?oc=5)
 
