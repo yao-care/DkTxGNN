@@ -1,32 +1,7 @@
 {
-  "generated": "2026-12-31T07:28:08.552325+00:00",
+  "generated": "2026-12-31T15:48:34.073341+00:00",
   "count": 67,
   "news": [
-    {
-      "id": "173a033a2d93",
-      "title": "Hund, Dyr | Overveldes av angst – kan «dyrevennlig» fyrverkeri være løsningen?",
-      "published": "2026-12-30T14:21:23+00:00",
-      "sources": [
-        {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2RZY0FvdzB6bHRMNTNIZ1Iyd2lZVnNfYzVZLVhFSXlVSHBtRnFQaFBoQjh4WWtibzNJU1ZuemNwQ2xlLVMtNmM0cEdKYjhzSDBmSnZZMy1QUTFPc2pEX3dGRDNWT05hLVBBZ2p3M3R1QUwtdmkzTjQxOWNoSENRQjZvTnRRSlJjakl2dElUVG1pZFlaNS1ZUVhB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "angst",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "36deb3a37082",
       "title": "5. Angst - NRK TV",
@@ -85,6 +60,31 @@
               "name": "Clomipramine",
               "url": "/drugs/clomipramine/"
             },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "173a033a2d93",
+      "title": "Hund, Dyr | Overveldes av angst – kan «dyrevennlig» fyrverkeri være løsningen?",
+      "published": "2026-12-30T14:21:23+00:00",
+      "sources": [
+        {
+          "name": "Telemarksavisa",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2RZY0FvdzB6bHRMNTNIZ1Iyd2lZVnNfYzVZLVhFSXlVSHBtRnFQaFBoQjh4WWtibzNJU1ZuemNwQ2xlLVMtNmM0cEdKYjhzSDBmSnZZMy1QUTFPc2pEX3dGRDNWT05hLVBBZ2p3M3R1QUwtdmkzTjQxOWNoSENRQjZvTnRRSlJjakl2dElUVG1pZFlaNS1ZUVhB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "angst",
+          "related_drugs": [
             {
               "slug": "iohexol",
               "name": "Iohexol",
