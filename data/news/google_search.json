@@ -1,304 +1,122 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-31T00:07:21.832669+00:00",
-  "count": 18,
+  "fetched_at": "2026-12-31T07:27:16.192955+00:00",
+  "count": 4,
   "queries": [
-    "analatresi",
-    "analpolyp",
-    "aneurisme i hjernen",
-    "angiodysplasi",
-    "angiolipom",
-    "angioødem",
-    "angst",
-    "angstfobi",
-    "angsttilstand",
-    "ankyloserende spondylitis",
-    "ansigtsneuralgi",
-    "anstrengelsesudløst anafylaksi",
-    "antisyntetasesyndrom",
-    "anxiety disorder",
-    "apopleksi",
-    "aregenerativ anæmi",
-    "arthritis",
-    "artrose",
-    "arvelig bryst- og æggestokkræft",
-    "arvelig hårtab",
-    "arvelig tendens til blodpropper",
-    "arvelig trombofili",
-    "arveligt angioødem",
-    "arytmogen højre ventrikel kardiomyopati",
-    "arytmogen kardiomyopati",
-    "astrovirus",
-    "atlethjerte",
-    "atopisk konjunktivitis",
-    "atrofisk vaginitis",
-    "attakvis multipel sklerose",
-    "attakvis sklerose",
-    "autoimmun trombocytopeni",
-    "bakteriel artritis",
-    "bakteriel ledbetændelse",
-    "barbituratmisbrug",
-    "basilarismigræne",
-    "betændelse i hjertets inderhinde",
-    "bihulebetændelse",
-    "bindehindebetændelse",
-    "binyreadenom",
-    "biotinstofskiftesygdom",
-    "bipolar affektiv sindslidelse",
-    "bipolar lidelse",
-    "blandet gonadal dysgenesi",
-    "blindtarmsbetændelse",
-    "blodtypeuforlighed",
-    "blærebilharziose",
-    "blærecancer",
-    "blæreekstrofi",
-    "blærekræft",
-    "blæresvulst",
-    "blæretumor",
-    "blødende mavesår",
-    "blødende øsofagusvaricer",
-    "blødersygdom",
-    "borreliose",
-    "botulisme",
-    "brystbyld",
-    "brystkarcinom i brystvorten",
-    "brysttumor luminal A eller B"
+    "pulsåreudvidelse i hjernen",
+    "pyruvatkinasemangel",
+    "rastløse ben",
+    "regnbuehindebetændelse",
+    "renal hypodysplasi",
+    "renal osteodystrofi",
+    "respirationsinsufficiens",
+    "respirationssvigt",
+    "restless legs",
+    "reumatoid artritis",
+    "reumatoid vaskulitis",
+    "rhesus-immunisering",
+    "rhesusuforlighed",
+    "ringorm",
+    "rygmarvsbetændelse",
+    "rygmarvskræft",
+    "salmonella",
+    "salmonellainfektion",
+    "salmonellose",
+    "schwannom",
+    "seboroisk dermatitis",
+    "seborrhoisk dermatitis",
+    "seborrhoisk eksem",
+    "seborrhoisk keratose",
+    "seglcelleanæmi",
+    "seglcellesygdom",
+    "sekretorisk otitis media",
+    "senfølger efter covid-19",
+    "septikæmisk pest",
+    "septisk artritis",
+    "septumdefekt",
+    "sick sinus syndrom",
+    "simian immundefektvirusinfektion",
+    "simpel grøn stær",
+    "sinoatrialt blok",
+    "sinuitis",
+    "sinus cavernosus trombose",
+    "sinusoidalt obstruktionssyndrom",
+    "skaldethed",
+    "skedesvamp",
+    "skin condition",
+    "skizofreni",
+    "skizofreniform psykose",
+    "skizotypi",
+    "skizotypisk personlighedsforstyrrelse",
+    "skoldkopper",
+    "slagtilfælde",
+    "slidgigt i nakken",
+    "smertefuld neuropati",
+    "smitsom blodmangel hos heste",
+    "smitsom leverbetændelse",
+    "smitsom øjenbetændelse",
+    "småcellet lungecancer",
+    "småcellet lungekræft",
+    "snue",
+    "snævervinkelglaukom",
+    "snævervinklet glaukom",
+    "snævervinklet grøn stær",
+    "spastisk tetraplegi",
+    "specifik udviklingsforstyrrelse"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "1f57417cdff4",
-      "title": "– Vi trenger ikke så mange kontorer lenger - gat.no",
-      "published": "2026-12-30T15:10:20+00:00",
-      "summary": "– Vi trenger ikke så mange kontorer lenger&nbsp;&nbsp;gat.no",
-      "sources": [
-        {
-          "name": "gat.no",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGR0QndPS2NqNGRRSjFyU1dPSXBGTmUxbHJnUXczaEVXMTkxM3hmZUs4Y2tqU1hfS3NDZjNfbUV6NzFjZFdTOVg3QkZfRm5PYkVsUUZxRlhoTGFZTEs1OUJKVjNGSzUyOWppRXU5eF9scVE4S2YtbHY2enQ1Z3JJTU9MVElXVUtJ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "173a033a2d93",
-      "title": "Hund, Dyr | Overveldes av angst – kan «dyrevennlig» fyrverkeri være løsningen? - Telemarksavisa",
-      "published": "2026-12-30T14:21:23+00:00",
-      "summary": "Hund, Dyr | Overveldes av angst – kan «dyrevennlig» fyrverkeri være løsningen?&nbsp;&nbsp;Telemarksavisa",
-      "sources": [
-        {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2RZY0FvdzB6bHRMNTNIZ1Iyd2lZVnNfYzVZLVhFSXlVSHBtRnFQaFBoQjh4WWtibzNJU1ZuemNwQ2xlLVMtNmM0cEdKYjhzSDBmSnZZMy1QUTFPc2pEX3dGRDNWT05hLVBBZ2p3M3R1QUwtdmkzTjQxOWNoSENRQjZvTnRRSlJjakl2dElUVG1pZFlaNS1ZUVhB?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "b62067a54e0a",
-      "title": "Nå er badesesongen i gang - VG",
-      "published": "2026-12-30T08:22:28+00:00",
-      "summary": "Nå er badesesongen i gang&nbsp;&nbsp;VG",
+      "id": "8f589994c89b",
+      "title": "Forskning: Kostholdet som reduserer risikoen for hjertesykdom - VG",
+      "published": "2026-12-29T11:16:59+00:00",
+      "summary": "Forskning: Kostholdet som reduserer risikoen for hjertesykdom&nbsp;&nbsp;VG",
       "sources": [
         {
           "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFJ1YmN6bGh4S3pFQ05Qaml1SG5OY0N0cUM4Sm8xYWZmT09Vb1RPanNuZ085bWtZMzlyd0dQMmkxT2lsalEwc0NCcXFvYjZLSUR5bi1scXBlbWhUNmt2NW5jaFhtXzczM0FvSTN2c2hlUlFqT3QxRTZnNzg1bHp6ckZGbDBsM2NaUUVCVWkySW5GR2VxLWxUUm5nVQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqS256NEVURE9GLWwxNi1SOFYtU2RQVlFKQVhsajRwRlM5UjdTTk4yeUJGYk1pWTdNbEdKWHd2TVJiUl92OWxscWNHMzRrWTFvTVlMbmlmSlB0QUhCc1VaZkNFZlM5ZmN6TnBoWGVER0FiQjBqa1RHVnpB?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "restless legs"
     },
     {
-      "id": "eb85f75cce6d",
-      "title": "Fysisk aktivitet er kongeveien til god psykisk helse - Dagens Næringsliv | DN",
-      "published": "2026-12-30T08:10:00+00:00",
-      "summary": "Fysisk aktivitet er kongeveien til god psykisk helse&nbsp;&nbsp;Dagens Næringsliv | DN",
+      "id": "280450c3a3c1",
+      "title": "Sorg, Hjerteproblemer | Anya (27) skulle leve ut drømmen – så fikk familien den verst tenkelige beskjeden - Nidaros",
+      "published": "2026-12-25T15:40:17+00:00",
+      "summary": "Sorg, Hjerteproblemer | Anya (27) skulle leve ut drømmen – så fikk familien den verst tenkelige beskjeden&nbsp;&nbsp;Nidaros",
       "sources": [
         {
-          "name": "Dagens Næringsliv | DN",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT1dkdi1KcFdKaEVYanV3XzdsQU9uZk5iUEQ2UDdKN19xWHhmbmVXN2ZtcHRBWGF6bTk5UENDYXdRaHd6bXVMSzQxSDFPZ003bHNFNUdFUWZIcUFCWUNsSTdpbG9JTGIzbDkwd3BwTnlmMHZTWXdVRkVHa1luMGlwVng4Uk1PVjFVTUFna2xLQzI4MFQ3cWtpOF84ejRRdHJ0MDFGazFzTmotbF9NSjkxYzVVeTdwbkY2dkE?oc=5"
+          "name": "Nidaros",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcG5VTmRmNWRaSGxuMm40YjZpUW9SVTdfa2hyZXFoQjMyeUdUdkN1cWFNMTF0cmNsTVZ1RHp1WmZrZHlad3pIaWs4NHowT1NsT05YZVkzeml4STRMYWFxM3N1TGtkS2w2dFZlazFQZUdsMFk4d1JtS0RxRU9yU0IzSzBsaUhqRFl4UFBlZDNidExtV19vWUZCYXBQTlY3cFpveWlmNFJFSGE2ak4ydFZsbjk5RGJEQQ?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "restless legs"
     },
     {
-      "id": "10c933ad8317",
-      "title": "Psykisk helsevern: Å forstå det riktig for å unngå stigma og fordømmelse. - Vietnam.vn",
-      "published": "2026-12-30T07:40:50+00:00",
-      "summary": "Psykisk helsevern: Å forstå det riktig for å unngå stigma og fordømmelse.&nbsp;&nbsp;Vietnam.vn",
+      "id": "98ad344e8082",
+      "title": "Vernesone etter fugleinfluensa oppheves i Rogaland - Nationen",
+      "published": "2026-12-28T15:28:28+00:00",
+      "summary": "Vernesone etter fugleinfluensa oppheves i Rogaland&nbsp;&nbsp;Nationen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHRZMkdGZFJEdkpxNkE2eVBlQnhhNk9Vcks0enpwQ3NaRXFHZl9xTmF4VG5TYWFyV0MxaVBJdk9PR3J1U29KNHZZdU5nRzhRLTh4aHBiaVpBaEdIQjF0aTc2Q1hJX3NMa0RjRS1udm5HM0FBV0kzcTJuM3pyNE9BaTJxSGlvM3RzdGs2eWNabFhyQQ?oc=5"
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbHdoUnp2Z0s2RWlPazQ3VWxONVNXUmRJUE8yckxhaTlEOXozX2xzdnNiaTVETFp6bmg2alJZb0EwLWdQT3UtNzZPdkJ2NW5BUjN5LUhJOEotNkFfWDBDMG5sTlpnZkZIUHFLRDRCVmtMYzcwRVBWUzV0QzF3bG90UkQ2SWI2WHVDNW1VNEhfZWY5MGpW?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "salmonella"
     },
     {
-      "id": "25941fbb6578",
-      "title": "Nyheter, Helse | Johannes deler historien om helseangst: – Det føltes ut som om jeg skulle dø - Aura Avis",
-      "published": "2026-12-30T04:01:00+00:00",
-      "summary": "Nyheter, Helse | Johannes deler historien om helseangst: – Det føltes ut som om jeg skulle dø&nbsp;&nbsp;Aura Avis",
+      "id": "c558d9e2daab",
+      "title": "Skin Reader: How AI Skin Analysis Transforms Skincare for Businesses - www.perfectcorp.com",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "Skin Reader: How AI Skin Analysis Transforms Skincare for Businesses&nbsp;&nbsp;www.perfectcorp.com",
       "sources": [
         {
-          "name": "Aura Avis",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVi1SSGJnVlpDOU1iX0UwX29kSVpVS3V4dV84akUyOEVCSHpiT3FfY2VFcFhiMlZfbmhfR0huckZuZEp0Y0tEZEpER3JyUXd5R0ZsckpCclVYeHhHQklEelZUcmV6SkV1VGJjdHVjNGo4WExPaUxnNHVMVG9iNHJKclcwOTRXQ2pmZmlPZl9ZYldMMVpZRXVib2J0bEk5MS1rd3Z4LTZCa3REN0JpNkZF?oc=5"
+          "name": "www.perfectcorp.com",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MM2NyMHZGNkkyeDRkeV83aGxsU2kyaFhDcTFZazcwVV9zV3F5MzZWcklWTzZVeWwyd1ZDMUhyOUN2eWtoTlhzTHV3MXpSUGZvN1VnazduYS1HMlY5SHpVaGhYVzJ0UndtWFBleXFTM2twX00xQmJTbUNhcEJYSms?oc=5"
         }
       ],
-      "query": "angst"
-    },
-    {
-      "id": "36deb3a37082",
-      "title": "5. Angst - NRK TV",
-      "published": "2026-12-30T02:41:04+00:00",
-      "summary": "5. Angst&nbsp;&nbsp;NRK TV",
-      "sources": [
-        {
-          "name": "NRK TV",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zek4zckhpTU9jTU5BME9MLVNuZll6ZS15NURPUmdtVi1DbzdXa3dMRlRHYXR4eS1vbENXS2lWZGxodXR0WHlsTjFiTWMwYXFPa0c5a050OXZOSWJ3dTRfTnJ2NHVtZ3ZUOHc?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "cade0e0bfd56",
-      "title": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet. - Aftenposten",
-      "published": "2026-12-29T18:36:10+00:00",
-      "summary": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet.&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3NXeUhGSVJuUmsyQVEyb0xqVE9OdmR4RFZKaW4xVTBHNEdTNS1ha1pIaVJ0T3JhdWxaYmU2MjFzNG5XT3lkUzh2SDJaclF1ZnJpajVGTXRrSHlvdzExWlBMOW9zVUZIVzVDbm9QRFIzZ0NpYjZsVXRzQ2R5bE9EUFg4NzFsazdsZGlUeHlfbS1xUW9iNm10U1g4RkhqOEk?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "620f031a11d4",
-      "title": "«Gjerningsmannen» som fikk kvinnen til gjentatte ganger å se slanger og reptiler krype rundt i huset hennes. - Vietnam.vn",
-      "published": "2026-12-29T16:08:55+00:00",
-      "summary": "«Gjerningsmannen» som fikk kvinnen til gjentatte ganger å se slanger og reptiler krype rundt i huset hennes.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZTlpLU16Wmozckg0MmVaY0NXQnFPSG9WcGhJeWlOQ3RYTkZOQ1FnbUtRMkMzVmY4YnQySzJ2UGNWTWVYQndHZ2h2UG96bjhITWc0ZlR4V3VhZ1pPWWVrWnVvNEZJSFAwUFZ6RGgwZ3AzWlN5QnlaRUdLSnFFdUtwYzIzY2dVdlRIY2lPOFlnUGFtUkhFeTB3cg?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "7edfe164e2a8",
-      "title": "41 døde og 71 skadet i bilulykke i Nigeria - Aftenposten",
-      "published": "2026-12-29T09:31:59+00:00",
-      "summary": "41 døde og 71 skadet i bilulykke i Nigeria&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM091ZGtqWUVMRXdiMnhraDVTTTRnZ0ZqMlltUGdBRWFNS1JWMU1tTUlPcDF6bDBVNGpsSTJtSmhXbHlvb1pMS2hqbG84azVaU0QwdGR0TFZnaFp0TzNvR2dWUEZienRmWlU1QU1STlNYU3Q4TjJDSzZjTWJraE9oQkcwVmlEX1NIb3p1Uk1mdw?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "5d6ddcfdba6f",
-      "title": "Irwin Naturals Steel Labido Red Review: Ingredients and Benefits - View cJap59Arh - NTNU",
-      "published": "2026-12-30T08:31:23+00:00",
-      "summary": "Irwin Naturals Steel Labido Red Review: Ingredients and Benefits - View cJap59Arh&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUJMS01WZk1wVGpIVVg4UnhQc1ppeWV1OVN3UmVlNU5DRVU0OVRRblVFWUtGOHU5NlhTek9XczhlM0FKaFM2WldkN0gwOWFqd05WMFVuZVpDTUdzZk1fTXNiUVpOUXg2c0VzRG5PM2lzZWJka2FsbWdLaHozblpzRHdINzZVZzZfd1JkTGZVZmVULTFUNTVj?oc=5"
-        }
-      ],
-      "query": "anxiety disorder"
-    },
-    {
-      "id": "602f3c2b2a13",
-      "title": "Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod - NTNU",
-      "published": "2026-12-24T23:03:50+00:00",
-      "summary": "Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5"
-        }
-      ],
-      "query": "anxiety disorder"
-    },
-    {
-      "id": "acdd352d0e95",
-      "title": "Annonsørinnhold: Nyttårsmotivasjonen: Slik sikrer du at de gode forsettene varer - Aftenposten",
-      "published": "2026-12-30T11:28:41+00:00",
-      "summary": "Annonsørinnhold: Nyttårsmotivasjonen: Slik sikrer du at de gode forsettene varer&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHNPZ0JlZ0VtZkFHUUppQ1M0cUtzVm1jRldjcFFfOFUtZjA5UVp4LVZRVTVNelZPbVJvZFlZN2c5ajZfejV1VUdibG1YdjFHSjBJdHZRSEdZZ2hERE5ENFlKSkdTQVgxYlYwQy0zTmRqTldaeTZBLUpkY2xZY2tpUFBoalBVUQ?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "546302cdc347",
-      "title": "Investerer 7,5 millioner i nytt produkt: – Mine egne diagnoser startet det hele - adressa.no",
-      "published": "2026-12-30T15:41:12+00:00",
-      "summary": "Investerer 7,5 millioner i nytt produkt: – Mine egne diagnoser startet det hele&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVJiWG83Q0pEeEI4MGpNcE80dDF0ck5qcTNTbFBwNnE3cXZVekFld2xNX0s0SS1DcWRKMGtsOEpTdFRiMk1MREVnVmYxX01CWlBzQVBlRmZIVm5BRkNDZFhVN2V3RW9YZFZHaUdwaE5zT1AtaUNpcmNwcVppaGFTZ1Bkdw?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "a086fa38e629",
-      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har - Forskning.no",
-      "published": "2026-12-29T23:01:29+00:00",
-      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "2d8bec501c19",
-      "title": "Skulle avslutte på topp. I stedet havnet han på akutten - adressa.no",
-      "published": "2026-12-27T20:05:46+00:00",
-      "summary": "Skulle avslutte på topp. I stedet havnet han på akutten&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5TVQ4cVI2em1KN3kzSjRmR3RwT01YUVBLNW5KOEpsOGtHN3ctQ3dQWGY4dXd2NHU4aGkxQ2p0aHd0Nlo5RUdmQWpIOG1DV0pEQmRJNHJVSFQ2aWZTMlhMT1FUMFVINjlkb2VQM28zbHp4N2ZERkVybmFBSQ?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "995cdf68f260",
-      "title": "Helse, Trening | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk - iHarstad",
-      "published": "2026-12-25T13:00:00+00:00",
-      "summary": "Helse, Trening | Mattias (37) kunne bruke 100.000 kroner på impulskjøp: – Pengene bare løp løpsk&nbsp;&nbsp;iHarstad",
-      "sources": [
-        {
-          "name": "iHarstad",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPajh6NnBmUm51X2E5aEx5QTlMZGF0N01wWkFwWEM0R1VMRVhoVER3d1pjQW5RZkx1WldhRnRncXcwQWdSYi00SjZ4ZFpMMWVDQW9XX2dLOEVQclc1Q2FoZTd4Sk4xUVpRTDA5djc2WHZ0OEk2cHZ5TG43SWVNRlFvdWxFYWVKSzdISTJVQUZIX1dxY0hjRUxMQlZST2xsUEp6NzNSQzkwamMxZ3NkRE5zbWthRQ?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "867dabf5e52f",
-      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft. - Vietnam.vn",
-      "published": "2026-12-28T01:31:03+00:00",
-      "summary": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
-        }
-      ],
-      "query": "blæresvulst"
+      "query": "skin condition"
     }
   ]
 }
