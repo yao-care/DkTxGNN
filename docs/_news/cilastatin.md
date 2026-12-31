@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Cilastatin. 9 forudsagte indikationer."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-31
 ---
 
 # Nyheder om Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Cilastatin?">
-<strong>Cilastatin</strong> har i øjeblikket <strong>8 nyhedsartikler</strong> og 9 forudsagte indikationer.
+<strong>Cilastatin</strong> har i øjeblikket <strong>6 nyhedsartikler</strong> og 9 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Denne side kombinerer de AI-forudsagte indikationer for Cilastatin med de senest
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (8)
+## Relaterede nyheder (6)
 
 ### [Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5)
 
@@ -100,26 +100,6 @@ Kilde: [NTB Kommunikasjon](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQ
 <span class="news-basis">Sammenhæng: “salmonella” → forudsagt indikation “salmonellosis” (L5)</span>
 
 Kilde: [Nationen](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWhKLTJkT0RGRk1VMEpwUFF0S0VWdVUySTBVSnRNMk9RQWNfNUlWb01pTGdRZ19oTmMxU0xSWmlGb0dNS214S2Zfdzlvbmw3WUt6eUN4aEw2eHFnU19mWE9ibFlKa1ZzUnhFa1FWYkxaSEtMNEx6dXNKZWNmX3ZVVQ?oc=5)
-
----
-
-### [Tilbakekaller svensk kjøttdeig etter salmonella­funn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5)
-
-2026-12-01 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Sammenhæng: “salmonella” → forudsagt indikation “salmonellosis” (L5)</span>
-
-Kilde: [adressa.no](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5)
-
----
-
-### [Tilbakekaller produkt etter funn av salmonella](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5)
-
-2026-12-01 <span class="news-indication-tag">salmonella</span>
-
-<span class="news-basis">Sammenhæng: “salmonella” → forudsagt indikation “salmonellosis” (L5)</span>
-
-Kilde: [bladet.no](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5)
 
 ---
 

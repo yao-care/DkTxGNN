@@ -1,291 +1,96 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-31T15:47:38.079121+00:00",
-  "count": 17,
+  "fetched_at": "2026-12-31T21:34:25.190309+00:00",
+  "count": 2,
   "queries": [
-    "angst",
-    "angstfobi",
-    "angsttilstand",
-    "ankyloserende spondylitis",
-    "ansigtsneuralgi",
-    "anstrengelsesudløst anafylaksi",
-    "antisyntetasesyndrom",
-    "anxiety disorder",
-    "apopleksi",
-    "aregenerativ anæmi",
-    "arthritis",
-    "artrose",
-    "arvelig bryst- og æggestokkræft",
-    "arvelig hårtab",
-    "arvelig tendens til blodpropper",
-    "arvelig trombofili",
-    "arveligt angioødem",
-    "arytmogen højre ventrikel kardiomyopati",
-    "arytmogen kardiomyopati",
-    "astrovirus",
-    "atlethjerte",
-    "atopisk konjunktivitis",
-    "atrofisk vaginitis",
-    "attakvis multipel sklerose",
-    "attakvis sklerose",
-    "autoimmun trombocytopeni",
-    "bakteriel artritis",
-    "bakteriel ledbetændelse",
-    "barbituratmisbrug",
-    "basilarismigræne",
-    "betændelse i hjertets inderhinde",
-    "bihulebetændelse",
-    "bindehindebetændelse",
-    "binyreadenom",
-    "biotinstofskiftesygdom",
-    "bipolar affektiv sindslidelse",
-    "bipolar lidelse",
-    "blandet gonadal dysgenesi",
-    "blindtarmsbetændelse",
-    "blodtypeuforlighed",
-    "blærebilharziose",
-    "blærecancer",
-    "blæreekstrofi",
-    "blærekræft",
-    "blæresvulst",
-    "blæretumor",
-    "blødende mavesår",
-    "blødende øsofagusvaricer",
-    "blødersygdom",
-    "borreliose",
-    "botulisme",
-    "brystbyld",
-    "brystkarcinom i brystvorten",
-    "brysttumor luminal A eller B",
-    "brændende mund syndrom",
-    "brændende mundsyndrom",
-    "bughindebetændelse",
-    "bugspytkirtelbetændelse",
-    "bulbær polio",
-    "bulløs impetigo"
+    "ortostatisk tremor",
+    "osteitis deformans",
+    "osteoartrose",
+    "osteoradionekrose",
+    "overfladisk blærekræft",
+    "panic disorder",
+    "pankreatitis",
+    "papillitis",
+    "papillær konjunktivitis",
+    "parameningeal embryonal rhabdomyosarkom",
+    "paranoid personlighedsforstyrrelse",
+    "paratyfus",
+    "paroksysmal natlig hæmoglobinuri",
+    "perforeret mavesår",
+    "perikoronitis",
+    "periodisk paralyse",
+    "pityriasis lichenoides et varioliformis acuta",
+    "pladecellekræft",
+    "pladsangst",
+    "planocellulært karcinom",
+    "plaque psoriasis",
+    "pletskaldethed",
+    "pletvis skaldethed",
+    "pleura mesotheliom",
+    "pleuraempyem",
+    "pleuralt mesoteliom",
+    "pneumocystis lungebetændelse",
+    "pneumokoklungebetændelse",
+    "podagra",
+    "polyartikulær børnegigt",
+    "polyklonalt hyperviskositetssyndrom",
+    "polyp i livmoderen",
+    "postcovid",
+    "postmenopausal osteoporose",
+    "posttraumatisk belastningsreaktion",
+    "posttraumatisk stresslidelse",
+    "priapisme",
+    "primær arvelig glaukom",
+    "primær frigivelsesforstyrrelse i blodplader",
+    "primær hyperoxaluri",
+    "primær ovarieinsufficiens",
+    "primær skleroserende kolangitis",
+    "primært kutant B-celle-lymfom",
+    "progesteronreceptor-negativ brystkræft",
+    "progesteronreceptor-positiv brystkræft",
+    "proktitis",
+    "prostataforstørrelse",
+    "protesestomatitis",
+    "protrombinmangel",
+    "præeklampsi",
+    "pseudoachondroplasi",
+    "pseudoallergi",
+    "pseudocroup",
+    "psoriasisgigt",
+    "pulsåreudvidelse i hjernen",
+    "pyruvatkinasemangel",
+    "rastløse ben",
+    "regnbuehindebetændelse",
+    "renal hypodysplasi",
+    "renal osteodystrofi"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "2a3079b8d12a",
-      "title": "Krever forbud mot privat fyrverkeri: – Dyr kan slite resten av livet - Ås Avis",
-      "published": "2026-12-31T13:48:50+00:00",
-      "summary": "Krever forbud mot privat fyrverkeri: – Dyr kan slite resten av livet&nbsp;&nbsp;Ås Avis",
+      "id": "87db134ad9b0",
+      "title": "Trond brøt sammen på vei til jobb og kom aldri tilbake - Frifagbevegelse",
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "Trond brøt sammen på vei til jobb og kom aldri tilbake&nbsp;&nbsp;Frifagbevegelse",
       "sources": [
         {
-          "name": "Ås Avis",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlZBSldXakdBZmRaaUZUTVgyUTBkRTliTXkwUWtQR0Y4b3BMbWgyLTI4UWRRQ3lLYTlzZlBHMDRBc25FcmFDSFA3aF95QlhKMjE5emI1bEJ2MU05alZqdkQ3NFUyZWRZM2RSSnFGRFBvVWFUbE9UWGNqaXlhaDVTQ0M3NE9oeGhPb20tOWV3OEZzajQzOUN0ei14cEJiZVBpVEhF?oc=5"
+          "name": "Frifagbevegelse",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjRtSnZSdTBiYnV6QTBId1F3Y3VrLW1aVkFjSEdsS3hQOXdRenp2ZS1MTjR3VU5aNDV0bjZSbUFuaU55OE5aVFhDLU9HcEcxWEh5OElWWXgtS0RsSThnSTVtWGprVEFyTDBMMWFsUXhET0lqMzkyaXN3MHlpZVNnUnZETXlUSlZmY3FDWTFQbTRmV1RRYm9mMS1pR0VpZGVGODFn?oc=5"
         }
       ],
-      "query": "angst"
+      "query": "posttraumatisk stresslidelse"
     },
     {
-      "id": "330474b314ba",
-      "title": "Nå flytter de - gat.no",
-      "published": "2026-12-30T15:10:20+00:00",
-      "summary": "Nå flytter de&nbsp;&nbsp;gat.no",
-      "sources": [
-        {
-          "name": "gat.no",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGR0QndPS2NqNGRRSjFyU1dPSXBGTmUxbHJnUXczaEVXMTkxM3hmZUs4Y2tqU1hfS3NDZjNfbUV6NzFjZFdTOVg3QkZfRm5PYkVsUUZxRlhoTGFZTEs1OUJKVjNGSzUyOWppRXU5eF9scVE4S2YtbHY2enQ1Z3JJTU9MVElXVUtJ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "b62067a54e0a",
-      "title": "Nå er badesesongen i gang - VG",
-      "published": "2026-12-30T08:22:28+00:00",
-      "summary": "Nå er badesesongen i gang&nbsp;&nbsp;VG",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFJ1YmN6bGh4S3pFQ05Qaml1SG5OY0N0cUM4Sm8xYWZmT09Vb1RPanNuZ085bWtZMzlyd0dQMmkxT2lsalEwc0NCcXFvYjZLSUR5bi1scXBlbWhUNmt2NW5jaFhtXzczM0FvSTN2c2hlUlFqT3QxRTZnNzg1bHp6ckZGbDBsM2NaUUVCVWkySW5GR2VxLWxUUm5nVQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "eb85f75cce6d",
-      "title": "Fysisk aktivitet er kongeveien til god psykisk helse - Dagens Næringsliv | DN",
-      "published": "2026-12-30T08:10:00+00:00",
-      "summary": "Fysisk aktivitet er kongeveien til god psykisk helse&nbsp;&nbsp;Dagens Næringsliv | DN",
-      "sources": [
-        {
-          "name": "Dagens Næringsliv | DN",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT1dkdi1KcFdKaEVYanV3XzdsQU9uZk5iUEQ2UDdKN19xWHhmbmVXN2ZtcHRBWGF6bTk5UENDYXdRaHd6bXVMSzQxSDFPZ003bHNFNUdFUWZIcUFCWUNsSTdpbG9JTGIzbDkwd3BwTnlmMHZTWXdVRkVHa1luMGlwVng4Uk1PVjFVTUFna2xLQzI4MFQ3cWtpOF84ejRRdHJ0MDFGazFzTmotbF9NSjkxYzVVeTdwbkY2dkE?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "10c933ad8317",
-      "title": "Psykisk helsevern: Å forstå det riktig for å unngå stigma og fordømmelse. - Vietnam.vn",
-      "published": "2026-12-30T07:40:50+00:00",
-      "summary": "Psykisk helsevern: Å forstå det riktig for å unngå stigma og fordømmelse.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHRZMkdGZFJEdkpxNkE2eVBlQnhhNk9Vcks0enpwQ3NaRXFHZl9xTmF4VG5TYWFyV0MxaVBJdk9PR3J1U29KNHZZdU5nRzhRLTh4aHBiaVpBaEdIQjF0aTc2Q1hJX3NMa0RjRS1udm5HM0FBV0kzcTJuM3pyNE9BaTJxSGlvM3RzdGs2eWNabFhyQQ?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "25941fbb6578",
-      "title": "Nyheter, Helse | Johannes deler historien om helseangst: – Det føltes ut som om jeg skulle dø - Aura Avis",
-      "published": "2026-12-30T04:01:00+00:00",
-      "summary": "Nyheter, Helse | Johannes deler historien om helseangst: – Det føltes ut som om jeg skulle dø&nbsp;&nbsp;Aura Avis",
-      "sources": [
-        {
-          "name": "Aura Avis",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVi1SSGJnVlpDOU1iX0UwX29kSVpVS3V4dV84akUyOEVCSHpiT3FfY2VFcFhiMlZfbmhfR0huckZuZEp0Y0tEZEpER3JyUXd5R0ZsckpCclVYeHhHQklEelZUcmV6SkV1VGJjdHVjNGo4WExPaUxnNHVMVG9iNHJKclcwOTRXQ2pmZmlPZl9ZYldMMVpZRXVib2J0bEk5MS1rd3Z4LTZCa3REN0JpNkZF?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "36deb3a37082",
-      "title": "5. Angst - NRK TV",
-      "published": "2026-12-30T02:41:04+00:00",
-      "summary": "5. Angst&nbsp;&nbsp;NRK TV",
-      "sources": [
-        {
-          "name": "NRK TV",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zek4zckhpTU9jTU5BME9MLVNuZll6ZS15NURPUmdtVi1DbzdXa3dMRlRHYXR4eS1vbENXS2lWZGxodXR0WHlsTjFiTWMwYXFPa0c5a050OXZOSWJ3dTRfTnJ2NHVtZ3ZUOHc?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "cade0e0bfd56",
-      "title": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet. - Aftenposten",
-      "published": "2026-12-29T18:36:10+00:00",
-      "summary": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet.&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3NXeUhGSVJuUmsyQVEyb0xqVE9OdmR4RFZKaW4xVTBHNEdTNS1ha1pIaVJ0T3JhdWxaYmU2MjFzNG5XT3lkUzh2SDJaclF1ZnJpajVGTXRrSHlvdzExWlBMOW9zVUZIVzVDbm9QRFIzZ0NpYjZsVXRzQ2R5bE9EUFg4NzFsazdsZGlUeHlfbS1xUW9iNm10U1g4RkhqOEk?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "620f031a11d4",
-      "title": "«Gjerningsmannen» som fikk kvinnen til gjentatte ganger å se slanger og reptiler krype rundt i huset hennes. - Vietnam.vn",
-      "published": "2026-12-29T16:08:55+00:00",
-      "summary": "«Gjerningsmannen» som fikk kvinnen til gjentatte ganger å se slanger og reptiler krype rundt i huset hennes.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZTlpLU16Wmozckg0MmVaY0NXQnFPSG9WcGhJeWlOQ3RYTkZOQ1FnbUtRMkMzVmY4YnQySzJ2UGNWTWVYQndHZ2h2UG96bjhITWc0ZlR4V3VhZ1pPWWVrWnVvNEZJSFAwUFZ6RGgwZ3AzWlN5QnlaRUdLSnFFdUtwYzIzY2dVdlRIY2lPOFlnUGFtUkhFeTB3cg?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "d9d9a872e774",
-      "title": "Strømbrudd i ni ukrainske regioner etter nattens russiske angrep - Aftenposten",
-      "published": "2026-12-29T09:07:38+00:00",
-      "summary": "Strømbrudd i ni ukrainske regioner etter nattens russiske angrep&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFpjWm52dzVzWEpjUDYtV1VQOVI1ZndkQWo4WkxqaE90enJyd05GNDlSZDVSSERqQmI3TWhmY1E5MEVCa1ZvWGttX2tqaXhBdF9OWnZSSzFuNUtlS0pBTUFzeHAxWGxqTGIxeE5abzhRV1hiSndlRTVjSVo2WU81cnJCRnA4N2cxY0drM3NIb1JSX1Yxc1RKQzBUX0xueEdfUWhiV3p0TUMzRWtN?oc=5"
-        }
-      ],
-      "query": "angst"
-    },
-    {
-      "id": "5d6ddcfdba6f",
-      "title": "Irwin Naturals Steel Labido Red Review: Ingredients and Benefits - View cJap59Arh - NTNU",
-      "published": "2026-12-30T08:31:23+00:00",
-      "summary": "Irwin Naturals Steel Labido Red Review: Ingredients and Benefits - View cJap59Arh&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUJMS01WZk1wVGpIVVg4UnhQc1ppeWV1OVN3UmVlNU5DRVU0OVRRblVFWUtGOHU5NlhTek9XczhlM0FKaFM2WldkN0gwOWFqd05WMFVuZVpDTUdzZk1fTXNiUVpOUXg2c0VzRG5PM2lzZWJka2FsbWdLaHozblpzRHdINzZVZzZfd1JkTGZVZmVULTFUNTVj?oc=5"
-        }
-      ],
-      "query": "anxiety disorder"
-    },
-    {
-      "id": "602f3c2b2a13",
-      "title": "Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod - NTNU",
-      "published": "2026-12-24T23:03:50+00:00",
-      "summary": "Can Anxiety Disorder Cause Erectile Dysfunction? - View wvAPzjKod&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRk44MVUtcXJYZ1EyZDcteXJ0NkJxZTdOaXJmU1lXdnplb2Y5X04yYVZUVXBoUUFPdjZtaDRWWEw2TjBibE01b1Ric2N6Ul95MlhvdkxJa2NMNDQ3aW85bFJ3cU9vRElqZm85MUVHMW1OQThtQ2Z1cUdKVFpvZG1Kc2FYNWhPUm1EZm0tSjBicXRtTDU3MWEw?oc=5"
-        }
-      ],
-      "query": "anxiety disorder"
-    },
-    {
-      "id": "acdd352d0e95",
-      "title": "Annonsørinnhold: Nyttårsmotivasjonen: Slik sikrer du at de gode forsettene varer - Aftenposten",
-      "published": "2026-12-30T11:28:41+00:00",
-      "summary": "Annonsørinnhold: Nyttårsmotivasjonen: Slik sikrer du at de gode forsettene varer&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHNPZ0JlZ0VtZkFHUUppQ1M0cUtzVm1jRldjcFFfOFUtZjA5UVp4LVZRVTVNelZPbVJvZFlZN2c5ajZfejV1VUdibG1YdjFHSjBJdHZRSEdZZ2hERE5ENFlKSkdTQVgxYlYwQy0zTmRqTldaeTZBLUpkY2xZY2tpUFBoalBVUQ?oc=5"
-        }
-      ],
-      "query": "artrose"
-    },
-    {
-      "id": "546302cdc347",
-      "title": "Investerer 7,5 millioner i nytt produkt: – Mine egne diagnoser startet det hele - adressa.no",
-      "published": "2026-12-30T15:41:12+00:00",
-      "summary": "Investerer 7,5 millioner i nytt produkt: – Mine egne diagnoser startet det hele&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVJiWG83Q0pEeEI4MGpNcE80dDF0ck5qcTNTbFBwNnE3cXZVekFld2xNX0s0SS1DcWRKMGtsOEpTdFRiMk1MREVnVmYxX01CWlBzQVBlRmZIVm5BRkNDZFhVN2V3RW9YZFZHaUdwaE5zT1AtaUNpcmNwcVppaGFTZ1Bkdw?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "a086fa38e629",
-      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har - Forskning.no",
-      "published": "2026-12-29T23:01:29+00:00",
-      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Forskning.no",
+      "id": "e089647c530d",
+      "title": "Slik kan barn og unge med PTSD få færre negative tanker - Forskning.no",
+      "published": "2026-12-29T23:01:21+00:00",
+      "summary": "Slik kan barn og unge med PTSD få færre negative tanker&nbsp;&nbsp;Forskning.no",
       "sources": [
         {
           "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbExHM19QazVSQ1hWMnRPbXJ3TGxBdzcyajYyeTlONFFST1d4MU4zM0ZQOWJURDlVZFpvQjkxTTRUNUgzZjc5TWRGRjBDTmExM3IwRW1XOElrTmlXdFZjeE0tU0RORUozQk9TZDRnMk1ILVVWb0NST09aTlVCLW42UTRib3hXdmtqVmhObGl6ZTllQVlXWnR6cE1kMXduem50ZUJKZ0FYRWozZ09YSVJVcWFYREJ2dURkMXNFVGE1dHNNeWpTVko5b2ZDSTN3WGNvckFlRVVXX3lObTBUVU8zQzE3TEZIWGhxRXpZMjM3alhPTDBnakF2dU1TNzFIUjU3UWIwVUgxNUhYanZDZE5EZU1B?oc=5"
         }
       ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "2d8bec501c19",
-      "title": "Skulle avslutte på topp. I stedet havnet han på akutten - adressa.no",
-      "published": "2026-12-27T20:05:46+00:00",
-      "summary": "Skulle avslutte på topp. I stedet havnet han på akutten&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5TVQ4cVI2em1KN3kzSjRmR3RwT01YUVBLNW5KOEpsOGtHN3ctQ3dQWGY4dXd2NHU4aGkxQ2p0aHd0Nlo5RUdmQWpIOG1DV0pEQmRJNHJVSFQ2aWZTMlhMT1FUMFVINjlkb2VQM28zbHp4N2ZERkVybmFBSQ?oc=5"
-        }
-      ],
-      "query": "bipolar lidelse"
-    },
-    {
-      "id": "9cfeae31add0",
-      "title": "Annonsørinnhold: Slik unngår du å bli syk av flått - Aftenposten",
-      "published": "2026-12-30T13:30:31+00:00",
-      "summary": "Annonsørinnhold: Slik unngår du å bli syk av flått&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1reDlHUlR5akxnYU1Gb1JyQkhEbURPTUZ6QU1ScWtnbl92UGVybDZoZFBDa19neUxXS2otOVJnay1kNjliQ1UwTFdaR1VIYldvUXNFRURiMHF0ellLYlJwRFVJWlpzQUExeFhIRi1WR1MzdVFqdUM1MXVn?oc=5"
-        }
-      ],
-      "query": "borreliose"
+      "query": "posttraumatisk stresslidelse"
     }
   ]
 }

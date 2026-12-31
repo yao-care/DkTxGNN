@@ -51,12 +51,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Nyheder om Amikacin",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 8
+      "count": 6
     }
   ],
   "/drugs/amsacrine/": [
@@ -94,12 +94,12 @@
     {
       "url": "/news/benzylpenicillin/",
       "title": "Nyheder om Benzylpenicillin",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/canker-sore/",
       "title": "Nyheder om after (canker sore)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/biperiden/": [
@@ -161,12 +161,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheder om Cilastatin",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 8
+      "count": 6
     }
   ],
   "/drugs/clomipramine/": [
@@ -442,12 +442,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheder om Imipenem",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 8
+      "count": 6
     }
   ],
   "/drugs/imipramine/": [
@@ -483,12 +483,12 @@
     {
       "url": "/news/isocarboxazid/",
       "title": "Nyheder om Isocarboxazid",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/post-traumatic-stress-disorder/",
       "title": "Nyheder om PTSD (post-traumatic stress disorder)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ketoconazole/": [
@@ -869,12 +869,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Nyheder om Vancomycin",
-      "count": 8
+      "count": 6
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheder om salmonella (salmonellosis)",
-      "count": 8
+      "count": 6
     }
   ],
   "/drugs/volanesorsen/": [

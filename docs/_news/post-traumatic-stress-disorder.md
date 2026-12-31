@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om PTSD (post-traumatic stress disorder)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om PTSD (post-traumatic stress disorder). 3 artikler, 1 relaterede lægemidler."
+description: "Sundhedsnyheder om PTSD (post-traumatic stress disorder). 4 artikler, 1 relaterede lægemidler."
 permalink: /news/post-traumatic-stress-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Nyheder om PTSD (post-traumatic stress disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om PTSD (post-traumatic stress disorder)?">
-<strong>PTSD (post-traumatic stress disorder)</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 1 relaterede lægemidler.
+<strong>PTSD (post-traumatic stress disorder)</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 1 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne side samler de seneste sundhedsnyheder om “PTSD” og viser særskilt de
 </ul>
 </div>
 
-## Relaterede nyheder (3)
+## Relaterede nyheder (4)
+
+### [Slik kan barn og unge med PTSD få færre negative tanker](https://news.google.com/rss/articles/CBMikgJBVV95cUxNbExHM19QazVSQ1hWMnRPbXJ3TGxBdzcyajYyeTlONFFST1d4MU4zM0ZQOWJURDlVZFpvQjkxTTRUNUgzZjc5TWRGRjBDTmExM3IwRW1XOElrTmlXdFZjeE0tU0RORUozQk9TZDRnMk1ILVVWb0NST09aTlVCLW42UTRib3hXdmtqVmhObGl6ZTllQVlXWnR6cE1kMXduem50ZUJKZ0FYRWozZ09YSVJVcWFYREJ2dURkMXNFVGE1dHNNeWpTVko5b2ZDSTN3WGNvckFlRVVXX3lObTBUVU8zQzE3TEZIWGhxRXpZMjM3alhPTDBnakF2dU1TNzFIUjU3UWIwVUgxNUhYanZDZE5EZU1B?oc=5)
+
+2026-12-29
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMikgJBVV95cUxNbExHM19QazVSQ1hWMnRPbXJ3TGxBdzcyajYyeTlONFFST1d4MU4zM0ZQOWJURDlVZFpvQjkxTTRUNUgzZjc5TWRGRjBDTmExM3IwRW1XOElrTmlXdFZjeE0tU0RORUozQk9TZDRnMk1ILVVWb0NST09aTlVCLW42UTRib3hXdmtqVmhObGl6ZTllQVlXWnR6cE1kMXduem50ZUJKZ0FYRWozZ09YSVJVcWFYREJ2dURkMXNFVGE1dHNNeWpTVko5b2ZDSTN3WGNvckFlRVVXX3lObTBUVU8zQzE3TEZIWGhxRXpZMjM3alhPTDBnakF2dU1TNzFIUjU3UWIwVUgxNUhYanZDZE5EZU1B?oc=5)
+
+---
 
 ### [(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnloY1lKaEYzb3VESDZieTY2Y0xUUXNKR1JCWjdQMGxRZWUzLVF0dVN0RDlzMFhIMDRkTDYzb241SHFRcF92emVaZVFib05RT3VWZTNIelBKVDZxSkpVSjJQVEVnUmhDcW9DNlo5eXJ3UTNpOTRWUE5wbjVBUmNibWd4U2lHOHhId3NyX2NySGVWS2NWMG5wUmhiMm9KQ1NmNEhrTw?oc=5)
 

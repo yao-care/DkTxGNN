@@ -1,137 +1,39 @@
 {
-  "last_updated": "2026-12-31T15:48:33.891019+00:00",
-  "total_count": 82,
-  "matched_count": 67,
+  "last_updated": "2026-12-31T21:35:22.268408+00:00",
+  "total_count": 66,
+  "matched_count": 65,
   "news": [
     {
-      "id": "2a3079b8d12a",
-      "title": "Krever forbud mot privat fyrverkeri: – Dyr kan slite resten av livet - Ås Avis",
-      "published": "2026-12-31T13:48:50+00:00",
-      "summary": "Krever forbud mot privat fyrverkeri: – Dyr kan slite resten av livet&nbsp;&nbsp;Ås Avis",
+      "id": "87db134ad9b0",
+      "title": "Trond brøt sammen på vei til jobb og kom aldri tilbake",
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "Trond brøt sammen på vei til jobb og kom aldri tilbake&nbsp;&nbsp;Frifagbevegelse",
       "sources": [
         {
-          "name": "Ås Avis",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlZBSldXakdBZmRaaUZUTVgyUTBkRTliTXkwUWtQR0Y4b3BMbWgyLTI4UWRRQ3lLYTlzZlBHMDRBc25FcmFDSFA3aF95QlhKMjE5emI1bEJ2MU05alZqdkQ3NFUyZWRZM2RSSnFGRFBvVWFUbE9UWGNqaXlhaDVTQ0M3NE9oeGhPb20tOWV3OEZzajQzOUN0ei14cEJiZVBpVEhF?oc=5"
+          "name": "Frifagbevegelse",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjRtSnZSdTBiYnV6QTBId1F3Y3VrLW1aVkFjSEdsS3hQOXdRenp2ZS1MTjR3VU5aNDV0bjZSbUFuaU55OE5aVFhDLU9HcEcxWEh5OElWWXgtS0RsSThnSTVtWGprVEFyTDBMMWFsUXhET0lqMzkyaXN3MHlpZVNnUnZETXlUSlZmY3FDWTFQbTRmV1RRYm9mMS1pR0VpZGVGODFn?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "546302cdc347",
-      "title": "Investerer 7,5 millioner i nytt produkt: – Mine egne diagnoser startet det hele",
-      "published": "2026-12-30T15:41:12+00:00",
-      "summary": "Investerer 7,5 millioner i nytt produkt: – Mine egne diagnoser startet det hele&nbsp;&nbsp;adressa.no",
+      "id": "e089647c530d",
+      "title": "Slik kan barn og unge med PTSD få færre negative tanker",
+      "published": "2026-12-29T23:01:21+00:00",
+      "summary": "Slik kan barn og unge med PTSD få færre negative tanker&nbsp;&nbsp;Forskning.no",
       "sources": [
         {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVJiWG83Q0pEeEI4MGpNcE80dDF0ck5qcTNTbFBwNnE3cXZVekFld2xNX0s0SS1DcWRKMGtsOEpTdFRiMk1MREVnVmYxX01CWlBzQVBlRmZIVm5BRkNDZFhVN2V3RW9YZFZHaUdwaE5zT1AtaUNpcmNwcVppaGFTZ1Bkdw?oc=5"
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbExHM19QazVSQ1hWMnRPbXJ3TGxBdzcyajYyeTlONFFST1d4MU4zM0ZQOWJURDlVZFpvQjkxTTRUNUgzZjc5TWRGRjBDTmExM3IwRW1XOElrTmlXdFZjeE0tU0RORUozQk9TZDRnMk1ILVVWb0NST09aTlVCLW42UTRib3hXdmtqVmhObGl6ZTllQVlXWnR6cE1kMXduem50ZUJKZ0FYRWozZ09YSVJVcWFYREJ2dURkMXNFVGE1dHNNeWpTVko5b2ZDSTN3WGNvckFlRVVXX3lObTBUVU8zQzE3TEZIWGhxRXpZMjM3alhPTDBnakF2dU1TNzFIUjU3UWIwVUgxNUhYanZDZE5EZU1B?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "330474b314ba",
-      "title": "Nå flytter de",
-      "published": "2026-12-30T15:10:20+00:00",
-      "summary": "Nå flytter de&nbsp;&nbsp;gat.no",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "gat.no",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaGR0QndPS2NqNGRRSjFyU1dPSXBGTmUxbHJnUXczaEVXMTkxM3hmZUs4Y2tqU1hfS3NDZjNfbUV6NzFjZFdTOVg3QkZfRm5PYkVsUUZxRlhoTGFZTEs1OUJKVjNGSzUyOWppRXU5eF9scVE4S2YtbHY2enQ1Z3JJTU9MVElXVUtJ?oc=5"
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD"
         }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9cfeae31add0",
-      "title": "Annonsørinnhold: Slik unngår du å bli syk av flått",
-      "published": "2026-12-30T13:30:31+00:00",
-      "summary": "Annonsørinnhold: Slik unngår du å bli syk av flått&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1reDlHUlR5akxnYU1Gb1JyQkhEbURPTUZ6QU1ScWtnbl92UGVybDZoZFBDa19neUxXS2otOVJnay1kNjliQ1UwTFdaR1VIYldvUXNFRURiMHF0ellLYlJwRFVJWlpzQUExeFhIRi1WR1MzdVFqdUM1MXVn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "acdd352d0e95",
-      "title": "Annonsørinnhold: Nyttårsmotivasjonen: Slik sikrer du at de gode forsettene varer",
-      "published": "2026-12-30T11:28:41+00:00",
-      "summary": "Annonsørinnhold: Nyttårsmotivasjonen: Slik sikrer du at de gode forsettene varer&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHNPZ0JlZ0VtZkFHUUppQ1M0cUtzVm1jRldjcFFfOFUtZjA5UVp4LVZRVTVNelZPbVJvZFlZN2c5ajZfejV1VUdibG1YdjFHSjBJdHZRSEdZZ2hERE5ENFlKSkdTQVgxYlYwQy0zTmRqTldaeTZBLUpkY2xZY2tpUFBoalBVUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5d6ddcfdba6f",
-      "title": "Irwin Naturals Steel Labido Red Review: Ingredients and Benefits - View cJap59Arh",
-      "published": "2026-12-30T08:31:23+00:00",
-      "summary": "Irwin Naturals Steel Labido Red Review: Ingredients and Benefits - View cJap59Arh&nbsp;&nbsp;NTNU",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUJMS01WZk1wVGpIVVg4UnhQc1ppeWV1OVN3UmVlNU5DRVU0OVRRblVFWUtGOHU5NlhTek9XczhlM0FKaFM2WldkN0gwOWFqd05WMFVuZVpDTUdzZk1fTXNiUVpOUXg2c0VzRG5PM2lzZWJka2FsbWdLaHozblpzRHdINzZVZzZfd1JkTGZVZmVULTFUNTVj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b62067a54e0a",
-      "title": "Nå er badesesongen i gang",
-      "published": "2026-12-30T08:22:28+00:00",
-      "summary": "Nå er badesesongen i gang&nbsp;&nbsp;VG",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFJ1YmN6bGh4S3pFQ05Qaml1SG5OY0N0cUM4Sm8xYWZmT09Vb1RPanNuZ085bWtZMzlyd0dQMmkxT2lsalEwc0NCcXFvYjZLSUR5bi1scXBlbWhUNmt2NW5jaFhtXzczM0FvSTN2c2hlUlFqT3QxRTZnNzg1bHp6ckZGbDBsM2NaUUVCVWkySW5GR2VxLWxUUm5nVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "eb85f75cce6d",
-      "title": "Fysisk aktivitet er kongeveien til god psykisk helse - Dagens Næringsliv | DN",
-      "published": "2026-12-30T08:10:00+00:00",
-      "summary": "Fysisk aktivitet er kongeveien til god psykisk helse&nbsp;&nbsp;Dagens Næringsliv | DN",
-      "sources": [
-        {
-          "name": "Dagens Næringsliv | DN",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT1dkdi1KcFdKaEVYanV3XzdsQU9uZk5iUEQ2UDdKN19xWHhmbmVXN2ZtcHRBWGF6bTk5UENDYXdRaHd6bXVMSzQxSDFPZ003bHNFNUdFUWZIcUFCWUNsSTdpbG9JTGIzbDkwd3BwTnlmMHZTWXdVRkVHa1luMGlwVng4Uk1PVjFVTUFna2xLQzI4MFQ3cWtpOF84ejRRdHJ0MDFGazFzTmotbF9NSjkxYzVVeTdwbkY2dkE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "10c933ad8317",
-      "title": "Psykisk helsevern: Å forstå det riktig for å unngå stigma og fordømmelse.",
-      "published": "2026-12-30T07:40:50+00:00",
-      "summary": "Psykisk helsevern: Å forstå det riktig for å unngå stigma og fordømmelse.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHRZMkdGZFJEdkpxNkE2eVBlQnhhNk9Vcks0enpwQ3NaRXFHZl9xTmF4VG5TYWFyV0MxaVBJdk9PR3J1U29KNHZZdU5nRzhRLTh4aHBiaVpBaEdIQjF0aTc2Q1hJX3NMa0RjRS1udm5HM0FBV0kzcTJuM3pyNE9BaTJxSGlvM3RzdGs2eWNabFhyQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "25941fbb6578",
-      "title": "Nyheter, Helse | Johannes deler historien om helseangst: – Det føltes ut som om jeg skulle dø - Aura Avis",
-      "published": "2026-12-30T04:01:00+00:00",
-      "summary": "Nyheter, Helse | Johannes deler historien om helseangst: – Det føltes ut som om jeg skulle dø&nbsp;&nbsp;Aura Avis",
-      "sources": [
-        {
-          "name": "Aura Avis",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVi1SSGJnVlpDOU1iX0UwX29kSVpVS3V4dV84akUyOEVCSHpiT3FfY2VFcFhiMlZfbmhfR0huckZuZEp0Y0tEZEpER3JyUXd5R0ZsckpCclVYeHhHQklEelZUcmV6SkV1VGJjdHVjNGo4WExPaUxnNHVMVG9iNHJKclcwOTRXQ2pmZmlPZl9ZYldMMVpZRXVib2J0bEk5MS1rd3Z4LTZCa3REN0JpNkZF?oc=5"
-        }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "36deb3a37082",
@@ -151,71 +53,6 @@
           "keyword": "angst"
         }
       ]
-    },
-    {
-      "id": "a086fa38e629",
-      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
-      "published": "2026-12-29T23:01:29+00:00",
-      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cade0e0bfd56",
-      "title": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet.",
-      "published": "2026-12-29T18:36:10+00:00",
-      "summary": "Psykologen grublet seg utslitt. Ett spørsmål ble vendepunktet.&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3NXeUhGSVJuUmsyQVEyb0xqVE9OdmR4RFZKaW4xVTBHNEdTNS1ha1pIaVJ0T3JhdWxaYmU2MjFzNG5XT3lkUzh2SDJaclF1ZnJpajVGTXRrSHlvdzExWlBMOW9zVUZIVzVDbm9QRFIzZ0NpYjZsVXRzQ2R5bE9EUFg4NzFsazdsZGlUeHlfbS1xUW9iNm10U1g4RkhqOEk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "620f031a11d4",
-      "title": "«Gjerningsmannen» som fikk kvinnen til gjentatte ganger å se slanger og reptiler krype rundt i huset hennes.",
-      "published": "2026-12-29T16:08:55+00:00",
-      "summary": "«Gjerningsmannen» som fikk kvinnen til gjentatte ganger å se slanger og reptiler krype rundt i huset hennes.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZTlpLU16Wmozckg0MmVaY0NXQnFPSG9WcGhJeWlOQ3RYTkZOQ1FnbUtRMkMzVmY4YnQySzJ2UGNWTWVYQndHZ2h2UG96bjhITWc0ZlR4V3VhZ1pPWWVrWnVvNEZJSFAwUFZ6RGgwZ3AzWlN5QnlaRUdLSnFFdUtwYzIzY2dVdlRIY2lPOFlnUGFtUkhFeTB3cg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d9d9a872e774",
-      "title": "Strømbrudd i ni ukrainske regioner etter nattens russiske angrep",
-      "published": "2026-12-29T09:07:38+00:00",
-      "summary": "Strømbrudd i ni ukrainske regioner etter nattens russiske angrep&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFpjWm52dzVzWEpjUDYtV1VQOVI1ZndkQWo4WkxqaE90enJyd05GNDlSZDVSSERqQmI3TWhmY1E5MEVCa1ZvWGttX2tqaXhBdF9OWnZSSzFuNUtlS0pBTUFzeHAxWGxqTGIxeE5abzhRV1hiSndlRTVjSVo2WU81cnJCRnA4N2cxY0drM3NIb1JSX1Yxc1RKQzBUX0xueEdfUWhiV3p0TUMzRWtN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2d8bec501c19",
-      "title": "Skulle avslutte på topp. I stedet havnet han på akutten",
-      "published": "2026-12-27T20:05:46+00:00",
-      "summary": "Skulle avslutte på topp. I stedet havnet han på akutten&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5TVQ4cVI2em1KN3kzSjRmR3RwT01YUVBLNW5KOEpsOGtHN3ctQ3dQWGY4dXd2NHU4aGkxQ2p0aHd0Nlo5RUdmQWpIOG1DV0pEQmRJNHJVSFQ2aWZTMlhMT1FUMFVINjlkb2VQM28zbHp4N2ZERkVybmFBSQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "602f3c2b2a13",
@@ -1404,63 +1241,6 @@
           "type": "indication",
           "name": "anxiety",
           "keyword": "angst"
-        }
-      ]
-    },
-    {
-      "id": "b2198d257854",
-      "title": "Tilbakekaller svensk kjøttdeig etter salmonella­funn",
-      "published": "2026-12-01T21:03:50+00:00",
-      "summary": "Tilbakekaller svensk kjøttdeig etter salmonella­funn&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
-      "id": "ae5f37cddbe3",
-      "title": "Tilbakekaller produkt etter funn av salmonella",
-      "published": "2026-12-01T18:34:47+00:00",
-      "summary": "Tilbakekaller produkt etter funn av salmonella&nbsp;&nbsp;bladet.no",
-      "sources": [
-        {
-          "name": "bladet.no",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
-      "id": "1ff652362dc0",
-      "title": "«After Work Blues» sparker i gang førjulshelga",
-      "published": "2026-12-01T19:00:00+00:00",
-      "summary": "«After Work Blues» sparker i gang førjulshelga&nbsp;&nbsp;Fjell-Ljom",
-      "sources": [
-        {
-          "name": "Fjell-Ljom",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRjBVVU5zRUdlTUREb3hTSndybU5lTUN0LWliV1lRLU5SbzdTZ3ZjU2pqUkh1U3g2RHRXSTRIZ0JNWjgxZ0VOSmNqbkRQQXRpOUdIRmx3ZEpxeHgtVk9Jd1h6dnJDTUZGUnZURC1SOWtFRjhFdy02Wlp0WUMybnRmWkxFWmlYclpZMDMzU205VnRBZUV4SURjMlRZRFBSMzVRU0dkakp3a1VzenlYcWtTcGQ4cWpOaFdsT0E?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "canker sore",
-          "keyword": "after"
         }
       ]
     },
