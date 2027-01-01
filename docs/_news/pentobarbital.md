@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Pentobarbital?">
-<strong>Pentobarbital</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 9 forudsagte indikationer.
+<strong>Pentobarbital</strong> har i øjeblikket <strong>4 nyhedsartikler</strong> og 9 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Denne side kombinerer de AI-forudsagte indikationer for Pentobarbital med de sen
 <p><a href="{{ '/drugs/pentobarbital/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (2)
+## Relaterede nyheder (4)
+
+### [Administrerende direktør i Novo Nordisk Vietnam: «Ikke bare se på fedme etter tallet på vekten»](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0FTRFFhNUllYUpHWWhQbU1lSlhuLUN5ejZ0RDYwa3pEU2VSTXZvQXpWWTRISWgxNkx0eXhCTmVoTmhHbnBFTkxvV1AtSFdCaUxWU21JWEx5U0xHemRGZS1Ydi1ySzdwMUlWbG13Wmc0b0poNkpJZlFlRmh0V20wM3lWeEttVGNxOFJsaEREcEh0SnNDdGc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Fedme</span>
+
+<span class="news-basis">Sammenhæng: “Fedme” → forudsagt indikation “Fedme (obesity disorder)” (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0FTRFFhNUllYUpHWWhQbU1lSlhuLUN5ejZ0RDYwa3pEU2VSTXZvQXpWWTRISWgxNkx0eXhCTmVoTmhHbnBFTkxvV1AtSFdCaUxWU21JWEx5U0xHemRGZS1Ydi1ySzdwMUlWbG13Wmc0b0poNkpJZlFlRmh0V20wM3lWeEttVGNxOFJsaEREcEh0SnNDdGc?oc=5)
+
+---
+
+### [Færre har fedme – bortsett fra i én aldersgruppe](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLUkxWXpxcjZNSjhGd2ZHY2ptbnFnMU96b0dQV3Q0Q2c3cTJ5ZHduSmdjZFVfRDQxOHZqTTNiUzJMQ2xQUnhrNndtU0pRUGM5QTBLX1NfbFAtczAyREtTcWJQUDFPNUw3VXFYMWZlWkRsMFFxZnBiTXZPbnVtU2lUNWVvZnRBLWdEdW5aM1Y2MUVIUENuQlVQV1BfTjZmb2hyOTYyM01n?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Fedme</span>
+
+<span class="news-basis">Sammenhæng: “Fedme” → forudsagt indikation “Fedme (obesity disorder)” (L5)</span>
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLUkxWXpxcjZNSjhGd2ZHY2ptbnFnMU96b0dQV3Q0Q2c3cTJ5ZHduSmdjZFVfRDQxOHZqTTNiUzJMQ2xQUnhrNndtU0pRUGM5QTBLX1NfbFAtczAyREtTcWJQUDFPNUw3VXFYMWZlWkRsMFFxZnBiTXZPbnVtU2lUNWVvZnRBLWdEdW5aM1Y2MUVIUENuQlVQV1BfTjZmb2hyOTYyM01n?oc=5)
+
+---
 
 ### [Fra AI-mani til milliardformue: Amerikansk milliardærkvinne står overfor store spørsmål om filantropi.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNklqQmV4TEpoS25IOEVmaW43WXhrckQ3Qk5NSmFYbkV4RnRGSjh0Z3pSNmFaTW5EYl9IYkF0dGFnSFdLdjhFd2liVW83bGRNZ25UaWxaQ3dXaDJDQ3dnbEQ4dHdQUUllT1VoLWVoRldUU3d5RmZkSGJlTWpXX2xpZGR4VEF5NU9ucDROSlBoR1UyYjFpd3Z2UWNDTUdUOHdoelB0VjNsdzVMMUpadkdwZmlNTQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheder om Fedme (obesity disorder)"
 parent: Sundhedsnyheder
 nav_exclude: true
-description: "Sundhedsnyheder om Fedme (obesity disorder). 1 artikler, 4 relaterede lægemidler."
+description: "Sundhedsnyheder om Fedme (obesity disorder). 3 artikler, 4 relaterede lægemidler."
 permalink: /news/obesity-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nyheder om Fedme (obesity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Fedme (obesity disorder)?">
-<strong>Fedme (obesity disorder)</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 4 relaterede lægemidler.
+<strong>Fedme (obesity disorder)</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 4 relaterede lægemidler.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ Denne side samler de seneste sundhedsnyheder om “Fedme” og viser særskilt d
 </ul>
 </div>
 
-## Relaterede nyheder (1)
+## Relaterede nyheder (3)
+
+### [Administrerende direktør i Novo Nordisk Vietnam: «Ikke bare se på fedme etter tallet på vekten»](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0FTRFFhNUllYUpHWWhQbU1lSlhuLUN5ejZ0RDYwa3pEU2VSTXZvQXpWWTRISWgxNkx0eXhCTmVoTmhHbnBFTkxvV1AtSFdCaUxWU21JWEx5U0xHemRGZS1Ydi1ySzdwMUlWbG13Wmc0b0poNkpJZlFlRmh0V20wM3lWeEttVGNxOFJsaEREcEh0SnNDdGc?oc=5)
+
+2026-12-31
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0FTRFFhNUllYUpHWWhQbU1lSlhuLUN5ejZ0RDYwa3pEU2VSTXZvQXpWWTRISWgxNkx0eXhCTmVoTmhHbnBFTkxvV1AtSFdCaUxWU21JWEx5U0xHemRGZS1Ydi1ySzdwMUlWbG13Wmc0b0poNkpJZlFlRmh0V20wM3lWeEttVGNxOFJsaEREcEh0SnNDdGc?oc=5)
+
+---
+
+### [Færre har fedme – bortsett fra i én aldersgruppe](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLUkxWXpxcjZNSjhGd2ZHY2ptbnFnMU96b0dQV3Q0Q2c3cTJ5ZHduSmdjZFVfRDQxOHZqTTNiUzJMQ2xQUnhrNndtU0pRUGM5QTBLX1NfbFAtczAyREtTcWJQUDFPNUw3VXFYMWZlWkRsMFFxZnBiTXZPbnVtU2lUNWVvZnRBLWdEdW5aM1Y2MUVIUENuQlVQV1BfTjZmb2hyOTYyM01n?oc=5)
+
+2026-12-30
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLUkxWXpxcjZNSjhGd2ZHY2ptbnFnMU96b0dQV3Q0Q2c3cTJ5ZHduSmdjZFVfRDQxOHZqTTNiUzJMQ2xQUnhrNndtU0pRUGM5QTBLX1NfbFAtczAyREtTcWJQUDFPNUw3VXFYMWZlWkRsMFFxZnBiTXZPbnVtU2lUNWVvZnRBLWdEdW5aM1Y2MUVIUENuQlVQV1BfTjZmb2hyOTYyM01n?oc=5)
+
+---
 
 ### [Vi må snakke mer om overvekt og fedme, ikke mindre](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ1hFcHBEQnNlenMwcjYxUWprZFBNT09nRVRNUFdmVGVtbWZ6cENTQWRlcWpRTzZvem5ZZ00ybmRrQUlYVmplNmJsRjY3dnNhaHJ1WnBfZGVxWC1Nc1h0aTI0MnVGdGhEOTY1SmtoamNvLV9JOTBPdHNZYjVfNmxkd0gxMXRkTWVCcHFEbkFDMVZnd1M1ODhLQmhYTEdBMXdIOEdVOQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Orlistat. 1 forudsagte indikationer."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nyheder om Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Orlistat?">
-<strong>Orlistat</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 1 forudsagte indikationer.
+<strong>Orlistat</strong> har i øjeblikket <strong>3 nyhedsartikler</strong> og 1 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Denne side kombinerer de AI-forudsagte indikationer for Orlistat med de seneste 
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (1)
+## Relaterede nyheder (3)
+
+### [Administrerende direktør i Novo Nordisk Vietnam: «Ikke bare se på fedme etter tallet på vekten»](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0FTRFFhNUllYUpHWWhQbU1lSlhuLUN5ejZ0RDYwa3pEU2VSTXZvQXpWWTRISWgxNkx0eXhCTmVoTmhHbnBFTkxvV1AtSFdCaUxWU21JWEx5U0xHemRGZS1Ydi1ySzdwMUlWbG13Wmc0b0poNkpJZlFlRmh0V20wM3lWeEttVGNxOFJsaEREcEh0SnNDdGc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Fedme</span>
+
+<span class="news-basis">Sammenhæng: “Fedme” → oprindelig indikation</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0FTRFFhNUllYUpHWWhQbU1lSlhuLUN5ejZ0RDYwa3pEU2VSTXZvQXpWWTRISWgxNkx0eXhCTmVoTmhHbnBFTkxvV1AtSFdCaUxWU21JWEx5U0xHemRGZS1Ydi1ySzdwMUlWbG13Wmc0b0poNkpJZlFlRmh0V20wM3lWeEttVGNxOFJsaEREcEh0SnNDdGc?oc=5)
+
+---
+
+### [Færre har fedme – bortsett fra i én aldersgruppe](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLUkxWXpxcjZNSjhGd2ZHY2ptbnFnMU96b0dQV3Q0Q2c3cTJ5ZHduSmdjZFVfRDQxOHZqTTNiUzJMQ2xQUnhrNndtU0pRUGM5QTBLX1NfbFAtczAyREtTcWJQUDFPNUw3VXFYMWZlWkRsMFFxZnBiTXZPbnVtU2lUNWVvZnRBLWdEdW5aM1Y2MUVIUENuQlVQV1BfTjZmb2hyOTYyM01n?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Fedme</span>
+
+<span class="news-basis">Sammenhæng: “Fedme” → oprindelig indikation</span>
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLUkxWXpxcjZNSjhGd2ZHY2ptbnFnMU96b0dQV3Q0Q2c3cTJ5ZHduSmdjZFVfRDQxOHZqTTNiUzJMQ2xQUnhrNndtU0pRUGM5QTBLX1NfbFAtczAyREtTcWJQUDFPNUw3VXFYMWZlWkRsMFFxZnBiTXZPbnVtU2lUNWVvZnRBLWdEdW5aM1Y2MUVIUENuQlVQV1BfTjZmb2hyOTYyM01n?oc=5)
+
+---
 
 ### [Vi må snakke mer om overvekt og fedme, ikke mindre](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ1hFcHBEQnNlenMwcjYxUWprZFBNT09nRVRNUFdmVGVtbWZ6cENTQWRlcWpRTzZvem5ZZ00ybmRrQUlYVmplNmJsRjY3dnNhaHJ1WnBfZGVxWC1Nc1h0aTI0MnVGdGhEOTY1SmtoamNvLV9JOTBPdHNZYjVfNmxkd0gxMXRkTWVCcHFEbkFDMVZnd1M1ODhLQmhYTEdBMXdIOEdVOQ?oc=5)
 

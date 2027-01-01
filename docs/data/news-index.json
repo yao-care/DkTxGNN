@@ -1,7 +1,77 @@
 {
-  "generated": "2027-01-01T10:19:09.540964+00:00",
-  "count": 66,
+  "generated": "2027-01-01T16:55:46.847283+00:00",
+  "count": 68,
   "news": [
+    {
+      "id": "55ab82aa1751",
+      "title": "Administrerende direktør i Novo Nordisk Vietnam: «Ikke bare se på fedme etter tallet på vekten»",
+      "published": "2026-12-31T17:45:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0FTRFFhNUllYUpHWWhQbU1lSlhuLUN5ejZ0RDYwa3pEU2VSTXZvQXpWWTRISWgxNkx0eXhCTmVoTmhHbnBFTkxvV1AtSFdCaUxWU21JWEx5U0xHemRGZS1Ydi1ySzdwMUlWbG13Wmc0b0poNkpJZlFlRmh0V20wM3lWeEttVGNxOFJsaEREcEh0SnNDdGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "Fedme",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "pentobarbital",
+              "name": "Pentobarbital",
+              "url": "/drugs/pentobarbital/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a1f4eac9192",
+      "title": "Færre har fedme – bortsett fra i én aldersgruppe",
+      "published": "2026-12-30T08:21:49+00:00",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLUkxWXpxcjZNSjhGd2ZHY2ptbnFnMU96b0dQV3Q0Q2c3cTJ5ZHduSmdjZFVfRDQxOHZqTTNiUzJMQ2xQUnhrNndtU0pRUGM5QTBLX1NfbFAtczAyREtTcWJQUDFPNUw3VXFYMWZlWkRsMFFxZnBiTXZPbnVtU2lUNWVvZnRBLWdEdW5aM1Y2MUVIUENuQlVQV1BfTjZmb2hyOTYyM01n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity disorder",
+          "keyword": "Fedme",
+          "related_drugs": [
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "pentobarbital",
+              "name": "Pentobarbital",
+              "url": "/drugs/pentobarbital/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "044ec86702f0",
       "title": "Fra AI-mani til milliardformue: Amerikansk milliardærkvinne står overfor store spørsmål om filantropi.",
