@@ -1,17 +1,69 @@
 {
-  "last_updated": "2026-12-31T21:35:22.268408+00:00",
-  "total_count": 66,
+  "last_updated": "2027-01-01T02:13:33.767487+00:00",
+  "total_count": 70,
   "matched_count": 65,
   "news": [
     {
-      "id": "87db134ad9b0",
-      "title": "Trond brøt sammen på vei til jobb og kom aldri tilbake",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "Trond brøt sammen på vei til jobb og kom aldri tilbake&nbsp;&nbsp;Frifagbevegelse",
+      "id": "5cc8b09b1d7c",
+      "title": "Nye regler i 2027: Endringer for arv, bolig og bil - Østlandets Blad",
+      "published": "2026-12-31T15:54:07+00:00",
+      "summary": "Nye regler i 2027: Endringer for arv, bolig og bil&nbsp;&nbsp;Østlandets Blad",
+      "sources": [
+        {
+          "name": "Østlandets Blad",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVAzR0k0UU9BZEJadjhodGQ1Z0wwVXZzaDhiMHppeGNpdFltTzJld1ZPekZNZGREVXpQckRXbE5VbXBubzBVRE5zOHNfaEdTWEVDYWZyTHlfenBxMGpJeVI1Q0tjV2FwV3FsT21oSllPUHNSajBTNmhiWUpLVVRrM1kxT25YUE1NWG53?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "10b10a5519ed",
+      "title": "Våkner om morgenen med oppblåsthet og trang til å gjøre avføring, men klarer det ikke: Hvorfor?",
+      "published": "2026-12-31T06:10:40+00:00",
+      "summary": "Våkner om morgenen med oppblåsthet og trang til å gjøre avføring, men klarer det ikke: Hvorfor?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPenV1SkxBX0g1TE5JUVo4MXJwVk5EaW83X24yMUVZNXYtMkNwRmkyVTQ0WG1oZW9YbGlwVzdvNlR2SFNZWU56bUswbjBpcTQtN2w0bVF2Q3NGQzFBR0hlaUJ0ZkZLQTMzUHo2WV9KTHVGc3ZPTVZoNUlBX0RseTk5SHRrdGlKX0pxdjBBY0dvbkVrZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4466a337382d",
+      "title": "2026: Vitenskapen beviser verdien av hvert minutt med trening.",
+      "published": "2026-12-30T06:42:36+00:00",
+      "summary": "2026: Vitenskapen beviser verdien av hvert minutt med trening.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLTkzQlNJRjNkVmRoMlRGeHJDMmZKb3BiZ1lfZjlGTVZRUWdmMmlKY3RXUktJM1N2NUlueW1vYzhaV0dNX1pLVDZXd181bWxjYzVZTVhJSkpIR3dpSGx6U3hiY0lYTXdSLTh6dmtsVE9kR3RyUHVoYnkwTjdvdkMzREJERDFOOHp0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9622eacea7d0",
+      "title": "Salget har økt med over 200 millioner tabletter: Nå advarer helsetoppene foreldre mot uheldig Paracet-bruk",
+      "published": "2026-12-29T15:01:35+00:00",
+      "summary": "Salget har økt med over 200 millioner tabletter: Nå advarer helsetoppene foreldre mot uheldig Paracet-bruk&nbsp;&nbsp;Dagens.no",
+      "sources": [
+        {
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd29aekdhRHBtc20yU1lZajA2Nk5lQmF1QTZQOFVEcXRzeUY0ZFlPWTl0cm1MUlRRN1NZcmFhakVDMkhBNjZmSF9NVy1uSnNkdEptdjJoSzJMYTgzVTJXYkxhOVZIMkt0dkJvdldOTFBWTjhiQzBNcHZQbGZXVjNrMnlUN1ZVeUtSWXFuQnRBVWswOFBhZk0xc0JPOW1HXzlyNnFERlpHaHBsN0F5SVN4cVhCNXhDUzB6bndCUkdMV3dsOUxqT2pYTUs1MW1oTkcwVlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "93e41e53746a",
+      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Frifagbevegelse",
       "sources": [
         {
           "name": "Frifagbevegelse",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjRtSnZSdTBiYnV6QTBId1F3Y3VrLW1aVkFjSEdsS3hQOXdRenp2ZS1MTjR3VU5aNDV0bjZSbUFuaU55OE5aVFhDLU9HcEcxWEh5OElWWXgtS0RsSThnSTVtWGprVEFyTDBMMWFsUXhET0lqMzkyaXN3MHlpZVNnUnZETXlUSlZmY3FDWTFQbTRmV1RRYm9mMS1pR0VpZGVGODFn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUmx1VEJvaW1DUWlGSXYwNWtiUjltaTVvbkNHQzB5UGVuQUt6SGhVcXBjQTlmT1dUY0IzSWM2TmJrNW9uYkNmNDNucEhQTkkwWDg3cTFRVThmUDRHaFZ2NVpTUE10LVpkOEFDcXBQVnVxeEdvd2ttNlhkT2d1T2lNaExzSS01YmpDMnhEaHpwUFowaHA3SmI2OVVib2Q5aG02?oc=5"
         }
       ],
       "matched_keywords": []
