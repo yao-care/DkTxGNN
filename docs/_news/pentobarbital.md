@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Pentobarbital. 9 forudsagte indikationer."
 permalink: /news/pentobarbital/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nyheder om Pentobarbital
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Pentobarbital?">
-<strong>Pentobarbital</strong> har i øjeblikket <strong>1 nyhedsartikler</strong> og 9 forudsagte indikationer.
+<strong>Pentobarbital</strong> har i øjeblikket <strong>2 nyhedsartikler</strong> og 9 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Denne side kombinerer de AI-forudsagte indikationer for Pentobarbital med de sen
 <p><a href="{{ '/drugs/pentobarbital/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (1)
+## Relaterede nyheder (2)
+
+### [Fra AI-mani til milliardformue: Amerikansk milliardærkvinne står overfor store spørsmål om filantropi.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNklqQmV4TEpoS25IOEVmaW43WXhrckQ3Qk5NSmFYbkV4RnRGSjh0Z3pSNmFaTW5EYl9IYkF0dGFnSFdLdjhFd2liVW83bGRNZ25UaWxaQ3dXaDJDQ3dnbEQ4dHdQUUllT1VoLWVoRldUU3d5RmZkSGJlTWpXX2xpZGR4VEF5NU9ucDROSlBoR1UyYjFpd3Z2UWNDTUdUOHdoelB0VjNsdzVMMUpadkdwZmlNTQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">mani</span>
+
+<span class="news-basis">Sammenhæng: “mani” → forudsagt indikation “Manisk bipolar lidelse (manic bipolar affective disorder)” (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNklqQmV4TEpoS25IOEVmaW43WXhrckQ3Qk5NSmFYbkV4RnRGSjh0Z3pSNmFaTW5EYl9IYkF0dGFnSFdLdjhFd2liVW83bGRNZ25UaWxaQ3dXaDJDQ3dnbEQ4dHdQUUllT1VoLWVoRldUU3d5RmZkSGJlTWpXX2xpZGR4VEF5NU9ucDROSlBoR1UyYjFpd3Z2UWNDTUdUOHdoelB0VjNsdzVMMUpadkdwZmlNTQ?oc=5)
+
+---
 
 ### [Vi må snakke mer om overvekt og fedme, ikke mindre](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ1hFcHBEQnNlenMwcjYxUWprZFBNT09nRVRNUFdmVGVtbWZ6cENTQWRlcWpRTzZvem5ZZ00ybmRrQUlYVmplNmJsRjY3dnNhaHJ1WnBfZGVxWC1Nc1h0aTI0MnVGdGhEOTY1SmtoamNvLV9JOTBPdHNZYjVfNmxkd0gxMXRkTWVCcHFEbkFDMVZnd1M1ODhLQmhYTEdBMXdIOEdVOQ?oc=5)
 

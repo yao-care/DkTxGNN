@@ -1,135 +1,148 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T02:12:34.097807+00:00",
-  "count": 5,
+  "fetched_at": "2027-01-01T10:18:14.445986+00:00",
+  "count": 6,
   "queries": [
-    "Heparin-cofaktor-2-mangel",
-    "Hepatisk porfyri",
-    "Hepatitis E-virusinfektion",
-    "Hjernestammeinfarkt",
-    "Hjertesygdom",
-    "Hjertetumor",
-    "Hodgkin lymfom",
-    "Hodgkins lymfom",
-    "Homozygot familiær hyperkolesterolæmi",
-    "Hovedpine",
-    "Humant herpesvirus 8-relateret tumor",
-    "Hurlers syndrom",
-    "Hvirvelanomalier med variabel endokrin og T-celledysfunktion",
-    "Hyperamylasæmi",
-    "Hyperfosfatæmi",
-    "Hypermobilitet af coccyx",
-    "Hyperthyroidisme",
-    "Hypertrikose",
-    "Hypervitaminose",
-    "Hypofysecancer",
-    "Hypotrichosis simplex i hovedbunden",
-    "IPMN",
-    "Ikke-seminomatøs læsion",
-    "Infektiøs otitis media",
-    "Interventrikulært septumaneurisme",
-    "Intrakraniel arteriosklerose",
-    "Irritabel tarm-syndrom",
-    "Iskæmisk sygdom",
-    "Isotretinoin-lignende syndrom",
-    "K-vitaminmangelblødning",
-    "Kaliummangelsygdom",
-    "Kallmanns syndrom",
-    "Kaposis sarkom",
-    "Kolesterolester-transferprotein-mangel",
-    "Kolobomatøs mikroftalmi-rhizomel dysplasi-syndrom",
-    "Kongenit ichthyosiform erytrodermi",
-    "Konjunktivitis",
-    "Koronararteriesygdom",
-    "Korsakoffs syndrom",
-    "Krabbes sygdom",
-    "Kraniofacial konodysplasi",
-    "Kronisk hepatitis B-virusinfektion",
-    "Kronisk hepatitis C-virusinfektion",
-    "Kuldeurticaria",
-    "Kvindelig brystkræft",
-    "LAL-D",
-    "Langerhanscellehistiocytose",
-    "Laubry-Pezzi syndrom",
-    "Leddegigt",
-    "Lepra",
-    "Lesch-Nyhan syndrom",
-    "Lesch-Nyhans syndrom",
-    "Lewy body demens",
-    "Lewy-legeme demens",
-    "Lingual-facial-bukkal dyskinesi",
-    "Lokaliseret pagetoid retikulose",
-    "Lyme borreliose",
-    "Lymes sygdom",
-    "Lymfosarkom",
-    "Lysosomal lagringssygdom med skeletinvolvering"
+    "kronisk leverbetændelse B",
+    "kronisk leverbetændelse C",
+    "kronisk mellemørebetændelse",
+    "kronisk otitis media",
+    "kronisk rhinosinuitis",
+    "kronisk ticforstyrrelse",
+    "kryptokokmeningitis",
+    "kræft i nyrebækkenet",
+    "kræft i rygmarven",
+    "kuldeallergi",
+    "kuldenældefeber",
+    "kutant B-celle-lymfom",
+    "kutant T-celle-lymfom",
+    "kyssesyge",
+    "kæbecyste",
+    "kønsvorter",
+    "langvarig covid",
+    "lavt antal blodplader",
+    "leverbetændelse type A",
+    "leverbetændelse type B",
+    "leverbetændelse type C",
+    "leverbetændelse type E",
+    "leverikte",
+    "leverinfarkt",
+    "liposarkom",
+    "livmoderpolyp",
+    "long covid",
+    "luftvejsmisdannelse",
+    "lumbal spinalstenose",
+    "lungehindekræft",
+    "lungehypertension",
+    "lungesvigt",
+    "lymfangioleiomyomatose",
+    "lysosomal syre lipase mangel",
+    "madurafod",
+    "malign hypertermi",
+    "malignt glaukom",
+    "malignt melanom",
+    "malignt pleuralt mesoteliom",
+    "mani",
+    "maniodepressiv",
+    "maniodepressivitet",
+    "manisk episode",
+    "mantelcellelymfom",
+    "mastopati",
+    "mavelammelse",
+    "mavesår",
+    "mavesår i tolvfingertarmen",
+    "mavesårssygdom",
+    "medial halscyste",
+    "median arcuate ligament syndrom",
+    "medicininduceret knogleskørhed",
+    "mekoniumaspiration",
+    "meningokokblodforgiftning",
+    "meningokokinfektion",
+    "meningokokker",
+    "meningokoksepsis",
+    "meningokoksygdom",
+    "metakromatisk leukodystrofi",
+    "metastaser"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "5cc8b09b1d7c",
-      "title": "Nye regler i 2027: Endringer for arv, bolig og bil - Østlandets Blad",
-      "published": "2026-12-31T15:54:07+00:00",
-      "summary": "Nye regler i 2027: Endringer for arv, bolig og bil&nbsp;&nbsp;Østlandets Blad",
+      "id": "82180a157456",
+      "title": "Ville beskytte seg: – Ble nektet koronavaksine - NRK",
+      "published": "2026-12-31T11:43:29+00:00",
+      "summary": "Ville beskytte seg: – Ble nektet koronavaksine&nbsp;&nbsp;NRK",
       "sources": [
         {
-          "name": "Østlandets Blad",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVAzR0k0UU9BZEJadjhodGQ1Z0wwVXZzaDhiMHppeGNpdFltTzJld1ZPekZNZGREVXpQckRXbE5VbXBubzBVRE5zOHNfaEdTWEVDYWZyTHlfenBxMGpJeVI1Q0tjV2FwV3FsT21oSllPUHNSajBTNmhiWUpLVVRrM1kxT25YUE1NWG53?oc=5"
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDNKaV81amJQcHFTUS1GYXJrdTZoMkpKVmNEa1dWU3VIcEJJR29pa2NIZk54NER1MG85SVd2VDNwbWRJZnZmbTFkVlk0b0xUOXFCR2VmRlJNYzV5aE1oc242T3RBM1dHbmVLN0FtdW9oc1MtdU16UXdnR3piYkxFVWhvUDAxUQ?oc=5"
         }
       ],
-      "query": "Hodgkin lymfom"
+      "query": "long covid"
     },
     {
-      "id": "4466a337382d",
-      "title": "2026: Vitenskapen beviser verdien av hvert minutt med trening. - Vietnam.vn",
-      "published": "2026-12-30T06:42:36+00:00",
-      "summary": "2026: Vitenskapen beviser verdien av hvert minutt med trening.&nbsp;&nbsp;Vietnam.vn",
+      "id": "af1a47c582e7",
+      "title": "– Jeg går nesten alltid fire fjelltopper før jobb - bygdanytt.no",
+      "published": "2026-12-28T14:16:22+00:00",
+      "summary": "– Jeg går nesten alltid fire fjelltopper før jobb&nbsp;&nbsp;bygdanytt.no",
+      "sources": [
+        {
+          "name": "bygdanytt.no",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3hJcm5DQU8wTlpkcWs2V1dYRWFtbnZ5SktwNll5MEw3bzIyWXVlVGNZak9Kei1yTGJVRVdnMWlHMXFSd3RyNFppYk9acVlYMzFhWEJoU0prMjAxYkhkYi16S1VxSF9OSWVtelplNnZEYVlnTUhEaDBFeTB6OXJlb1pfSWVIbTljcUQ3cC1OS00wVnpPNkp5dkNuSEcyajd0Skdn?oc=5"
+        }
+      ],
+      "query": "malignt melanom"
+    },
+    {
+      "id": "169c75f8cb49",
+      "title": "49’ - Sjanse til Kristall Máni Ingason - TV 2",
+      "published": "2026-12-31T19:33:14+00:00",
+      "summary": "49’ - Sjanse til Kristall Máni Ingason&nbsp;&nbsp;TV 2",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPYmlPZl83S3VLeUlMeWJGaEFjbFRHN2lyZzltV0czanNpLWRNem56MTJWYmZYbkM2SVZob194NU9VY2U4czVfM0Y1YVBtZ1pfb0ppdC1ZZ2VHd01ZdFp4Q0pBMUNfNFkxOGlaQlRNM2YxQ05GSy1fcDBFcWVvUFZzS2xaTW53ckV5LVpZZXdqcFQxbXQwNzgzRTR1R2VxeHd3ZC1yMFplazdDUGh1S3NhbzB4UVNxa2lnS0lqRkpaMTRrMkRieEVEXzZEaFNhM1Y3SlpRNVFJbjVUcjFwQnZPaEJWeFVIVXhRUHJOSkF1Y3pURjZxbEdIOW9iUGprdWE1WWdueWcyd0FQclJ6MXNJbUpreG1lODRVbkFLaE1kdFcwMHBlci1fczczRmZHZw?oc=5"
+        }
+      ],
+      "query": "mani"
+    },
+    {
+      "id": "a01fbddfa6a3",
+      "title": "To på tinget og ni andre nøtter - Oppegård Avis",
+      "published": "2026-12-28T17:03:00+00:00",
+      "summary": "To på tinget og ni andre nøtter&nbsp;&nbsp;Oppegård Avis",
+      "sources": [
+        {
+          "name": "Oppegård Avis",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUE4Q1JpSElXNDNMUG53TUVaZXRiNEpxUjZGMmJfUFgyTDhTaF9DU3RYamNWLTBDRFFiSklGOFpsMDl3U3otc2lGX0xEbFhsNGl5X25iUkNEVWpxNnNVdVExTGJfUFlIazlYaDFwU0NESUZtSlpQaVdyZjFSUXVoRGp3Qm5qcWFQVXFPdGxXaUFqa2ZWNjZDY0tkalUwWlZPbW9SSEVWQQ?oc=5"
+        }
+      ],
+      "query": "mani"
+    },
+    {
+      "id": "044ec86702f0",
+      "title": "Fra AI-mani til milliardformue: Amerikansk milliardærkvinne står overfor store spørsmål om filantropi. - Vietnam.vn",
+      "published": "2026-12-28T11:44:36+00:00",
+      "summary": "Fra AI-mani til milliardformue: Amerikansk milliardærkvinne står overfor store spørsmål om filantropi.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLTkzQlNJRjNkVmRoMlRGeHJDMmZKb3BiZ1lfZjlGTVZRUWdmMmlKY3RXUktJM1N2NUlueW1vYzhaV0dNX1pLVDZXd181bWxjYzVZTVhJSkpIR3dpSGx6U3hiY0lYTXdSLTh6dmtsVE9kR3RyUHVoYnkwTjdvdkMzREJERDFOOHp0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNklqQmV4TEpoS25IOEVmaW43WXhrckQ3Qk5NSmFYbkV4RnRGSjh0Z3pSNmFaTW5EYl9IYkF0dGFnSFdLdjhFd2liVW83bGRNZ25UaWxaQ3dXaDJDQ3dnbEQ4dHdQUUllT1VoLWVoRldUU3d5RmZkSGJlTWpXX2xpZGR4VEF5NU9ucDROSlBoR1UyYjFpd3Z2UWNDTUdUOHdoelB0VjNsdzVMMUpadkdwZmlNTQ?oc=5"
         }
       ],
-      "query": "Hodgkin lymfom"
+      "query": "mani"
     },
     {
-      "id": "93e41e53746a",
-      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår - Frifagbevegelse",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Frifagbevegelse",
-      "sources": [
-        {
-          "name": "Frifagbevegelse",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUmx1VEJvaW1DUWlGSXYwNWtiUjltaTVvbkNHQzB5UGVuQUt6SGhVcXBjQTlmT1dUY0IzSWM2TmJrNW9uYkNmNDNucEhQTkkwWDg3cTFRVThmUDRHaFZ2NVpTUE10LVpkOEFDcXBQVnVxeEdvd2ttNlhkT2d1T2lNaExzSS01YmpDMnhEaHpwUFowaHA3SmI2OVVib2Q5aG02?oc=5"
-        }
-      ],
-      "query": "Hodgkin lymfom"
-    },
-    {
-      "id": "9622eacea7d0",
-      "title": "Salget har økt med over 200 millioner tabletter: Nå advarer helsetoppene foreldre mot uheldig Paracet-bruk - Dagens.no",
-      "published": "2026-12-29T15:01:35+00:00",
-      "summary": "Salget har økt med over 200 millioner tabletter: Nå advarer helsetoppene foreldre mot uheldig Paracet-bruk&nbsp;&nbsp;Dagens.no",
-      "sources": [
-        {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd29aekdhRHBtc20yU1lZajA2Nk5lQmF1QTZQOFVEcXRzeUY0ZFlPWTl0cm1MUlRRN1NZcmFhakVDMkhBNjZmSF9NVy1uSnNkdEptdjJoSzJMYTgzVTJXYkxhOVZIMkt0dkJvdldOTFBWTjhiQzBNcHZQbGZXVjNrMnlUN1ZVeUtSWXFuQnRBVWswOFBhZk0xc0JPOW1HXzlyNnFERlpHaHBsN0F5SVN4cVhCNXhDUzB6bndCUkdMV3dsOUxqT2pYTUs1MW1oTkcwVlE?oc=5"
-        }
-      ],
-      "query": "Hovedpine"
-    },
-    {
-      "id": "10b10a5519ed",
-      "title": "Våkner om morgenen med oppblåsthet og trang til å gjøre avføring, men klarer det ikke: Hvorfor? - Vietnam.vn",
-      "published": "2026-12-31T06:10:40+00:00",
-      "summary": "Våkner om morgenen med oppblåsthet og trang til å gjøre avføring, men klarer det ikke: Hvorfor?&nbsp;&nbsp;Vietnam.vn",
+      "id": "a77b88c6397d",
+      "title": "BTS gjør comeback, «Under His Highness» setter rekorder: Hvordan blir koreansk underholdning i 2026? - Vietnam.vn",
+      "published": "2026-12-26T17:01:34+00:00",
+      "summary": "BTS gjør comeback, «Under His Highness» setter rekorder: Hvordan blir koreansk underholdning i 2026?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPenV1SkxBX0g1TE5JUVo4MXJwVk5EaW83X24yMUVZNXYtMkNwRmkyVTQ0WG1oZW9YbGlwVzdvNlR2SFNZWU56bUswbjBpcTQtN2w0bVF2Q3NGQzFBR0hlaUJ0ZkZLQTMzUHo2WV9KTHVGc3ZPTVZoNUlBX0RseTk5SHRrdGlKX0pxdjBBY0dvbkVrZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEV1SG1GamlSVHJ0U2k2emJpb2JLRzM3M3NSS2k3ZXZzeWdhZWFzaWl3TW5BR3Z4WnBSemlkR281dWRqSmk0YmplSzdEWTdwNnAtUTdlWldpMWw5cmJXdDlWcllsRFNYTkhUdnFYXzdwU2xKZXd1WnVQV3MzajVELUJnbU1lRmNSUG4yLTh2SFY5VjJvanJKVlgxdkVnOTJpMEE?oc=5"
         }
       ],
-      "query": "Irritabel tarm-syndrom"
+      "query": "mani"
     }
   ]
 }

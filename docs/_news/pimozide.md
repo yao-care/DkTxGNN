@@ -5,7 +5,7 @@ parent: Sundhedsnyheder
 nav_exclude: true
 description: "Sundhedsnyheder om Pimozide. 10 forudsagte indikationer."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nyheder om Pimozide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Hvilke nyheder er der om Pimozide?">
-<strong>Pimozide</strong> har i øjeblikket <strong>10 nyhedsartikler</strong> og 10 forudsagte indikationer.
+<strong>Pimozide</strong> har i øjeblikket <strong>11 nyhedsartikler</strong> og 10 forudsagte indikationer.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne side kombinerer de AI-forudsagte indikationer for Pimozide med de seneste 
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">Se den fulde lægemiddelrapport →</a></p>
 </div>
 
-## Relaterede nyheder (10)
+## Relaterede nyheder (11)
 
 ### [ADHD er ikke lenger en barnetilstand - Dagens Medisin](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5)
 
@@ -61,6 +61,16 @@ Kilde: [Dagens Medisin](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnB
 <span class="news-basis">Sammenhæng: “ADHD” → forudsagt indikation “opmærksomhedsforstyrrelse med hyperaktivitet (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Kilde: [Bodø Nu](https://news.google.com/rss/articles/CBMidkFVX3lxTE9xR0xGbE5IcmFidHlaLVk3VkhLYzlBZ0g2VmI2SWd0cFRlT3ZBeGs2amtOZ3lqdWtTQmZnWFcxLXZSWU9zSmhmUVZPdGNIZXFUb1dhOGJ1eWFKUWFoTW1BZE1UM1RLWml4SEVMZ0NEQm1yMFNfQ3c?oc=5)
+
+---
+
+### [Fra AI-mani til milliardformue: Amerikansk milliardærkvinne står overfor store spørsmål om filantropi.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNklqQmV4TEpoS25IOEVmaW43WXhrckQ3Qk5NSmFYbkV4RnRGSjh0Z3pSNmFaTW5EYl9IYkF0dGFnSFdLdjhFd2liVW83bGRNZ25UaWxaQ3dXaDJDQ3dnbEQ4dHdQUUllT1VoLWVoRldUU3d5RmZkSGJlTWpXX2xpZGR4VEF5NU9ucDROSlBoR1UyYjFpd3Z2UWNDTUdUOHdoelB0VjNsdzVMMUpadkdwZmlNTQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">mani</span>
+
+<span class="news-basis">Sammenhæng: “mani” → forudsagt indikation “Manisk bipolar lidelse (manic bipolar affective disorder)” (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNklqQmV4TEpoS25IOEVmaW43WXhrckQ3Qk5NSmFYbkV4RnRGSjh0Z3pSNmFaTW5EYl9IYkF0dGFnSFdLdjhFd2liVW83bGRNZ25UaWxaQ3dXaDJDQ3dnbEQ4dHdQUUllT1VoLWVoRldUU3d5RmZkSGJlTWpXX2xpZGR4VEF5NU9ucDROSlBoR1UyYjFpd3Z2UWNDTUdUOHdoelB0VjNsdzVMMUpadkdwZmlNTQ?oc=5)
 
 ---
 

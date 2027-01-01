@@ -71,6 +71,18 @@
       "count": 1
     }
   ],
+  "/drugs/atomoxetine/": [
+    {
+      "url": "/news/atomoxetine/",
+      "title": "Nyheder om Atomoxetine",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/baclofen/": [
     {
       "url": "/news/baclofen/",
@@ -157,6 +169,18 @@
       "count": 1
     }
   ],
+  "/drugs/chlorprothixene/": [
+    {
+      "url": "/news/chlorprothixene/",
+      "title": "Nyheder om Chlorprothixene",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/cilastatin/": [
     {
       "url": "/news/cilastatin/",
@@ -190,6 +214,11 @@
     {
       "url": "/news/clonidine/",
       "title": "Nyheder om Clonidine",
+      "count": 2
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
       "count": 1
     },
     {
@@ -214,7 +243,7 @@
     {
       "url": "/news/clozapine/",
       "title": "Nyheder om Clozapine",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -225,6 +254,11 @@
       "url": "/news/bipolar-disorder/",
       "title": "Nyheder om bipolar lidelse (bipolar disorder)",
       "count": 3
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
     }
   ],
   "/drugs/dacarbazine/": [
@@ -279,12 +313,17 @@
     {
       "url": "/news/droperidol/",
       "title": "Nyheder om Droperidol",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
       "count": 10
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
     }
   ],
   "/drugs/dutasteride/": [
@@ -378,6 +417,30 @@
       "count": 1
     }
   ],
+  "/drugs/fluoxetine/": [
+    {
+      "url": "/news/fluoxetine/",
+      "title": "Nyheder om Fluoxetine",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/fosphenytoin/": [
+    {
+      "url": "/news/fosphenytoin/",
+      "title": "Nyheder om Fosphenytoin",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/fulvestrant/": [
     {
       "url": "/news/fulvestrant/",
@@ -399,6 +462,30 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nyheder om diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/granisetron/": [
+    {
+      "url": "/news/granisetron/",
+      "title": "Nyheder om Granisetron",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/guanfacine/": [
+    {
+      "url": "/news/guanfacine/",
+      "title": "Nyheder om Guanfacine",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
       "count": 1
     }
   ],
@@ -491,6 +578,18 @@
       "count": 4
     }
   ],
+  "/drugs/isoflurane/": [
+    {
+      "url": "/news/isoflurane/",
+      "title": "Nyheder om Isoflurane",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/ketoconazole/": [
     {
       "url": "/news/ketoconazole/",
@@ -500,6 +599,18 @@
     {
       "url": "/news/acne/",
       "title": "Nyheder om akne (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/lacosamide/": [
+    {
+      "url": "/news/lacosamide/",
+      "title": "Nyheder om Lacosamide",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
       "count": 1
     }
   ],
@@ -551,6 +662,18 @@
       "count": 1
     }
   ],
+  "/drugs/methadone/": [
+    {
+      "url": "/news/methadone/",
+      "title": "Nyheder om Methadone",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/methionine/": [
     {
       "url": "/news/methionine/",
@@ -597,6 +720,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
       "count": 10
+    }
+  ],
+  "/drugs/morphine/": [
+    {
+      "url": "/news/morphine/",
+      "title": "Nyheder om Morphine",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
     }
   ],
   "/drugs/nicorandil/": [
@@ -677,6 +812,11 @@
     {
       "url": "/news/pentobarbital/",
       "title": "Nyheder om Pentobarbital",
+      "count": 2
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
       "count": 1
     },
     {
@@ -689,12 +829,17 @@
     {
       "url": "/news/pimozide/",
       "title": "Nyheder om Pimozide",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
       "count": 10
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
     }
   ],
   "/drugs/pioglitazone/": [
@@ -733,6 +878,18 @@
       "count": 10
     }
   ],
+  "/drugs/prilocaine/": [
+    {
+      "url": "/news/prilocaine/",
+      "title": "Nyheder om Prilocaine",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/procyclidine/": [
     {
       "url": "/news/procyclidine/",
@@ -743,6 +900,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheder om ADHD (attention deficit-hyperactivity disorder)",
       "count": 10
+    }
+  ],
+  "/drugs/propafenone/": [
+    {
+      "url": "/news/propafenone/",
+      "title": "Nyheder om Propafenone",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
     }
   ],
   "/drugs/rifampicin/": [
@@ -817,6 +986,18 @@
       "count": 10
     }
   ],
+  "/drugs/sotalol/": [
+    {
+      "url": "/news/sotalol/",
+      "title": "Nyheder om Sotalol",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/sotatercept/": [
     {
       "url": "/news/sotatercept/",
@@ -838,6 +1019,18 @@
     {
       "url": "/news/benign-prostatic-hyperplasia/",
       "title": "Nyheder om prostataforstørrelse (benign prostatic hyperplasia)",
+      "count": 1
+    }
+  ],
+  "/drugs/terazosin/": [
+    {
+      "url": "/news/terazosin/",
+      "title": "Nyheder om Terazosin",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
       "count": 1
     }
   ],
@@ -898,6 +1091,18 @@
     {
       "url": "/news/obesity-disorder/",
       "title": "Nyheder om Fedme (obesity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/zonisamide/": [
+    {
+      "url": "/news/zonisamide/",
+      "title": "Nyheder om Zonisamide",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
       "count": 1
     }
   ]
