@@ -58,7 +58,13 @@ men der er på nuværende tidspunkt **ingen registrerede kliniske forsøg** og *
 
 De data, der er indsamlet til denne rapport, indeholder ikke detaljerede oplysninger om lumacaftors virkningsmekanisme. Det vides dog, at lumacaftor er en CFTR-korrektor, der forbedrer foldning og transport af F508del-CFTR-proteinet til cellens overflade. Dets virkning ved cystisk fibrose er veletableret.
 
-Der er ikke påvist nogen mekanistisk forbindelse mellem CFTR-korrektion og infektion med *Mycobacterium leprae* eller værtens immunrespons ved spedalskhed. Eventuelle hypoteser, f.eks. modulering af ionтransport i epitel- eller Schwann-celler eller af proteintransportveje, som patogenet udnytter, er rent spekulative og understøttes ikke af de foreliggende data.
+Der er ikke påvist nogen mekanistisk forbindelse mellem CFTR-korrektion og infektion med *Mycobacterium leprae* eller værtens immunrespons ved spedalskhed. Eventuelle hypoteser, f.eks. modulering af iontransport i epitel- eller Schwann-celler eller af proteintransportveje, som patogenet udnytter, er rent spekulative og understøttes ikke af de foreliggende data.
+
+<!-- review:begin dk-lang-20270101-lumacaftor-1 -->
+
+> **Rettelse ved gennemgang (2027-01-01)**: Oprindeligt stod der: "Der er ikke påvist nogen mekanistisk forbindelse mellem CFTR-korrektion og infektion med *Mycobacterium leprae* eller værtens immunrespons ved spedalskhed. Eventuelle hypoteser, f.eks. modulering af ionтransport i epitel- eller Schwann-celler eller af proteintransportveje, som patogenet udnytter, er rent spekulative og understøttes ikke af de foreliggende data." Rettelse: Teksten indeholdt ord på et andet sprog, som kom med, da rapporten blev genereret. Kun ordlyden er ændret; fakta, modellens forudsigelse, evidensniveauet og beslutningen er uændrede. Kilde: [本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end dk-lang-20270101-lumacaftor-1 -->
 
 Den høje TxGNN-score (0,9944) kommer fra TxGNN-modellen (deep learning) og kan afspejle ligheder, som modellen har lært mellem beslægtede sygdomme, ikke biologisk evidens. Den er ikke bekræftet af mekanistiske, prækliniske eller kliniske data.
 
@@ -115,6 +121,19 @@ Forudsigelsen er udelukkende modelbaseret (evidensniveau L5) uden kliniske fors�
 - Gennemgang af produktresuméets advarsler og kontraindikationer, da disse data mangler
 - Vurdering af administrationsvej og målpopulation (forenelighed med oral tabletformulering er endnu ikke vurderet)
 - Gennemgang af de alvorlige lægemiddelinteraktioner, især i forhold til de lægemidler, der typisk anvendes ved spedalskhed
+
+<!-- review:begin log -->
+
+## Gennemgangslog
+
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+
+| Gennemgået | Punkt | Handling | Kilde |
+|------|------|------|------|
+| 2027-01-01 | Der er ikke påvist nogen mekanistisk forbindelse mellem CFTR-korrektion og infektion med *Mycobacterium leprae* eller værtens immunrespons ved spedalskhed. Eventuelle hypoteser, f.eks. modulering af ionтransport i epitel- eller Schwann-celler eller af proteintransportveje, som patogenet udnytter, er rent spekulative og understøttes ikke af de foreliggende data. | Rettet | [本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette indhold er kun til forskningsformål og udgør ikke medicinsk rådgivning.

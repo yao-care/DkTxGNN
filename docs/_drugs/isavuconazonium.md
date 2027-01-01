@@ -46,13 +46,19 @@ Isavuconazonium er et forstadie (prodrug) til isavuconazol, et bredspektret svam
 
 | Punkt | Indhold |
 |------|------|
-| Oprindelig indikation | Aspergillose, zygomycose, coccidioidomycose, histoplasmose, sporotrikose, hvid og sort piedra (fra TxGNN-videnграfen; der er ikke angivet indikationstekst i den danske registrering) |
+| Oprindelig indikation | Aspergillose, zygomycose, coccidioidomycose, histoplasmose, sporotrikose, hvid og sort piedra (fra TxGNN-videngrafen; der er ikke angivet indikationstekst i den danske registrering) |
 | Forudsagt ny indikation | Pneumocystose (rang 1) og mycetom (rang 2); rapporten fokuserer på begge |
 | TxGNN-forudsigelsesscore | Pneumocystose: 0,9956; mycetom: 0,9934 |
 | Evidensniveau | Pneumocystose: L5; mycetom: L4 |
 | Markedsstatus i Danmark | Markedsført (gyldige tilladelser: 3 af 3) |
 | Antal markedsføringstilladelser | 3 (gyldige: 3) |
 | Anbefalet beslutning | Hold (for begge forudsigelser) |
+
+<!-- review:begin dk-lang-20270101-isavuconazonium-1 -->
+
+> **Rettelse ved gennemgang (2027-01-01)**: Oprindeligt stod der: "Oprindelig indikation / Aspergillose, zygomycose, coccidioidomycose, histoplasmose, sporotrikose, hvid og sort piedra (fra TxGNN-videnграfen; der er ikke angivet indikationstekst i den danske registrering)" Rettelse: Teksten indeholdt ord på et andet sprog, som kom med, da rapporten blev genereret. Kun ordlyden er ændret; fakta, modellens forudsigelse, evidensniveauet og beslutningen er uændrede. Kilde: [本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end dk-lang-20270101-isavuconazonium-1 -->
 
 ---
 
@@ -125,11 +131,12 @@ Se i øvrigt det godkendte produktresumé (SmPC) for fuldstændige oplysninger o
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Cresemba (isavuconazonium sulfate) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f7f73b8-586a-4df0-935f-fecd4696c16c) |
+| 2027-01-01 | Oprindelig indikation / Aspergillose, zygomycose, coccidioidomycose, histoplasmose, sporotrikose, hvid og sort piedra (fra TxGNN-videnграfen; der er ikke angivet indikationstekst i den danske registrering) | Rettet | [本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

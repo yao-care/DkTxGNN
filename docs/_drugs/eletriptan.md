@@ -63,7 +63,13 @@ Ifølge afsnittet »Mechanism of Action« i den produktinformation, som den amer
 
 Migræne med hjernestammeaura er en migrænesubtype, som deler den centrale patofysiologi med øvrig migræne: aktivering af det trigeminovaskulære system, frigivelse af CGRP og kranial vasodilatation. Mekanismen kan derfor teoretisk være relevant.
 
-Den meget høje TxGNN-score afspejler i høj grad, at eletriptan allerede er godkendt til migræne, og er ikke uafhængig evidens. Triptaner har desuden historisk været anvendt med forsigtighed ved hjernestamme- og hemiplegisk aura på grund af teoretiske bekymringer om vasokonstriktion. Et enkelt studie viste desuden, at eletriptan ikke havde effekt, når det blev givet under auraфasen (PMID 15469451).
+Den meget høje TxGNN-score afspejler i høj grad, at eletriptan allerede er godkendt til migræne, og er ikke uafhængig evidens. Triptaner har desuden historisk været anvendt med forsigtighed ved hjernestamme- og hemiplegisk aura på grund af teoretiske bekymringer om vasokonstriktion. Et enkelt studie viste desuden, at eletriptan ikke havde effekt, når det blev givet under aurafasen (PMID 15469451).
+
+<!-- review:begin dk-lang-20270101-eletriptan-1 -->
+
+> **Rettelse ved gennemgang (2027-01-01)**: Oprindeligt stod der: "Den meget høje TxGNN-score afspejler i høj grad, at eletriptan allerede er godkendt til migræne, og er ikke uafhængig evidens. Triptaner har desuden historisk været anvendt med forsigtighed ved hjernestamme- og hemiplegisk aura på grund af teoretiske bekymringer om vasokonstriktion. Et enkelt studie viste desuden, at eletriptan ikke havde effekt, når det blev givet under auraфasen (PMID 15469451)." Rettelse: Teksten indeholdt ord på et andet sprog, som kom med, da rapporten blev genereret. Kun ordlyden er ændret; fakta, modellens forudsigelse, evidensniveauet og beslutningen er uændrede. Kilde: [本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end dk-lang-20270101-eletriptan-1 -->
 
 ---
 
@@ -79,7 +85,7 @@ Der er i øjeblikket ingen relaterede kliniske forsøg registreret.
 |------|-----|------|------|---------|
 | [25600718](https://pubmed.ncbi.nlm.nih.gov/25600718/) | 2015 | Review | Headache | Opdateret vurdering fra American Headache Society af evidensen for farmakologisk akutbehandling af migræne |
 | [12807526](https://pubmed.ncbi.nlm.nih.gov/12807526/) | 2003 | RCT | Cephalalgia | Eletriptan hos patienter (n = 446) med tidligere dårlig respons eller intolerans over for oral sumatriptan |
-| [15469451](https://pubmed.ncbi.nlm.nih.gov/15469451/) | 2004 | RCT | Eur J Neurol | Eletriptan 80 mg givet under auraфasen havde ingen effekt på hovedpinen |
+| [15469451](https://pubmed.ncbi.nlm.nih.gov/15469451/) | 2004 | RCT | Eur J Neurol | Eletriptan 80 mg givet under aurafasen havde ingen effekt på hovedpinen |
 | [11844898](https://pubmed.ncbi.nlm.nih.gov/11844898/) | 2002 | RCT | Eur Neurol | Eletriptan 40 og 80 mg sammenlignet med ergotamin/koffein (Cafergot) og placebo ved akut migræne |
 | [11687056](https://pubmed.ncbi.nlm.nih.gov/11687056/) | 2001 | Review | Cochrane Database Syst Rev | Evidensbaseret vurdering af eletriptan ved akut migræne (senere trukket tilbage, jf. PMID 17636718) |
 | [12498013](https://pubmed.ncbi.nlm.nih.gov/12498013/) | 2002 | Review | Curr Opin Investig Drugs | Beskrivelse af eletriptan som 5-HT1B/1D-agonist til migræne med og uden aura |
@@ -87,6 +93,12 @@ Der er i øjeblikket ingen relaterede kliniske forsøg registreret.
 | [25155004](https://pubmed.ncbi.nlm.nih.gov/25155004/) | 2014 | Case report | Rev Port Cardiol | Myokardieinfarkt få timer efter indtagelse af eletriptan hos en 53-årig mand |
 | [11050304](https://pubmed.ncbi.nlm.nih.gov/11050304/) | 2000 | Præklinisk | Eur J Pharmacol | Sammenligning af eletriptans og sumatriptans kontraktile effekt på humane isolerede blodkar |
 | [17501848](https://pubmed.ncbi.nlm.nih.gov/17501848/) | 2007 | Ikke klassificeret | Headache | Eletriptans effekt på migrænerelateret funktionsnedsættelse og arbejdsproduktivitet |
+
+<!-- review:begin dk-lang-20270101-eletriptan-2 -->
+
+> **Rettelse ved gennemgang (2027-01-01)**: Oprindeligt stod der: "[15469451](https://pubmed.ncbi.nlm.nih.gov/15469451/) / 2004 / RCT / Eur J Neurol / Eletriptan 80 mg givet under auraфasen havde ingen effekt på hovedpinen" Rettelse: Teksten indeholdt ord på et andet sprog, som kom med, da rapporten blev genereret. Kun ordlyden er ændret; fakta, modellens forudsigelse, evidensniveauet og beslutningen er uændrede. Kilde: [本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end dk-lang-20270101-eletriptan-2 -->
 
 Ingen af publikationerne omhandler specifikt migræne med hjernestammeaura.
 
@@ -153,11 +165,13 @@ Der findes ingen kliniske forsøg eller litteratur specifikt om eletriptan ved m
 
 ## Gennemgangslog
 
-Nedenfor er gennemgangsloggen for denne side. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse); modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet.
+Nedenfor er gennemgangsloggen for denne side: udsagn kontrolleret mod Lægemiddelstyrelsens liste over godkendte lægemidler. Rettelser er begrænset til grundlæggende faktuelle udsagn; modelforudsigelser, evidensniveauer og konklusioner er ikke omskrevet. Sætningen om, at data om virkningsmekanismen ikke var tilgængelige, er erstattet med et uddrag fra den angivne officielle produktinformation eller database (med uofficiel oversættelse).
 
 | Gennemgået | Punkt | Handling | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Sætningen »data om virkningsmekanismen er ikke tilgængelige« erstattet med uddrag fra den amerikanske produktinformation | Sætning om manglende data om virkningsmekanismen erstattet med et uddrag med kilde | [DailyMed: Relpax (eletriptan hydrobromide) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a501dbd-3ea8-47e4-9fcb-07035b8c8c9e) |
+| 2027-01-01 | Den meget høje TxGNN-score afspejler i høj grad, at eletriptan allerede er godkendt til migræne, og er ikke uafhængig evidens. Triptaner har desuden historisk været anvendt med forsigtighed ved hjernestamme- og hemiplegisk aura på grund af teoretiske bekymringer om vasokonstriktion. Et enkelt studie viste desuden, at eletriptan ikke havde effekt, når det blev givet under auraфasen (PMID 15469451). | Rettet | [本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | [15469451](https://pubmed.ncbi.nlm.nih.gov/15469451/) / 2004 / RCT / Eur J Neurol / Eletriptan 80 mg givet under auraфasen havde ingen effekt på hovedpinen | Rettet | [本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

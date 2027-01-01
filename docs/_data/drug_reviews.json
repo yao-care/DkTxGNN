@@ -25320,6 +25320,98 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "dk-lang-20270101-eletriptan-1",
+   "drug": "eletriptan",
+   "file": "eletriptan.md",
+   "action": "correct",
+   "claim": "Den meget høje TxGNN-score afspejler i høj grad, at eletriptan allerede er godkendt til migræne, og er ikke uafhængig evidens. Triptaner har desuden historisk været anvendt med forsigtighed ved hjernestamme- og hemiplegisk aura på grund af teoretiske bekymringer om vasokonstriktion. Et enkelt studie viste desuden, at eletriptan ikke havde effekt, når det blev givet under auraфasen (PMID 15469451).",
+   "replacement": "Den meget høje TxGNN-score afspejler i høj grad, at eletriptan allerede er godkendt til migræne, og er ikke uafhængig evidens. Triptaner har desuden historisk været anvendt med forsigtighed ved hjernestamme- og hemiplegisk aura på grund af teoretiske bekymringer om vasokonstriktion. Et enkelt studie viste desuden, at eletriptan ikke havde effekt, når det blev givet under aurafasen (PMID 15469451).",
+   "note": "Rettelse: Teksten indeholdt ord på et andet sprog, som kom med, da rapporten blev genereret. Kun ordlyden er ændret; fakta, modellens forudsigelse, evidensniveauet og beslutningen er uændrede.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dk-lang-20270101-eletriptan-2",
+   "drug": "eletriptan",
+   "file": "eletriptan.md",
+   "action": "correct",
+   "claim": "| [15469451](https://pubmed.ncbi.nlm.nih.gov/15469451/) | 2004 | RCT | Eur J Neurol | Eletriptan 80 mg givet under auraфasen havde ingen effekt på hovedpinen |",
+   "replacement": "| [15469451](https://pubmed.ncbi.nlm.nih.gov/15469451/) | 2004 | RCT | Eur J Neurol | Eletriptan 80 mg givet under aurafasen havde ingen effekt på hovedpinen |",
+   "note": "Rettelse: Teksten indeholdt ord på et andet sprog, som kom med, da rapporten blev genereret. Kun ordlyden er ændret; fakta, modellens forudsigelse, evidensniveauet og beslutningen er uændrede.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dk-lang-20270101-isavuconazonium-1",
+   "drug": "isavuconazonium",
+   "file": "isavuconazonium.md",
+   "action": "correct",
+   "claim": "| Oprindelig indikation | Aspergillose, zygomycose, coccidioidomycose, histoplasmose, sporotrikose, hvid og sort piedra (fra TxGNN-videnграfen; der er ikke angivet indikationstekst i den danske registrering) |",
+   "replacement": "| Oprindelig indikation | Aspergillose, zygomycose, coccidioidomycose, histoplasmose, sporotrikose, hvid og sort piedra (fra TxGNN-videngrafen; der er ikke angivet indikationstekst i den danske registrering) |",
+   "note": "Rettelse: Teksten indeholdt ord på et andet sprog, som kom med, da rapporten blev genereret. Kun ordlyden er ændret; fakta, modellens forudsigelse, evidensniveauet og beslutningen er uændrede.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dk-lang-20270101-lumacaftor-1",
+   "drug": "lumacaftor",
+   "file": "lumacaftor.md",
+   "action": "correct",
+   "claim": "Der er ikke påvist nogen mekanistisk forbindelse mellem CFTR-korrektion og infektion med *Mycobacterium leprae* eller værtens immunrespons ved spedalskhed. Eventuelle hypoteser, f.eks. modulering af ionтransport i epitel- eller Schwann-celler eller af proteintransportveje, som patogenet udnytter, er rent spekulative og understøttes ikke af de foreliggende data.",
+   "replacement": "Der er ikke påvist nogen mekanistisk forbindelse mellem CFTR-korrektion og infektion med *Mycobacterium leprae* eller værtens immunrespons ved spedalskhed. Eventuelle hypoteser, f.eks. modulering af iontransport i epitel- eller Schwann-celler eller af proteintransportveje, som patogenet udnytter, er rent spekulative og understøttes ikke af de foreliggende data.",
+   "note": "Rettelse: Teksten indeholdt ord på et andet sprog, som kom med, da rapporten blev genereret. Kun ordlyden er ændret; fakta, modellens forudsigelse, evidensniveauet og beslutningen er uændrede.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 DkTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/DkTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ]
   }
  ]
 }
