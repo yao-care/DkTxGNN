@@ -1,7 +1,32 @@
 {
-  "generated": "2027-01-01T16:55:46.847283+00:00",
+  "generated": "2027-01-01T18:36:03.386989+00:00",
   "count": 68,
   "news": [
+    {
+      "id": "e089647c530d",
+      "title": "Slik kan barn og unge med PTSD få færre negative tanker",
+      "published": "2026-12-29T23:01:21+00:00",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbExHM19QazVSQ1hWMnRPbXJ3TGxBdzcyajYyeTlONFFST1d4MU4zM0ZQOWJURDlVZFpvQjkxTTRUNUgzZjc5TWRGRjBDTmExM3IwRW1XOElrTmlXdFZjeE0tU0RORUozQk9TZDRnMk1ILVVWb0NST09aTlVCLW42UTRib3hXdmtqVmhObGl6ZTllQVlXWnR6cE1kMXduem50ZUJKZ0FYRWozZ09YSVJVcWFYREJ2dURkMXNFVGE1dHNNeWpTVko5b2ZDSTN3WGNvckFlRVVXX3lObTBUVU8zQzE3TEZIWGhxRXpZMjM3alhPTDBnakF2dU1TNzFIUjU3UWIwVUgxNUhYanZDZE5EZU1B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD",
+          "related_drugs": [
+            {
+              "slug": "isocarboxazid",
+              "name": "Isocarboxazid",
+              "url": "/drugs/isocarboxazid/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "55ab82aa1751",
       "title": "Administrerende direktør i Novo Nordisk Vietnam: «Ikke bare se på fedme etter tallet på vekten»",
@@ -187,31 +212,6 @@
               "slug": "zonisamide",
               "name": "Zonisamide",
               "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e089647c530d",
-      "title": "Slik kan barn og unge med PTSD få færre negative tanker",
-      "published": "2026-12-29T23:01:21+00:00",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbExHM19QazVSQ1hWMnRPbXJ3TGxBdzcyajYyeTlONFFST1d4MU4zM0ZQOWJURDlVZFpvQjkxTTRUNUgzZjc5TWRGRjBDTmExM3IwRW1XOElrTmlXdFZjeE0tU0RORUozQk9TZDRnMk1ILVVWb0NST09aTlVCLW42UTRib3hXdmtqVmhObGl6ZTllQVlXWnR6cE1kMXduem50ZUJKZ0FYRWozZ09YSVJVcWFYREJ2dURkMXNFVGE1dHNNeWpTVko5b2ZDSTN3WGNvckFlRVVXX3lObTBUVU8zQzE3TEZIWGhxRXpZMjM3alhPTDBnakF2dU1TNzFIUjU3UWIwVUgxNUhYanZDZE5EZU1B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "post-traumatic stress disorder",
-          "keyword": "PTSD",
-          "related_drugs": [
-            {
-              "slug": "isocarboxazid",
-              "name": "Isocarboxazid",
-              "url": "/drugs/isocarboxazid/"
             }
           ]
         }

@@ -1,30 +1,127 @@
 {
-  "last_updated": "2027-01-01T16:55:46.662550+00:00",
-  "total_count": 79,
+  "last_updated": "2027-01-01T18:36:03.208305+00:00",
+  "total_count": 76,
   "matched_count": 68,
   "news": [
     {
-      "id": "98915550c7c2",
-      "title": "Hvorfor får unge mennesker fortsatt hjerneslag?",
-      "published": "2027-01-01T14:35:38+00:00",
-      "summary": "Hvorfor får unge mennesker fortsatt hjerneslag?&nbsp;&nbsp;Vietnam.vn",
+      "id": "e089647c530d",
+      "title": "Slik kan barn og unge med PTSD få færre negative tanker",
+      "published": "2026-12-29T23:01:21+00:00",
+      "summary": "Slik kan barn og unge med PTSD få færre negative tanker&nbsp;&nbsp;Forskning.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJM2xQbGhiX01iai1aNUdaZU53czl5SHRUaWhSR041akxjb29iSnZBNThYZGNhSXBRajRidGxhS3BQOWljeHZyeDcwRVBfU0Q2Q25oVS1ncGhJbWhuOEstZ093TWthZU1w?oc=5"
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbExHM19QazVSQ1hWMnRPbXJ3TGxBdzcyajYyeTlONFFST1d4MU4zM0ZQOWJURDlVZFpvQjkxTTRUNUgzZjc5TWRGRjBDTmExM3IwRW1XOElrTmlXdFZjeE0tU0RORUozQk9TZDRnMk1ILVVWb0NST09aTlVCLW42UTRib3hXdmtqVmhObGl6ZTllQVlXWnR6cE1kMXduem50ZUJKZ0FYRWozZ09YSVJVcWFYREJ2dURkMXNFVGE1dHNNeWpTVko5b2ZDSTN3WGNvckFlRVVXX3lObTBUVU8zQzE3TEZIWGhxRXpZMjM3alhPTDBnakF2dU1TNzFIUjU3UWIwVUgxNUhYanZDZE5EZU1B?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "post-traumatic stress disorder",
+          "keyword": "PTSD"
+        }
+      ]
+    },
+    {
+      "id": "52e689f7e600",
+      "title": "Krim, Politi | Kvinne dømt for drapsforsøk på psykiatrisk institusjon",
+      "published": "2026-12-29T14:06:02+00:00",
+      "summary": "Krim, Politi | Kvinne dømt for drapsforsøk på psykiatrisk institusjon&nbsp;&nbsp;Bergensavisen",
+      "sources": [
+        {
+          "name": "Bergensavisen",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZG96TWJFX05teXotUTJna0RGYWJHd3o0Z216YWxQbUJMRzZYQWJfWkh0bWtrb3VkcnRMSkc0Z2UySy1qVUpnVE9xdFdjUDNaM2NBZktZazc2RnFYZU5RX3VTcVFpcG1lSk5QWWJSZWdjWUxXX0lvclA0b1dmbnFvSFg2aUp3Ynl5ckZHa3dZZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "15d7d076c9a7",
-      "title": "Alle Free Fire-spillere mottok overraskelsesgaver 1. januar.",
-      "published": "2027-01-01T02:21:44+00:00",
-      "summary": "Alle Free Fire-spillere mottok overraskelsesgaver 1. januar.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f702f712b426",
+      "title": "Pasient ville drepe med barberblad – no er ho dømt",
+      "published": "2026-12-29T13:28:38+00:00",
+      "summary": "Pasient ville drepe med barberblad – no er ho dømt&nbsp;&nbsp;NRK",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNlFTTm5EVHVTcWZCSjZSaUZYMmJ3bWxCem90eFpIeXRzSUxDdXVzYWY4T1Jqc0NqNm8yNGFDa2lOOHp6ZE1iRFViakktSkI4cld1dFZaLU9jZkhJMkN5Nk5CWFk1OVhlN3FET2x3Q1hOM1AxSnpzNUxpbDEzZ1VFeFFmWDU3OFI1VG03WG1LZHNzZU56?oc=5"
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDgtRlZaaXFvQ0NnWmZmLTQ4NjhldXdWY1pPMVhaS1NyRXFoRkpoOHhBalZGbVlLRUdNQ2FVdWxsbkQwckFuT1JTMzBKd0pQcGVSOG1hWmstOXo3a0lsUXlmRDcxbExyMjEtQ0xoYVA1dUdHdWJhNXdhZVd1ZkJ1T3hWRFlZNHBzNkxZSw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "431dbbc8fbef",
+      "title": "Kreftvaksinen tar et nytt steg mot godkjenning",
+      "published": "2026-12-29T07:03:28+00:00",
+      "summary": "Kreftvaksinen tar et nytt steg mot godkjenning&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTnFzMlJZbmFvbnVTTTR2NjdjNkdmbjBFQlh2U2sybmlJSXR0VnpucTg4dTI1S2JUOERYS05xZGo2Smh3WjJLZ3FXdVpsUV9GRFZwdXE5eWZhYmJiUnVDd1hwQV8tVmU2dWVuNHNiRU81NjlCeVEyYmwxMlpfV0NMVTN1cjVMOUlCTnU3bnQ2MGNUYXZZckpZNnZrajVvTTA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "af1a47c582e7",
+      "title": "– Jeg går nesten alltid fire fjelltopper før jobb",
+      "published": "2026-12-28T14:16:22+00:00",
+      "summary": "– Jeg går nesten alltid fire fjelltopper før jobb&nbsp;&nbsp;bygdanytt.no",
+      "sources": [
+        {
+          "name": "bygdanytt.no",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3hJcm5DQU8wTlpkcWs2V1dYRWFtbnZ5SktwNll5MEw3bzIyWXVlVGNZak9Kei1yTGJVRVdnMWlHMXFSd3RyNFppYk9acVlYMzFhWEJoU0prMjAxYkhkYi16S1VxSF9OSWVtelplNnZEYVlnTUhEaDBFeTB6OXJlb1pfSWVIbTljcUQ3cC1OS00wVnpPNkp5dkNuSEcyajd0Skdn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "72efbb6677f6",
+      "title": "(+) Norsk studie med lovende behandlingsresultater for føflekkreft - Dagens Medisin",
+      "published": "2026-12-28T09:14:46+00:00",
+      "summary": "(+) Norsk studie med lovende behandlingsresultater for føflekkreft&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ee155a6796a4",
+      "title": "Forskere fant en uventet kobling mellom grått hår og hudkreft",
+      "published": "2026-12-27T18:11:13+00:00",
+      "summary": "Forskere fant en uventet kobling mellom grått hår og hudkreft&nbsp;&nbsp;Sosialnytt.com",
+      "sources": [
+        {
+          "name": "Sosialnytt.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wSXhkaURDTjFUMEFuaXlFU01GT0ZIOGIzc2tna0I5VGZCRGsyRHhGdHRMSEJPdnplbXFvbTJacEV5VnNFSWFkb0luOHVzYVFMR0c1SVlicG8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ca33c886847d",
+      "title": "(+) Kaotisk oppvekst kobles til mer forakt som voksen",
+      "published": "2026-12-27T05:00:00+00:00",
+      "summary": "(+) Kaotisk oppvekst kobles til mer forakt som voksen&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEN6WkNPNXdNSUZ1RVNCTVdBN1Q0a0c1b2dPeUF5cThORzhVZF9yWG9YbnQ0Z0xMeVVLcFBVdTFEbUE0N2hfZXh5RUk5SG1UTDRqdThDRW9FRDM3YmE3MGlGdzFVV0NzanhIMW5ETTJIUWlWSUJQMmtaMG1EaHczNDF6ZUcyQXV1SjE1akl5WU5Md21o?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4f9fc2b4de3e",
+      "title": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft",
+      "published": "2026-12-26T10:31:26+00:00",
+      "summary": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft&nbsp;&nbsp;folkebladet.no",
+      "sources": [
+        {
+          "name": "folkebladet.no",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlpHOTM4emRTelVDeHhKbXBlR19GRkRkZkpLeDhhSHVHVFVrdjJzQlg5Y1lNQ2JYVnRNUGVLUWZXdDAyNWN0dnF2dTA0R3NSUEh4U1RYZUFGTzdJaG1KQTRvLWVfYy1vb0lCYzYyVjYwMk9oNl9sd00yQlhzSFZCYWRFY2F0NXZSRlNYdVhYcWlBZkJNTGV5cTVkbnJmRjR3WkxDWUdDRlhNd0ZWRG1ZQg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -49,45 +146,6 @@
       ]
     },
     {
-      "id": "cbe7befd0520",
-      "title": "Overraskende nok ble sju store steiner fjernet fra en pasients blære.",
-      "published": "2026-12-31T06:32:41+00:00",
-      "summary": "Overraskende nok ble sju store steiner fjernet fra en pasients blære.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0c2WlhfQUFqWm53Tm1kN0JzWU1yX0poZHRWdTUxR1FQV2FtWVFOclFkU1BZZ1NjbmoyUVM3eExzTkU3UWZGUHpGR3JOcjBaNUY0OHBuYVY1aVc1MGV0c2gzc05SZmctMjJUU3l0TVk5a2FLbVBqMHZXNEFjVkN2M2s1MFRfcXB4OE5SY2REdVFfeXM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "22ff9b88f77a",
-      "title": "Annonsørinnhold: Dette skjer med kroppen når du går ned i vekt",
-      "published": "2026-12-30T16:27:15+00:00",
-      "summary": "Annonsørinnhold: Dette skjer med kroppen når du går ned i vekt&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMnhManAxeTBpeFctUGhQQ1AwZDRETGdIeGZDaDZ1SzZ3cVczUFBYNGJWc1pKdG92VkpLb1oySm8ycnR2YU9vQ3ZZR3Z1ME5KMklSNEFMbmdFQU5fQUhpUndMa1lITFhreGtPdUdSRlhrcm5yQVhUMk44MU85SjA2dWtPVnlCcHNaQ3RsSXBHMXhoTGoyNVozeGdacFY?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d9fe55293e89",
-      "title": "Fedmeutviklingen kan ha snudd etter 50 år – én aldersgruppe skiller seg ut",
-      "published": "2026-12-30T15:29:24+00:00",
-      "summary": "Fedmeutviklingen kan ha snudd etter 50 år – én aldersgruppe skiller seg ut&nbsp;&nbsp;inyheter.no",
-      "sources": [
-        {
-          "name": "inyheter.no",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWlzYzI4UU5PVUdLRjF2MlE1VmJ4b3NzYUUzUXh4NHFOYU44bmg5TktrSlhPcUxENGNOSmFlYU5ma1dQdGRMbVJiTk5DTEx5bFdlSWlpYUVmb2JzWEFYRUdqcEZZR05IN3lnSHV4N2tQbVFfVnVZbVVuS3R0cTFINWlVaXpxWU5DSzk0anl5MVNjbWFDQXFhb1RYTDNIWGxtUWtfTlJjWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "2a1f4eac9192",
       "title": "Færre har fedme – bortsett fra i én aldersgruppe",
       "published": "2026-12-30T08:21:49+00:00",
@@ -107,84 +165,6 @@
       ]
     },
     {
-      "id": "75b6291f53a2",
-      "title": "Spiser chilipepper regelmessig: Ny forskning avslører overraskende fordeler.",
-      "published": "2026-12-30T08:00:00+00:00",
-      "summary": "Spiser chilipepper regelmessig: Ny forskning avslører overraskende fordeler.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnRlc2RXeUdWTXBZYmp5XzJ0Z01yOU1BcUxfQjFPRWhVbi1pXzRsNTRpMTI0QmxYbnFaQzJwNkxJbVpkRWhQUzhVcnl1SEJoMWdyTnN3Wk43SVFJbU41Rjg3cElCVjM5cDB1VVhLN0RjYUw2N2dFSE9JcG5OOFB3Rm1iMVdSb3NZ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d9c08a75fb9f",
-      "title": "Binh Thuan General Hospital overgår målene og behersker avanserte teknikker.",
-      "published": "2026-12-30T04:10:00+00:00",
-      "summary": "Binh Thuan General Hospital overgår målene og behersker avanserte teknikker.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMVNjSzU0QnZUUXcyNnhYcHFZZTk3VlVXUmcxMzRndEEwSDcwd0xKQ3VRUUxEcS01Xy1JVE9Ic1VKblBLZzBDanoxWURPQlhndlNQTG5uX1pKX3YzeGswQ1hMOEdiM3hIRC1pdmtFY3NjdXFUUjJTZy1RUWxJUGpNYno1dm1uZ1FtU0dBSXN5ZXpwc25DNXNmeXJSSmk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "891eb75b5e33",
-      "title": "Avslører dato for ny slankepille i Norge: – Revolusjon",
-      "published": "2026-12-29T08:15:19+00:00",
-      "summary": "Avslører dato for ny slankepille i Norge: – Revolusjon&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFZCSENtdlJRMksxOW9fakRadUFSWjNjb2ZLVkJNM0l1Z1FPX3Fla0dOdWZ2YjBsU08yM3g3U2RRZ1R6Zlk5Wkc0Y2J0RGxtTC16eU9ncmJSRThSNXN6QkdSOUpyY0tJOTJvWHRNT19GZnR6dXpLQzBMemNQeUxnY09nbV9ONFJRb1JMLTB1RkstTU5EMGo0X1FyQmtuMGZNSl9VejRIRmRxajROSjBrb2ZjX0cwTF9GSWJpaGtFbWkxWXNkRG9DVktYeGx6NWhTMm5Hczhpam9BZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a062d1039cc9",
-      "title": "Bør eldre voksne være tynne eller litt overvektige? Forskning avslører overraskende innsikt i levetid.",
-      "published": "2026-12-29T08:00:00+00:00",
-      "summary": "Bør eldre voksne være tynne eller litt overvektige? Forskning avslører overraskende innsikt i levetid.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTlmRXV2cWk2Ynd5VFA4ZmVObHJhQUQwTVJNZXRfeTA3LWt5SHNtbVNKdzM4dXNFMkJHdG90eDJIOXpwcUtDWDBHMWlpeHVUTkRZYXpJRzdNTW9PYVZ5M1oweGNvc2tBMGlGT1daN2xpM1F3Y0phYjZhZkViTFV3UjJQb3dzRlVaZXdwdDR1dlBpbmg5dFlsdDdWalEtUXBK?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2ad386f27e04",
-      "title": "Riktig ernæring bidrar til å forhindre ikke-smittsomme sykdommer.",
-      "published": "2026-12-28T09:12:34+00:00",
-      "summary": "Riktig ernæring bidrar til å forhindre ikke-smittsomme sykdommer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUGhBQ0tUOUJpVjVVMVJ0QW01ZW1WaVRidGpRaVJOR2RBSmM3Yl9uT3JGRzdzWW10RVk1SUVJc3QzNFU1YTVLeHgwMTRESUVhQkhYYjZtSTd2ODI5VWN3S1FKT0VRSm1naEIxUURtaWg4U1Vsb3JGc2xxU2tDY21OVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f33a0346baff",
-      "title": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater",
-      "published": "2026-12-28T04:56:15+00:00",
-      "summary": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQXzlTVFE4R1l5ZEJoeXFRX05YYXVLdDVWSE1Sc2xZVU8tbmM5bXhoWDJrVUFvWm9jSjhFMWQ5S29jNkFZRDRFTUpmS1RBS0lLekt4cHR5TXJaTWdaODRNTENPU0FSaloybmJRaWx0VjNUamtyUjlEdFJwYmJYTU93ZXpEdUZCT0gxOXppcFV4amJiU1NrakItSTVpYmJrbnZRS0hYLXFJRFlkQ2JnZFVTUnFIMWdDMEk5MWdQRXFwTFhPNVBoMlFaSS1YQVhiRWxtMWZiRkRMU1A4alEzelI3Mg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "044ec86702f0",
       "title": "Fra AI-mani til milliardformue: Amerikansk milliardærkvinne står overfor store spørsmål om filantropi.",
       "published": "2026-12-28T11:44:36+00:00",
@@ -200,25 +180,6 @@
           "type": "indication",
           "name": "manic bipolar affective disorder",
           "keyword": "mani"
-        }
-      ]
-    },
-    {
-      "id": "e089647c530d",
-      "title": "Slik kan barn og unge med PTSD få færre negative tanker",
-      "published": "2026-12-29T23:01:21+00:00",
-      "summary": "Slik kan barn og unge med PTSD få færre negative tanker&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbExHM19QazVSQ1hWMnRPbXJ3TGxBdzcyajYyeTlONFFST1d4MU4zM0ZQOWJURDlVZFpvQjkxTTRUNUgzZjc5TWRGRjBDTmExM3IwRW1XOElrTmlXdFZjeE0tU0RORUozQk9TZDRnMk1ILVVWb0NST09aTlVCLW42UTRib3hXdmtqVmhObGl6ZTllQVlXWnR6cE1kMXduem50ZUJKZ0FYRWozZ09YSVJVcWFYREJ2dURkMXNFVGE1dHNNeWpTVko5b2ZDSTN3WGNvckFlRVVXX3lObTBUVU8zQzE3TEZIWGhxRXpZMjM3alhPTDBnakF2dU1TNzFIUjU3UWIwVUgxNUhYanZDZE5EZU1B?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "post-traumatic stress disorder",
-          "keyword": "PTSD"
         }
       ]
     },
