@@ -214,16 +214,16 @@
     {
       "url": "/news/clonidine/",
       "title": "Nyheder om Clonidine",
-      "count": 2
-    },
-    {
-      "url": "/news/manic-bipolar-affective-disorder/",
-      "title": "Nyheder om mani (manic bipolar affective disorder)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "Nyheder om Fedme (obesity disorder)",
+      "count": 3
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
       "count": 1
     }
   ],
@@ -757,12 +757,12 @@
     {
       "url": "/news/orlistat/",
       "title": "Nyheder om Orlistat",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "Nyheder om Fedme (obesity disorder)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/paroxetine/": [
@@ -812,16 +812,16 @@
     {
       "url": "/news/pentobarbital/",
       "title": "Nyheder om Pentobarbital",
-      "count": 2
-    },
-    {
-      "url": "/news/manic-bipolar-affective-disorder/",
-      "title": "Nyheder om mani (manic bipolar affective disorder)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "Nyheder om Fedme (obesity disorder)",
+      "count": 3
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheder om mani (manic bipolar affective disorder)",
       "count": 1
     }
   ],
@@ -1086,12 +1086,12 @@
     {
       "url": "/news/ziconotide/",
       "title": "Nyheder om Ziconotide",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/obesity-disorder/",
       "title": "Nyheder om Fedme (obesity disorder)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/zonisamide/": [
