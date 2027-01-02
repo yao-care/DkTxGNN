@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-02T07:01:49.892761+00:00",
-  "count": 4,
+  "fetched_at": "2027-01-02T07:14:32.424156+00:00",
+  "count": 14,
   "queries": [
     "Brachydactyly-syndactyly-syndrom",
     "Brachydaktyli-syndaktyli-syndrom",
@@ -64,7 +64,7 @@
     "Humant herpesvirus 8-relateret tumor",
     "Hurlers syndrom"
   ],
-  "failed": 20,
+  "failed": 1,
   "news": [
     {
       "id": "15d7d076c9a7",
@@ -78,6 +78,136 @@
         }
       ],
       "query": "FIRES"
+    },
+    {
+      "id": "98915550c7c2",
+      "title": "Hvorfor får unge mennesker fortsatt hjerneslag? - Vietnam.vn",
+      "published": "2027-01-01T14:35:38+00:00",
+      "summary": "Hvorfor får unge mennesker fortsatt hjerneslag?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJM2xQbGhiX01iai1aNUdaZU53czl5SHRUaWhSR041akxjb29iSnZBNThYZGNhSXBRajRidGxhS3BQOWljeHZyeDcwRVBfU0Q2Q25oVS1ncGhJbWhuOEstZ093TWthZU1w?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "55ab82aa1751",
+      "title": "Administrerende direktør i Novo Nordisk Vietnam: «Ikke bare se på fedme etter tallet på vekten» - Vietnam.vn",
+      "published": "2026-12-31T17:45:41+00:00",
+      "summary": "Administrerende direktør i Novo Nordisk Vietnam: «Ikke bare se på fedme etter tallet på vekten»&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0FTRFFhNUllYUpHWWhQbU1lSlhuLUN5ejZ0RDYwa3pEU2VSTXZvQXpWWTRISWgxNkx0eXhCTmVoTmhHbnBFTkxvV1AtSFdCaUxWU21JWEx5U0xHemRGZS1Ydi1ySzdwMUlWbG13Wmc0b0poNkpJZlFlRmh0V20wM3lWeEttVGNxOFJsaEREcEh0SnNDdGc?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "22ff9b88f77a",
+      "title": "Annonsørinnhold: Dette skjer med kroppen når du går ned i vekt - Aftenposten",
+      "published": "2026-12-30T16:27:15+00:00",
+      "summary": "Annonsørinnhold: Dette skjer med kroppen når du går ned i vekt&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMnhManAxeTBpeFctUGhQQ1AwZDRETGdIeGZDaDZ1SzZ3cVczUFBYNGJWc1pKdG92VkpLb1oySm8ycnR2YU9vQ3ZZR3Z1ME5KMklSNEFMbmdFQU5fQUhpUndMa1lITFhreGtPdUdSRlhrcm5yQVhUMk44MU85SjA2dWtPVnlCcHNaQ3RsSXBHMXhoTGoyNVozeGdacFY?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "d9fe55293e89",
+      "title": "Fedmeutviklingen kan ha snudd etter 50 år – én aldersgruppe skiller seg ut - inyheter.no",
+      "published": "2026-12-30T15:29:24+00:00",
+      "summary": "Fedmeutviklingen kan ha snudd etter 50 år – én aldersgruppe skiller seg ut&nbsp;&nbsp;inyheter.no",
+      "sources": [
+        {
+          "name": "inyheter.no",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWlzYzI4UU5PVUdLRjF2MlE1VmJ4b3NzYUUzUXh4NHFOYU44bmg5TktrSlhPcUxENGNOSmFlYU5ma1dQdGRMbVJiTk5DTEx5bFdlSWlpYUVmb2JzWEFYRUdqcEZZR05IN3lnSHV4N2tQbVFfVnVZbVVuS3R0cTFINWlVaXpxWU5DSzk0anl5MVNjbWFDQXFhb1RYTDNIWGxtUWtfTlJjWQ?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "2a1f4eac9192",
+      "title": "Færre har fedme – bortsett fra i én aldersgruppe - Forskning.no",
+      "published": "2026-12-30T08:21:49+00:00",
+      "summary": "Færre har fedme – bortsett fra i én aldersgruppe&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLUkxWXpxcjZNSjhGd2ZHY2ptbnFnMU96b0dQV3Q0Q2c3cTJ5ZHduSmdjZFVfRDQxOHZqTTNiUzJMQ2xQUnhrNndtU0pRUGM5QTBLX1NfbFAtczAyREtTcWJQUDFPNUw3VXFYMWZlWkRsMFFxZnBiTXZPbnVtU2lUNWVvZnRBLWdEdW5aM1Y2MUVIUENuQlVQV1BfTjZmb2hyOTYyM01n?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "75b6291f53a2",
+      "title": "Spiser chilipepper regelmessig: Ny forskning avslører overraskende fordeler. - Vietnam.vn",
+      "published": "2026-12-30T08:00:00+00:00",
+      "summary": "Spiser chilipepper regelmessig: Ny forskning avslører overraskende fordeler.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnRlc2RXeUdWTXBZYmp5XzJ0Z01yOU1BcUxfQjFPRWhVbi1pXzRsNTRpMTI0QmxYbnFaQzJwNkxJbVpkRWhQUzhVcnl1SEJoMWdyTnN3Wk43SVFJbU41Rjg3cElCVjM5cDB1VVhLN0RjYUw2N2dFSE9JcG5OOFB3Rm1iMVdSb3NZ?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "891eb75b5e33",
+      "title": "Avslører dato for ny slankepille i Norge: – Revolusjon - Nettavisen",
+      "published": "2026-12-29T08:15:19+00:00",
+      "summary": "Avslører dato for ny slankepille i Norge: – Revolusjon&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFZCSENtdlJRMksxOW9fakRadUFSWjNjb2ZLVkJNM0l1Z1FPX3Fla0dOdWZ2YjBsU08yM3g3U2RRZ1R6Zlk5Wkc0Y2J0RGxtTC16eU9ncmJSRThSNXN6QkdSOUpyY0tJOTJvWHRNT19GZnR6dXpLQzBMemNQeUxnY09nbV9ONFJRb1JMLTB1RkstTU5EMGo0X1FyQmtuMGZNSl9VejRIRmRxajROSjBrb2ZjX0cwTF9GSWJpaGtFbWkxWXNkRG9DVktYeGx6NWhTMm5Hczhpam9BZw?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "a062d1039cc9",
+      "title": "Bør eldre voksne være tynne eller litt overvektige? Forskning avslører overraskende innsikt i levetid. - Vietnam.vn",
+      "published": "2026-12-29T08:00:00+00:00",
+      "summary": "Bør eldre voksne være tynne eller litt overvektige? Forskning avslører overraskende innsikt i levetid.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTlmRXV2cWk2Ynd5VFA4ZmVObHJhQUQwTVJNZXRfeTA3LWt5SHNtbVNKdzM4dXNFMkJHdG90eDJIOXpwcUtDWDBHMWlpeHVUTkRZYXpJRzdNTW9PYVZ5M1oweGNvc2tBMGlGT1daN2xpM1F3Y0phYjZhZkViTFV3UjJQb3dzRlVaZXdwdDR1dlBpbmg5dFlsdDdWalEtUXBK?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "2ad386f27e04",
+      "title": "Riktig ernæring bidrar til å forhindre ikke-smittsomme sykdommer. - Vietnam.vn",
+      "published": "2026-12-28T09:12:34+00:00",
+      "summary": "Riktig ernæring bidrar til å forhindre ikke-smittsomme sykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUGhBQ0tUOUJpVjVVMVJ0QW01ZW1WaVRidGpRaVJOR2RBSmM3Yl9uT3JGRzdzWW10RVk1SUVJc3QzNFU1YTVLeHgwMTRESUVhQkhYYjZtSTd2ODI5VWN3S1FKT0VRSm1naEIxUURtaWg4U1Vsb3JGc2xxU2tDY21OVQ?oc=5"
+        }
+      ],
+      "query": "Fedme"
+    },
+    {
+      "id": "f33a0346baff",
+      "title": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater - Nettavisen",
+      "published": "2026-12-28T04:56:15+00:00",
+      "summary": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQXzlTVFE4R1l5ZEJoeXFRX05YYXVLdDVWSE1Sc2xZVU8tbmM5bXhoWDJrVUFvWm9jSjhFMWQ5S29jNkFZRDRFTUpmS1RBS0lLekt4cHR5TXJaTWdaODRNTENPU0FSaloybmJRaWx0VjNUamtyUjlEdFJwYmJYTU93ZXpEdUZCT0gxOXppcFV4amJiU1NrakItSTVpYmJrbnZRS0hYLXFJRFlkQ2JnZFVTUnFIMWdDMEk5MWdQRXFwTFhPNVBoMlFaSS1YQVhiRWxtMWZiRkRMU1A4alEzelI3Mg?oc=5"
+        }
+      ],
+      "query": "Fedme"
     },
     {
       "id": "f89939aa7ebe",
