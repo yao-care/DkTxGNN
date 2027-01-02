@@ -1,187 +1,96 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T18:34:55.430426+00:00",
-  "count": 9,
+  "fetched_at": "2027-01-02T00:15:00.049786+00:00",
+  "count": 2,
   "queries": [
-    "MGUS",
-    "MPS I",
-    "Malign hypertensiv nyresygdom",
-    "Malign pleural mesotheliom",
-    "Manisk bipolar lidelse",
-    "May-Thurner syndrom",
-    "May-Thurners syndrom",
-    "Medfødt koronararterieanomali",
-    "Medulloblastom med udtalt nodularitet",
-    "Megaloblastær anæmi",
-    "Melanom",
-    "Methæmoglobinæmi",
-    "Monosomi X",
-    "Mucinøst adenokarcinom i rectum",
-    "Multipel endokrin neoplasi",
-    "Multipel systematrofi",
-    "Myelodysplastisk syndrom",
-    "Myeloid leukæmi",
-    "Myofascielt smertesyndrom",
-    "Mönckeberg arteriosklerose",
-    "Mönckebergs sklerose",
-    "Nasofaryngealt teratom",
-    "Nefrogent syndrom med uhensigtsmæssig antidiurese",
-    "Neoplasme i epiglottis",
-    "Nervøs lidelse",
-    "Neuralgi",
-    "Neurotrofisk keratopati",
-    "Non-syndromisk esofagusmisdannelse",
-    "Obsolet grenblok",
-    "Obstruktiv lungesygdom",
-    "Ohdo-syndrom",
-    "Ohdo-syndrom og varianter",
-    "Omsk hæmoragisk feber",
-    "Opmærksomhedsforstyrrelse med hyperaktivitet",
-    "Opsismodysplasi",
-    "Overgangscellekarcinom",
-    "PAPA syndrom",
-    "PLA2G6-associeret neurodegeneration",
-    "PLEVA",
-    "POTS",
-    "PPHN",
-    "PTSD",
-    "Paget-Schroetters syndrom",
-    "Pagets knoglesygdom",
-    "Pagets sygdom",
-    "Pagets sygdom i brystet",
-    "Pagets sygdom i brystvorten",
-    "Pancoast tumor",
-    "Perifert nerveskede-schwannom",
-    "Phelan-McDermid syndrom",
-    "Pladecellekarcinom",
-    "Plasmodium falciparum-malaria",
-    "Pleural empyem",
-    "Plummer-Vinson syndrom",
-    "Pneumocystose",
-    "Pompe sygdom",
-    "Pompes sygdom",
-    "Post-infektiøs neuralgi",
-    "Postinfektiøs vaskulitis",
-    "Potter syndrom"
+    "hydatidecyste",
+    "hyperthyreose",
+    "hypertrofisk kardiomyopati",
+    "hypofysekræft",
+    "hypokaliæmi",
+    "hypokaliæmisk periodisk paralyse",
+    "hårcelleleukæmi",
+    "hårtab",
+    "hårtrækningssyge",
+    "hæmofili",
+    "hæmofili C",
+    "hæmoglobinopati",
+    "ikke-invasiv blærekræft",
+    "ileus",
+    "immunmedieret nekrotiserende myopati",
+    "indadskelen",
+    "infektiøs anæmi hos heste",
+    "inklusionslegeme myositis",
+    "inklusionslegememyositis",
+    "intracerebral blødning",
+    "invasiv candidiasis",
+    "invasiv svampeinfektion",
+    "invert papillom",
+    "irritabel tarm",
+    "irritabel tyktarm",
+    "iskias",
+    "iskiasnerveskade",
+    "iskæmisk apopleksi",
+    "iskæmisk hjertesygdom",
+    "joint inflammation",
+    "juvenil idiopatisk artritis",
+    "kaliummangel",
+    "kandidiasis",
+    "kardiomyopati",
+    "katekolaminerg polymorf ventrikulær takykardi",
+    "katte-aids",
+    "klapsygdom",
+    "klarcellet nyrecellekarcinom",
+    "klarcellet nyrekræft",
+    "klebsiella",
+    "knoglemarvskræft",
+    "kolangiokarcinom",
+    "kondrom",
+    "kondromyxoidt fibrom",
+    "kondylomer",
+    "kongestiv hjertesvigt",
+    "kontaktdermatitis",
+    "kontakteksem",
+    "kranspulsåresygdom",
+    "kronisk bihulebetændelse",
+    "kronisk hepatitis B",
+    "kronisk hepatitis C",
+    "kronisk leddegigt",
+    "kronisk let depression",
+    "kronisk leverbetændelse B",
+    "kronisk leverbetændelse C",
+    "kronisk mellemørebetændelse",
+    "kronisk otitis media",
+    "kronisk rhinosinuitis",
+    "kronisk ticforstyrrelse"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "431dbbc8fbef",
-      "title": "Kreftvaksinen tar et nytt steg mot godkjenning - HealthTalk",
-      "published": "2026-12-29T07:03:28+00:00",
-      "summary": "Kreftvaksinen tar et nytt steg mot godkjenning&nbsp;&nbsp;HealthTalk",
+      "id": "6aa6e836972f",
+      "title": "Helse, Kreft | Kreftformen øker blant unge: Dette sier forskerne - Bladet Vesterålen",
+      "published": "2026-12-27T11:32:37+00:00",
+      "summary": "Helse, Kreft | Kreftformen øker blant unge: Dette sier forskerne&nbsp;&nbsp;Bladet Vesterålen",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTnFzMlJZbmFvbnVTTTR2NjdjNkdmbjBFQlh2U2sybmlJSXR0VnpucTg4dTI1S2JUOERYS05xZGo2Smh3WjJLZ3FXdVpsUV9GRFZwdXE5eWZhYmJiUnVDd1hwQV8tVmU2dWVuNHNiRU81NjlCeVEyYmwxMlpfV0NMVTN1cjVMOUlCTnU3bnQ2MGNUYXZZckpZNnZrajVvTTA?oc=5"
+          "name": "Bladet Vesterålen",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlF5T2lzNFl1S2tmUmU1OW5HcWR0cElzMmNqb3ZDZ1ZVXzVMOW9NQWx0cDY0X2Q0bDBtU0taNkQ1LV9lM0J0LXRVRmtiS0hIMnBSQWtpaloyYlZKVDNxSHZULTRpc3lPMHdkX1ByT2pTbWJ3dFgzcmN2X3pWQlRBRGNFdjIwRjA?oc=5"
         }
       ],
-      "query": "Melanom"
+      "query": "irritabel tarm"
     },
     {
-      "id": "af1a47c582e7",
-      "title": "– Jeg går nesten alltid fire fjelltopper før jobb - bygdanytt.no",
-      "published": "2026-12-28T14:16:22+00:00",
-      "summary": "– Jeg går nesten alltid fire fjelltopper før jobb&nbsp;&nbsp;bygdanytt.no",
+      "id": "7f3b1fe7fc59",
+      "title": "Ny oppdatering - Seoghør.no",
+      "published": "2026-12-30T09:03:45+00:00",
+      "summary": "Ny oppdatering&nbsp;&nbsp;Seoghør.no",
       "sources": [
         {
-          "name": "bygdanytt.no",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3hJcm5DQU8wTlpkcWs2V1dYRWFtbnZ5SktwNll5MEw3bzIyWXVlVGNZak9Kei1yTGJVRVdnMWlHMXFSd3RyNFppYk9acVlYMzFhWEJoU0prMjAxYkhkYi16S1VxSF9OSWVtelplNnZEYVlnTUhEaDBFeTB6OXJlb1pfSWVIbTljcUQ3cC1OS00wVnpPNkp5dkNuSEcyajd0Skdn?oc=5"
+          "name": "Seoghør.no",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zalA0d0V0M2xQYnA2MWExZFBtQm0ydjU3ZTIxcmlvT1BiTmMtWXBhbjczVHdTV245RDhNbU1yS0pkaXJzdXRZZ185V1h6S01jbWZVTzNjVFhPTmJ4VHRsVlRn?oc=5"
         }
       ],
-      "query": "Melanom"
-    },
-    {
-      "id": "72efbb6677f6",
-      "title": "(+) Norsk studie med lovende behandlingsresultater for føflekkreft - Dagens Medisin",
-      "published": "2026-12-28T09:14:46+00:00",
-      "summary": "(+) Norsk studie med lovende behandlingsresultater for føflekkreft&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "ee155a6796a4",
-      "title": "Forskere fant en uventet kobling mellom grått hår og hudkreft - Sosialnytt.com",
-      "published": "2026-12-27T18:11:13+00:00",
-      "summary": "Forskere fant en uventet kobling mellom grått hår og hudkreft&nbsp;&nbsp;Sosialnytt.com",
-      "sources": [
-        {
-          "name": "Sosialnytt.com",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wSXhkaURDTjFUMEFuaXlFU01GT0ZIOGIzc2tna0I5VGZCRGsyRHhGdHRMSEJPdnplbXFvbTJacEV5VnNFSWFkb0luOHVzYVFMR0c1SVlicG8?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "4f9fc2b4de3e",
-      "title": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft - folkebladet.no",
-      "published": "2026-12-26T10:31:26+00:00",
-      "summary": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft&nbsp;&nbsp;folkebladet.no",
-      "sources": [
-        {
-          "name": "folkebladet.no",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlpHOTM4emRTelVDeHhKbXBlR19GRkRkZkpLeDhhSHVHVFVrdjJzQlg5Y1lNQ2JYVnRNUGVLUWZXdDAyNWN0dnF2dTA0R3NSUEh4U1RYZUFGTzdJaG1KQTRvLWVfYy1vb0lCYzYyVjYwMk9oNl9sd00yQlhzSFZCYWRFY2F0NXZSRlNYdVhYcWlBZkJNTGV5cTVkbnJmRjR3WkxDWUdDRlhNd0ZWRG1ZQg?oc=5"
-        }
-      ],
-      "query": "Melanom"
-    },
-    {
-      "id": "e089647c530d",
-      "title": "Slik kan barn og unge med PTSD få færre negative tanker - Forskning.no",
-      "published": "2026-12-29T23:01:21+00:00",
-      "summary": "Slik kan barn og unge med PTSD få færre negative tanker&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbExHM19QazVSQ1hWMnRPbXJ3TGxBdzcyajYyeTlONFFST1d4MU4zM0ZQOWJURDlVZFpvQjkxTTRUNUgzZjc5TWRGRjBDTmExM3IwRW1XOElrTmlXdFZjeE0tU0RORUozQk9TZDRnMk1ILVVWb0NST09aTlVCLW42UTRib3hXdmtqVmhObGl6ZTllQVlXWnR6cE1kMXduem50ZUJKZ0FYRWozZ09YSVJVcWFYREJ2dURkMXNFVGE1dHNNeWpTVko5b2ZDSTN3WGNvckFlRVVXX3lObTBUVU8zQzE3TEZIWGhxRXpZMjM3alhPTDBnakF2dU1TNzFIUjU3UWIwVUgxNUhYanZDZE5EZU1B?oc=5"
-        }
-      ],
-      "query": "PTSD"
-    },
-    {
-      "id": "52e689f7e600",
-      "title": "Krim, Politi | Kvinne dømt for drapsforsøk på psykiatrisk institusjon - Bergensavisen",
-      "published": "2026-12-29T14:06:02+00:00",
-      "summary": "Krim, Politi | Kvinne dømt for drapsforsøk på psykiatrisk institusjon&nbsp;&nbsp;Bergensavisen",
-      "sources": [
-        {
-          "name": "Bergensavisen",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZG96TWJFX05teXotUTJna0RGYWJHd3o0Z216YWxQbUJMRzZYQWJfWkh0bWtrb3VkcnRMSkc0Z2UySy1qVUpnVE9xdFdjUDNaM2NBZktZazc2RnFYZU5RX3VTcVFpcG1lSk5QWWJSZWdjWUxXX0lvclA0b1dmbnFvSFg2aUp3Ynl5ckZHa3dZZw?oc=5"
-        }
-      ],
-      "query": "PTSD"
-    },
-    {
-      "id": "f702f712b426",
-      "title": "Pasient ville drepe med barberblad – no er ho dømt - NRK",
-      "published": "2026-12-29T13:28:38+00:00",
-      "summary": "Pasient ville drepe med barberblad – no er ho dømt&nbsp;&nbsp;NRK",
-      "sources": [
-        {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDgtRlZaaXFvQ0NnWmZmLTQ4NjhldXdWY1pPMVhaS1NyRXFoRkpoOHhBalZGbVlLRUdNQ2FVdWxsbkQwckFuT1JTMzBKd0pQcGVSOG1hWmstOXo3a0lsUXlmRDcxbExyMjEtQ0xoYVA1dUdHdWJhNXdhZVd1ZkJ1T3hWRFlZNHBzNkxZSw?oc=5"
-        }
-      ],
-      "query": "PTSD"
-    },
-    {
-      "id": "ca33c886847d",
-      "title": "(+) Kaotisk oppvekst kobles til mer forakt som voksen - Psykologisk.no",
-      "published": "2026-12-27T05:00:00+00:00",
-      "summary": "(+) Kaotisk oppvekst kobles til mer forakt som voksen&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEN6WkNPNXdNSUZ1RVNCTVdBN1Q0a0c1b2dPeUF5cThORzhVZF9yWG9YbnQ0Z0xMeVVLcFBVdTFEbUE0N2hfZXh5RUk5SG1UTDRqdThDRW9FRDM3YmE3MGlGdzFVV0NzanhIMW5ETTJIUWlWSUJQMmtaMG1EaHczNDF6ZUcyQXV1SjE1akl5WU5Md21o?oc=5"
-        }
-      ],
-      "query": "PTSD"
+      "query": "kardiomyopati"
     }
   ]
 }
